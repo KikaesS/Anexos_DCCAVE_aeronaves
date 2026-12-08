@@ -1,0 +1,11 @@
+﻿id;source_id;aircraft_class;valor;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_cfe_1;raymer_6_2018;bomber;0.003;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_2;raymer_6_2018;civil_transport;0.0026;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_3;raymer_6_2018;military_cargo_high_upsweep;0.0035;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_4;raymer_6_2018;air_force_fighter;0.0035;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_5;raymer_6_2018;navy_fighter;0.004;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_6;raymer_6_2018;clean_supersonic_cruise;0.0025;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_7;raymer_6_2018;light_aircraft_single;0.0055;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_8;raymer_6_2018;light_aircraft_twin;0.0045;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_9;raymer_6_2018;prop_seaplane;0.0065;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True
+raymer6_cfe_10;raymer_6_2018;jet_seaplane;0.004;1;"Equivalent friction includes drag effects; alternative to component buildup. Do not add Cfe*Swet/S to Cf*FF*Q buildup";417;447;Table 12.3;tabla_publicada;True

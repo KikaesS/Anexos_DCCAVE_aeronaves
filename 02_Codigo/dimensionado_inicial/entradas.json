@@ -1,0 +1,113 @@
+{
+  "_descripcion": "Entradas del capítulo 8 (dimensionamiento inicial). Cada bloque indica su origen.",
+  "masas": {
+    "_fuente": "RF-01 a RF-07 (tab:req-ocupacion y tab:req-fisicos)",
+    "tripulacion_kg": 3000.0,
+    "pasajeros_kg": 7255.0,
+    "equipaje_kg": 3030.0,
+    "material_kg": 2500.0,
+    "equipos_mision_kg": 18000.0,
+    "equipos_mision_intervalo_kg": [
+      15000.0,
+      21000.0
+    ],
+    "_hipotesis": "equipos_mision_kg es una hipotesis de diseno sin masa publica de fabricante: calibrada para que W0 coincida con la MTOW del 747-8I (447.7 t); incluye el blindaje HEMP de RD-04 (3 % de la OEW, 6.6 t, hipotesis). Carga de pago: ver sec:masas-mision (EASA 2022, Berdowski 2009, NASA SPP 30262)."
+  },
+  "mision_md1": {
+    "_fuente": "RG-03, RP-01, RP-02 y RP-06; tab:segmentos-md1",
+    "distancia_nm": 5980.0,
+    "reserva_tiempo": 0.1,
+    "distancia_alternativo_nm": 320.0,
+    "espera_min": 30.0,
+    "espera_altitud_ft": 1500.0,
+    "mach_crucero": 0.85,
+    "altitud_crucero_ft": 35000.0,
+    "fraccion_despegue": 0.97,
+    "fraccion_ascenso": 0.985,
+    "fraccion_aterrizaje": 0.995,
+    "factor_combustible": 1.06
+  },
+  "raymer_estadistico": {
+    "_fuente": "Raymer 6.a ed., tabla 3.1 (jet transport), tabla 3.3 (turbofán de alta derivación), ec. (3.12) y fig. 3.6",
+    "a_we_metrico": 0.97,
+    "c_we": -0.06,
+    "sfc_crucero_1_h": 0.5,
+    "sfc_espera_1_h": 0.4,
+    "k_ld": 15.5,
+    "swet_sref_747_fig36": 6.0
+  },
+  "avion_base_747_8i": {
+    "_fuente": "ACAP 747-8 Rev E (masas 2-3, campo 3-8 y 3-12); TCDS EASA IM.A.196 Issue 19 sec. 7; TCDS EASA IM.E.102 Issue 12",
+    "mtow_kg": 447695.0,
+    "mlw_kg": 312071.0,
+    "oew_kg": 220128.0,
+    "superficie_referencia_m2": 554.0,
+    "superficie_bruta_m2": 602.9,
+    "envergadura_m": 68.4,
+    "empuje_motor_kN": 299.8,
+    "n_motores": 4,
+    "bpr": 8.0,
+    "mmo": 0.9,
+    "techo_operativo_ft": 43100.0,
+    "longitud_despegue_m": 3100.0,
+    "longitud_despegue_intervalo_m": [
+      3050.0,
+      3150.0
+    ],
+    "longitud_aterrizaje_m": 1980.0,
+    "longitud_aterrizaje_intervalo_m": [
+      1930.0,
+      2030.0
+    ],
+    "alcance_codo_mzfw_nm": 5900.0,
+    "carga_codo_mzfw_t": 75.2,
+    "mzfw_kg": 295288.0
+  },
+  "alas_calibrado": {
+    "_fuente": "Modelo ALAS calibrado (tab:alas-calibracion)",
+    "ld_crucero": 18.25,
+    "sfc_crucero_kg_kgfh": 0.563,
+    "cd0": 0.021
+  },
+  "requisitos_pista": {
+    "_fuente": "RP-03, RP-04, RP-05 y RG-05",
+    "longitud_despegue_m": 2900.0,
+    "delta_isa_despegue_K": 15.0,
+    "longitud_aterrizaje_m": 2200.0,
+    "gradiente_segundo_segmento": 0.03,
+    "gradiente_aproximacion_frustrada": 0.027,
+    "gradiente_aterrizaje_frustrado_aeo": 0.032,
+    "velocidad_vertical_techo_ft_min": 300.0
+  },
+  "motores_referencia": {
+    "_fuente": "jet-engine.net (civtfspec) y GE, GEnx datasheet",
+    "sfc_crucero_rb211_524gh_1_h": 0.57,
+    "mejora_sfc_genx_frente_generacion_anterior": 0.15
+  },
+  "aerosandbox_747": {
+    "_fuente": "Code/aerodinamica_747/resultados_747_8i.json (AeroBuildup, S_ref = 554 m²)",
+    "crucero": {
+      "mach": 0.855,
+      "alargamiento": 8.445,
+      "cd0": 0.0144,
+      "k": 0.0508,
+      "e": 0.742,
+      "ld_max": 18.64,
+      "cl_ld_max": 0.509,
+      "ld_0866": 16.14,
+      "cl_0866": 0.309,
+      "swet_sref": 5.38,
+      "swet_m2": 2981.0
+    },
+    "crucero_m080": {
+      "cd0": 0.0137,
+      "e": 0.821,
+      "ld_max": 19.96
+    },
+    "baja_velocidad": {
+      "cd0": 0.0135,
+      "e": 0.808,
+      "cl_alpha_rad": 4.52
+    }
+  }
+}

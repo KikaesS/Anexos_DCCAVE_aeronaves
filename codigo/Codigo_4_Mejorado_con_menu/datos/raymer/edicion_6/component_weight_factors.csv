@@ -1,0 +1,20 @@
+﻿id;source_id;aircraft_class;factor;configuration;valor;unit;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_weights_factors_1;raymer_6_2018;cargo_transport;Kdoor;no_cargo_door;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_2;raymer_6_2018;cargo_transport;Kdoor;one_side_cargo_door;1.06;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_3;raymer_6_2018;cargo_transport;Kdoor;two_side_cargo_doors;1.12;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_4;raymer_6_2018;cargo_transport;Kdoor;aft_clamshell;1.12;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_5;raymer_6_2018;cargo_transport;Kdoor;two_side_plus_aft;1.25;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_6;raymer_6_2018;cargo_transport;Klg;fuselage_mounted_main_gear;1.12;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_7;raymer_6_2018;cargo_transport;Klg;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_8;raymer_6_2018;cargo_transport;Kmp;kneeling_main_gear;1.126;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_9;raymer_6_2018;cargo_transport;Kmp;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_10;raymer_6_2018;cargo_transport;Kng;pylon_mounted_nacelle;1.017;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_11;raymer_6_2018;cargo_transport;Kng;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_12;raymer_6_2018;cargo_transport;Knp;kneeling_nose_gear_C5;1.15;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_13;raymer_6_2018;cargo_transport;Knp;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_14;raymer_6_2018;cargo_transport;Kr;reciprocating_engine;1.133;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_15;raymer_6_2018;cargo_transport;Kr;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_16;raymer_6_2018;cargo_transport;Ktp;turboprop;0.793;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_17;raymer_6_2018;cargo_transport;Ktp;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_18;raymer_6_2018;cargo_transport;Kuht;all_moving_horizontal_tail;1.143;1;577;607;Definitions p577;tabla_publicada;True
+raymer6_weights_factors_19;raymer_6_2018;cargo_transport;Kuht;otherwise;1.0;1;577;607;Definitions p577;tabla_publicada;True

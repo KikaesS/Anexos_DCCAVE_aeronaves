@@ -1,0 +1,15 @@
+COMPROBACION DE LA ENTREGA - 29 de octubre de 2026
+
+- Ejecutable y codigo Rust identicos a la version MK2 validada (0.2.0).
+- Asistente probado desde una carpeta con espacios y tildes.
+- Una ruta ALAS inexistente se rechaza sin alterar config.json.
+- Los 11 ejemplos pasan la preseleccion despues de configurar rutas.
+- Interfaz local responde HTTP 200 y detecta 1.665 perfiles con ALAS 1.4.0.
+- Estado inicial: reposo, un trabajador, sin iniciar simulaciones.
+- Las rutas personales de configuracion y ejemplos se han retirado del paquete.
+- No contiene ALAS, MSES, resultados, registros ni preferencias personales.
+
+Estos controles comprueban la preparacion del paquete en el equipo de origen.
+El receptor debe configurar sus propias rutas y ejecutar un piloto para comprobar
+sus herramientas. No se garantiza otra version de ALAS ni convergencia universal.
+La evidencia de las simulaciones anteriores se describe en VALIDACION_MK2.md.

@@ -1,0 +1,10 @@
+{
+  "academicos": {
+    "cargas_ala": {
+      "masa_kg": 100000.0,
+      "b_m": 40.0,
+      "factor_carga": 2.5,
+      "puntos": 101
+    }
+  }
+}

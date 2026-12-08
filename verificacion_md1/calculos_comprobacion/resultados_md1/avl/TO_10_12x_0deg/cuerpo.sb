@@ -1,0 +1,67 @@
+ ---------------------------------------------------------------
+ Vortex Lattice Output -- Total Forces
+
+ Configuration: ALAS Aircraft                                               
+     # Surfaces =   5
+     # Strips   = 186
+     # Vortices =2232
+
+  Sref =  519.68       Cref =  9.8147       Bref =  65.000    
+  Xref =  35.672       Yref =  0.0000       Zref = -1.0056    
+
+ Standard axis orientation,  X fwd, Z down         
+
+ Run case:  -unnamed-                              
+
+  Alpha =  16.19875     pb/2V =  -0.00000     p'b/2V =  -0.00000
+  Beta  =   0.00000     qc/2V =   0.00000
+  Mach  =     0.241     rb/2V =  -0.00000     r'b/2V =  -0.00000
+
+  CXtot =   0.33830     Cltot =   0.00000     Cl'tot =   0.00000
+  CYtot =   0.00000     Cmtot =  -0.00000
+  CZtot =  -1.51435     Cntot =   0.00000     Cn'tot =   0.00000
+
+  CLtot =   1.54861
+  CDtot =   0.09759
+  CDvis =   0.00000     CDind = 0.0975863
+  CLff  =   1.56400     CDff  = 0.0996003    | Trefftz
+  CYff  =   0.00000         e =    0.9616    | Plane  
+
+   slat            =  10.00000
+   flap            =  10.00000
+   aileron         =   0.00000
+   elevator        = -15.50766
+   rudder          =   0.00000
+
+ ---------------------------------------------------------------
+
+ Geometry-axis derivatives...
+
+                    axial   vel. u     sideslip vel. v      normal  vel. w
+                  ----------------    ----------------    ----------------
+ x force CX  |    CXu =   0.030264    CXv =  -0.000000    CXw =   2.321201
+ y force CY  |    CYu =   0.000001    CYv =  -0.211069    CYw =  -0.000001
+ z force CZ  |    CZu =  -1.840715    CZv =   0.000000    CZw =  -4.520449
+ x mom.  Cl  |    Clu =   0.000000    Clv =  -0.393862    Clw =  -0.000000
+ y mom.  Cm  |    Cmu =   0.663956    Cmv =   0.000001    Cmw =  -2.285539
+ z mom.  Cn  |    Cnu =   0.000000    Cnv =   0.057941    Cnw =   0.000000
+
+                      roll rate  p       pitch rate  q         yaw rate  r
+                  ----------------    ----------------    ----------------
+ x force CX  |    CXp =   0.000000    CXq =   1.996186    CXr =  -0.000000
+ y force CY  |    CYp =   0.607810    CYq =  -0.000007    CYr =   0.313040
+ z force CZ  |    CZp =   0.000000    CZq = -10.411206    CZr =   0.000000
+ x mom.  Cl  |    Clp =  -0.357655    Clq =  -0.000001    Clr =   0.327948
+ y mom.  Cm  |    Cmp =   0.000000    Cmq = -24.300654    Cmr =   0.000001
+ z mom.  Cn  |    Cnp =  -0.302609    Cnq =   0.000001    Cnr =  -0.123219
+
+                  slat         d01     flap         d02     aileron      d03     elevator     d04     rudder       d05 
+                  ----------------    ----------------    ----------------    ----------------    ----------------
+ x force CX  |   CXd01 =   0.000193   CXd02 =   0.002895   CXd03 =   0.000000   CXd04 =   0.001750   CXd05 =   0.000000
+ y force CY  |   CYd01 =   0.000000   CYd02 =   0.000000   CYd03 =   0.000551   CYd04 =  -0.000000   CYd05 =  -0.001887
+ z force CZ  |   CZd01 =  -0.001137   CZd02 =  -0.020265   CZd03 =  -0.000000   CZd04 =  -0.008335   CZd05 =  -0.000000
+ x mom.  Cl  |   Cld01 =   0.000000   Cld02 =   0.000000   Cld03 =  -0.001504   Cld04 =  -0.000000   Cld05 =  -0.000246
+ y mom.  Cm  |   Cmd01 =   0.001025   Cmd02 =  -0.001090   Cmd03 =  -0.000000   Cmd04 =  -0.028876   Cmd05 =  -0.000000
+ z mom.  Cn  |   Cnd01 =  -0.000000   Cnd02 =  -0.000000   Cnd03 =  -0.000415   Cnd04 =   0.000000   Cnd05 =   0.001026
+
+

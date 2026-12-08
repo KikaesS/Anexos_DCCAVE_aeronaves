@@ -1,0 +1,5 @@
+grupo;cantidad;masa_unitaria_kg;x_fraccion_lf;procedencia
+Pasajeros;88;90;0.45;Hipótesis académica sin equipaje
+Equipaje;88;25;0.45;Hipótesis separada de pasajeros
+Suministros;1;3880;0.42;Hipótesis misión VVIP
+Carga de misión;1;16000;0.46;Hipótesis editable a justificar

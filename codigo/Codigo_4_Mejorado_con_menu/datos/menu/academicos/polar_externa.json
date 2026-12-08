@@ -1,0 +1,8 @@
+{
+  "academicos": {
+    "polar_externa": {
+      "archivo": "datos/menu/polar_docente.csv",
+      "Sref_m2": 50.0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "academicos": {
+    "cabina": {
+      "npax": 101,
+      "asientos_fila": 6,
+      "ancho_asiento_m": 0.5,
+      "paso_m": 0.9,
+      "pasillos": 2,
+      "ancho_pasillo_m": 0.5,
+      "longitud_servicios_m": 10.0,
+      "holgura_lateral_m": 0.1,
+      "cubiertas": 1
+    }
+  }
+}

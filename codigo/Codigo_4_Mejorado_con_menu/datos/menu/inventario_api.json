@@ -1,0 +1,3056 @@
+{
+  "origen": "Lectura AST del código distribuido; no ejecuta módulos",
+  "alcance": "Funciones públicas de primer nivel y métodos públicos de ecuaciones, motor_calculo, herramientas y validacion. Excluye artefactos históricos en subcarpetas. Función pública no equivale a análisis independiente ni a validación cerrada.",
+  "funciones": [
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "positivo",
+      "firma": "positivo(x, name)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 13,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "mac_multitramo",
+      "firma": "mac_multitramo(paneles)",
+      "documentacion": "Semiala: y0,y1,c0,c1,x_le0,x_le1 [m], simétrica respecto al eje.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 19,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "pendiente_datcom",
+      "firma": "pendiente_datcom(ar, mach, flecha_50_deg, eta_perfil=1.0, s_expuesta_s=1.0, factor_fuselaje=1.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 40,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "cargas_elipticas",
+      "firma": "cargas_elipticas(masa_kg, b_m, factor_carga=1.0, puntos=101)",
+      "documentacion": "Cargas brutas de sustentación. No resta peso de ala/motores/combustible.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 50,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "perfil_naca4",
+      "firma": "perfil_naca4(codigo, puntos=101)",
+      "documentacion": "Coordenadas de un perfil NACA4 especificado; no el perfil real del747.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 65,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "aleron_datcom",
+      "firma": "aleron_datcom(cf_c, s_afectada_s, cl_alpha, cl_delta_perfil, kf, flecha_bisagra_deg, y_medio_sobre_b, *, s_alerones_s=None, cl_p=None, delta_deg=10.0, velocidad_m_s=None, b_m=None, huelgo=False)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 84,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "aeroelasticidad_aleron",
+      "firma": "aeroelasticidad_aleron(q, s, b, kt_nm_rad, cl_p, cl_da, cl_theta, ratio_xp_yp, ratio_xa_ya, ratio_xt_yt, delta_deg)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 108,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "scissors",
+      "firma": "scissors(x_cg, cl, cm0, xa, aw, ah, eta_h, downwash, lh_mac, clh_min, clh_max, margen_estatico=0.05, ch_alpha=None, ch_delta=None, cl_delta_e=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 128,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "derivadas_vtp",
+      "firma": "derivadas_vtp(sv_s, lv_b, zv_b, a_v, eta_v, sidewash, tau_r)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 150,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "trim_lateral",
+      "firma": "trim_lateral(derivadas, masa_kg, q, s, b, momento_motor_nm=0.0, phi_deg=0.0, cy_externo=0.0, cl_externo=0.0)",
+      "documentacion": "Resuelve beta, delta_a, delta_r para un banco FIJADO; tres ecuaciones.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 159,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "trim_viento_cruzado",
+      "firma": "trim_viento_cruzado(derivadas, masa_kg, q, s, b, tas_m_s, viento_desde_derecha_m_s, momento_motor_nm=0.0, limite_banco_deg=5.0, limite_aleron_deg=20.0, limite_timon_deg=25.0)",
+      "documentacion": "Aproximación estacionaria con eje longitudinal alineado con la pista.\n\nEjes cuerpo y signos como trim_lateral. Resuelve sin(phi),delta_a,delta_r\npara beta=-asin(viento/TAS). No simula transición de crab ni toma.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 173,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "cabina_lopa",
+      "firma": "cabina_lopa(npax, asientos_fila, ancho_asiento_m, paso_m, pasillos, ancho_pasillo_m, longitud_servicios_m, holgura_lateral_m=0.1, cubiertas=1)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 199,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "tren_estatico",
+      "firma": "tren_estatico(masa_kg, x_cg, z_cg, x_nose, x_main, via_m, x_cola=None, h_cola=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 214,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "lifting_line",
+      "firma": "lifting_line(s, b, taper, alpha_deg, alpha0_deg=0.0, torsion_punta_deg=0.0, mach=0.0, n=20, eliptica=False)",
+      "documentacion": "Prandtl por colocación; subsónico bajo, sin onda ni viscosidad.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 230,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "viga_fem",
+      "firma": "viga_fem(longitud_m, ei_n_m2, carga_n_m=0.0, carga_punta_n=0.0, elementos=20, masa_lineal_kg_m=None)",
+      "documentacion": "FEM1D Euler–Bernoulli, empotrada-libre, EI constante, unidades SI.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 247,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "modos_lineales",
+      "firma": "modos_lineales(matrix)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 268,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "balance_sistemas",
+      "firma": "balance_sistemas(cargas, capacidad_generador_kw, numero_generadores, horas, masa_agua_persona_dia_kg=0.0, personas=0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 281,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "costes_partidas",
+      "firma": "costes_partidas(partidas, numero_aviones)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 293,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "importar_polar",
+      "firma": "importar_polar(path, referencia_area_m2)",
+      "documentacion": "Importa CFD/ensayo: columnas CL;CD y área explícita. Ajuste propio.",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 303,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.academicos_mejorado",
+      "funcion": "evaluar_academicos",
+      "firma": "evaluar_academicos(cfg, result, root=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "linea": 317,
+      "sha256_archivo": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "carga_empuje_ascenso_energia",
+      "firma": "carga_empuje_ascenso_energia(ws, q, cd0, k, beta, alpha, fraccion_empuje, *, velocidad_m_s, factor_energia=1.0, roc_min_m_s=0.0)",
+      "documentacion": "T/W TO mínimo para potencia de ascenso, independiente del T actual.\n\nNASA-TM-89659: (T-D)V/W = hdot*(1+V/g*dVdh). La fracción\nexplícita de empuje multiplica alpha; hdot observado no se reutiliza.\nROC=0 define la frontera T=D, que necesita margen para ascender.\nhttps://ntrs.nasa.gov/citations/19880002303",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 13,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "despegue",
+      "firma": "despegue(ws, tw, cfg, mapa, pasos=160, *, _cache=None)",
+      "documentacion": "Integral ds/dV=V/[g*(T/W-D/W-mu*(1-L/W))].\n\nMasa al soltar frenos constante. CL aumenta durante rotación. Se suma\nrecorrido de rotación y h_pantalla/G_AEO; esta fase aérea no modela\nla transición curva ni la aceleración. No es accelerate-stop ni BFL.",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 32,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "tw_despegue",
+      "firma": "tw_despegue(ws, cfg, mapa)",
+      "documentacion": "",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 100,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "aterrizaje",
+      "firma": "aterrizaje(ws, beta, cfg, pasos=200)",
+      "documentacion": "Vtd=K*Vs; integral V/|dV/dt| con freno, drag y sustentación.\n\nSin reversa. Usa CL constante tras tocar pista y distancia aérea fija.\nfactor_pista es una hipótesis de planificación modificable, no una\ndemostración de requisitos de despacho o certificación.",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 115,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "Restricciones.__init__",
+      "firma": "Restricciones.__init__(self, cfg, mapa, tablas)",
+      "documentacion": "",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 146,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "Restricciones.curvas",
+      "firma": "Restricciones.curvas(self, m0, mission, ws_values)",
+      "documentacion": "",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 150,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.actuaciones",
+      "funcion": "Restricciones.seleccionar",
+      "firma": "Restricciones.seleccionar(self, diagram)",
+      "documentacion": "",
+      "archivo": "ecuaciones/actuaciones.py",
+      "linea": 339,
+      "sha256_archivo": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "factor_inducido",
+      "firma": "factor_inducido(ar, e)",
+      "documentacion": "",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 12,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "polar",
+      "firma": "polar(cl, cd0, k)",
+      "documentacion": "CD=CD0+k*CL²; L/D=CL/CD.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 18,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "ld_max",
+      "firma": "ld_max(cd0, k)",
+      "documentacion": "CL_opt=sqrt(CD0/k), (L/D)max=1/(2*sqrt(CD0*k)).",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 24,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "carga_empuje",
+      "firma": "carga_empuje(ws, q, cd0, k, beta, alpha, gradiente=0)",
+      "documentacion": "T_SL/W0 = [q*CD0/x + k*beta²*x/q + beta*G]/alpha.\n\nalpha incluye motores operativos una única vez. T_SL es empuje NETO\ninstalado total a nivel del mar; beta es W_segmento/W0.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 29,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "limite_perdida",
+      "firma": "limite_perdida(rho, vs, clmax, beta)",
+      "documentacion": "W0/S <= 0.5*rho*Vs²*CLmax/beta.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 40,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "coeficiente_friccion",
+      "firma": "coeficiente_friccion(reynolds)",
+      "documentacion": "Cf medio turbulento liso, log10, según documentación OpenVSP.\n\nDominio conceptual Re>=1e5. Sin transición/laminaridad ni rugosidad.\nhttps://openvsp.org/wiki/doku.php?id=parasitedrag",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 45,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "interpolar_incremento",
+      "firma": "interpolar_incremento(mach, tabla)",
+      "documentacion": "Interpolación lineal de delta-CD; extremos constantes y aviso explícito.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 56,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "hipersustentacion",
+      "firma": "hipersustentacion(cfg, modelo=None)",
+      "documentacion": "CLmax de área ponderada: estimación explícita que requiere calibración.\n\nLimpio=eta3D*clmax_perfil*cos(flecha). Incrementos=fracción de ala\nafectada*delta_clmax_perfil*eta_dispositivo*cos(flecha). No predice\nseparación ni garantiza el comportamiento de un dispositivo real.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 73,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "buildup",
+      "firma": "buildup(geometry, cfg, h_m, mach, modelo=None)",
+      "documentacion": "CD0=sum(Cf*FF*Q*Swet)/S + excrescencias + delta_CD_onda.\n\nFF ala/colas: Hoerner 1+2*t/c+60*(t/c)^4. FF fuselaje: Schemensky\n1+60/FR^3+0.0025*FR. FF nacela: 1+0.35/FR. Fuente primaria del\nprocedimiento: OpenVSP wiki. No se copian algoritmos de OpenVSP.\nTabla de onda, parámetros CLmax, Q y geometría auxiliar son supuestos.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 104,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.aerodinamica",
+      "funcion": "parametros_estado",
+      "firma": "parametros_estado(cfg, h_m, mach, geometry=None)",
+      "documentacion": "Adaptador estable para misión/actuaciones; no modifica cfg.\n\nMetodo 'prescrito' (default legado) conserva las entradas de Codigo_3.\nMetodo 'buildup' requiere geometry o cfg['_geometria_actual']. El caller\ndebe actualizar esa geometría dentro de cada iteración del cierre.",
+      "archivo": "ecuaciones/aerodinamica.py",
+      "linea": 195,
+      "sha256_archivo": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.ascenso_energia",
+      "funcion": "AscensoInviable.__init__",
+      "firma": "AscensoInviable.__init__(self, codigo, mensaje, estado=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/ascenso_energia.py",
+      "linea": 22,
+      "sha256_archivo": "f82b2b256326f75f743797bb9ed0e4ba1dbf8cbda7e6ca701d0a3579bd94f3fb",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.ascenso_energia",
+      "funcion": "integrar_ascenso_energia",
+      "firma": "integrar_ascenso_energia(masa_inicial, area, h0, h1, mach0, mach1, cfg, mapa, *, fraccion_empuje=1.0, rating_motor='max_continuo', schedule=None, masa_referencia_kg=None, guardar=True, tipo_segmento='ascenso', motores_operativos=None, rating_anterior=None, tiempo_rating_inicial_s=0.0, configuracion=None, tiempo_max_s=None, cache_aerodinamica=None)",
+      "documentacion": "Devuelve (masa_final, detalle), compatible con integrar_trayectoria.\n\nrating_motor se mantiene durante todo el segmento; un límite conocido\nexcedido genera AscensoInviable, nunca un cambio de rating automático.\nfraccion_empuje multiplica el empuje disponible de dicho rating (0<f<=1).\nLa TSFC del mapa se conserva a esa fracción: no hay deck de throttle.\nschedule opcional: lista ordenada de {altitud_m,mach}, que cubre h0..h1;\nsus Mach en los extremos deben coincidir con mach0/mach1. Por defecto se\nusa Mach lineal. Configuración predeterminada clean, sin despliegue de\nflaps automático por altitud. El llamador define TO por tramo si procede.\n\nmision.paso_altitud_energia_m (50 m por defecto) y paso_integracion_s\nlimitan el paso; paso doble RK4 controla error de tiempo/masa/distancia.\nmision.tiempo_max_ascenso_s (14400 s) es un tope de diagnóstico, no una\nduración de diseño. No incluye transferencia de combustible ni viento.",
+      "archivo": "ecuaciones/ascenso_energia.py",
+      "linea": 28,
+      "sha256_archivo": "f82b2b256326f75f743797bb9ed0e4ba1dbf8cbda7e6ca701d0a3579bd94f3fb",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.atmosfera",
+      "funcion": "isa",
+      "firma": "isa(h_m, delta_isa_k=0.0)",
+      "documentacion": "T=T0-L*h; p=p0*(T/T0)^(g/RL); rho=p/RT; a=sqrt(gamma*RT).\n\ndelta_isa_k modifica temperatura y densidad a presión ISA constante.\nh es altitud geopotencial. No incluye humedad.",
+      "archivo": "ecuaciones/atmosfera.py",
+      "linea": 8,
+      "sha256_archivo": "ce97f840c16ef8d6f3a27bb6f36bf5af8158615a321259306f3da09a0ed5637d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.campo",
+      "funcion": "limitar_cl_suelo",
+      "firma": "limitar_cl_suelo(cl_solicitado, q_pa, ws_n_m2)",
+      "documentacion": "CL efectivo mientras se mantiene contacto: N/W=1-q*CL/(W/S)>=0.\n\nNo se puede saturar sólo la reacción del suelo y seguir calculando\narrastre inducido para una sustentación superior al peso. Una vez N=0,\ncontinuar en este modelo exige CL=W/(qS); no modela transición curva.",
+      "archivo": "ecuaciones/campo.py",
+      "linea": 12,
+      "sha256_archivo": "21c69aba9ad4f626eea15db361c0d03b435fb1cfc273f14e1546063148f841ae",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.campo",
+      "funcion": "campo_compensado",
+      "firma": "campo_compensado(ws, tw, cfg, mapa, pasos=100, *, _cache=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/campo.py",
+      "linea": 24,
+      "sha256_archivo": "21c69aba9ad4f626eea15db361c0d03b435fb1cfc273f14e1546063148f841ae",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.campo",
+      "funcion": "tw_campo",
+      "firma": "tw_campo(ws, cfg, mapa)",
+      "documentacion": "",
+      "archivo": "ecuaciones/campo.py",
+      "linea": 156,
+      "sha256_archivo": "21c69aba9ad4f626eea15db361c0d03b435fb1cfc273f14e1546063148f841ae",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.catalogo_motor",
+      "funcion": "aplicar_catalogo_motor",
+      "firma": "aplicar_catalogo_motor(cfg, root)",
+      "documentacion": "",
+      "archivo": "ecuaciones/catalogo_motor.py",
+      "linea": 10,
+      "sha256_archivo": "ba07313a94e5fc485e05b82710a766b0ce3118a7946e2ec1478593aa9bc53751",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "modelo_predeterminado",
+      "firma": "modelo_predeterminado()",
+      "documentacion": "Datos del modelo; tratar el resultado como solo lectura.",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 14,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "obtener_modelo",
+      "firma": "obtener_modelo(cfg=None, modelo=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 20,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "positivo",
+      "firma": "positivo(valor, nombre)",
+      "documentacion": "",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 27,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "variables",
+      "firma": "variables(m0, cfg, geometry)",
+      "documentacion": "Magnitudes dimensionales SI y coseno de flecha para los escalados.",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 33,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "variables_referencia",
+      "firma": "variables_referencia(modelo)",
+      "documentacion": "",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 59,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "estimar_componentes",
+      "firma": "estimar_componentes(m0, cfg, geometry, modelo=None)",
+      "documentacion": "Devuelve filas de vacío sin crew; con estaciones para el cálculo de CG.\n\nLas partidas de tripulación e incrementos VVIP se añaden en pesos.masas.\nSe usa z=0 en el eje de referencia del fuselaje, positivo hacia arriba.",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 72,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.componentes",
+      "funcion": "aplicar_seleccion_historica",
+      "firma": "aplicar_seleccion_historica(rows, m0, cfg, geometry)",
+      "documentacion": "Sustituye partidas elegidas; conserva todas las demás sin renormalizar.\n\nContrato JSON::\n\n  componentes: {ala: {modo: historico, edicion: edicion_6,\n                      entradas: {area_control_m2: ...}}}\n\nLas entradas auxiliares SI reemplazan valores derivados cuando se dan.\nEl tren principal+morro sustituye UNA partida conjunta por su suma. Las\nestaciones del reparto actual siguen siendo hipótesis configurables de CG;\nel método de pesos Raymer no proporciona nuevas estaciones.",
+      "archivo": "ecuaciones/componentes.py",
+      "linea": 203,
+      "sha256_archivo": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.control",
+      "funcion": "trimar",
+      "firma": "trimar(cl_total, x_cg_mac, sh_s, brazo_mac, params, cm0=0.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/control.py",
+      "linea": 10,
+      "sha256_archivo": "325feabb333023a8675b4d8a8df77596d55d597e964e56e6507de2088c311c82",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.control",
+      "funcion": "combustible_por_tanques",
+      "firma": "combustible_por_tanques(fuel, geometry, cfg)",
+      "documentacion": "Consumo central primero o proporcional; todas posiciones editables.\n\nLos tanques de ala se agrupan longitudinalmente; no modela balance lateral.\nSe permite evaluar una carga imposible para reportarla, sin ocultarla.",
+      "archivo": "ecuaciones/control.py",
+      "linea": 34,
+      "sha256_archivo": "325feabb333023a8675b4d8a8df77596d55d597e964e56e6507de2088c311c82",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.control",
+      "funcion": "evaluar",
+      "firma": "evaluar(cfg, geometry, weight, mission, m0, point)",
+      "documentacion": "",
+      "archivo": "ecuaciones/control.py",
+      "linea": 54,
+      "sha256_archivo": "325feabb333023a8675b4d8a8df77596d55d597e964e56e6507de2088c311c82",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.convenciones_masas",
+      "funcion": "aplicar_margen_oew",
+      "firma": "aplicar_margen_oew(we_base_kg, crew_kg, extras_kg, margen_fraccion=0.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/convenciones_masas.py",
+      "linea": 5,
+      "sha256_archivo": "2ffac22953bb672be0ee0da82cdc2d14c4ca88890c371ac2d071d17eddd3a2dd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.convenciones_mision",
+      "funcion": "alcance_preliminar",
+      "firma": "alcance_preliminar(mision)",
+      "documentacion": "La equivalencia tiempo-distancia sólo se usa en etapas preliminares.",
+      "archivo": "ecuaciones/convenciones_mision.py",
+      "linea": 5,
+      "sha256_archivo": "e5e56e0cb7763549e2195925e9a8dd764a563487ef519e8e6865f7fd78a77d55",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "leer_json",
+      "firma": "leer_json(path)",
+      "documentacion": "",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 14,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "combinar",
+      "firma": "combinar(base, patch)",
+      "documentacion": "",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 21,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "validar_finitos",
+      "firma": "validar_finitos(value, path='')",
+      "documentacion": "",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 30,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "opciones_perfil",
+      "firma": "opciones_perfil(root, cfg, name)",
+      "documentacion": "Un perfil activa sólo métodos compatibles, no todos los CSV a la vez.",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 39,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "cargar_entradas",
+      "firma": "cargar_entradas(root, *, base=None, requisitos=None, parametros=None, perfil='conservar', mision_csv=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 80,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.entradas_mejorado",
+      "funcion": "guardar_entradas",
+      "firma": "guardar_entradas(cfg, path)",
+      "documentacion": "Snapshot público, sin catálogos/cache internos ni modificación de fuentes.",
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "linea": 157,
+      "sha256_archivo": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.estabilidad",
+      "funcion": "centro_gravedad",
+      "firma": "centro_gravedad(masas_y_x)",
+      "documentacion": "xCG=sum(m_i*x_i)/sum(m_i).",
+      "archivo": "ecuaciones/estabilidad.py",
+      "linea": 6,
+      "sha256_archivo": "11441a54f9ea49097cfb222ef3c293a63e1b9f25c9c36fd1cfe11e8fb97d5e7e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.estabilidad",
+      "funcion": "comprobar",
+      "firma": "comprobar(cfg, geometry, pesos, mission, m0, punto, mapa)",
+      "documentacion": "",
+      "archivo": "ecuaciones/estabilidad.py",
+      "linea": 14,
+      "sha256_archivo": "11441a54f9ea49097cfb222ef3c293a63e1b9f25c9c36fd1cfe11e8fb97d5e7e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "Formula.__init__",
+      "firma": "Formula.__init__(self, s)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 16,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "Formula.take",
+      "firma": "Formula.take(self)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 23,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "Formula.peek",
+      "firma": "Formula.peek(self)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 26,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "Formula.parse",
+      "firma": "Formula.parse(self, pmin=0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 27,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "columnas",
+      "firma": "columnas(s)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 51,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "letra",
+      "firma": "letra(i)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 57,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "trasladar_formula",
+      "firma": "trasladar_formula(text, origen, destino, names)",
+      "documentacion": "Expande fórmulas compartidas OOXML respetando $ y nombres como p0.",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 63,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "LibroExcel.__init__",
+      "firma": "LibroExcel.__init__(self, path)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 91,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "LibroExcel.evaluar",
+      "firma": "LibroExcel.evaluar(self, overrides=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 134,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "LibroExcel.verificar_cache_original",
+      "firma": "LibroExcel.verificar_cache_original(self)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 135,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "EvaluacionExcel.__init__",
+      "firma": "EvaluacionExcel.__init__(self, book, overrides)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 146,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "EvaluacionExcel.cell",
+      "firma": "EvaluacionExcel.cell(self, sheet, cell)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 147,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "EvaluacionExcel.ref",
+      "firma": "EvaluacionExcel.ref(self, token, sheet)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 159,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.excel_hoja",
+      "funcion": "EvaluacionExcel.eval",
+      "firma": "EvaluacionExcel.eval(self, a, sheet)",
+      "documentacion": "",
+      "archivo": "ecuaciones/excel_hoja.py",
+      "linea": 172,
+      "sha256_archivo": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.first_order",
+      "funcion": "fracciones_breguet",
+      "firma": "fracciones_breguet(alcance_m, velocidad_m_s, ld_crucero, tsfc_crucero_h_inv, espera_s=0.0, ld_espera=None, tsfc_espera_h_inv=None)",
+      "documentacion": "Unidades explícitas: R en m, V en m/s, cT en1/h, tiempo en s.",
+      "archivo": "ecuaciones/first_order.py",
+      "linea": 28,
+      "sha256_archivo": "ed3f5c6e34486e7f95eb5aea7a363a0704eda41e25a887bbe4e533ab978780b7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.first_order",
+      "funcion": "first_order",
+      "firma": "first_order(root, cfg, segmentos=None, opciones=None, *, geometry=None)",
+      "documentacion": "Devuelve sizing, historial, fuentes e hipótesis; nunca factible global.\n\nopciones prevalece sobre cfg.primer_orden. Ver README para políticas de\nreservas y datos manuales requeridos al trabajar sólo con edición7.\norigen_swet_s=geometria_actual exige layout explícito o _geometria_actual;\naquí se congela su razón mojada, sin generar un layout en cada iteración.",
+      "archivo": "ecuaciones/first_order.py",
+      "linea": 40,
+      "sha256_archivo": "ed3f5c6e34486e7f95eb5aea7a363a0704eda41e25a887bbe4e533ab978780b7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.geometria",
+      "funcion": "ala",
+      "firma": "ala(m0, ws, ar, taper)",
+      "documentacion": "",
+      "archivo": "ecuaciones/geometria.py",
+      "linea": 7,
+      "sha256_archivo": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.geometria",
+      "funcion": "empenajes",
+      "firma": "empenajes(s, b, mac, vh, vv, lh, lv)",
+      "documentacion": "SH=VH*S*MAC/lH; SV=VV*S*b/lV.",
+      "archivo": "ecuaciones/geometria.py",
+      "linea": 18,
+      "sha256_archivo": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.geometria",
+      "funcion": "volumen_combustible",
+      "firma": "volumen_combustible(wing, cfg)",
+      "documentacion": "V=2*eta*integral[A_tank(y)dy]+V_central.\n\nA_tank=K_seccion*(t/c)*c(y)², en eta_y del semiala. K_seccion y eta\nson hipótesis geométricas explícitas; no representan diseño de largueros.",
+      "archivo": "ecuaciones/geometria.py",
+      "linea": 25,
+      "sha256_archivo": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.geometria",
+      "funcion": "dimensionar",
+      "firma": "dimensionar(m0, punto, cfg, zonas, modelo_longitud)",
+      "documentacion": "",
+      "archivo": "ecuaciones/geometria.py",
+      "linea": 47,
+      "sha256_archivo": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.geometria",
+      "funcion": "enriquecer",
+      "firma": "enriquecer(geometry, cfg, modelo=None)",
+      "documentacion": "Añade geometría auxiliar para resistencia y masas sin sustituir CAD.\n\nAla/colas: superficie mojada = factor*S; fuselaje: cilindro y conos;\nnacelas: cilindros cuyas dimensiones escalan con el empuje por motor.\nTodas estas aproximaciones y referencias son editables en el JSON.",
+      "archivo": "ecuaciones/geometria.py",
+      "linea": 100,
+      "sha256_archivo": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.initial_sizing_mejorado",
+      "funcion": "crucero_polar_analitico",
+      "firma": "crucero_polar_analitico(beta_inicio, tiempo_s, ws, q, cd0, k, ct_h)",
+      "documentacion": "dm/dt=−cT·D/g; solución exacta para polar/altura/TAS constantes.\n\nbeta=m/m0; S=m0*g/ws. a,b son independientes de m0. Si la tangente\ncruza cero la hipótesis agotó físicamente toda la masa y se rechaza.",
+      "archivo": "ecuaciones/initial_sizing_mejorado.py",
+      "linea": 17,
+      "sha256_archivo": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.initial_sizing_mejorado",
+      "funcion": "fraccion_crucero_media",
+      "firma": "fraccion_crucero_media(beta_inicio, range_m, v, ws, q, cd0, k, ct_h)",
+      "documentacion": "Breguet con L/D a masa media aritmética; punto fijo interno trazado.",
+      "archivo": "ecuaciones/initial_sizing_mejorado.py",
+      "linea": 30,
+      "sha256_archivo": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.initial_sizing_mejorado",
+      "funcion": "matching_academico",
+      "firma": "matching_academico(cfg, cd0, k, *, ws_values=None)",
+      "documentacion": "T/W instalado total: la pérdida de un motor aparece UNA vez.",
+      "archivo": "ecuaciones/initial_sizing_mejorado.py",
+      "linea": 42,
+      "sha256_archivo": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.initial_sizing_mejorado",
+      "funcion": "initial_sizing",
+      "firma": "initial_sizing(root, cfg, models, zonas)",
+      "documentacion": "",
+      "archivo": "ecuaciones/initial_sizing_mejorado.py",
+      "linea": 81,
+      "sha256_archivo": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "cas_a_tas",
+      "firma": "cas_a_tas(cas_m_s, h_m)",
+      "documentacion": "",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 10,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "tas_a_cas",
+      "firma": "tas_a_cas(tas_m_s, h_m)",
+      "documentacion": "",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 17,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "estado_orbita",
+      "firma": "estado_orbita(masa, modelo, *, s, cd0, k, ct_h, emax, h_m, bank_deg, cas_min_kt, cas_max_kt, delta_cd0=0.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 23,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "integrar_orbita",
+      "firma": "integrar_orbita(m0, duracion_s, config, *, modelo='documento', paso_s=60.0, tiempo_inicio_s=0.0, guardar=True, masa_minima_kg=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 42,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "integrar_contacto",
+      "firma": "integrar_contacto(mass, target, duration, config, modelo, *, rate_received=None, paso_s=30.0)",
+      "documentacion": "Recepción CONTINUA y consumo simultáneo; limita masa al lleno.\n\nSin caudal se calcula por disparo la tasa neta mínima necesaria. Con\ncaudal declarado se simula su capacidad, sin crear combustible al final.",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 70,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.md2_mejorado",
+      "funcion": "simular_md2",
+      "firma": "simular_md2(result, cfg, *, modelo='documento', paso_s=60.0, omitir_contacto=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "linea": 117,
+      "sha256_archivo": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "DisparoInviable.__init__",
+      "firma": "DisparoInviable.__init__(self, mensaje, *, causa, intervalo_combustible_kg=None, residuo_combustible_kg=None, ensayos=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 19,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "breguet_crucero",
+      "firma": "breguet_crucero(r_m, v_m_s, ld, tsfc_h)",
+      "documentacion": "",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 30,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "breguet_espera",
+      "firma": "breguet_espera(t_s, ld, tsfc_h)",
+      "documentacion": "",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 36,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "integrar_nivelado",
+      "firma": "integrar_nivelado(m_in, area, h, mach, t_s, cd0, k, mapa, dt_max=60)",
+      "documentacion": "dm/dt=-cT*D/g; D=q*S*(CD0+k*(m*g/qS)²), RK4.\n\nAltitud, Mach y polar constantes en cada tramo; masa y L/D variables.\nNo incluye aceleración ni ascenso. El empuje requerido se guarda para\ncontrastarlo después con el dimensionamiento de motores.",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 42,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "calcular_mision",
+      "firma": "calcular_mision(m0, ws, cfg, segmentos, mapa)",
+      "documentacion": "",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 76,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.mision",
+      "funcion": "calcular_mision_4",
+      "firma": "calcular_mision_4(m0, ws, cfg, segmentos, mapa, *, masa_seca_kg=None, capacidad_combustible_kg=None, masa_max_vuelo_kg=None, combustible_inicial_kg=None, comprobar_limites=True, permitir_deficit_diagnostico=False)",
+      "documentacion": "Misión multitramos y disparo de combustible inicial, con transferencia.\n\nm0 define la referencia geométrica S=m0*g/(W0/S). La masa de despegue\nfísica es masa_seca+fuel_initial y se devuelve para cerrar el solver.\nEl disparo impone reserva final absoluta + contingencia del consumo trip,\nademás de combustible no negativo y reserva antes de cada contacto.\nAlternativo/espera, cuando existen, se vuelan explícitamente después del\ndestino; no se añaden otra vez como reserva final. Un combustible inicial\nfijo permite auditar fallo de contacto sin cambiar la carga nominal.\ncomprobar_limites=False es EXCLUSIVAMENTE una evaluación interna del\ncierre: difiere volumen/masa máxima y no declara factibilidad global.\nperfil_ascenso=energia_disponible calcula duración de ascenso/step con\nempuje disponible; prescrito conserva las duraciones del CSV. Cuando se\nindica alcance total al destino, el modo energía recierra el crucero en\ncada ensayo de combustible e informa el residual de distancia.",
+      "archivo": "ecuaciones/mision.py",
+      "linea": 134,
+      "sha256_archivo": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.oei_ruta",
+      "funcion": "punto_oei",
+      "firma": "punto_oei(cfg, geometry, mapa, masa_kg, h_m, mach, motores_operativos=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/oei_ruta.py",
+      "linea": 14,
+      "sha256_archivo": "c37a5681a9950826f29736ee4b5b2d78bf5e3837831f61b8f79fde50b12afd3a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.oei_ruta",
+      "funcion": "mejor_punto",
+      "firma": "mejor_punto(cfg, geometry, mapa, masa_kg, h_m, motores_operativos=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/oei_ruta.py",
+      "linea": 34,
+      "sha256_archivo": "c37a5681a9950826f29736ee4b5b2d78bf5e3837831f61b8f79fde50b12afd3a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.oei_ruta",
+      "funcion": "analizar_oei",
+      "firma": "analizar_oei(cfg, geometry, mapa, m0, mission)",
+      "documentacion": "",
+      "archivo": "ecuaciones/oei_ruta.py",
+      "linea": 44,
+      "sha256_archivo": "c37a5681a9950826f29736ee4b5b2d78bf5e3837831f61b8f79fde50b12afd3a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.pesos",
+      "funcion": "masas",
+      "firma": "masas(m0, cfg, modelo_oew, geometry=None, modelo_componentes=None)",
+      "documentacion": "Claves de Codigo_3 preservadas; método elegido en masas.metodo_oew.\n\n'estadistico' conserva el cálculo legado. 'componentes' exige geometry y\ndevuelve componentes base, crew y deltas VVIP separados en 'componentes'.\nLas filas suman oew_vvip_kg; no volver a sumar crew al usarlas para CG.",
+      "archivo": "ecuaciones/pesos.py",
+      "linea": 6,
+      "sha256_archivo": "6b332bde7f7d1f5462abcdb11371229145721964d25d3b0b92e94bab516198aa",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.pesos",
+      "funcion": "repartir_vacio",
+      "firma": "repartir_vacio(pesos, tabla)",
+      "documentacion": "Asignación contable, NO buildup FLOPS ni estimación independiente.\n\nLas fracciones editables suman 1 y distribuyen el vacío sin crew;\nno realimentan el cierre MTOW. Los deltas VVIP son partidas separadas.",
+      "archivo": "ecuaciones/pesos.py",
+      "linea": 98,
+      "sha256_archivo": "6b332bde7f7d1f5462abcdb11371229145721964d25d3b0b92e94bab516198aa",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.plan_mision",
+      "funcion": "distancia_transicion",
+      "firma": "distancia_transicion(seg, cfg, *, altitud_previa_m=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/plan_mision.py",
+      "linea": 38,
+      "sha256_archivo": "22043c942a7c3a5b50f103f0302e0f491d37cd6ae1ac2ad811292787ef84e43e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.plan_mision",
+      "funcion": "preparar_alcance",
+      "firma": "preparar_alcance(cfg, segments)",
+      "documentacion": "",
+      "archivo": "ecuaciones/plan_mision.py",
+      "linea": 58,
+      "sha256_archivo": "22043c942a7c3a5b50f103f0302e0f491d37cd6ae1ac2ad811292787ef84e43e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "MapaMotor.__init__",
+      "firma": "MapaMotor.__init__(self, path, factor_tsfc=1.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 8,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "MapaMotor.intervalo",
+      "firma": "MapaMotor.intervalo(axis, x)",
+      "documentacion": "",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 41,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "MapaMotor.evaluar",
+      "firma": "MapaMotor.evaluar(self, h, mach, rating='takeoff')",
+      "documentacion": "",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 51,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "estado_motor",
+      "firma": "estado_motor(cfg, mapa, h, mach, rating='takeoff', motores_operativos=None, tiempo_s=None, delta_isa_k=0)",
+      "documentacion": "Alpha neto instalado sobre el TOTAL TO SL de N motores, no por motor.\n\nCSV legado: alpha/TSFC sintéticos; MCT conserva su forma multiplicada por\nfactor_max_continuo. Deck opcional: columna rating y misma referencia TO SL\npara TODOS los ratings; no renormalizar MCT a1 ni aplicar otro factor MCT.\nNo modela bleed, térmica ni instalación variable. Un límite temporal debe\nproceder del motor elegido; no se asignan cinco minutos a cualquier motor.",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 65,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "empuje_referencia_n",
+      "firma": "empuje_referencia_n(cfg, m0=None, tw=None)",
+      "documentacion": "Empuje TO neto SL TOTAL. Un motor fijo no crece al cerrar masa.",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 117,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "tw_disponible",
+      "firma": "tw_disponible(cfg, m0, tw_dimensionado=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 131,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "incremento_cd_oei",
+      "firma": "incremento_cd_oei(cfg)",
+      "documentacion": "Windmill y trim/yaw son incrementos CD separados, sumados una vez.\n\nNo pretende resolver equilibrio lateral: cd0_trim_oei es una hipótesis\nexplícita, cero por defecto. El windmill legado se conserva (.003).",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 136,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "polar_fase",
+      "firma": "polar_fase(cfg, h, mach)",
+      "documentacion": "Polar a la altura/Mach de la fase; fallback prescrito sin geometría.",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 150,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "alpha_oei",
+      "firma": "alpha_oei(alpha_aeo, motores)",
+      "documentacion": "",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 160,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.propulsion",
+      "funcion": "gasto_combustible_kg_s",
+      "firma": "gasto_combustible_kg_s(tsfc_h_inv, empuje_n)",
+      "documentacion": "TSFC normalizada cT [1/h]: dm/dt=cT*T/(3600*g).\n\nNo introducir kg/(N*h) directamente en esta función.",
+      "archivo": "ecuaciones/propulsion.py",
+      "linea": 168,
+      "sha256_archivo": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "cargar_catalogo",
+      "firma": "cargar_catalogo(root=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 20,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "flecha_borde_ataque_deg",
+      "firma": "flecha_borde_ataque_deg(ar, taper, quarter_sweep_deg)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 81,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "estimar",
+      "firma": "estimar(id, entradas, edicion='edicion_6', clase='jet_transport', catalogo=None)",
+      "documentacion": "Devuelve valor, método, convención, fuente y avisos de UNA edición.\n\nEntradas canónicas SI: mtow_kg, ar, tw, ws_n_m2, mach_max,\nmach_crucero, sweep_le_deg, swet_s, e, cfe, clmax_perfil.\nUn valor imposible se rechaza: no se recorta para hacer pasar el diseño.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 115,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "opciones",
+      "firma": "opciones(cfg)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 383,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "seleccion",
+      "firma": "seleccion(cfg, path)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 387,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "expandir_estrategia",
+      "firma": "expandir_estrategia(opts)",
+      "documentacion": "Resolver la estrategia de resistencia en una COPIA de las elecciones.\n\nAR, geometría y CLmax conservan sus selectores independientes. No escribe\narchivos ni transforma un dato de la edición 6 en dato de la 7.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 397,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "medir_swet_s_geometria",
+      "firma": "medir_swet_s_geometria(geometry)",
+      "documentacion": "Sumar áreas mojadas geométricas, sin fricción, forma ni interferencia.\n\nLas cinco partidas son obligatorias: evitar que un layout incompleto\nproduzca una razón optimista por omisión. Son superficies auxiliares del\nprograma (o las suministradas explícitamente), no una lectura Raymer/CAD.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 498,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "contexto",
+      "firma": "contexto(cfg, m0=None, geometry=None, point=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 536,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "resolver_parametro",
+      "firma": "resolver_parametro(cfg, path, inputs=None)",
+      "documentacion": "",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 562,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "inferir_polar_inicial",
+      "firma": "inferir_polar_inicial(ar, cd0, ld_max)",
+      "documentacion": "Identidad algebraica, NO regresión ni fórmula empírica de Oswald.\n\nSe eligen dos estimaciones globales (CD0 y L/Dmax) de la misma hipótesis\ninicial y se infiere el único k de una polar parabólica compatible.\nNo incluye onda/receptor ni cambios de configuración añadidos después.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 618,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "validar_opciones",
+      "firma": "validar_opciones(opts, catalogo)",
+      "documentacion": "Detectar elecciones incompatibles antes de iniciar un cierre largo.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 708,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "preparar_configuracion",
+      "firma": "preparar_configuracion(cfg, root)",
+      "documentacion": "Activa selectores sin alterar resultados si todos usan modelo_actual.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 774,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "aplicar_polar",
+      "firma": "aplicar_polar(result, cfg, geometry=None, *, h_m=None, mach=None, configuracion='clean')",
+      "documentacion": "Aplicar la ruta seleccionada a una polar limpia y sus incrementos.\n\n``cd0_base_limpia`` excluye onda, receptor y configuraciones. El caller\npuede añadir después incrementos externos; debe recalcular entonces el\nL/D efectivo mediante ``diagnosticar_raymer``. Las firmas anteriores\nsiguen siendo válidas.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 838,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer",
+      "funcion": "diagnosticar_raymer",
+      "firma": "diagnosticar_raymer(cfg, geometry=None, polar=None, *, h_m=None, mach=None, configuracion='clean')",
+      "documentacion": "Diagnóstico sin resolver misión ni afirmar validación física.\n\nPuede llamarse DESPUÉS de añadir receptor y demás incrementos para que\n``ld_max_limpio`` describa la polar realmente consumida por el solver.",
+      "archivo": "ecuaciones/raymer.py",
+      "linea": 962,
+      "sha256_archivo": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer_componentes",
+      "funcion": "cargar_catalogo",
+      "firma": "cargar_catalogo(carpeta=None)",
+      "documentacion": "Carga exclusivamente edición6; carpeta alternativa para calibrar copias.\n\nEl catálogo devuelto contiene ``edicion``, ``filas`` y ``fuente``.\nTambién se admite el catálogo general de raymer.py, si éste contiene\nla tabla ``edicion_6/component_weights_transport.csv`` en ``_filas``.",
+      "archivo": "ecuaciones/raymer_componentes.py",
+      "linea": 41,
+      "sha256_archivo": "48d355c1190e8d08f0b5c81b83dc323e65cda56146fe7bfbcac490887ee2c2a4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.raymer_componentes",
+      "funcion": "calcular_componente",
+      "firma": "calcular_componente(id, entradas, catalogo=None)",
+      "documentacion": "Devuelve masa_kg, fuente, fórmula, entradas usadas y advertencias.\n\nNo hay valores geométricos, cargas ni factores K implícitos. Los factores\nnormales K=1 del libro pueden proporcionarse explícitamente. ``catalogo``\npermite editar coeficientes sin ejecutar el campo documental formula_text.\nSólo se admiten los identificadores de ``COMPONENTES``.",
+      "archivo": "ecuaciones/raymer_componentes.py",
+      "linea": 94,
+      "sha256_archivo": "48d355c1190e8d08f0b5c81b83dc323e65cda56146fe7bfbcac490887ee2c2a4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.reabastecimiento",
+      "funcion": "numero",
+      "firma": "numero(fila, clave, defecto=0.0)",
+      "documentacion": "",
+      "archivo": "ecuaciones/reabastecimiento.py",
+      "linea": 5,
+      "sha256_archivo": "25e4f7556894beea3a85e4b19a10b52c8af55c3dc3a93300a60f3acff64098ad",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.reabastecimiento",
+      "funcion": "plan_contacto",
+      "firma": "plan_contacto(fila, cfg)",
+      "documentacion": "Tasa bruta del cisterna; eficiencia entrega masa neta al receptor.\n\nEl objetivo bruto corta la transferencia antes del final del contacto,\npero la aeronave consume combustible durante toda su duración. No se\nrecorta la entrega para esconder sobrecapacidad o exceso de masa.",
+      "archivo": "ecuaciones/reabastecimiento.py",
+      "linea": 13,
+      "sha256_archivo": "25e4f7556894beea3a85e4b19a10b52c8af55c3dc3a93300a60f3acff64098ad",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "Potencial.evaluar",
+      "firma": "Potencial.evaluar(self, x)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 28,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "Potencial.diccionario",
+      "firma": "Potencial.diccionario(self)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 33,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "ajustar_potencial",
+      "firma": "ajustar_potencial(x, y, nombre='ajuste', x_ref=400000)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 37,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "leer_analogos",
+      "firma": "leer_analogos(path)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 58,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "datos_agrupados",
+      "firma": "datos_agrupados(rows, y_key, agrupar=True)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 74,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.regresiones",
+      "funcion": "preparar",
+      "firma": "preparar(rows, tables)",
+      "documentacion": "",
+      "archivo": "ecuaciones/regresiones.py",
+      "linea": 96,
+      "sha256_archivo": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "ecuaciones.trayectoria",
+      "funcion": "integrar_trayectoria",
+      "firma": "integrar_trayectoria(masa_inicial, area, h0, h1, mach0, mach1, duracion_s, cfg, mapa, *, tasa_neta_kg_s=0.0, duracion_transferencia_s=0.0, guardar=True, masa_referencia_kg=None, cache_aerodinamica=None, en_contacto=False, tipo_segmento=None, motores_operativos=None, rating_motor=None, rating_anterior=None, tiempo_rating_inicial_s=0.0)",
+      "documentacion": "Devuelve masa, consumo y estados en subpasos y etapas RK4.\n\nEl término de aceleración usa la derivada de V=M*a(h), incluyendo\nel cambio de velocidad del sonido. En descenso el empuje no puede ser\nnegativo: se aplica el idle supuesto y se cuantifica el drag adicional\nnecesario para mantener la trayectoria, sin ocultarlo como vuelo validado.",
+      "archivo": "ecuaciones/trayectoria.py",
+      "linea": 14,
+      "sha256_archivo": "383c99d8da83db70c0713aafc2d4d13712ce918edbe7b22cc3dd1a5abd74267f",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.analisis5",
+      "funcion": "completar",
+      "firma": "completar(result, cfg, tables, models, segments, zones, allocation, root, progress=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/analisis5.py",
+      "linea": 12,
+      "sha256_archivo": "2d329742826ea0efb9a39e4044a930c14fc6f20d7ac1d98c1a6b51274ee276e7",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.diagnostico5",
+      "funcion": "adjuntar",
+      "firma": "adjuntar(result, cfg, tables, root, mapa)",
+      "documentacion": "",
+      "archivo": "motor_calculo/diagnostico5.py",
+      "linea": 31,
+      "sha256_archivo": "49bae1f6274df8b514261afd803877251e09559358edcad2f08ee4ee517a63a6",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos",
+      "funcion": "generar",
+      "firma": "generar(result, cfg, audit, models, sens, tables, out)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos.py",
+      "linea": 7,
+      "sha256_archivo": "6f5b43bd808635790eca427d20e985411d489033eff3113a1d53c92fbfaf419c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos4",
+      "funcion": "generar",
+      "firma": "generar(result, cfg, audit, models, sens, tables, out)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos4.py",
+      "linea": 7,
+      "sha256_archivo": "c935e69487e32549c6d65c4e5627fedec686ea70b23bf8b8e8a63badbc6b6d48",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos5",
+      "funcion": "numeric",
+      "firma": "numeric(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos5.py",
+      "linea": 20,
+      "sha256_archivo": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos5",
+      "funcion": "number",
+      "firma": "number(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos5.py",
+      "linea": 24,
+      "sha256_archivo": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos5",
+      "funcion": "rows",
+      "firma": "rows(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos5.py",
+      "linea": 28,
+      "sha256_archivo": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos5",
+      "funcion": "title",
+      "firma": "title(key)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos5.py",
+      "linea": 34,
+      "sha256_archivo": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.graficos5",
+      "funcion": "generar5",
+      "firma": "generar5(result, cfg, audit, models, sens, tables, out)",
+      "documentacion": "",
+      "archivo": "motor_calculo/graficos5.py",
+      "linea": 38,
+      "sha256_archivo": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe",
+      "funcion": "sane",
+      "firma": "sane(obj)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe.py",
+      "linea": 37,
+      "sha256_archivo": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe",
+      "funcion": "json_write",
+      "firma": "json_write(path, obj)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe.py",
+      "linea": 44,
+      "sha256_archivo": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe",
+      "funcion": "csv_write",
+      "firma": "csv_write(path, rows)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe.py",
+      "linea": 48,
+      "sha256_archivo": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe",
+      "funcion": "texto",
+      "firma": "texto(result, cfg, tables, audit, sens, sources)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe.py",
+      "linea": 56,
+      "sha256_archivo": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe",
+      "funcion": "exportar",
+      "firma": "exportar(result, cfg, tables, audit, sens, root, out, images, sources)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe.py",
+      "linea": 156,
+      "sha256_archivo": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "publico",
+      "firma": "publico(obj)",
+      "documentacion": "Excluir cachés/objetos internos del solver de los snapshots públicos.",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 13,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "numero",
+      "firma": "numero(value, digits=3)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 22,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "filas_csv",
+      "firma": "filas_csv(rows)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 32,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "evidencia_guardada",
+      "firma": "evidencia_guardada(root)",
+      "documentacion": "Leer evidencia existente; no ejecutar ni declarar una validación nueva.",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 37,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "matriz_alcance",
+      "firma": "matriz_alcance(cfg, result)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 78,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "texto",
+      "firma": "texto(result, cfg, tables, audit, sens, sources, evidence=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 98,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe4",
+      "funcion": "exportar",
+      "firma": "exportar(result, cfg, tables, audit, sens, root, out, images, sources)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe4.py",
+      "linea": 229,
+      "sha256_archivo": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "publico",
+      "firma": "publico(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 38,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "filas",
+      "firma": "filas(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 46,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "numero",
+      "firma": "numero(value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 52,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "resumen5",
+      "firma": "resumen5(result, cfg)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 74,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "tablas5",
+      "firma": "tablas5(result, cfg, sens)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 94,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "texto5",
+      "firma": "texto5(result, cfg, summary, tables)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 171,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe5",
+      "funcion": "exportar5",
+      "firma": "exportar5(result, cfg, tables, audit, sens, root, out, images, sources)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe5.py",
+      "linea": 197,
+      "sha256_archivo": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe_first_order",
+      "funcion": "exportar",
+      "firma": "exportar(result, cfg, root, out, sources)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe_first_order.py",
+      "linea": 7,
+      "sha256_archivo": "e173a2096cf3eeb6e9f993d69c4c573ed2c579b87f3281a1c268873bcc579235",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe_mejorado",
+      "funcion": "guardar_json",
+      "firma": "guardar_json(path, value)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe_mejorado.py",
+      "linea": 7,
+      "sha256_archivo": "a49883f719ecfff243f2909f4a300ef9818bf54b954d82fcecf8824941ef9a3b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe_mejorado",
+      "funcion": "graficas",
+      "firma": "graficas(result, academic, out, md2=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe_mejorado.py",
+      "linea": 12,
+      "sha256_archivo": "a49883f719ecfff243f2909f4a300ef9818bf54b954d82fcecf8824941ef9a3b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.informe_mejorado",
+      "funcion": "completar_informe",
+      "firma": "completar_informe(result, cfg, root, out, *, excel=None, graficos=True, md2=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/informe_mejorado.py",
+      "linea": 60,
+      "sha256_archivo": "a49883f719ecfff243f2909f4a300ef9818bf54b954d82fcecf8824941ef9a3b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado",
+      "funcion": "limitar_volumen",
+      "firma": "limitar_volumen(diagram, geometry, mission, ws, cfg)",
+      "documentacion": "Realimentar volumen al W/S. A AR y t/c fijos V_ala escala S**1.5.\n\nEl consumo se recalcula al cambiar W/S en la siguiente iteración.\nEl margen de combustible se prescribe aparte del margen de pérdida.",
+      "archivo": "motor_calculo/integrado.py",
+      "linea": 15,
+      "sha256_archivo": "f5f21333aec21cf96dd1f70ee47005ff053ffa86986399095507975597d66a3e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado",
+      "funcion": "buscar_punto",
+      "firma": "buscar_punto(cfg, tables, models, segments, zones, allocation, root, progress=None)",
+      "documentacion": "Cerrar cada candidato antes de comprobarlo evita ciclos de malla.\n\nOrdena por proximidad al objetivo y devuelve el primer diseño cuyo cierre\npropio satisface todas las comprobaciones. No es optimización de MTOW.",
+      "archivo": "motor_calculo/integrado.py",
+      "linea": 27,
+      "sha256_archivo": "f5f21333aec21cf96dd1f70ee47005ff053ffa86986399095507975597d66a3e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado",
+      "funcion": "resolver_integrado",
+      "firma": "resolver_integrado(cfg, tables, models, segments, zones, allocation, root, progress=None, _ws_fijo=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado.py",
+      "linea": 58,
+      "sha256_archivo": "f5f21333aec21cf96dd1f70ee47005ff053ffa86986399095507975597d66a3e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado",
+      "funcion": "sensibilidad_integrada",
+      "firma": "sensibilidad_integrada(cfg, tables, models, segments, zones, allocation, root, progress=None, base_result=None, checkpoint=None)",
+      "documentacion": "Redimensiona cada caso; no reutiliza flags de factibilidad nominal.",
+      "archivo": "motor_calculo/integrado.py",
+      "linea": 186,
+      "sha256_archivo": "f5f21333aec21cf96dd1f70ee47005ff053ffa86986399095507975597d66a3e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado5",
+      "funcion": "mapa_del_caso",
+      "firma": "mapa_del_caso(root, cfg)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado5.py",
+      "linea": 21,
+      "sha256_archivo": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado5",
+      "funcion": "geometria_y_pesos",
+      "firma": "geometria_y_pesos(c, m, ws, tw, models, zones)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado5.py",
+      "linea": 25,
+      "sha256_archivo": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado5",
+      "funcion": "limites_volumen",
+      "firma": "limites_volumen(diagram, geo, mission, ws, cfg)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado5.py",
+      "linea": 37,
+      "sha256_archivo": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado5",
+      "funcion": "resolver5",
+      "firma": "resolver5(cfg, tables, models, segments, zones, allocation, root, progress=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado5.py",
+      "linea": 309,
+      "sha256_archivo": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.integrado5",
+      "funcion": "sensibilidad5",
+      "firma": "sensibilidad5(cfg, tables, models, segments, zones, allocation, root, base_result=None, progress=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/integrado5.py",
+      "linea": 379,
+      "sha256_archivo": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "csv_tabla",
+      "firma": "csv_tabla(path)",
+      "documentacion": "",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 15,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "validar",
+      "firma": "validar(cfg, segmentos)",
+      "documentacion": "",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 20,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "cargar",
+      "firma": "cargar(root, config_path=None, configuracion=None, etapa=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 78,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "malla",
+      "firma": "malla(cfg)",
+      "documentacion": "",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 145,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "resolver",
+      "firma": "resolver(cfg, tables, models, segmentos, zonas, reparto, root, progress=None)",
+      "documentacion": "",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 156,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "motor_calculo.solver",
+      "funcion": "sensibilidad",
+      "firma": "sensibilidad(cfg, models, segmentos, root, ws)",
+      "documentacion": "Cierre de masa/combustible a W/S fijo. No recalcula restricciones.",
+      "archivo": "motor_calculo/solver.py",
+      "linea": 243,
+      "sha256_archivo": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.auditar_raymer",
+      "funcion": "auditar",
+      "firma": "auditar(root=ROOT)",
+      "documentacion": "",
+      "archivo": "herramientas/auditar_raymer.py",
+      "linea": 19,
+      "sha256_archivo": "50e79363af3da5fca554b2f67c0ba6b4ea293371bc2adf870ca71d59429b3721",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.auditar_raymer",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "herramientas/auditar_raymer.py",
+      "linea": 90,
+      "sha256_archivo": "50e79363af3da5fca554b2f67c0ba6b4ea293371bc2adf870ca71d59429b3721",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.comparar_excel_mejorado",
+      "funcion": "comparar",
+      "firma": "comparar(root, cfg, result, path, out=None)",
+      "documentacion": "",
+      "archivo": "herramientas/comparar_excel_mejorado.py",
+      "linea": 16,
+      "sha256_archivo": "b0de566e2e9479f7326dff9bcb7aaeabb31cad29be1ebf45c702e6a36ab937be",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.consultar_raymer",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "herramientas/consultar_raymer.py",
+      "linea": 10,
+      "sha256_archivo": "d83bcdadcf51841cc7072caa66a1e1b2d640459e33dc8885a454bc91f3ac809b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.documentar_mejorado",
+      "funcion": "generar",
+      "firma": "generar(root=ROOT)",
+      "documentacion": "",
+      "archivo": "herramientas/documentar_mejorado.py",
+      "linea": 14,
+      "sha256_archivo": "ce515dd183c30a040becd994b49f8a7f3ffec4d85ec533da547b8ae9be4f10b6",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "label",
+      "firma": "label(value)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 55,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "sha",
+      "firma": "sha(path)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 59,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "read_csv",
+      "firma": "read_csv(path)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 63,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "csv_text",
+      "firma": "csv_text(rows)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 68,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "write_csv",
+      "firma": "write_csv(path, rows)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 77,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "data_uri",
+      "firma": "data_uri(path, mime='image/png')",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 81,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.__init__",
+      "firma": "Gallery.__init__(self, root, output)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 86,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.table",
+      "firma": "Gallery.table(self, relative)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 102,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.answer",
+      "firma": "Gallery.answer(self, id, edition='edicion_6', cls='jet_transport', **inputs)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 107,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.curve",
+      "firma": "Gallery.curve(self, figure, id, edition, cls, x, key, **inputs)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 112,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.save",
+      "firma": "Gallery.save(self, fig, name, title, caption, refs, category)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 125,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.published",
+      "firma": "Gallery.published(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 143,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.ranges_and_categories",
+      "firma": "Gallery.ranges_and_categories(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 187,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.oswald",
+      "firma": "Gallery.oswald(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 233,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.fit_line",
+      "firma": "Gallery.fit_line(self, figure, id, cls, rows, xkey, **inputs)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 252,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.digitized",
+      "firma": "Gallery.digitized(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 279,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.originals",
+      "firma": "Gallery.originals(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 327,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.render_html",
+      "firma": "Gallery.render_html(self, originals)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 348,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.quality",
+      "firma": "Gallery.quality(self, originals)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 385,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "Gallery.run",
+      "firma": "Gallery.run(self)",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 409,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "herramientas.graficas_raymer",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "herramientas/graficas_raymer.py",
+      "linea": 429,
+      "sha256_archivo": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.resolver_zara",
+      "funcion": "generar_casos",
+      "firma": "generar_casos(root)",
+      "documentacion": "",
+      "archivo": "herramientas/resolver_zara.py",
+      "linea": 17,
+      "sha256_archivo": "a3683261f68e684f0f388c8a4d173e9b30e197cd68e46d4a274ae92cab7a3fd1",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.resolver_zara",
+      "funcion": "ejecutar",
+      "firma": "ejecutar(root, out, *, excel=None, graficos=True)",
+      "documentacion": "",
+      "archivo": "herramientas/resolver_zara.py",
+      "linea": 136,
+      "sha256_archivo": "a3683261f68e684f0f388c8a4d173e9b30e197cd68e46d4a274ae92cab7a3fd1",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.validar_contexto5",
+      "funcion": "finite",
+      "firma": "finite(value)",
+      "documentacion": "",
+      "archivo": "herramientas/validar_contexto5.py",
+      "linea": 13,
+      "sha256_archivo": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.validar_contexto5",
+      "funcion": "rows",
+      "firma": "rows(value)",
+      "documentacion": "",
+      "archivo": "herramientas/validar_contexto5.py",
+      "linea": 17,
+      "sha256_archivo": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.validar_contexto5",
+      "funcion": "validar_contexto5",
+      "firma": "validar_contexto5(result, cfg=None)",
+      "documentacion": "",
+      "archivo": "herramientas/validar_contexto5.py",
+      "linea": 23,
+      "sha256_archivo": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.validar_contexto5",
+      "funcion": "autoprueba",
+      "firma": "autoprueba()",
+      "documentacion": "",
+      "archivo": "herramientas/validar_contexto5.py",
+      "linea": 87,
+      "sha256_archivo": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "herramientas.validar_contexto5",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "herramientas/validar_contexto5.py",
+      "linea": 106,
+      "sha256_archivo": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.analizar_reabastecimiento",
+      "funcion": "leer_json",
+      "firma": "leer_json(path)",
+      "documentacion": "",
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "linea": 27,
+      "sha256_archivo": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.analizar_reabastecimiento",
+      "funcion": "analizar_resultado",
+      "firma": "analizar_resultado(result, cfg, segmentos, mapa, progress=None)",
+      "documentacion": "Repite casos con la misma masa seca, área y empuje del diseño nominal.",
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "linea": 31,
+      "sha256_archivo": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.analizar_reabastecimiento",
+      "funcion": "cargar_contexto",
+      "firma": "cargar_contexto(result_path, config_path=None)",
+      "documentacion": "",
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "linea": 160,
+      "sha256_archivo": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.analizar_reabastecimiento",
+      "funcion": "guardar",
+      "firma": "guardar(summary, out)",
+      "documentacion": "",
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "linea": 208,
+      "sha256_archivo": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.analizar_reabastecimiento",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "linea": 220,
+      "sha256_archivo": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "trasladar_formula",
+      "firma": "trasladar_formula(formula, origen, destino)",
+      "documentacion": "Expande referencias A1 relativas de fórmulas shared OpenXML; conserva $.",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 28,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "leer_xlsx",
+      "firma": "leer_xlsx(path)",
+      "documentacion": "Conserva valor literal, fórmula, caché y atributos de fórmula por separado.",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 55,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "Evaluador.__init__",
+      "firma": "Evaluador.__init__(self, book)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 112,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "Evaluador.cell",
+      "firma": "Evaluador.cell(self, sheet, address)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 115,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "Evaluador.expression",
+      "firma": "Evaluador.expression(self, formula, sheet)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 139,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "Evaluador.node",
+      "firma": "Evaluador.node(self, n, sheet)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 151,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "Clase/API; no comando ejecutable autónomo"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "contrastes_codigo",
+      "firma": "contrastes_codigo(book)",
+      "documentacion": "Casos de mismo dato y ecuación compartida; no compara aviones distintos.",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 185,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "auditar",
+      "firma": "auditar(path)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 220,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "guardar_csv",
+      "firma": "guardar_csv(path, rows)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 258,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_excel",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/auditar_excel.py",
+      "linea": 268,
+      "sha256_archivo": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_first_order51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/auditar_first_order51.py",
+      "linea": 14,
+      "sha256_archivo": "87656b6270af2273768e64f6c8650ad8a10c2e779d5bf404e3e4f4448c914455",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_historicos_mejorado",
+      "funcion": "auditar",
+      "firma": "auditar(root, out=None)",
+      "documentacion": "",
+      "archivo": "validacion/auditar_historicos_mejorado.py",
+      "linea": 7,
+      "sha256_archivo": "a902ec6bc4a5720103beef589d764a6edc45ad9b7ef8f58be192311d2c701593",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.auditar_swet51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/auditar_swet51.py",
+      "linea": 15,
+      "sha256_archivo": "042bae68ec04d0e31f212de4b4f0a669b2341fc83784758d28c71aaff3de7860",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "cargar_catalogo",
+      "firma": "cargar_catalogo(raiz: str | Path | None=None)",
+      "documentacion": "",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 17,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "auditar_catalogo",
+      "firma": "auditar_catalogo(catalogo: dict, raiz: str | Path)",
+      "documentacion": "Devuelve comprobaciones documentales; no significa validación de avión.",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 26,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "resumen_aeronaves",
+      "firma": "resumen_aeronaves(catalogo: dict)",
+      "documentacion": "",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 102,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "exportar",
+      "firma": "exportar(raiz: str | Path, salida: str | Path)",
+      "documentacion": "",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 116,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "descargar_fuentes",
+      "firma": "descargar_fuentes(raiz: str | Path)",
+      "documentacion": "Descarga sólo ausentes y exige el hash registrado; nunca pisa un PDF.",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 131,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.benchmark_datos51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/benchmark_datos51.py",
+      "linea": 148,
+      "sha256_archivo": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "digest",
+      "firma": "digest(path)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 33,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "clean",
+      "firma": "clean(value)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 37,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "public",
+      "firma": "public(value)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 47,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "write_csv",
+      "firma": "write_csv(path, rows)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 55,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "interpretar",
+      "firma": "interpretar(total, reference)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 64,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "escribir_resumen",
+      "firma": "escribir_resumen(report, out, max_steps)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 75,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "contexto_fijo",
+      "firma": "contexto_fijo(root, ref)",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 105,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "fuerzas_rodaje",
+      "firma": "fuerzas_rodaje(c, mapa, frame)",
+      "documentacion": "Descompone fuerzas del modelo, sin ajustar CL ni resolver otra pista.",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 184,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "ejecutar",
+      "firma": "ejecutar(root=ROOT, salida=None, pasos=(160, 320, 640))",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 221,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.campo_bench51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/campo_bench51.py",
+      "linea": 342,
+      "sha256_archivo": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.carga_cli_mejorado",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/carga_cli_mejorado.py",
+      "linea": 9,
+      "sha256_archivo": "d38b1bfd64cbc41fe447a0e3796e3d66f6e53de3425aa0ab86dbba8a85e50bf9",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "finite",
+      "firma": "finite(value)",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 23,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "json_clean",
+      "firma": "json_clean(obj)",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 27,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "write_csv",
+      "firma": "write_csv(path, rows)",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 37,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "manifest",
+      "firma": "manifest(root)",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 47,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "run",
+      "firma": "run(root, *, mach_max=0.9, crew_kg=1200.0, swet_s=6.3)",
+      "documentacion": "Calcula sin cambiar archivos de entrada ni coeficientes.\n\nMmax y crew son hipótesis declaradas, no una identificación automática\nde datos publicados. Swet/S6.3 es el marcador aproximado «Boeing747»\ndel libro6, no una superficie mojada oficial del747-8.",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 60,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "html_report",
+      "firma": "html_report(report)",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 234,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.comparar_747_raymer",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/comparar_747_raymer.py",
+      "linea": 275,
+      "sha256_archivo": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.convergencia_revision51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/convergencia_revision51.py",
+      "linea": 6,
+      "sha256_archivo": "c9c52fdfb5a6fc0f8b620eeb6a0546e2edda81b3f424cc916a9b425b219cb451",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.ejecutar_pruebas5",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/ejecutar_pruebas5.py",
+      "linea": 13,
+      "sha256_archivo": "67c76bd5feccdc95fa21cf28c1c1cddb927652174eb59788fe54e070d5096185",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.ensayo_revision51",
+      "funcion": "caso_747",
+      "firma": "caso_747()",
+      "documentacion": "",
+      "archivo": "validacion/ensayo_revision51.py",
+      "linea": 7,
+      "sha256_archivo": "84fa1517d0f482a2406dfd9501114fd4ec338eae161bd6e53135dde6349d6d70",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.ensayo_revision51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/ensayo_revision51.py",
+      "linea": 20,
+      "sha256_archivo": "84fa1517d0f482a2406dfd9501114fd4ec338eae161bd6e53135dde6349d6d70",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.grafica_energia51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/grafica_energia51.py",
+      "linea": 6,
+      "sha256_archivo": "5a17f4374688977bcf910d6fabc2dfc92b67a69d8d4c8beb7ed360e3369dfa00",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.graficas_revision51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/graficas_revision51.py",
+      "linea": 8,
+      "sha256_archivo": "20e2e7ad3bdd3354c2d0a1ad998f5f70493f7a3b23b7ed47f5427f3a6c2aac0e",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.preparar_casos51",
+      "funcion": "preparar",
+      "firma": "preparar()",
+      "documentacion": "",
+      "archivo": "validacion/preparar_casos51.py",
+      "linea": 13,
+      "sha256_archivo": "ab989c3096baba066bdee62bd614130f5ee91f3088dc51317cf6df69e7376668",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.preparar_vvip51",
+      "funcion": "crear",
+      "firma": "crear()",
+      "documentacion": "",
+      "archivo": "validacion/preparar_vvip51.py",
+      "linea": 5,
+      "sha256_archivo": "c5d0d3d7bef015de23c8af9ff4d8e93028c894602bb32febd205b039c2063583",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.pruebas_mejorado",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/pruebas_mejorado.py",
+      "linea": 8,
+      "sha256_archivo": "58d5a41191dbdff0ea56672b9d9a4e6b78251a66666e9ec014e805e39d35e098",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.recomprobar_cierres5",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/recomprobar_cierres5.py",
+      "linea": 20,
+      "sha256_archivo": "af92b566cba46e774021de838f794da2f795ae5ef8f7c6ec45b24de770661e45",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_entrega5",
+      "funcion": "read",
+      "firma": "read(path)",
+      "documentacion": "",
+      "archivo": "validacion/resumir_entrega5.py",
+      "linea": 15,
+      "sha256_archivo": "cfc56169cb173a06af983b72b0e7140d783a99171ad49ada6df30b4717dbcf53",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_entrega5",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/resumir_entrega5.py",
+      "linea": 16,
+      "sha256_archivo": "cfc56169cb173a06af983b72b0e7140d783a99171ad49ada6df30b4717dbcf53",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_revision51",
+      "funcion": "read",
+      "firma": "read(p)",
+      "documentacion": "",
+      "archivo": "validacion/resumir_revision51.py",
+      "linea": 7,
+      "sha256_archivo": "e425e8ee50b093acc2766a8a5a51c580901cae5099bf34be39ede0813ab2a88b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_revision51",
+      "funcion": "save",
+      "firma": "save(p, obj)",
+      "documentacion": "",
+      "archivo": "validacion/resumir_revision51.py",
+      "linea": 8,
+      "sha256_archivo": "e425e8ee50b093acc2766a8a5a51c580901cae5099bf34be39ede0813ab2a88b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_revision51",
+      "funcion": "fmt",
+      "firma": "fmt(v, places=2)",
+      "documentacion": "",
+      "archivo": "validacion/resumir_revision51.py",
+      "linea": 9,
+      "sha256_archivo": "e425e8ee50b093acc2766a8a5a51c580901cae5099bf34be39ede0813ab2a88b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.resumir_revision51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/resumir_revision51.py",
+      "linea": 10,
+      "sha256_archivo": "e425e8ee50b093acc2766a8a5a51c580901cae5099bf34be39ede0813ab2a88b",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.sensibilidad_first_order51",
+      "funcion": "dump",
+      "firma": "dump(path, value)",
+      "documentacion": "",
+      "archivo": "validacion/sensibilidad_first_order51.py",
+      "linea": 22,
+      "sha256_archivo": "9f118e59f7fcbc79a26453a8d11a5217bb84872dad481b1bdcc91f02b2af627c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.sensibilidad_first_order51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/sensibilidad_first_order51.py",
+      "linea": 27,
+      "sha256_archivo": "9f118e59f7fcbc79a26453a8d11a5217bb84872dad481b1bdcc91f02b2af627c",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "positivo",
+      "firma": "positivo(value, name)",
+      "documentacion": "",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 64,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "oraculo_basico",
+      "firma": "oraculo_basico(masa_kg, edicion='edicion_6', kvs=1.0)",
+      "documentacion": "Raymer We/W0 en MKS: coeficientes impresos, no API/catálogo evaluado.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 70,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "oraculo_refinado_v7",
+      "firma": "oraculo_refinado_v7(masa_kg, ar, tw, ws_n_m2, mach_max, kvs=1.0)",
+      "documentacion": "Tabla 15.1 actualizada, jet transport; W0 lb y W/S lb/ft², sin offset.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 76,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "oraculo_refinado_v6",
+      "firma": "oraculo_refinado_v6(masa_kg, ar, tw, ws_n_m2, mach_max, kvs=1.0)",
+      "documentacion": "Tabla 6.1: jet transport; conserva el término independiente 0.32.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 85,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "cargar_modulo",
+      "firma": "cargar_modulo(path, name)",
+      "documentacion": "",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 94,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "auditar_excel_independiente",
+      "firma": "auditar_excel_independiente(path, codigo=ROOT)",
+      "documentacion": "Valores calculados desde fórmulas; nunca cachés como precedentes.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 101,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "validar_motor",
+      "firma": "validar_motor(codigo=ROOT)",
+      "documentacion": "Compara API real con puntos calculados a mano y rechazos esperados.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 129,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "contrastar_747",
+      "firma": "contrastar_747(module, catalog)",
+      "documentacion": "Caso externo publicado; OEW y We tienen convenciones diferentes.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 227,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "verificar_semantica_crew",
+      "firma": "verificar_semantica_crew(codigo, catalog)",
+      "documentacion": "Ejecuta la integración pesos: We Raymer no descuenta crew de referencia.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 255,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "comparar_metodos_excel",
+      "firma": "comparar_metodos_excel(excel_report, module, catalog)",
+      "documentacion": "Mismos datos observables; no exige igualdad entre métodos diferentes.",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 280,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "escribir_csv",
+      "firma": "escribir_csv(path, rows)",
+      "documentacion": "",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 314,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_raymer",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/validar_raymer.py",
+      "linea": 324,
+      "sha256_archivo": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_regresion",
+      "funcion": "familia",
+      "firma": "familia(row)",
+      "documentacion": "",
+      "archivo": "validacion/validar_regresion.py",
+      "linea": 22,
+      "sha256_archivo": "d69892d5acc23d87e1befdae00625fe182ff873dd5188c51ec1d3304e03eca3d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_regresion",
+      "funcion": "validacion_cruzada",
+      "firma": "validacion_cruzada(rows, y_key='oew_kg', x_ref=400000, agrupar=True)",
+      "documentacion": "",
+      "archivo": "validacion/validar_regresion.py",
+      "linea": 39,
+      "sha256_archivo": "d69892d5acc23d87e1befdae00625fe182ff873dd5188c51ec1d3304e03eca3d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_regresion",
+      "funcion": "analizar",
+      "firma": "analizar(root=ROOT, resultados=None)",
+      "documentacion": "",
+      "archivo": "validacion/validar_regresion.py",
+      "linea": 79,
+      "sha256_archivo": "d69892d5acc23d87e1befdae00625fe182ff873dd5188c51ec1d3304e03eca3d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_regresion",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/validar_regresion.py",
+      "linea": 132,
+      "sha256_archivo": "d69892d5acc23d87e1befdae00625fe182ff873dd5188c51ec1d3304e03eca3d",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_revision51",
+      "funcion": "core_hash",
+      "firma": "core_hash()",
+      "documentacion": "",
+      "archivo": "validacion/validar_revision51.py",
+      "linea": 11,
+      "sha256_archivo": "e3595c547cb9b97a0e8ceb3365716714ea40b313a7c317cd20602e70cd5a953f",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_revision51",
+      "funcion": "jobs",
+      "firma": "jobs()",
+      "documentacion": "",
+      "archivo": "validacion/validar_revision51.py",
+      "linea": 16,
+      "sha256_archivo": "e3595c547cb9b97a0e8ceb3365716714ea40b313a7c317cd20602e70cd5a953f",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.validar_revision51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/validar_revision51.py",
+      "linea": 21,
+      "sha256_archivo": "e3595c547cb9b97a0e8ceb3365716714ea40b313a7c317cd20602e70cd5a953f",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.variantes51",
+      "funcion": "crear",
+      "firma": "crear()",
+      "documentacion": "",
+      "archivo": "validacion/variantes51.py",
+      "linea": 10,
+      "sha256_archivo": "f7f191aed353f2e1918ffcb4e1a636ca88ceddc166b983dac31ee9e9d866e005",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.verificar_entrega51",
+      "funcion": "read",
+      "firma": "read(path)",
+      "documentacion": "",
+      "archivo": "validacion/verificar_entrega51.py",
+      "linea": 9,
+      "sha256_archivo": "5d2062e5a57545fba828e67a119846dfe2feb53628c357d55fee4468391880ca",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    },
+    {
+      "modulo": "validacion.verificar_entrega51",
+      "funcion": "main",
+      "firma": "main()",
+      "documentacion": "",
+      "archivo": "validacion/verificar_entrega51.py",
+      "linea": 11,
+      "sha256_archivo": "5d2062e5a57545fba828e67a119846dfe2feb53628c357d55fee4468391880ca",
+      "acceso": "API interna documentada; las acciones guiadas usan adaptadores validados"
+    }
+  ]
+}

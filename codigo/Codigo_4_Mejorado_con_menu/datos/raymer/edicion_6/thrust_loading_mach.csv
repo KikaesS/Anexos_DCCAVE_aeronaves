@@ -1,0 +1,6 @@
+﻿id;source_id;aircraft_class;a;C;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_tw_mach_1;raymer_6_2018;jet_trainer;0.488;0.728;1;"Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck";119;149;Table 5.3;tabla_publicada;True
+raymer6_tw_mach_2;raymer_6_2018;jet_fighter_dogfighter;0.648;0.594;1;"Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck";119;149;Table 5.3;tabla_publicada;True
+raymer6_tw_mach_3;raymer_6_2018;jet_fighter_other;0.514;0.141;1;"Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck";119;149;Table 5.3;tabla_publicada;True
+raymer6_tw_mach_4;raymer_6_2018;military_cargo_bomber;0.244;0.341;1;"Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck";119;149;Table 5.3;tabla_publicada;True
+raymer6_tw_mach_5;raymer_6_2018;jet_transport;0.267;0.363;1;"Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck";119;149;Table 5.3;tabla_publicada;True

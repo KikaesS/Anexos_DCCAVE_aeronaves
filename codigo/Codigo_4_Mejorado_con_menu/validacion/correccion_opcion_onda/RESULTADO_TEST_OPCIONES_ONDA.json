@@ -1,0 +1,151 @@
+{
+  "exito": true,
+  "metodos_prueba": 4,
+  "n_combinaciones": 16,
+  "combinaciones": [
+    {
+      "estrategia": "raymer_first_order",
+      "solicitada": "ausente",
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": false,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_first_order",
+      "solicitada": null,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_first_order",
+      "solicitada": false,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": false,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_first_order",
+      "solicitada": true,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": true,
+      "onda_activada_propuesta": true
+    },
+    {
+      "estrategia": "raymer_cfe",
+      "solicitada": "ausente",
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": false,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_cfe",
+      "solicitada": null,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_cfe",
+      "solicitada": false,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": false,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_cfe",
+      "solicitada": true,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": true,
+      "onda_activada_propuesta": true
+    },
+    {
+      "estrategia": "raymer_ld",
+      "solicitada": "ausente",
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": false,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_ld",
+      "solicitada": null,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_ld",
+      "solicitada": false,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": false,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "raymer_ld",
+      "solicitada": true,
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": true,
+      "onda_activada_propuesta": true
+    },
+    {
+      "estrategia": "por_parametro",
+      "solicitada": "ausente",
+      "original_presente": false,
+      "original_valor": null,
+      "propuesta_presente": false,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "por_parametro",
+      "solicitada": null,
+      "original_presente": true,
+      "original_valor": null,
+      "propuesta_presente": true,
+      "propuesta_valor": null,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "por_parametro",
+      "solicitada": false,
+      "original_presente": true,
+      "original_valor": false,
+      "propuesta_presente": true,
+      "propuesta_valor": false,
+      "onda_activada_propuesta": false
+    },
+    {
+      "estrategia": "por_parametro",
+      "solicitada": true,
+      "original_presente": true,
+      "original_valor": true,
+      "propuesta_presente": true,
+      "propuesta_valor": true,
+      "onda_activada_propuesta": true
+    }
+  ]
+}

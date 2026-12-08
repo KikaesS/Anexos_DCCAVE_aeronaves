@@ -1,0 +1,6511 @@
+{
+  "schema_version": "alas.payload-layout-render/v1",
+  "provenance": {
+    "producer": "ALAS optimized pipeline",
+    "source": "optimized_report.payload_layout",
+    "aircraft_preset": null,
+    "cabin_preset": "Custom"
+  },
+  "optimized_design": {
+    "span_m": 68.4,
+    "root_chord_m": 16.5951,
+    "break_chord_m": 9.2151,
+    "tip_chord_m": 2.7367,
+    "sweep_deg": 41.5921,
+    "tip_twist_deg": 0.895,
+    "wing_x_shift_m": 0.0,
+    "tail_scale": 1.0,
+    "fuselage_length_m": 74.22,
+    "tail_x_shift_m": 0.0,
+    "airfoil_thickness_scale": 1.0,
+    "airfoil_camber_scale": 1.0,
+    "bump_upper_front": 0.0,
+    "bump_upper_rear": 0.0,
+    "bump_lower_mid": 0.0,
+    "bump_lower_rear": 0.0
+  },
+  "effective_config": {
+    "preset": "",
+    "requirements": {
+      "cruise_mach": 0.855,
+      "cruise_altitude_m": 10668.0,
+      "mtow_kg": 447695.0,
+      "aircraft_type": "passenger",
+      "cabin_preset": "Custom",
+      "num_passengers": 467,
+      "cargo_payload_kg": 0.0,
+      "cargo_objective_kg": 0.0,
+      "max_structural_payload_kg": 76067.0,
+      "min_passenger_capacity": 0,
+      "ultimate_load_factor": 3.75,
+      "ultimate_load_factor_from_mtow": false,
+      "dive_speed_m_s": 210.0,
+      "max_operating_mach": 0.9,
+      "limit_load_factor_neg": -1.0,
+      "max_wing_area_m2": 620.0,
+      "min_wing_loading_kg_m2": 650.0,
+      "max_cruise_cl": 0.95,
+      "target_static_margin": 0.1,
+      "cg_range_pct_mac": 30.0,
+      "min_physical_static_margin": 0.05,
+      "passenger_mass_kg": 100.0,
+      "gravity_m_s2": 9.80665
+    },
+    "geometry": {
+      "wing": {
+        "root_datum_x_m": 21.4289,
+        "root_z_m": -2.122,
+        "break_z_m": -1.0396,
+        "tip_z_m": 1.0405,
+        "root_twist_deg": 1.865,
+        "break_twist_deg": 1.074,
+        "break_span_fraction": 0.368421,
+        "kink_span_fraction": 0.368421,
+        "outboard_sweep_decrement_deg": 0.0,
+        "outboard_le_sweep_deg": 41.5921,
+        "inboard_le_sweep_deg": 43.0714,
+        "tip_rake_tip_chord_m": 0.8736,
+        "tip_rake_start_span_fraction": 0.940643,
+        "te_break_span_fraction": 0.906433,
+        "te_break_chord_offset_m": -0.2101,
+        "dihedral_stations": [
+          {
+            "span_fraction": 0.116959,
+            "z_m": -1.7853
+          },
+          {
+            "span_fraction": 0.175439,
+            "z_m": -1.6168
+          },
+          {
+            "span_fraction": 0.233918,
+            "z_m": -1.4505
+          },
+          {
+            "span_fraction": 0.292398,
+            "z_m": -1.28
+          },
+          {
+            "span_fraction": 0.411696,
+            "z_m": -0.9014
+          },
+          {
+            "span_fraction": 0.497076,
+            "z_m": -0.6183
+          },
+          {
+            "span_fraction": 0.584795,
+            "z_m": -0.314
+          },
+          {
+            "span_fraction": 0.672515,
+            "z_m": -0.0212
+          },
+          {
+            "span_fraction": 0.760234,
+            "z_m": 0.2674
+          },
+          {
+            "span_fraction": 0.847953,
+            "z_m": 0.5649
+          },
+          {
+            "span_fraction": 0.906433,
+            "z_m": 0.7552
+          },
+          {
+            "span_fraction": 0.935673,
+            "z_m": 0.8479
+          },
+          {
+            "span_fraction": 0.959064,
+            "z_m": 0.9213
+          },
+          {
+            "span_fraction": 0.979532,
+            "z_m": 0.978
+          },
+          {
+            "span_fraction": 0.994152,
+            "z_m": 1.0262
+          }
+        ],
+        "thickness_stations": [
+          {
+            "span_fraction": 0.0,
+            "thickness_scale": 1.00629
+          },
+          {
+            "span_fraction": 0.116959,
+            "thickness_scale": 0.98544
+          },
+          {
+            "span_fraction": 0.175439,
+            "thickness_scale": 0.9545
+          },
+          {
+            "span_fraction": 0.233918,
+            "thickness_scale": 0.92369
+          },
+          {
+            "span_fraction": 0.292398,
+            "thickness_scale": 0.89271
+          },
+          {
+            "span_fraction": 0.368421,
+            "thickness_scale": 0.85254
+          },
+          {
+            "span_fraction": 0.411696,
+            "thickness_scale": 0.83942
+          },
+          {
+            "span_fraction": 0.497076,
+            "thickness_scale": 0.83411
+          },
+          {
+            "span_fraction": 0.584795,
+            "thickness_scale": 0.82849
+          },
+          {
+            "span_fraction": 0.672515,
+            "thickness_scale": 0.82264
+          },
+          {
+            "span_fraction": 0.760234,
+            "thickness_scale": 0.8164
+          },
+          {
+            "span_fraction": 0.847953,
+            "thickness_scale": 0.80988
+          },
+          {
+            "span_fraction": 0.906433,
+            "thickness_scale": 0.80503
+          },
+          {
+            "span_fraction": 0.935673,
+            "thickness_scale": 0.80146
+          },
+          {
+            "span_fraction": 0.959064,
+            "thickness_scale": 0.79841
+          },
+          {
+            "span_fraction": 0.979532,
+            "thickness_scale": 0.79601
+          },
+          {
+            "span_fraction": 0.994152,
+            "thickness_scale": 0.79517
+          }
+        ],
+        "root_airfoil": "sc20712",
+        "tip_airfoil": "sc20610",
+        "airfoil_class": "supercritical",
+        "n_subdivisions": 24
+      },
+      "empennage": {
+        "tail_airfoil": "naca0010",
+        "n_subdivisions": 6,
+        "hstab_offset_from_tail_m": 10.1889,
+        "hstab_z_m": 1.7464,
+        "hstab_root_chord_m": 8.9057,
+        "hstab_tip_chord_m": 2.4419,
+        "hstab_root_twist_deg": -2.0,
+        "hstab_tip_twist_deg": -2.0,
+        "hstab_tip_le_m": [
+          8.8662,
+          10.9915,
+          1.2221
+        ],
+        "vstab_offset_from_tail_m": 10.8764,
+        "vstab_z_m": 5.9459,
+        "vstab_root_chord_m": 9.832,
+        "vstab_tip_chord_m": 3.968,
+        "vstab_tip_le_m": [
+          8.9141,
+          0.0,
+          7.4767
+        ],
+        "vstab_root_le_x_m": 63.3436,
+        "hstab_root_le_x_m": 64.0311,
+        "hstab_root_station_y_m": 2.0,
+        "vstab_dorsal_x_start_m": 58.3306,
+        "vstab_dorsal_height_m": 2.6767
+      },
+      "fuselage": {
+        "diameter_m": 6.5,
+        "height_m": 6.7571,
+        "nose_z_m": 0.1773,
+        "cabin_start_x_m": 6.0,
+        "cabin_z_m": 0.0,
+        "tailcone_length_m": 17.0,
+        "tail_z_m": 2.4742,
+        "belly_upsweep_length_m": 17.0,
+        "hump_height_m": 1.027,
+        "hump_start_x_m": 6.0,
+        "hump_crown_start_x_m": 12.0,
+        "hump_crown_end_x_m": 22.5,
+        "hump_end_x_m": 34.0,
+        "hump_fairing_exponent": 2.0,
+        "upper_deck_floor_height_m": 2.74,
+        "upper_deck_start_x_m": 7.3,
+        "upper_deck_end_x_m": 30.4,
+        "custom_sections": [
+          {
+            "x_fraction": 0.0020224,
+            "width_m": 0.7508,
+            "height_m": 0.7612,
+            "z_m": 0.0591,
+            "shape": 2.01
+          },
+          {
+            "x_fraction": 0.005393,
+            "width_m": 1.2744,
+            "height_m": 1.3017,
+            "z_m": 0.0556,
+            "shape": 2.017
+          },
+          {
+            "x_fraction": 0.0107859,
+            "width_m": 1.8435,
+            "height_m": 1.9021,
+            "z_m": 0.0553,
+            "shape": 2.015
+          },
+          {
+            "x_fraction": 0.0175271,
+            "width_m": 2.3808,
+            "height_m": 2.5025,
+            "z_m": 0.0658,
+            "shape": 2.006
+          },
+          {
+            "x_fraction": 0.0269648,
+            "width_m": 2.9653,
+            "height_m": 3.228,
+            "z_m": 0.106,
+            "shape": 1.985
+          },
+          {
+            "x_fraction": 0.0377507,
+            "width_m": 3.4866,
+            "height_m": 3.975,
+            "z_m": 0.1922,
+            "shape": 1.96
+          },
+          {
+            "x_fraction": 0.0498849,
+            "width_m": 3.9631,
+            "height_m": 4.7539,
+            "z_m": 0.331,
+            "shape": 1.932
+          },
+          {
+            "x_fraction": 0.0620191,
+            "width_m": 4.3768,
+            "height_m": 5.4643,
+            "z_m": 0.4873,
+            "shape": 2.205
+          },
+          {
+            "x_fraction": 0.0741532,
+            "width_m": 4.7474,
+            "height_m": 6.0728,
+            "z_m": 0.6213,
+            "shape": 2.269
+          },
+          {
+            "x_fraction": 0.0808407,
+            "width_m": 4.9218,
+            "height_m": 6.34,
+            "z_m": 0.6647,
+            "shape": 2.286
+          },
+          {
+            "x_fraction": 0.0876356,
+            "width_m": 5.0988,
+            "height_m": 6.6111,
+            "z_m": 0.7086,
+            "shape": 2.296
+          },
+          {
+            "x_fraction": 0.0943142,
+            "width_m": 5.2457,
+            "height_m": 6.8076,
+            "z_m": 0.7204,
+            "shape": 2.293
+          },
+          {
+            "x_fraction": 0.101118,
+            "width_m": 5.3953,
+            "height_m": 7.0076,
+            "z_m": 0.7324,
+            "shape": 2.281
+          },
+          {
+            "x_fraction": 0.1077877,
+            "width_m": 5.5139,
+            "height_m": 7.1336,
+            "z_m": 0.7216,
+            "shape": 2.26
+          },
+          {
+            "x_fraction": 0.1212611,
+            "width_m": 5.7526,
+            "height_m": 7.3859,
+            "z_m": 0.6992,
+            "shape": 2.231
+          },
+          {
+            "x_fraction": 0.1213416,
+            "width_m": 5.7543,
+            "height_m": 7.3881,
+            "z_m": 0.6992,
+            "shape": 2.222
+          },
+          {
+            "x_fraction": 0.1347346,
+            "width_m": 5.94,
+            "height_m": 7.508,
+            "z_m": 0.6482,
+            "shape": 2.198
+          },
+          {
+            "x_fraction": 0.1415652,
+            "width_m": 6.034,
+            "height_m": 7.5687,
+            "z_m": 0.6224,
+            "shape": 2.178
+          },
+          {
+            "x_fraction": 0.148208,
+            "width_m": 6.1072,
+            "height_m": 7.6088,
+            "z_m": 0.6025,
+            "shape": 2.176
+          },
+          {
+            "x_fraction": 0.1616815,
+            "width_m": 6.2569,
+            "height_m": 7.6889,
+            "z_m": 0.5623,
+            "shape": 2.162
+          },
+          {
+            "x_fraction": 0.1617888,
+            "width_m": 6.2587,
+            "height_m": 7.6901,
+            "z_m": 0.5619,
+            "shape": 2.16
+          },
+          {
+            "x_fraction": 0.1820124,
+            "width_m": 6.45,
+            "height_m": 7.7796,
+            "z_m": 0.5169,
+            "shape": 1.919
+          },
+          {
+            "x_fraction": 0.202236,
+            "width_m": 6.4984,
+            "height_m": 7.7847,
+            "z_m": 0.5139,
+            "shape": 1.947
+          },
+          {
+            "x_fraction": 0.2224596,
+            "width_m": 6.5009,
+            "height_m": 7.7848,
+            "z_m": 0.5138,
+            "shape": 2.152
+          },
+          {
+            "x_fraction": 0.2426832,
+            "width_m": 6.4619,
+            "height_m": 7.7848,
+            "z_m": 0.5138,
+            "shape": 2.169
+          },
+          {
+            "x_fraction": 0.2629069,
+            "width_m": 6.5114,
+            "height_m": 7.7848,
+            "z_m": 0.5138,
+            "shape": 2.132
+          },
+          {
+            "x_fraction": 0.2831305,
+            "width_m": 6.4908,
+            "height_m": 7.7848,
+            "z_m": 0.5138,
+            "shape": 2.121
+          },
+          {
+            "x_fraction": 0.3031528,
+            "width_m": 6.5246,
+            "height_m": 7.7848,
+            "z_m": 0.5139,
+            "shape": 2.106
+          },
+          {
+            "x_fraction": 0.3033541,
+            "width_m": 6.5249,
+            "height_m": 7.7847,
+            "z_m": 0.5138,
+            "shape": 1.903
+          },
+          {
+            "x_fraction": 0.3225209,
+            "width_m": 6.4747,
+            "height_m": 7.7409,
+            "z_m": 0.4919,
+            "shape": 2.128
+          },
+          {
+            "x_fraction": 0.3235777,
+            "width_m": 6.4749,
+            "height_m": 7.7383,
+            "z_m": 0.4906,
+            "shape": 2.121
+          },
+          {
+            "x_fraction": 0.341889,
+            "width_m": 6.5307,
+            "height_m": 7.6461,
+            "z_m": 0.4445,
+            "shape": 2.119
+          },
+          {
+            "x_fraction": 0.3438013,
+            "width_m": 6.5358,
+            "height_m": 7.6365,
+            "z_m": 0.4397,
+            "shape": 2.123
+          },
+          {
+            "x_fraction": 0.3612571,
+            "width_m": 6.5193,
+            "height_m": 7.5485,
+            "z_m": 0.3957,
+            "shape": 2.118
+          },
+          {
+            "x_fraction": 0.3640249,
+            "width_m": 6.5202,
+            "height_m": 7.5346,
+            "z_m": 0.3887,
+            "shape": 2.118
+          },
+          {
+            "x_fraction": 0.3806252,
+            "width_m": 6.5045,
+            "height_m": 7.4209,
+            "z_m": 0.3319,
+            "shape": 2.086
+          },
+          {
+            "x_fraction": 0.3842485,
+            "width_m": 6.5018,
+            "height_m": 7.3961,
+            "z_m": 0.3195,
+            "shape": 2.079
+          },
+          {
+            "x_fraction": 0.3999933,
+            "width_m": 6.4921,
+            "height_m": 7.2848,
+            "z_m": 0.2638,
+            "shape": 2.074
+          },
+          {
+            "x_fraction": 0.4044721,
+            "width_m": 6.4894,
+            "height_m": 7.2528,
+            "z_m": 0.2479,
+            "shape": 2.073
+          },
+          {
+            "x_fraction": 0.4193614,
+            "width_m": 6.4813,
+            "height_m": 7.1223,
+            "z_m": 0.1826,
+            "shape": 2.051
+          },
+          {
+            "x_fraction": 0.4246957,
+            "width_m": 6.4787,
+            "height_m": 7.0755,
+            "z_m": 0.1591,
+            "shape": 2.04
+          },
+          {
+            "x_fraction": 0.4387295,
+            "width_m": 6.4944,
+            "height_m": 6.9477,
+            "z_m": 0.0953,
+            "shape": 2.017
+          },
+          {
+            "x_fraction": 0.4449193,
+            "width_m": 6.5014,
+            "height_m": 6.8914,
+            "z_m": 0.0671,
+            "shape": 1.959
+          },
+          {
+            "x_fraction": 0.4580975,
+            "width_m": 6.5005,
+            "height_m": 6.8039,
+            "z_m": 0.0234,
+            "shape": 1.986
+          },
+          {
+            "x_fraction": 0.4651429,
+            "width_m": 6.5,
+            "height_m": 6.7575,
+            "z_m": 0.0002,
+            "shape": 2.006
+          },
+          {
+            "x_fraction": 0.4853665,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.006
+          },
+          {
+            "x_fraction": 0.5055901,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.001
+          },
+          {
+            "x_fraction": 0.5258137,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 1.995
+          },
+          {
+            "x_fraction": 0.5460373,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 1.996
+          },
+          {
+            "x_fraction": 0.5662609,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.009
+          },
+          {
+            "x_fraction": 0.5864845,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.008
+          },
+          {
+            "x_fraction": 0.6067081,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.006
+          },
+          {
+            "x_fraction": 0.6269317,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.008
+          },
+          {
+            "x_fraction": 0.6471553,
+            "width_m": 6.5,
+            "height_m": 6.7571,
+            "z_m": -0.0,
+            "shape": 2.009
+          },
+          {
+            "x_fraction": 0.6673789,
+            "width_m": 6.4542,
+            "height_m": 6.6677,
+            "z_m": 0.0367,
+            "shape": 2.006
+          },
+          {
+            "x_fraction": 0.6876025,
+            "width_m": 6.3875,
+            "height_m": 6.5372,
+            "z_m": 0.0904,
+            "shape": 2.004
+          },
+          {
+            "x_fraction": 0.7078261,
+            "width_m": 6.3353,
+            "height_m": 6.39,
+            "z_m": 0.1574,
+            "shape": 2.001
+          },
+          {
+            "x_fraction": 0.7280497,
+            "width_m": 6.3354,
+            "height_m": 6.1831,
+            "z_m": 0.2732,
+            "shape": 1.986
+          },
+          {
+            "x_fraction": 0.7482734,
+            "width_m": 6.3354,
+            "height_m": 5.9756,
+            "z_m": 0.3893,
+            "shape": 2.002
+          },
+          {
+            "x_fraction": 0.768497,
+            "width_m": 6.2088,
+            "height_m": 5.7089,
+            "z_m": 0.5394,
+            "shape": 1.995
+          },
+          {
+            "x_fraction": 0.7887206,
+            "width_m": 6.0375,
+            "height_m": 5.4216,
+            "z_m": 0.7014,
+            "shape": 2.018
+          },
+          {
+            "x_fraction": 0.8089442,
+            "width_m": 5.7056,
+            "height_m": 5.136,
+            "z_m": 0.8622,
+            "shape": 2.018
+          },
+          {
+            "x_fraction": 0.8291678,
+            "width_m": 5.2393,
+            "height_m": 4.8204,
+            "z_m": 1.0169,
+            "shape": 2.007
+          },
+          {
+            "x_fraction": 0.8493914,
+            "width_m": 4.7082,
+            "height_m": 4.4417,
+            "z_m": 1.1571,
+            "shape": 2.002
+          },
+          {
+            "x_fraction": 0.869615,
+            "width_m": 4.175,
+            "height_m": 4.1174,
+            "z_m": 1.3099,
+            "shape": 1.999
+          },
+          {
+            "x_fraction": 0.8898386,
+            "width_m": 3.645,
+            "height_m": 3.803,
+            "z_m": 1.4651,
+            "shape": 2.003
+          },
+          {
+            "x_fraction": 0.9100622,
+            "width_m": 3.1144,
+            "height_m": 3.4895,
+            "z_m": 1.6208,
+            "shape": 1.99
+          },
+          {
+            "x_fraction": 0.9302858,
+            "width_m": 2.4935,
+            "height_m": 3.3349,
+            "z_m": 1.8943,
+            "shape": 1.96
+          },
+          {
+            "x_fraction": 0.9505094,
+            "width_m": 1.9898,
+            "height_m": 3.0278,
+            "z_m": 2.0532,
+            "shape": 2.076
+          },
+          {
+            "x_fraction": 0.970733,
+            "width_m": 1.4912,
+            "height_m": 2.7196,
+            "z_m": 2.2114,
+            "shape": 2.084
+          },
+          {
+            "x_fraction": 0.9882601,
+            "width_m": 1.0524,
+            "height_m": 2.3231,
+            "z_m": 2.3238,
+            "shape": 2.02
+          },
+          {
+            "x_fraction": 0.9963496,
+            "width_m": 0.6765,
+            "height_m": 1.4708,
+            "z_m": 2.3475,
+            "shape": 2.006
+          }
+        ],
+        "generated_sections": [
+          {
+            "x_fraction": 0.0,
+            "width_m": 0.02,
+            "height_m": 0.02,
+            "z_m": 0.1773,
+            "shape": 2.0
+          },
+          {
+            "x_fraction": 0.0012282,
+            "width_m": 0.4513,
+            "height_m": 0.4576,
+            "z_m": 0.1056,
+            "shape": 2.011
+          },
+          {
+            "x_fraction": 0.0048753,
+            "width_m": 1.1939,
+            "height_m": 1.2185,
+            "z_m": 0.0561,
+            "shape": 2.017
+          },
+          {
+            "x_fraction": 0.0108306,
+            "width_m": 1.8464,
+            "height_m": 1.9055,
+            "z_m": 0.0555,
+            "shape": 2.015
+          },
+          {
+            "x_fraction": 0.0189131,
+            "width_m": 2.4667,
+            "height_m": 2.609,
+            "z_m": 0.0717,
+            "shape": 2.003
+          },
+          {
+            "x_fraction": 0.0288773,
+            "width_m": 3.0578,
+            "height_m": 3.3605,
+            "z_m": 0.1213,
+            "shape": 1.984
+          },
+          {
+            "x_fraction": 0.0404204,
+            "width_m": 3.5915,
+            "height_m": 4.1464,
+            "z_m": 0.2227,
+            "shape": 1.949
+          },
+          {
+            "x_fraction": 0.0531916,
+            "width_m": 4.0761,
+            "height_m": 4.9479,
+            "z_m": 0.3735,
+            "shape": 1.926
+          },
+          {
+            "x_fraction": 0.0668029,
+            "width_m": 4.5228,
+            "height_m": 5.7045,
+            "z_m": 0.5403,
+            "shape": 2.234
+          },
+          {
+            "x_fraction": 0.0808407,
+            "width_m": 4.9218,
+            "height_m": 6.34,
+            "z_m": 0.6646,
+            "shape": 2.286
+          },
+          {
+            "x_fraction": 0.7709512,
+            "width_m": 6.1885,
+            "height_m": 5.6742,
+            "z_m": 0.5591,
+            "shape": 1.999
+          },
+          {
+            "x_fraction": 0.7964011,
+            "width_m": 5.9123,
+            "height_m": 5.3132,
+            "z_m": 0.7625,
+            "shape": 2.018
+          },
+          {
+            "x_fraction": 0.821851,
+            "width_m": 5.4083,
+            "height_m": 4.9348,
+            "z_m": 0.9609,
+            "shape": 2.012
+          },
+          {
+            "x_fraction": 0.8473008,
+            "width_m": 4.7631,
+            "height_m": 4.4802,
+            "z_m": 1.1425,
+            "shape": 2.002
+          },
+          {
+            "x_fraction": 0.8727507,
+            "width_m": 4.0929,
+            "height_m": 4.0686,
+            "z_m": 1.334,
+            "shape": 1.999
+          },
+          {
+            "x_fraction": 0.8982005,
+            "width_m": 3.4257,
+            "height_m": 3.673,
+            "z_m": 1.5292,
+            "shape": 1.995
+          },
+          {
+            "x_fraction": 0.9236504,
+            "width_m": 2.6965,
+            "height_m": 3.3861,
+            "z_m": 1.8049,
+            "shape": 1.964
+          },
+          {
+            "x_fraction": 0.9491003,
+            "width_m": 2.0248,
+            "height_m": 3.0492,
+            "z_m": 2.0422,
+            "shape": 2.071
+          },
+          {
+            "x_fraction": 0.9745501,
+            "width_m": 1.3955,
+            "height_m": 2.6332,
+            "z_m": 2.2358,
+            "shape": 2.065
+          },
+          {
+            "x_fraction": 1.0,
+            "width_m": 0.02,
+            "height_m": 0.02,
+            "z_m": 2.4742,
+            "shape": 2.0
+          }
+        ],
+        "n_subdivisions": 12
+      },
+      "engine": {
+        "engine_name": "GEnx-1B",
+        "turbofan": {
+          "rated_thrust_kn": 299.8,
+          "bypass_ratio": 7.4,
+          "takeoff_bypass_ratio": 8.0,
+          "overall_pressure_ratio": 44.7,
+          "fan_pressure_ratio": 1.644,
+          "turbine_inlet_temp_k": 1574.5,
+          "cruise_tsfc_kg_kgf_hr": 0.5,
+          "part_power_fuel_flow_ratios": [
+            0.08812729,
+            0.28600571,
+            0.82088943,
+            1.0
+          ],
+          "takeoff_fuel_flow_kg_s": 2.451,
+          "part_power_source": "ICAO EEDB 11/2026 (v32B), UID 11GE139 GEnx-2B67: consumo en nivel del mar estático a 7, 30, 85 y 100 % del empuje nominal (299.8 kN): 0.216, 0.701, 2.012 y 2.451 kg/s por motor",
+          "off_design": {
+            "cruise_reference_thrust_n": 59960.0,
+            "cruise_reference_altitude_m": 10668.0,
+            "cruise_reference_mach": 0.85,
+            "evidence": "aircraft-requirement-calibration",
+            "source": "Memoria cap. 8: alfa = 0.20 del empuje de despegue a FL350 y M 0.85 (Scholz)"
+          }
+        },
+        "nacelle_profile": [
+          [
+            0.0,
+            0.7603
+          ],
+          [
+            0.012,
+            0.8081
+          ],
+          [
+            0.025,
+            0.8257
+          ],
+          [
+            0.062,
+            0.8501
+          ],
+          [
+            0.162,
+            0.885
+          ],
+          [
+            0.287,
+            0.9165
+          ],
+          [
+            0.649,
+            0.9642
+          ],
+          [
+            1.261,
+            0.9984
+          ],
+          [
+            2.36,
+            0.9993
+          ],
+          [
+            3.096,
+            0.9705
+          ],
+          [
+            3.833,
+            0.9687
+          ],
+          [
+            5.293,
+            0.8991
+          ],
+          [
+            5.343,
+            0.8326
+          ],
+          [
+            5.356,
+            0.5367
+          ],
+          [
+            5.618,
+            0.5042
+          ],
+          [
+            6.043,
+            0.4332
+          ],
+          [
+            6.08,
+            0.4207
+          ],
+          [
+            6.305,
+            0.2794
+          ],
+          [
+            7.216,
+            0.0951
+          ],
+          [
+            7.478,
+            0.0
+          ]
+        ],
+        "radius_scale_m": 1.7331,
+        "spanwise_positions_m": [
+          11.93,
+          -11.93,
+          21.18,
+          -21.18
+        ],
+        "z_m": -1.9465,
+        "z_per_engine_m": [
+          -1.9652,
+          -1.9652,
+          -1.9279,
+          -1.9279
+        ],
+        "inlet_x_offset_m": 5.1476,
+        "thrust_kn": 299.8,
+        "bypass_ratio": 7.4,
+        "overall_pressure_ratio": 44.7,
+        "fan_pressure_ratio": 1.644,
+        "turbine_inlet_temp_k": 1574.5,
+        "cruise_tsfc_kg_kgf_hr": 0.5,
+        "fan_diameter_m": 2.659,
+        "part_power_fuel_flow_ratios": [
+          0.08812729,
+          0.28600571,
+          0.82088943,
+          1.0
+        ],
+        "part_power_source": "ICAO EEDB 11/2026 (v32B), UID 11GE139 GEnx-2B67: consumo en nivel del mar estático a 7, 30, 85 y 100 % del empuje nominal (299.8 kN): 0.216, 0.701, 2.012 y 2.451 kg/s por motor"
+      },
+      "wing_wetted_area_factor": 2.05,
+      "fuselage_wetted_factor": 0.9
+    },
+    "optimizer": {
+      "weights": {
+        "transport_planform_constraints_enabled": true,
+        "transport_shape_priors_enabled": false,
+        "geometric_body_alpha_min_deg": 2.0,
+        "geometric_body_alpha_max_deg": 4.0,
+        "min_root_wingbox_depth_m": 1.2,
+        "min_break_wingbox_depth_m": 0.65,
+        "min_break_wingbox_width_m": 2.5,
+        "min_flap_area_fraction": 0.11,
+        "max_root_bending_box_slenderness": 700.0,
+        "tankable_span_start_fraction": 0.1,
+        "tankable_span_end_fraction": 0.75,
+        "max_break_root_chord_ratio": 0.65,
+        "min_break_root_chord_ratio": 0.4,
+        "min_tip_root_chord_ratio": 0.16,
+        "min_inboard_te_sweep_deg": 0.0,
+        "max_inboard_te_sweep_deg": 22.0,
+        "failure_cost": 1000.0
+      },
+      "solver": {
+        "method": "differential_evolution",
+        "screening": {
+          "max_evaluations": 20000,
+          "time_limit_s": 30.0,
+          "max_pregate_rejects": null
+        },
+        "refinement": {
+          "max_evaluations": 20000,
+          "time_limit_s": 120.0,
+          "max_pregate_rejects": null
+        },
+        "tolerance": 0.02,
+        "seed": 20260922,
+        "workers": 0
+      },
+      "objective": {
+        "kind": "block_fuel",
+        "design_range_nmi": 5900.0,
+        "mtow_sizing": "fixed_requirement",
+        "mtow_target_kg": 0.0,
+        "mtow_band_fraction": 0.05,
+        "sizing_max_iterations": 30,
+        "sizing_tolerance_kg": 1.0,
+        "retrim_cg_tolerance_pct_mac": 0.1,
+        "aerodrome_reference_code": "F",
+        "max_approach_speed_kt": 0.0,
+        "preference_weight": 10.0
+      },
+      "design_space": {
+        "mode": "clean_sheet",
+        "fuselage_sized_by_cabin": false,
+        "engine_sized_by_requirements": true,
+        "engine_rating_window": 0.2,
+        "reference_fixed_variables": "fuselage_length_m, tail_x_shift_m, bump_lower_rear",
+        "reference_fraction_half_width": 0.1,
+        "reference_angle_half_width_deg": 3.0,
+        "reference_shift_half_width_m": 1.0,
+        "reference_bump_half_width": 0.002,
+        "initial_design": {
+          "airfoil_camber_scale": 1.0,
+          "airfoil_thickness_scale": 1.0,
+          "break_chord_m": 9.2151,
+          "fuselage_length_m": 74.22,
+          "root_chord_m": 16.5951,
+          "span_m": 68.4,
+          "sweep_deg": 41.5921,
+          "tail_scale": 1.0,
+          "tail_x_shift_m": 0.0,
+          "tip_chord_m": 2.7367,
+          "tip_twist_deg": 0.895,
+          "wing_x_shift_m": 0.0
+        },
+        "clean_sheet_brief": false
+      }
+    },
+    "analysis": {
+      "avl_timeout_s": 600.0,
+      "sweep_alpha_min_deg": -4.0,
+      "sweep_alpha_max_deg": 10.0,
+      "sweep_n_points": 15,
+      "spanwise_resolution": 1,
+      "chordwise_resolution": 8,
+      "fine_spanwise_resolution": 1,
+      "fine_chordwise_resolution": 16,
+      "probe_alpha_low_deg": 2.0,
+      "probe_alpha_high_deg": 3.0,
+      "trim_incidence_probe_delta_deg": 1.0,
+      "autobalance_velocity_m_s": 250.0,
+      "autobalance_alpha_low_deg": 0.0,
+      "autobalance_alpha_high_deg": 2.0,
+      "tail_efficiency": 0.9,
+      "include_fuselage_stability": true,
+      "polar_fit_cl_min": 0.3,
+      "polar_fit_cl_max": 0.6,
+      "polar_fit_cl_min_fallback": 0.1,
+      "polar_fit_cl_max_fallback": 0.8
+    },
+    "drag_model": {
+      "schema_version": 2,
+      "exclude_buried_main_wing_area": true,
+      "max_thickness_chordwise_loc": 0.35,
+      "interference_factor_wing": 1.0,
+      "interference_factor_fuselage": 1.25,
+      "viscous_margin": null,
+      "lift_dependent_viscous_fraction": 0.25,
+      "interference_factor_nacelle": 1.3,
+      "wave_drag_onset_mach": 0.6,
+      "wave_drag_coefficient": 20.0
+    },
+    "performance": {
+      "cl_max_to": 2.23,
+      "cl_max_to_source": "CALIBRATED: reproduces the ACAP D6-58326-3 Rev E Fig. 3.3.5 takeoff field length at 987,000 lb, sea level, standard day (about 3094 m)",
+      "cl_max_land": 2.13,
+      "cl_max_land_source": "ESTIMATE: B747-400 ALAS preset value recovered from the 747-400 approach speed; not a 747-8 measurement",
+      "legacy_field_correlations": false,
+      "geometry_scaled_clmax": true,
+      "improved_climb_v2": true,
+      "cruise_thrust_from_deck": true,
+      "propeller_takeoff_rolling_friction": 0.02,
+      "propeller_takeoff_stop_deceleration_g": 0.37,
+      "propeller_takeoff_inertia_distance_m": 200.0,
+      "propeller_landing_mean_drag_to_weight": 0.1,
+      "propeller_landing_deceleration_g": 0.4,
+      "propeller_dry_landing_distance_share": 0.7,
+      "cl_max_clean": 1.5,
+      "cl_max_le_increment": 0.0,
+      "cl_min_clean": -1.0,
+      "thrust_lapse": 0.26,
+      "oei_gradient": 0.027,
+      "k_land": 0.63,
+      "oei_climb_cl": 1.35,
+      "oei_climb_delta_cd": 0.03,
+      "takeoff_gear_delta_cd": 0.02,
+      "landing_flap_delta_cd": 0.04,
+      "landing_gear_delta_cd": 0.02,
+      "go_around_spool_thrust_fraction": 1.0,
+      "v2_min_vsr_factor": 1.13,
+      "main_gear_truck_wheels": 4,
+      "wet_landing_runway": false,
+      "takeoff_packs_on": false,
+      "engine_match_tolerance": 0.15,
+      "ws_min_pa": 2000.0,
+      "ws_max_pa": 10000.0,
+      "bfl_factor": 1.18,
+      "vmc_vstall_factor": 1.13,
+      "vr_vmc_factor": 1.05,
+      "vr_vstall_factor": 1.1,
+      "v2_vstall_factor": 1.2,
+      "v1_vr_factor": 0.95,
+      "vapp_vstall_land_factor": 1.23,
+      "vtd_vstall_land_factor": 1.15,
+      "matching_chart_resolution": 150
+    },
+    "mass_model": {
+      "schema_version": 2,
+      "mass_architecture": "pure_flops_transport_v1",
+      "flops_transport": {
+        "maximum_mach": 0.9,
+        "design_range_nmi": 5900.0,
+        "flight_crew_count": 2,
+        "flight_attendant_count": 10,
+        "galley_crew_count": 0,
+        "first_class_passenger_count": 0,
+        "business_class_passenger_count": 115,
+        "tourist_class_passenger_count": 352,
+        "hydraulic_pressure_pa": 20684271.879504,
+        "variable_sweep_penalty": 0.0,
+        "wing_mounted_engine_count": 4,
+        "fuselage_mounted_engine_count": 0,
+        "fuel_tank_count": 8,
+        "maximum_fuel_capacity_kg": 191603.0,
+        "apu_installed": true,
+        "bleed_air_system": true,
+        "containerized_cargo_kg": 0.0,
+        "cargo_loading": "containerized",
+        "containerized_baggage_fraction": null,
+        "cabin_equipment_method": "lth_civil_transport_v1",
+        "haul_class": "long_haul",
+        "provenance": {
+          "mission": {
+            "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+            "revision": "D6-58326-3 Rev E, January 2026",
+            "location": "section 3.2.2 payload/range, MZFW corner at about 5,900 nmi (+-100 nmi read)",
+            "applicability": "747-8 Intercontinental / GEnx-2B67 at 987,000 lb brake-release weight; maximum Mach 0.90 from EASA TCDS IM.A.196 Issue 19 section 7",
+            "evidence": "user_declared",
+            "uncertainty": "MMO unverified; reserves not fully specified by the ACAP"
+          },
+          "cabin": {
+            "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+            "revision": "D6-58326-3 Rev E, January 2026",
+            "location": "section 2.1.2 typical seating capacity",
+            "applicability": "747-8; 19 first, 96 business and 352 economy, 467 seats including the upper deck; canonical cabin resolution for this evaluation uses FLOPS class counts First=0, Business=115, Tourist=352",
+            "evidence": "user_declared",
+            "uncertainty": "typical Boeing layout; the ALAS cabin model has a single deck; the serialized FLOPS class-count seed was superseded by the canonical cabin for this load case"
+          },
+          "architecture": {
+            "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+            "revision": "D6-58326-3 Rev E, January 2026",
+            "location": "sections 1.3, 2.1.2 and 2.2.2",
+            "applicability": "four wing-mounted GEnx-2B67; 3,000 psi hydraulics and eight tanks are estimates",
+            "evidence": "user_declared",
+            "uncertainty": "hydraulic pressure and tank count unverified"
+          }
+        }
+      },
+      "flops_structure": {
+        "wing_bending_method": "simplified",
+        "composite_utilization": 0.0,
+        "aeroelastic_tailoring": 0.0,
+        "strut_bracing": 0.0,
+        "wing_load_fraction": 1.0,
+        "military_cargo_floor": 0.0,
+        "design_gross_mass_kg": null,
+        "design_landing_mass_kg": null,
+        "main_gear_oleo_length_m": null,
+        "nose_gear_oleo_length_m": null,
+        "maximum_operating_altitude_m": null,
+        "design_zero_fuel_mass_kg": null,
+        "paint_area_density_kg_m2": 0.18064982254617284,
+        "pylon_mass_method": "lth_box_beam_v1",
+        "baseline_engine_mass_kg": 5613.2,
+        "baseline_engine_thrust_kn": 299.8,
+        "engine_mass_scaling_exponent": 1.15,
+        "starter_scope": "separate_equation89",
+        "baseline_inlet_mass_kg": null,
+        "inlet_mass_scaling_exponent": 1.0,
+        "baseline_nozzle_mass_kg": null,
+        "nozzle_scope": "included_in_baseline",
+        "nozzle_mass_scaling_exponent": 1.0,
+        "thrust_reversers_installed": true,
+        "thrust_reverser_engine_count": null,
+        "misc_propulsion_mass_kg": 0.0,
+        "empty_mass_margin_fraction": 0.0
+      },
+      "suspended_mass_fraction": 0.75,
+      "max_airspeed_for_flaps_ms": 90.0,
+      "flap_deflection_angle_deg": 40.0,
+      "landing_gear_mass_fraction": 0.04,
+      "propulsion_twr_factor": 6.0,
+      "propulsion_installation_factor": 1.3,
+      "propulsion_mass_fallback_fraction": 0.07,
+      "systems_mass_fraction": 0.11,
+      "furnishings_mass_fraction": 0.1,
+      "cabin_payload_density_kg_m": 800.0,
+      "nlg_x_fraction": 0.104,
+      "mlg_x_fraction_mac": 0.5,
+      "pct_load_nlg_max": 0.1,
+      "pct_load_mlg_max": 0.9469,
+      "pct_load_nlg_min": 0.0531,
+      "pct_load_nlg_max_handling": 0.2,
+      "mlw_fraction_mtow": 0.697062,
+      "fuel_density_kg_m3": 803.0,
+      "fuel_tank_usable_fraction": 0.85
+    },
+    "landing_gear": {
+      "tire_safety_factor": 1.07,
+      "n_nlg_wheels": 2,
+      "nlg_dual_wheel_mtow_kg": 15000.0,
+      "n_mlg_struts": 4,
+      "mlg_body_gear_mtow_kg": 300000.0,
+      "wheels_per_mlg_strut": 0,
+      "track_diameter_factor": 1.6908,
+      "reference_wheelbase_m": 28.12,
+      "reference_station_frame": "nose_tip_drawing_reference",
+      "reference_station_fuselage_length_m": 74.22,
+      "reference_nlg_x_fraction": 0.10429,
+      "reference_mlg_x_fractions": [
+        0.48316,
+        0.48316,
+        0.52452,
+        0.52452
+      ],
+      "reference_body_wheelbase_m": 31.19,
+      "reference_track_m": 10.99,
+      "mlg_strut_bogie_wheels": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "tire_class": "auto",
+      "strut_material": "auto",
+      "turnover_angle_limit_deg": 63.0,
+      "nlg_dynamic_braking_decel_g": 0.31,
+      "tire_dynamic_rating_factor": 1.5,
+      "min_tip_back_deg": 0.0,
+      "required_rotation_angle_deg": 10.0,
+      "fuselage_ground_clearance_m": 2.78,
+      "rotation_pitch_acceleration_deg_s2": null,
+      "pitch_radius_of_gyration_frac_mac": null,
+      "takeoff_stabilizer_nose_up_deg": 4.3,
+      "stabilizer_nose_up_travel_deg": null,
+      "elevator_up_travel_deg": null,
+      "cl_ground_attitude_frac_of_cl_max_to": 0.4,
+      "rotation_rolling_friction_coefficient": 0.02
+    },
+    "cabin": {
+      "passenger": {
+        "class_mix_mode": "count",
+        "first": {
+          "share_pct": 0.0,
+          "count": 0,
+          "abreast": 0,
+          "pitch_m": 1.93,
+          "width_m": 0.95,
+          "mass_per_pax_kg": 96.0
+        },
+        "business": {
+          "share_pct": 0.0,
+          "count": 115,
+          "abreast": 0,
+          "pitch_m": 1.55,
+          "width_m": 0.7,
+          "mass_per_pax_kg": 90.0
+        },
+        "premium": {
+          "share_pct": 0.0,
+          "count": 0,
+          "abreast": 0,
+          "pitch_m": 0.97,
+          "width_m": 0.52,
+          "mass_per_pax_kg": 86.0
+        },
+        "economy": {
+          "share_pct": 0.0,
+          "count": 352,
+          "abreast": 0,
+          "pitch_m": 0.79,
+          "width_m": 0.46,
+          "mass_per_pax_kg": 84.0
+        },
+        "aisle_width_m": 0.0,
+        "galley_count": 0,
+        "lavatory_count": 0,
+        "checked_bag_mass_kg": 16.0,
+        "belly_cargo_kg": 26979.0,
+        "wall_thickness_m": 0.15,
+        "min_exit_pair_spacing_m": 11.0,
+        "exit_capacity_realism_factor": 0.478
+      },
+      "cargo": {
+        "use_main_deck": false,
+        "main_deck_uld": "PMC",
+        "lower_deck_uld": "LD3",
+        "loading_strategy": "target_cg",
+        "target_cg_pct_mac": 25.0,
+        "main_door_x_m": 0.0,
+        "fwd_door_x_m": 0.0,
+        "aft_door_x_m": 0.0,
+        "cg_trim_step_kg": 50.0,
+        "cg_trim_max_iterations": 2000
+      }
+    },
+    "mission": {
+      "enabled": true,
+      "timeout_s": 900.0,
+      "navdata_dir": "alas/data/navdata",
+      "texture_path": "alas/data/textures/earth_blue_marble.jpg",
+      "routes_dir": "alas/data/routes",
+      "great_circle_points": 50,
+      "max_airway_stretch": 1.2,
+      "use_airway_endpoint_coordinates": true,
+      "simbrief_username": "",
+      "simbrief_timeout_s": 15.0,
+      "simbrief_overrides_airports": true,
+      "profile": {
+        "takeoff_altitude_gain_m": 457.20000000000005,
+        "takeoff_air_speed_m_s": 128.6,
+        "takeoff_climb_rate_m_s": 10.0,
+        "initial_climb_air_speed_m_s": 170.0,
+        "initial_climb_rate_m_s": 12.0,
+        "initial_climb_altitude_fraction": 0.795,
+        "step_climb_1_air_speed_m_s": 250.0,
+        "step_climb_1_rate_m_s": 3.0,
+        "step_climb_1_altitude_fraction": 0.897,
+        "step_climb_2_air_speed_m_s": 248.0,
+        "step_climb_2_rate_m_s": 2.5,
+        "cruise_1_air_speed_m_s": 253.5,
+        "cruise_1_distance_fraction": 0.28169,
+        "cruise_2_air_speed_m_s": 249.4,
+        "cruise_2_distance_fraction": 0.33803,
+        "cruise_3_air_speed_m_s": 247.8,
+        "cruise_3_distance_fraction": 0.38028,
+        "descent_1_altitude_ft": 30000.0,
+        "descent_1_air_speed_m_s": 220.0,
+        "descent_1_rate_m_s": 4.5,
+        "descent_2_altitude_ft": 17000.0,
+        "descent_2_air_speed_m_s": 195.0,
+        "descent_2_rate_m_s": 5.0,
+        "descent_3_altitude_ft": 10000.0,
+        "descent_3_air_speed_m_s": 170.0,
+        "descent_3_rate_m_s": 5.0,
+        "descent_4_altitude_ft": 3000.0,
+        "descent_4_air_speed_m_s": 150.0,
+        "descent_4_rate_m_s": 5.0,
+        "landing_air_speed_m_s": 83.6,
+        "landing_descent_rate_m_s": 3.0
+      },
+      "route_distance_m": 11040145.171578603
+    },
+    "mses": {
+      "enabled": true,
+      "mses_dir": "<RAIZ_PROYECTO>\\06_Herramientas\\mses",
+      "timeout_mset_s": 30.0,
+      "timeout_mses_s": 60.0,
+      "max_iterations": 100,
+      "n_crit": 9.0,
+      "xtr_upper": 1.0,
+      "xtr_lower": 1.0,
+      "alpha_sweep_halfwidth_deg": 3.0,
+      "alpha_sweep_n_points": 7,
+      "mset_n": 141,
+      "mset_e": 0.4
+    },
+    "control_surfaces": {
+      "slat_chord_fraction": 0.15,
+      "slat_span_start_frac": 0.08,
+      "slat_span_end_frac": 0.95,
+      "flap_chord_fraction": 0.25,
+      "flap_span_start_frac": 0.1,
+      "flap_span_end_frac": 0.62,
+      "aileron_chord_fraction": 0.2,
+      "aileron_span_start_frac": 0.66,
+      "aileron_span_end_frac": 0.95,
+      "inboard_aileron_chord_fraction": 0.0,
+      "inboard_aileron_span_start_frac": 0.0,
+      "inboard_aileron_span_end_frac": 0.0,
+      "spoiler_chord_fraction": 0.1,
+      "spoiler_span_start_frac": 0.1,
+      "spoiler_span_end_frac": 0.64,
+      "elevator_chord_fraction": 0.35,
+      "elevator_span_start_frac": 0.05,
+      "elevator_span_end_frac": 0.95,
+      "rudder_chord_fraction": 0.35,
+      "rudder_span_start_frac": 0.1,
+      "rudder_span_end_frac": 0.9,
+      "rudder_max_deflection_deg": 30.0
+    },
+    "propulsion_cycle": {
+      "turboprop_overall_pressure_ratio": 15.0,
+      "turboprop_turbine_inlet_temperature_k": 1400.0,
+      "inlet_pressure_recovery": 0.98,
+      "lpc_pressure_ratio_split": 1.2,
+      "lpc_polytropic_efficiency": 0.91,
+      "hpc_polytropic_efficiency": 0.93,
+      "fan_polytropic_efficiency": 0.93,
+      "combustor_pressure_ratio": 0.95,
+      "combustor_efficiency": 0.99,
+      "hpt_polytropic_efficiency": 0.95,
+      "lpt_polytropic_efficiency": 0.95,
+      "turbine_mechanical_efficiency": 0.99,
+      "core_nozzle_pressure_ratio": 0.99,
+      "fan_nozzle_pressure_ratio": 0.99,
+      "core_nozzle_efficiency": 0.95,
+      "fan_nozzle_efficiency": 0.95,
+      "fuel_heating_value_kj_kg": 42800.0,
+      "cp_cold_j_kgk": 1004.5,
+      "gamma_cold": 1.4,
+      "cp_hot_j_kgk": 1156.9,
+      "gamma_hot": 1.33
+    },
+    "structures": {
+      "enabled": true,
+      "spar_chord_fractions": [
+        0.25,
+        0.7
+      ],
+      "te_rib_mode": "all",
+      "center_spar_enabled": false,
+      "center_spar_chord_fraction": 0.5,
+      "skin_material": "Al 7075-T6",
+      "spar_web_material": "Al 7075-T6",
+      "spar_cap_material": "CFRP UD",
+      "rib_material": "Al 7075-T6",
+      "additional_safety_factor": 1.0,
+      "t_skin_min_m": 0.006,
+      "t_web_min_m": 0.002,
+      "t_rib_m": 0.004,
+      "t_te_strip_m": 0.002,
+      "cap_taper_eta_lock": 0.4,
+      "cap_taper_tip_fraction": 0.2,
+      "rib_buckling_coeff": 1.5,
+      "rib_radius_of_gyration_m": 0.03,
+      "num_ribs_override": null,
+      "spanwise_stations": 200,
+      "mesh_chordwise_points": 50,
+      "nastran_exe_path": "",
+      "run_nastran": true,
+      "run_sol_static": true,
+      "run_sol_modes": true,
+      "run_sol_vibration_sine": true,
+      "run_sol_vibration_random": true,
+      "timeout_s": 3600.0,
+      "nastran_memory_mb": 2048,
+      "n_modes": 16,
+      "freq_sweep_max_hz": 60.0,
+      "freq_step_hz": 1.0,
+      "modal_damping_ratio": 0.02,
+      "random_force_psd_n2_per_hz": 1.0,
+      "psd_base_g2_per_hz": 0.01,
+      "patran_exe_path": "",
+      "run_patran_export": true
+    },
+    "downstream": {
+      "openvsp": true,
+      "vspaero": true,
+      "avl": true,
+      "flowunsteady": true
+    },
+    "fuel_policy": {
+      "scheme": "faa_flag_supplemental",
+      "fly_policy_load_case": true,
+      "taxi_time_min": 12.0,
+      "contingency_trip_fraction": 0.05,
+      "contingency_minimum_hold_min": 5.0,
+      "alternate_distance_nmi": 200.0,
+      "final_reserve_hold_min": 30.0,
+      "domestic_cruise_reserve_min": 45.0,
+      "flag_flight_time_fraction": 0.1,
+      "holding_altitude_ft": 1500.0,
+      "additional_fuel_kg": 0.0,
+      "extra_fuel_kg": 0.0,
+      "expansion_space_fraction": 0.02,
+      "unusable_fuel_fraction": 0.007
+    },
+    "fuel_tanks": {
+      "inner_wing": {
+        "enabled": true,
+        "span_start_fraction": 0.1,
+        "span_end_fraction": 0.6,
+        "usable_fraction": 0.92,
+        "burn_priority": 3,
+        "published_usable_volume_l": 116655.0,
+        "feed": {
+          "enabled": false,
+          "span_start_fraction": 0.1,
+          "span_end_fraction": 0.2,
+          "published_usable_volume_l": null
+        }
+      },
+      "mid_wing": {
+        "enabled": false,
+        "span_start_fraction": 0.45,
+        "span_end_fraction": 0.7,
+        "usable_fraction": 0.92,
+        "burn_priority": 3,
+        "published_usable_volume_l": null,
+        "feed": {
+          "enabled": false,
+          "span_start_fraction": 0.1,
+          "span_end_fraction": 0.2,
+          "published_usable_volume_l": null
+        }
+      },
+      "outer_wing": {
+        "enabled": true,
+        "span_start_fraction": 0.6,
+        "span_end_fraction": 0.85,
+        "usable_fraction": 0.92,
+        "burn_priority": 4,
+        "published_usable_volume_l": 40580.0,
+        "feed": {
+          "enabled": false,
+          "span_start_fraction": 0.1,
+          "span_end_fraction": 0.2,
+          "published_usable_volume_l": null
+        }
+      },
+      "center": {
+        "enabled": true,
+        "usable_fraction": 0.8,
+        "burn_priority": 2,
+        "published_usable_volume_l": 68882.0
+      },
+      "trim": {
+        "enabled": true,
+        "usable_fraction": 0.85,
+        "span_start_fraction": 0.1,
+        "span_end_fraction": 0.85,
+        "burn_priority": 1,
+        "published_usable_volume_l": 12492.0
+      },
+      "auxiliary": {
+        "enabled": false,
+        "usable_volume_l": 0.0,
+        "x_position_fraction": 0.45,
+        "burn_priority": 0
+      },
+      "calibrate_to_published_capacity": true
+    },
+    "departure_airport": "KADW",
+    "arrival_airport": "Tokyo Haneda (RJTT)"
+  },
+  "layout": {
+    "mode": "passenger",
+    "items": [
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 9.033934694070082,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.1199999999999997,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 252.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 3,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            1,
+            1,
+            1
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 3,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 10.601804082210247,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 12.169673470350412,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 13.737542858490578,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 15.305412246630743,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 16.87328163477091,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 18.441151022911072,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 20.009020411051235,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 21.5768897991914,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 23.144759187331562,
+          "center_y": 0.0,
+          "center_z": 3.6126442183517584,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 24.712628575471726,
+          "center_y": 0.0,
+          "center_z": 3.6112281400845743,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.6771678434656312
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 26.28049796361189,
+          "center_y": 0.0,
+          "center_z": 3.557608185978179,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.5699279352528415
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 27.848367351752053,
+          "center_y": 0.0,
+          "center_z": 3.4853046771893985,
+          "length": 1.567869388140165,
+          "width": 3.3099999999999996,
+          "height": 0.4253209176752797
+        },
+        "mass_kg": 336.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 4,
+          "aisle_width_m": 0.51,
+          "aisles": 1,
+          "blocks": [
+            2,
+            2
+          ],
+          "class": "Business",
+          "deck": "upper",
+          "filled": 4,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 8.319008875739646,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 4.52,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 420.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 5,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            1,
+            3,
+            1
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 5,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 10.057026627218937,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.219999999999999,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 504.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 6,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            1,
+            4,
+            1
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 6,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 11.795044378698227,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.219999999999999,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 504.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 6,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            1,
+            4,
+            1
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 6,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 13.533062130177518,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.219999999999999,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 504.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 6,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            1,
+            4,
+            1
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 6,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 15.271079881656808,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 588.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 7,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 17.0090976331361,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 588.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 7,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 18.74711538461539,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 588.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 7,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 20.48513313609468,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 588.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 7,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 23.17315088757397,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 588.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 7,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 24.911168639053262,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 1.7380177514792912,
+          "width": 5.92,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 504.0,
+        "label": "Business",
+        "meta": {
+          "abreast": 7,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "class": "Business",
+          "deck": "main",
+          "filled": 6,
+          "seat_width_m": 0.7
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 27.173091715976337,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 28.058920118343202,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 28.944748520710068,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 29.830576923076933,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 30.716405325443798,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 31.602233727810663,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 32.48806213017753,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 33.373890532544394,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 34.259718934911255,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 36.09554733727812,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 36.98137573964498,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 37.86720414201184,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 38.753032544378705,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 39.63886094674557,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 40.52468934911243,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 41.41051775147929,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 42.29634615384615,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 43.18217455621301,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 44.068002958579875,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 44.95383136094674,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 45.8396597633136,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 46.72548816568046,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 47.61131656804732,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 49.447144970414186,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 50.33297337278105,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 51.21880177514791,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 52.10463017751477,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 52.99045857988163,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 53.876286982248494,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 54.762115384615356,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 55.64794378698222,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 56.53377218934908,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.620000000000001,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 840.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 10,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 10,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 57.41960059171594,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.16,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 756.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 9,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            3,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 9,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 58.3054289940828,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 5.16,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 756.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 9,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            3,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 9,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 59.191257396449664,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 4.7,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 672.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 8,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            2,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 8,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "seat_row",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.077085798816526,
+          "center_y": 0.0,
+          "center_z": 0.8726442183517583,
+          "length": 0.8858284023668646,
+          "width": 4.7,
+          "height": 0.6799999999999999
+        },
+        "mass_kg": 504.0,
+        "label": "Economy",
+        "meta": {
+          "abreast": 8,
+          "aisle_width_m": 0.51,
+          "aisles": 2,
+          "blocks": [
+            3,
+            2,
+            3
+          ],
+          "class": "Economy",
+          "deck": "main",
+          "filled": 6,
+          "seat_width_m": 0.46
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 12.664053254437874,
+          "center_y": -2.160577911203192,
+          "center_z": 1.8126442183517584,
+          "length": 10.428106508875745,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 12.664053254437874,
+          "center_y": 2.160577911203192,
+          "center_z": 1.8126442183517584,
+          "length": 10.428106508875745,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 12.664053254437874,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 10.428106508875745,
+          "width": 1.5119999999999998,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 19.616124260355036,
+          "center_y": -2.62915643505146,
+          "center_z": 1.8126442183517584,
+          "length": 3.476035502958581,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 19.616124260355036,
+          "center_y": 2.62915643505146,
+          "center_z": 1.8126442183517584,
+          "length": 3.476035502958581,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 19.616124260355036,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 3.476035502958581,
+          "width": 1.5119999999999998,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 24.042159763313617,
+          "center_y": -2.6063622423202264,
+          "center_z": 1.8126442183517584,
+          "length": 3.476035502958581,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 24.042159763313617,
+          "center_y": 2.6063622423202264,
+          "center_z": 1.8126442183517584,
+          "length": 3.476035502958581,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 24.042159763313617,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 3.476035502958581,
+          "width": 1.5119999999999998,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 29.387662721893502,
+          "center_y": -2.3249799294122253,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201191,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 29.387662721893502,
+          "center_y": 2.3249799294122253,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201191,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 29.387662721893502,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 5.314970414201191,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 33.373890532544394,
+          "center_y": -2.178103201390718,
+          "center_z": 1.8126442183517584,
+          "length": 2.657485207100592,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 33.373890532544394,
+          "center_y": 2.178103201390718,
+          "center_z": 1.8126442183517584,
+          "length": 2.657485207100592,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 33.373890532544394,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 2.657485207100592,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 38.31011834319527,
+          "center_y": -2.1725073890835307,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 38.31011834319527,
+          "center_y": 2.1725073890835307,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 38.31011834319527,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 5.314970414201177,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 43.62508875739644,
+          "center_y": -2.1738042889416,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 43.62508875739644,
+          "center_y": 2.1738042889416,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 43.62508875739644,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 5.314970414201177,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 47.16840236686389,
+          "center_y": -2.1789817927506343,
+          "center_z": 1.8126442183517584,
+          "length": 1.7716568047337304,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 47.16840236686389,
+          "center_y": 2.1789817927506343,
+          "center_z": 1.8126442183517584,
+          "length": 1.7716568047337304,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 47.16840236686389,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 1.7716568047337304,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 51.66171597633134,
+          "center_y": -2.146872710958251,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 51.66171597633134,
+          "center_y": 2.146872710958251,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 51.66171597633134,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 5.314970414201177,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 56.97668639053251,
+          "center_y": -2.1591458372650685,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 56.97668639053251,
+          "center_y": 2.1591458372650685,
+          "center_z": 1.8126442183517584,
+          "length": 5.314970414201177,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 56.97668639053251,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 5.314970414201177,
+          "width": 1.3248,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.077085798816526,
+          "center_y": -2.0825716642783,
+          "center_z": 1.8126442183517584,
+          "length": 0.8858284023668688,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.077085798816526,
+          "center_y": 2.0825716642783,
+          "center_z": 1.8126442183517584,
+          "length": 0.8858284023668688,
+          "width": 0.5,
+          "height": 0.4
+        },
+        "mass_kg": 0.0,
+        "label": "Sidewall pivot bin",
+        "meta": {
+          "bin_type": "sidewall"
+        }
+      },
+      {
+        "kind": "overhead_bin",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.077085798816526,
+          "center_y": 0.0,
+          "center_z": 1.9526442183517583,
+          "length": 0.8858284023668688,
+          "width": 0.6624,
+          "height": 0.34
+        },
+        "mass_kg": 0.0,
+        "label": "Center hinge bin",
+        "meta": {
+          "bin_type": "center"
+        }
+      },
+      {
+        "kind": "galley",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 7.7749999999999995,
+          "center_y": 0.2886710635417274,
+          "center_z": 3.3804051459853923,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 1.155521855267267
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "galley",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": 1.8314298662612798,
+          "center_z": 1.009595581992495,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 1.8939027272814737
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "galley",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 29.924999999999997,
+          "center_y": 0.3787393091845886,
+          "center_z": 3.1884860901309424,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 0.7716837435583672
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "galley",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 48.52923076923075,
+          "center_y": 2.4014054269042004,
+          "center_z": 0.6876442183517584,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 1.25
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "galley",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 6.975,
+          "center_y": 1.8524347190560129,
+          "center_z": 0.9938029595259187,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 1.8623174823483206
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "galley",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 35.177633136094684,
+          "center_y": 2.409516228797253,
+          "center_z": 0.6876442183517584,
+          "length": 0.95,
+          "width": 0.85,
+          "height": 1.25
+        },
+        "mass_kg": 0.0,
+        "label": "Galley",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": -1.8064298662612799,
+          "center_z": 1.009595581992495,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 1.8939027272814737
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": -0.90642986626128,
+          "center_z": 1.4870074758941183,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 2.84872651508472
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 48.52923076923075,
+          "center_y": -2.3764054269042,
+          "center_z": 0.6876442183517584,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 1.25
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 48.52923076923075,
+          "center_y": -1.4764054269042004,
+          "center_z": 1.2952126554761214,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 2.465136874248726
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 6.975,
+          "center_y": -1.827434719056013,
+          "center_z": 0.9938029595259187,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 1.8623174823483206
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 35.177633136094684,
+          "center_y": -2.384516228797253,
+          "center_z": 0.6876442183517584,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 1.25
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 21.82914201183433,
+          "center_y": -2.534363516846609,
+          "center_z": 0.8453792911272686,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 1.5654701455510205
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "accessible_lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 26.25517751479291,
+          "center_y": -2.282403418228252,
+          "center_z": 0.7428373484475426,
+          "length": 0.95,
+          "width": 1.45,
+          "height": 1.3603862601915684
+        },
+        "mass_kg": 0.0,
+        "label": "Accessible lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": -0.006429866261279782,
+          "center_z": 1.611756556317988,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 3.0982246759324594
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": -0.0,
+          "center_z": 1.611756556317988,
+          "length": 0.95,
+          "width": 0.0,
+          "height": 3.0982246759324594
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "lav",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 48.52923076923075,
+          "center_y": -0.5764054269042003,
+          "center_z": 1.5529099425933708,
+          "length": 0.95,
+          "width": 0.9,
+          "height": 2.980531448483225
+        },
+        "mass_kg": 0.0,
+        "label": "Lav",
+        "meta": {}
+      },
+      {
+        "kind": "wheelchair_stowage",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 26.25517751479291,
+          "center_y": 2.732403418228252,
+          "center_z": 0.5876442183517584,
+          "length": 0.95,
+          "width": 0.55,
+          "height": 1.05
+        },
+        "mass_kg": 0.0,
+        "label": "Wheelchair stowage",
+        "meta": {}
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 6.975,
+          "center_y": -2.495562006889999,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 6.975,
+          "center_y": 2.495562006889999,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 26.25517751479291,
+          "center_y": -3.155676000448273,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 26.25517751479291,
+          "center_y": 3.155676000448273,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 35.177633136094684,
+          "center_y": -3.1564359781914995,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 35.177633136094684,
+          "center_y": 3.1564359781914995,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": -2.434402242388766,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "main",
+        "geometry_m": {
+          "center_x": 60.995,
+          "center_y": 2.434402242388766,
+          "center_z": 0.9776442183517584,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.83
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 7.7749999999999995,
+          "center_y": -1.6791669684151507,
+          "center_z": 3.3804051459853923,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.155521855267267
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "exit",
+        "deck": "upper",
+        "geometry_m": {
+          "center_x": 7.7749999999999995,
+          "center_y": 1.6791669684151507,
+          "center_z": 3.3804051459853923,
+          "length": 1.07,
+          "width": 0.25,
+          "height": 1.155521855267267
+        },
+        "mass_kg": 0.0,
+        "label": "Type A",
+        "meta": {
+          "door_height_m": 1.83,
+          "door_width_m": 1.07,
+          "exit_type": "A"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 9.22,
+          "center_y": -0.79,
+          "center_z": -1.1384767801070836,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 9.22,
+          "center_y": 0.79,
+          "center_z": -1.1384767801070836,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 10.860000000000001,
+          "center_y": -0.79,
+          "center_z": -1.310765793304686,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 10.860000000000001,
+          "center_y": 0.79,
+          "center_z": -1.310765793304686,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 12.500000000000002,
+          "center_y": -0.79,
+          "center_z": -1.420666981172078,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 12.500000000000002,
+          "center_y": 0.79,
+          "center_z": -1.420666981172078,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 14.140000000000002,
+          "center_y": -0.79,
+          "center_z": -1.4742954019033334,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 14.140000000000002,
+          "center_y": 0.79,
+          "center_z": -1.4742954019033334,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 15.780000000000003,
+          "center_y": -0.79,
+          "center_z": -1.4771530145098333,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 15.780000000000003,
+          "center_y": 0.79,
+          "center_z": -1.4771530145098333,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 17.42,
+          "center_y": -0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 17.42,
+          "center_y": 0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 19.060000000000002,
+          "center_y": -0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 19.060000000000002,
+          "center_y": 0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 20.700000000000003,
+          "center_y": -0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 20.700000000000003,
+          "center_y": 0.79,
+          "center_z": -1.4772189999999998,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 22.340000000000003,
+          "center_y": -0.79,
+          "center_z": -1.477129766815803,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 22.340000000000003,
+          "center_y": 0.79,
+          "center_z": -1.477129766815803,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 23.980000000000004,
+          "center_y": -0.79,
+          "center_z": -1.4812706348835776,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 23.980000000000004,
+          "center_y": 0.79,
+          "center_z": -1.4812706348835776,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 39.004000000000005,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 39.004000000000005,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 40.644000000000005,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 40.644000000000005,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 42.284000000000006,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 42.284000000000006,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 43.92400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 43.92400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 45.56400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 45.56400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 47.20400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 47.20400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 48.84400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 48.84400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 50.48400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 50.48400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 52.12400000000001,
+          "center_y": -0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 52.12400000000001,
+          "center_y": 0.79,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 53.76400000000001,
+          "center_y": 0.0,
+          "center_z": -1.488148276900696,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      },
+      {
+        "kind": "bag",
+        "deck": "lower",
+        "geometry_m": {
+          "center_x": 55.40400000000001,
+          "center_y": 0.0,
+          "center_z": -1.4329586263487655,
+          "length": 1.56,
+          "width": 1.53,
+          "height": 1.63
+        },
+        "mass_kg": 806.5,
+        "label": "AKE 806 kg",
+        "meta": {
+          "color": "#e74c3c",
+          "contour_fidelity": "published_standard",
+          "contour_mirrorable": true,
+          "contour_source": "Airbus FAST 39 p.23 (PDF p.14) NAS 3610 ULD figure: 79 in top, 60.4 in base, 61.5 in deep; chamfer height at 45 degrees as the Boeing 747-400 ACAP LD1 drawing, not printed for the LD3; normalized visualization, not aircraft-specific WBM/CAD",
+          "fill_fraction": 1.0,
+          "net_load_kg": null,
+          "normalized_contour_yz": [
+            [
+              -1.0,
+              0.0
+            ],
+            [
+              0.529,
+              0.0
+            ],
+            [
+              1.0,
+              0.291
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.5
+            ]
+          ],
+          "uld_code": "AKE"
+        }
+      }
+    ],
+    "total_mass_kg": 71488.0,
+    "cg_x_m": 34.539627149654265,
+    "cg_y_m": 0.0,
+    "summary": {
+      "accessible_lavatories": 1,
+      "aisle_width_m": 0.51,
+      "bag_mass_t": 7.472,
+      "belly_cargo_t": 21.508,
+      "capacity_binding": "geometry_exit_limit",
+      "cg_pct_mac": 15.927179660153826,
+      "classes": [
+        [
+          "Business",
+          115
+        ],
+        [
+          "Economy",
+          352
+        ]
+      ],
+      "deck_utilization": [
+        [
+          "upper",
+          96.1
+        ],
+        [
+          "main",
+          100.0
+        ]
+      ],
+      "double_deck": false,
+      "exit_capacity": 525,
+      "exit_pairs": 5,
+      "exit_type": "A",
+      "galleys": 6,
+      "geometric_capacity": 630,
+      "hold_capacity": {
+        "bulk_positions": 0,
+        "bulk_usable_volume_m3": 0.0,
+        "container_internal_volume_m3": 180.0,
+        "container_usable_volume_m3": 180.0,
+        "hold_volume_m3": 282.1086400264792,
+        "lower_deck_container_capable_positions": 40,
+        "lower_deck_uld_positions": 40,
+        "main_deck_uld_positions": 0,
+        "net_capacity_kg": 28980.0,
+        "structural_limit_kg": null,
+        "uld_positions": 40,
+        "usable_volume_m3": 180.0
+      },
+      "hold_capacity_t": 28.98,
+      "hold_ulds": 40,
+      "hold_used_t": 32.26,
+      "lavatories": 11,
+      "max_abreast": 10,
+      "max_certifiable_capacity": 630,
+      "n_aisles": 2,
+      "payload_t": 71.488,
+      "seat_mass_t": 39.228,
+      "seated_pax": 467,
+      "source_capacity_cap": null,
+      "source_exit_layout": null,
+      "total_pax": 467,
+      "type": "passenger",
+      "unseated_pax": 0,
+      "wheelchair_stowages": 1
+    }
+  },
+  "fidelity": {
+    "authoritative": [
+      "effective configuration and optimized design vector",
+      "item centres, envelopes, masses, labels, deck and placement order",
+      "ULD code, fill fraction, net load when modeled, and payload mass/CG"
+    ],
+    "derived_or_nominal": [
+      "fuselage and deck geometry from the configured aircraft model",
+      "seat, monument and overhead-bin envelopes from layout rules",
+      "ULD contours resolved by code from the ALAS IATA-type database"
+    ],
+    "missing_for_manufacturer_fidelity": [
+      "station-indexed structural inner mould line and cabin-liner contour",
+      "window station, reveal depth, glazing curvature and frame profile",
+      "supplier-specific overhead-bin shell, rail and attachment geometry",
+      "ULD serial/orientation/restraint details and measured load bulge"
+    ]
+  }
+}

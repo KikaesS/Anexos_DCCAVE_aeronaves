@@ -1,0 +1,8 @@
+$ <RAIZ_PROYECTO>\06_Herramientas\ALAS\alas_v1.5.0_v2.exe --config <RAIZ_PROYECTO>\03_Resultados\21112026_ALAS_v1.5_v2\747_8I\B-747-8i_MD1_opt_combustible_bloque.json --output <RAIZ_PROYECTO>\03_Resultados\ALAS_747_8i\2026-11-21_MD1_opt_combustible_bloque --plot-data --no-baseline --seed 20260922 --optimization-solver vlm
+
+
+--- stderr ---
+Configuration Warning: ignored program locations in the config file (mses.mses_dir); pass --trust-config-tool-paths to use them
+Pipeline Execution Error: VLM optimization failed: no feasible design verified at reporting fidelity, no registered analysis; the least-violating design: finalist replay failed: drag_table: drag-table VLM solve failed: the panel influence matrix is too ill-conditioned to trust: pivot ratio 3.909e4 against a limit of 1e4. A control point lies almost on another panel's vortex, because a trailing wake runs through a lifting surface behind it or because the panels are far finer than the geometry supports; change the tail height, incidence or dihedral, or the aerodynamic panel resolution (centre of gravity at x = 34.75 m, cruise CL 0.667)
+
+--- código de salida 1, 28633 s ---

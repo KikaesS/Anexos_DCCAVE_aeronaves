@@ -1,0 +1,10 @@
+{
+  "mach": 0.85,
+  "altitude_ft": 35000,
+  "mass_kg": 350000,
+  "alpha_deg": 2,
+  "turbulence_intensity": 0.003,
+  "turbulence_length_m": 1,
+  "split_farfield": true,
+  "pressure_floor_factor": 0.1
+}

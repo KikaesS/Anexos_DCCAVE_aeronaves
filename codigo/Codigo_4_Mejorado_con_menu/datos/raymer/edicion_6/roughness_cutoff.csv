@@ -1,0 +1,3 @@
+﻿id;source_id;aircraft_class;coefficient;length_ratio_exponent;mach_exponent;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_roughness_cutoff_1;raymer_6_2018;subsonic;38.21;1.053;0.0;Reynolds;"Use same units for l and k; use min(Re_actual,Re_cutoff) in turbulent Cf";421;451;Equations 12.28 (p421) and12.29 (p422);formula_publicada;True
+raymer6_roughness_cutoff_2;raymer_6_2018;transonic_supersonic;44.62;1.053;1.16;Reynolds;"Equation12.29 printed p422; same units for l and k";422;452;Equations 12.28 (p421) and12.29 (p422);formula_publicada;True

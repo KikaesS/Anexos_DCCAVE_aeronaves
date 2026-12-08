@@ -1,0 +1,143 @@
+{
+  "correcto": true,
+  "comprobaciones": [
+    {
+      "prueba": "once_figuras",
+      "correcta": true
+    },
+    {
+      "prueba": "nueve_ajustes_a_lecturas",
+      "correcta": true
+    },
+    {
+      "prueba": "imagenes_html_autocontenidas",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_1",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_2",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_3",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_4",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_5",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_6",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_7",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_8",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_9",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_10",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_11",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_12",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_13",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_14",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_15",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_16",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_17",
+      "correcta": true
+    },
+    {
+      "prueba": "png_incorporado_18",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_01_fraccion_vacio",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_02_vacio_refinado",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_04_longitud_fuselaje",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_03_empuje_peso_mach",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_05_alargamiento_tabla",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_06_superficie_mojada",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_08_friccion_equivalente",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_07_oswald_flecha",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_09_espesor_mach",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_10_taper_flecha",
+      "correcta": true
+    },
+    {
+      "prueba": "svg_11_clmax_flecha",
+      "correcta": true
+    },
+    {
+      "prueba": "sin_script_o_estilo_remoto",
+      "correcta": true
+    },
+    {
+      "prueba": "hashes_csv",
+      "correcta": true
+    }
+  ],
+  "qa_visual": "Requiere inspección manual después de cambiar datos o fórmulas; la comprobación automática sólo verifica integridad.",
+  "alcance": "Integridad de artefactos y legibilidad de figuras; no validación física."
+}

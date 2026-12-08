@@ -1,0 +1,110 @@
+﻿Fuentes de la investigación y uso en el código
+
+Cada PDF conserva su licencia y derechos originales.
+Los libros comerciales sin PDF público no están incluidos; se conserva la referencia editorial.
+El PDF CFR es edición anual 2025, contrastada con eCFR actualizado a 2026-10-08 para los gradientes usados.
+
+NASA_FLOPS — Wells, Horvath y McCullers. The Flight Optimization System Weights Estimation Method. NASA/TM-2017-219627 Volume I, 2017
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/20170005851/downloads/20170005851.pdf
+  Uso: Referencia de extensión futura de pesos por componentes. No se implementa ni valida FLOPS en esta versión.
+  SHA-256: 819a48fc9c8f34f14595d93f3e3d54dc8454298e83e64048c14ac7bda00bb51d
+FAST — Mokotoff, Arnson, Wang y Cinar. FAST A Future Aircraft Sizing Tool for Conventional and Electrified Aircraft Design. DOI 10.2514/1.C038452
+  PDF local verificado
+  https://www.gokcincinar.com/publication/j-2025-joaircraft-fast/j-2025-JoAircraft-FAST.pdf
+  Uso: Arquitectura modular, iteraciones y contexto del uso de datos históricos. No se ejecuta FAST.
+  SHA-256: 30d75876d20529045f5654f86624481bb3dc2e4453591d199e029ed4a6394517
+BOEING_747_8 — Boeing. 747-8 Airplane Characteristics for Airport Planning D6-58326-3 Rev E enero 2026
+  PDF local verificado
+  https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf
+  Uso: Benchmark de escala. Masas y fuel en página PDF 14, dimensiones en página PDF 16. No es una misión de validación independiente.
+  SHA-256: 78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a
+ACAR — Acar, Arnson, Tsai y Cinar. Historical Trends and Future Projections of Key Performance Parameters in Aircraft Design. DOI 10.2514/1.C038340
+  PDF local verificado
+  https://www.gokcincinar.com/publication/j-2025-joaircraft-kpp/j-2025-JoAircraft-KPP.pdf
+  Uso: Contexto de regresiones históricas. Se corrige el enlace antiguo j-2024-joaircraft del documento, que devolvía 404.
+  SHA-256: e48836aa3597a474024a3b3225471dc745c20b832775db563b84d39a93596dc6
+ARNSON — Arnson, Aljaber y Cinar. Predicting Conceptual Aircraft Design Parameters Using Gaussian Process Regressions on Historical Data. DOI 10.2514/1.C038387
+  PDF local verificado
+  https://www.gokcincinar.com/publication/c-2025-scitech-ma/c-2025-SciTech-MA.pdf
+  Uso: Procedencia de FAST Aerobase y contexto de regresiones. El PDF alojado por los autores tiene título actualizado; este código aplica OLS, no Gaussian Process.
+  SHA-256: 4a64141f7396cbab0a58a64d9a572046e74b86a96b2cdff18cf8aa5f38c0544f
+KHAILANY — Khailany, Mokotoff y Cinar. Aircraft Geometry and Propulsion Architecture Visualization for the Future Aircraft Sizing Tool. DOI 10.2514/6.2025-1288
+  PDF local verificado
+  https://www.gokcincinar.com/publication/c-2025-scitech-nk/c-2025-SciTech-NK.pdf
+  Uso: Referencia complementaria de visualización conceptual. La planta de este proyecto se genera de forma propia.
+  SHA-256: d062fa1283d0981d0aa22d4943ff8af0a28ed371b5e058c87cf933e5a13cdaa0
+CFR25 — 14 CFR 25.121 Climb One engine inoperative. PDF edición anual 2025 y contraste con eCFR 2026
+  PDF local verificado
+  https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-121.pdf
+  Uso: Gradientes OEI segundo segmento, final takeoff y aproximación por 2, 3 o 4 motores. Sólo esos gradientes; no implementación completa de Part 25.
+  SHA-256: 55afb097932f45d8ca3214b6333788e38dd7f607b744050869b15886b683cccd
+ROSKAM_I — Jan Roskam. Airplane Design Part I Preliminary Sizing of Airplanes
+  sin PDF público identificado
+  https://shop.darcorp.com/index.php?product_id=51&route=product/product
+  Uso: Marco metodológico de sizing propuesto en la investigación. Sin transcripción de tablas no verificadas.
+RAYMER — Daniel P. Raymer. Aircraft Design A Conceptual Approach, 7th edition. DOI 10.2514/4.107290
+  sin PDF público identificado
+  https://arc.aiaa.org/doi/book/10.2514/4.107290
+  Uso: Marco conceptual del documento. Las ecuaciones explícitas de la investigación se programan con unidades declaradas; coeficientes ajustados propios.
+TORENBEEK — Egbert Torenbeek. Advanced Aircraft Design. DOI 10.1002/9781118568101
+  sin PDF público identificado
+  https://onlinelibrary.wiley.com/doi/book/10.1002/9781118568101
+  Uso: Referencia para optimización futura; no se implementa un optimizador en este núcleo.
+NICOLAI — Nicolai y Carichner. Fundamentals of Aircraft and Airship Design Volume I. DOI 10.2514/4.867538
+  sin PDF público identificado
+  https://arc.aiaa.org/doi/book/10.2514/4.867538
+  Uso: Referencia adicional citada en la investigación; no utilizada como fuente de coeficientes.
+ROSKAM_III_V_VI_VII — Jan Roskam. Airplane Design Parts III, V, VI y VII
+  sin PDF público identificado
+  https://shop.darcorp.com/index.php?path=85_60&route=product/category
+  Uso: Referencias de geometría, pesos y actuaciones para ampliaciones posteriores.
+FAST_AEROBASE — FAST Aerobase, IDEAS Lab, University of Michigan, repositorio Apache 2.0
+  referencia web sin PDF utilizado
+  https://github.com/ideas-um/FAST
+  Uso: Datos XLSX históricos transcritos a analogos.csv. Original, procedencia y licencia en datos_origen.
+EASA_ICAO — ICAO Aircraft Engine Emissions Databank, EASA
+  referencia web sin PDF utilizado
+  https://www.easa.europa.eu/en/domains/environment/icao-aircraft-engine-emissions-databank
+  Uso: Referencia del documento para contraste futuro. No se usa como engine deck ni como fuente del mapa sintético.
+OPENMDAO — OpenMDAO
+  referencia web sin PDF utilizado
+  https://openmdao.org/what-is-openmdao/
+  Uso: Referencia para una extensión de optimización multidisciplinar; no es dependencia del proyecto.
+CODIGO4_1 — Foss, NASA TP-1837, 1981. A Computer Technique for Detailed Analysis of Mission Radius and Maneuverability Characteristics of Fighter Aircraft
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/19810011498/downloads/19810011498.pdf
+  Uso: Módulos de misión, energía y consumo del receptor durante reabastecimiento; no coeficientes ni transferencia de caza al VVIP.
+  SHA-256: 505c1adef6a407becb60660ff789224dfca8924e5f456111c916c6cc9f027953
+CODIGO4_2 — NASA, Thrust and wing loading requirements for short haul aircraft constrained by engine noise and field length, 1976
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/19760007025/downloads/19760007025.pdf
+  Uso: Referencia de campo crítico V1, aceleración-parada y continuación; implementación propia conceptual.
+  SHA-256: f3f0d1786d68b66a23a9cb55326d9dbae186760fd3ef288d1b50d71b6d209a98
+CODIGO4_3 — Aircraft Conceptual Design Using Vehicle Sketch Pad, NASA NTRS 20100003048
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/20100003048/downloads/20100003048.pdf
+  Uso: Referencia de buildup por fricción, área mojada y factores de forma; configuración propia explícita.
+  SHA-256: f217e5ccd951d224f772032aa546a27557169fa97a809556ceb5cc9b8eff85d7
+CODIGO4_4 — Hansen, Murray y Campos. NASA/TM-2005-212859. The NASA Dryden Flight Test Approach to an Aerial Refueling System, 2005
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/20050071533/downloads/20050071533.pdf
+  Uso: Contexto y limitaciones de dinámica/formación del sistema AAR. No se modela hose/drogue ni se transfieren coeficientes del F18 al VVIP.
+  SHA-256: aa6ab14cbc82c7e0daceebe1a4e061a9bf3a6e540a363f587e50f70df78383cc
+CODIGO4_5 — Comparison of Aircraft Conceptual Design Weight Estimation Methods, NASA NTRS 20190000431
+  PDF local verificado
+  https://ntrs.nasa.gov/api/citations/20190000431/downloads/20190000431.pdf
+  Uso: Referencia para distinguir métodos y validación de pesos; no se implementan sus coeficientes sin calibración.
+  SHA-256: 3690e6b138c3590a4f52a3c85299d7dedf3a7ae9df2aaaa516139b6b384541ab
+WEB_CODIGO4_1 — USAF E-4B Fact Sheet
+  referencia web sin PDF utilizado
+  https://www.af.mil/News/Article-Display/Article/104503/e-4b/
+  Uso: Aeronave real con reabastecimiento en vuelo, dimensiones y masa publicada; sin engine deck.
+WEB_CODIGO4_2 — KC-46 conducts flight tests with E-4B
+  referencia web sin PDF utilizado
+  https://www.aftc.af.mil/News/Article/2537412/kc-46-conducts-flight-tests-with-e-4b/
+  Uso: Evidencia de ensayos de compatibilidad AAR; no se atribuye al VVIP.
+WEB_CODIGO4_3 — NASA OpenVSP Parasite Drag Tool
+  referencia web sin PDF utilizado
+  https://www.nasa.gov/reference/openvsp-parasite-drag-tool/
+  Uso: Método de buildup por componentes; geometría y onda propias no validadas.

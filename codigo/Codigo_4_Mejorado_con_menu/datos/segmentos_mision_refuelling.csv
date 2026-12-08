@@ -1,0 +1,18 @@
+nombre;tipo;grupo;valor;altitud_m;mach;duracion_s;altitud_fin_m;mach_fin;tasa_transferencia_kg_s;eficiencia_transferencia;combustible_objetivo_bruto_kg;reserva_min_precontacto_kg;contacto_exitoso;procedencia
+Despegue;fraccion;mision;0.997;0;;;;;;;;;;Fracción legado editable
+Ascenso inicial;ascenso;mision;;0;0.35;1500;11000;0.85;;;;;;Trayectoria prescrita e integrada por energía
+Crucero 1;crucero;mision;0.30;11000;0.85;;;;;;;;;Fracción del alcance de crucero requerido
+Descenso contacto 1;descenso;mision;;11000;0.85;600;6000;0.60;;;;;;Hipótesis trayectoria receptor
+Contacto 1;reabastecimiento;mision;;6000;0.60;900;;;30;0.98;27000;10000;1;Tasa/eficiencia hipótesis académicas no envelope E4B
+Ascenso tras contacto 1;ascenso;mision;;6000;0.60;900;11000;0.85;;;;;;Hipótesis trayectoria receptor
+Crucero 2;crucero;mision;0.35;11000;0.85;;;;;;;;;Fracción del alcance de crucero requerido
+Descenso contacto 2;descenso;mision;;11000;0.85;600;6000;0.60;;;;;;Hipótesis trayectoria receptor
+Contacto 2;reabastecimiento;mision;;6000;0.60;900;;;30;0.98;27000;10000;1;El cisterna y su disponibilidad no están modelados
+Ascenso tras contacto 2;ascenso;mision;;6000;0.60;900;12000;0.85;;;;;;Hipótesis trayectoria receptor
+Crucero 3;crucero;mision;0.35;12000;0.85;;;;;;;;;Fracción del alcance de crucero requerido
+Descenso destino;descenso;mision;;12000;0.85;1500;1500;0.35;;;;;;Hipótesis trayectoria receptor
+Ascenso al alternativo;ascenso;reserva;;1500;0.35;900;6000;0.60;;;;;;Reserva integrada
+Alternativo;alternativo;reserva;1;6000;0.60;;;;;;;;;Alcance alternativo configurado
+Descenso a espera;descenso;reserva;;6000;0.60;900;1500;0.42;;;;;;Reserva integrada
+Espera;espera;reserva;1;1500;0.42;;;;;;;;;Duración configurada
+Descenso alternativo;descenso;reserva;;1500;0.42;600;0;0.25;;;;;;Reserva integrada y empuje idle supuesto

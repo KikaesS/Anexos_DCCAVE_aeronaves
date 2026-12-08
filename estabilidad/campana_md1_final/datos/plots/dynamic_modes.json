@@ -1,0 +1,166 @@
+{
+  "schema": "alas.plot-data/1",
+  "plot_id": "dynamic_modes",
+  "title": "Dynamic Stability Modes",
+  "generator": "ALAS 1.3.2",
+  "notes": [
+    "Series of kind 'bars' were recovered from the drawn rectangles by inverting the axes mapping; they agree with the plotted values to floating-point round-off but are not the builder's own numbers."
+  ],
+  "panels": [
+    {
+      "title": "Symmetric-log axes, linear within ±0.029 1/s",
+      "x_label": "Real part (1/s) — damping",
+      "y_label": "Imaginary part (1/s) — frequency",
+      "x_scale": {
+        "SymLog": {
+          "linthresh": 0.028928643535866456
+        }
+      },
+      "y_scale": {
+        "SymLog": {
+          "linthresh": 0.028928643535866456
+        }
+      },
+      "x_range": [
+        -2.8928643535866456,
+        2.8928643535866456
+      ],
+      "y_range": [
+        -2.8928643535866456,
+        2.8928643535866456
+      ],
+      "series": [
+        {
+          "name": "bars_1",
+          "kind": "Bars",
+          "color": "#66cc66",
+          "x": [
+            -2.8928643535866456
+          ],
+          "y": [
+            -2.8928643535866456
+          ],
+          "x2": [
+            0.0
+          ],
+          "y2": [
+            2.8928643535866456
+          ],
+          "exact": false
+        },
+        {
+          "name": "bars_2",
+          "kind": "Bars",
+          "color": "#ff4d4d",
+          "x": [
+            0.0
+          ],
+          "y": [
+            -2.8928643535866456
+          ],
+          "x2": [
+            2.8928643535866456
+          ],
+          "y2": [
+            2.8928643535866456
+          ],
+          "exact": false
+        },
+        {
+          "name": "line_3",
+          "kind": "Line",
+          "color": "#000000",
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            -2.8928643535866456,
+            2.8928643535866456
+          ],
+          "exact": true
+        },
+        {
+          "name": "line_4",
+          "kind": "Line",
+          "color": "#808080",
+          "x": [
+            -2.8928643535866456,
+            2.8928643535866456
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "exact": true
+        },
+        {
+          "name": "Phugoid",
+          "kind": "Points",
+          "color": "#1f77b4",
+          "x": [
+            -0.00048088275902089846,
+            -0.00048088275902089846
+          ],
+          "y": [
+            0.0476679587110115,
+            -0.0476679587110115
+          ],
+          "exact": true
+        },
+        {
+          "name": "Short period",
+          "kind": "Points",
+          "color": "#d62728",
+          "x": [
+            -0.26907419014560946,
+            -0.26907419014560946
+          ],
+          "y": [
+            1.607146863103692,
+            -1.607146863103692
+          ],
+          "exact": true
+        },
+        {
+          "name": "Roll subsidence",
+          "kind": "Points",
+          "color": "#ff7f0e",
+          "x": [
+            -0.40475151465737397
+          ],
+          "y": [
+            0.0
+          ],
+          "exact": true
+        },
+        {
+          "name": "Dutch roll",
+          "kind": "Points",
+          "color": "#2ca02c",
+          "x": [
+            -0.06119334585706269,
+            -0.06119334585706269
+          ],
+          "y": [
+            0.7697203019722161,
+            -0.7697203019722161
+          ],
+          "exact": true
+        },
+        {
+          "name": "Spiral",
+          "kind": "Points",
+          "color": "#9467bd",
+          "x": [
+            -0.036664921641451215
+          ],
+          "y": [
+            0.0
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

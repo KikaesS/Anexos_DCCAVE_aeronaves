@@ -1,0 +1,33 @@
+✔ El proyecto conserva configuración completa, misión y archivos al normalizar (2.6363ms)
+✔ Se bloquean campos de prototipo, configuración no objeto y números no finitos (0.8854ms)
+✔ El editor avanzado mantiene la identidad del proyecto abierto (0.8964ms)
+✔ Importar un JSON genera identidad nueva y no modifica el proyecto guardado (6.363ms)
+✔ Duplicar genera una identidad diferente y conserva todas las entradas (0.8858ms)
+✔ Las correlaciones sólo proceden de la edición efectiva de la fila (0.3538ms)
+✔ Cambiar a manual toma el valor numérico del caso cuando no existe propuesta (0.8861ms)
+✔ La etapa desactiva únicamente opciones incompatibles y conserva el caso (0.389ms)
+✔ Editar un tramo conserva configuración y rating como texto (1.2709ms)
+✔ La misión CSV conserva comillas, saltos de línea y separador (0.5738ms)
+✔ Incorporar Excel usa asset: y conserva el binario en el JSON (0.9071ms)
+✔ Archivos incompatibles o demasiado grandes no se incorporan (0.5506ms)
+✔ Una referencia JSON se importa como datos documentados, no como asset ejecutable (0.4664ms)
+✔ Todas las páginas se renderizan y el solver ofrece las 18 herramientas y enums reales (33.9643ms)
+✔ El editor de misión distingue las etapas preliminares y la trayectoria integrada (0.6632ms)
+✔ La estrategia actual identifica los selectores declarados y los auxiliares ignorados (0.3121ms)
+✔ La comparación identifica entradas impuestas y limita la interpretación predictiva (0.7579ms)
+✔ Escribir y mover un tramo antes de change conserva el nombre nuevo (1.0997ms)
+✔ La edición del alcance nominal actualiza sus alias y destaca el campo efectivo (0.7129ms)
+✔ La revisión de formato no promete validación numérica ni física (0.3299ms)
+✔ El resultado distingue ejecución completada de comprobaciones físicas incumplidas (0.3903ms)
+✔ Las comprobaciones se muestran con valores, límites y balance tabulados (0.8548ms)
+✔ La tabla de magnitudes cubre el catálogo canónico del comparador y las unidades (9.9572ms)
+✔ La galería cuenta una figura por pareja PNG/SVG y conserva el PNG (0.233ms)
+✔ La comparación sólo ofrece cálculos de avión completados y los distingue por etapa e ID (0.4003ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 256.6153

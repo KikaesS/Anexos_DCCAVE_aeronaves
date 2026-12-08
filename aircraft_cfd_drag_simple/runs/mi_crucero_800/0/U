@@ -1,0 +1,18 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    object U;
+}
+
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (251.9015544 0 8.796596116);
+boundaryField
+{
+    farfield { type freestreamVelocity; freestreamValue uniform (251.9015544 0 8.796596116); value uniform (251.9015544 0 8.796596116); }
+    aircraft {  type noSlip; }
+    inlet { type fixedValue; value uniform (251.9015544 0 8.796596116); }
+    outlet { type pressureInletOutletVelocity; value uniform (251.9015544 0 8.796596116); }
+    midPlane { type symmetryPlane; }
+}

@@ -1,0 +1,14 @@
+﻿id;source_id;aircraft_class;a_ft_lb;a_m_kg;C;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_fuselage_length_1;raymer_6_2018;sailplane_unpowered;0.86;0.383;0.48;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_2;raymer_6_2018;sailplane_powered;0.71;0.316;0.48;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_3;raymer_6_2018;homebuilt_metal_wood;3.68;1.35;0.23;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_4;raymer_6_2018;homebuilt_composite;3.5;1.28;0.23;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_5;raymer_6_2018;general_aviation_single;4.37;1.6;0.23;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_6;raymer_6_2018;general_aviation_twin;0.86;0.366;0.42;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_7;raymer_6_2018;agricultural;4.04;1.48;0.23;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_8;raymer_6_2018;twin_turboprop;0.37;0.169;0.51;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_9;raymer_6_2018;flying_boat;1.05;0.439;0.4;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_10;raymer_6_2018;jet_trainer;0.79;0.333;0.41;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_11;raymer_6_2018;jet_fighter;0.93;0.389;0.39;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_12;raymer_6_2018;military_cargo_bomber;0.23;0.104;0.5;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True
+raymer6_fuselage_length_13;raymer_6_2018;jet_transport;0.67;0.287;0.43;ft with lb or m with kg;"Fuselage length initial estimate; packaging requirements take priority";157;187;Table 6.3;tabla_publicada;True

@@ -1,0 +1,2 @@
+﻿id;source_id;aircraft_class;coefficient;ar_min_approx;sweep_reference;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_clmax_clean_1;raymer_6_2018;high_aspect_ratio_wing;0.9;5.0;quarter_chord;1;"No flaps; airfoil clmax is a required input, not supplied by this equation. AR over ABOUT5, not a sharp physical threshold.";126;156;Equation 5.7;formula_publicada;True

@@ -1,0 +1,54 @@
+{
+  "ejemplos_validos": [
+    {
+      "archivo": "ejemplo_academicos_docentes.json",
+      "valido": true
+    },
+    {
+      "archivo": "ejemplo_integrado_zara.json",
+      "valido": true
+    },
+    {
+      "archivo": "ejemplo_zara_historico6.json",
+      "valido": true
+    },
+    {
+      "archivo": "ejemplo_zara_inicial.json",
+      "valido": true
+    }
+  ],
+  "mutaciones_rechazadas": [
+    {
+      "caso": "MD2 no reconocido",
+      "rechazado": true
+    },
+    {
+      "caso": "MD2 fuera de initial",
+      "rechazado": true
+    },
+    {
+      "caso": "Perfil global no reconocido",
+      "rechazado": true
+    },
+    {
+      "caso": "Sensibilidad integrada solicitada en inicial",
+      "rechazado": true
+    },
+    {
+      "caso": "Ruta fuera de datos",
+      "rechazado": true
+    },
+    {
+      "caso": "Manual sin valor",
+      "rechazado": true
+    },
+    {
+      "caso": "Contacto omitido sin MD2",
+      "rechazado": true
+    }
+  ],
+  "validador": "PowerShell Test-Json, esquema JSON Schema draft 2020-12",
+  "cumple": true,
+  "esquema": "datos/menu/esquema_proyecto.json",
+  "fecha": "2026-10-20"
+}

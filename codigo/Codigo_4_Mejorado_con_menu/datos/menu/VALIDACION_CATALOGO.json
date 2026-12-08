@@ -1,0 +1,285 @@
+{
+  "fecha": "2026-10-20T09:21:46+00:00",
+  "alcance": "Metadatos del menú y datos de ejemplo; no valida físicamente el VVIP. No modifica núcleo ni fuentes.",
+  "academicos": {
+    "ala_multitramo": {
+      "estado": "calculado",
+      "error": null
+    },
+    "pendiente_ala": {
+      "estado": "calculado",
+      "error": null
+    },
+    "aleron": {
+      "estado": "calculado",
+      "error": null
+    },
+    "aeroelasticidad": {
+      "estado": "calculado",
+      "error": null
+    },
+    "scissors": {
+      "estado": "calculado",
+      "error": null
+    },
+    "vtp": {
+      "estado": "calculado",
+      "error": null
+    },
+    "trim_lateral": {
+      "estado": "calculado",
+      "error": null
+    },
+    "viento_cruzado": {
+      "estado": "calculado",
+      "error": null
+    },
+    "cabina": {
+      "estado": "calculado",
+      "error": null
+    },
+    "tren": {
+      "estado": "calculado",
+      "error": null
+    },
+    "lifting_line": {
+      "estado": "calculado",
+      "error": null
+    },
+    "perfil_naca4": {
+      "estado": "calculado",
+      "error": null
+    },
+    "cargas_ala": {
+      "estado": "calculado",
+      "error": null
+    },
+    "estructura_1d": {
+      "estado": "calculado",
+      "error": null
+    },
+    "dinamica": {
+      "estado": "calculado",
+      "error": null
+    },
+    "sistemas": {
+      "estado": "calculado",
+      "error": null
+    },
+    "costes": {
+      "estado": "calculado",
+      "error": null
+    },
+    "polar_externa": {
+      "estado": "calculado",
+      "error": null
+    },
+    "certificacion": {
+      "estado": "fuera_alcance",
+      "error": null
+    }
+  },
+  "numero_plantillas_academicas": 18,
+  "cobertura_filas": 33,
+  "cobertura_identica_a_base": true,
+  "numero_funciones_inventario": 305,
+  "inventario_hashes_archivos": {
+    "ecuaciones/academicos_mejorado.py": true,
+    "ecuaciones/actuaciones.py": true,
+    "ecuaciones/aerodinamica.py": true,
+    "ecuaciones/ascenso_energia.py": true,
+    "ecuaciones/atmosfera.py": true,
+    "ecuaciones/campo.py": true,
+    "ecuaciones/catalogo_motor.py": true,
+    "ecuaciones/componentes.py": true,
+    "ecuaciones/control.py": true,
+    "ecuaciones/convenciones_masas.py": true,
+    "ecuaciones/convenciones_mision.py": true,
+    "ecuaciones/entradas_mejorado.py": true,
+    "ecuaciones/estabilidad.py": true,
+    "ecuaciones/excel_hoja.py": true,
+    "ecuaciones/first_order.py": true,
+    "ecuaciones/geometria.py": true,
+    "ecuaciones/initial_sizing_mejorado.py": true,
+    "ecuaciones/md2_mejorado.py": true,
+    "ecuaciones/mision.py": true,
+    "ecuaciones/oei_ruta.py": true,
+    "ecuaciones/pesos.py": true,
+    "ecuaciones/plan_mision.py": true,
+    "ecuaciones/propulsion.py": true,
+    "ecuaciones/raymer.py": true,
+    "ecuaciones/raymer_componentes.py": true,
+    "ecuaciones/reabastecimiento.py": true,
+    "ecuaciones/regresiones.py": true,
+    "ecuaciones/trayectoria.py": true,
+    "motor_calculo/analisis5.py": true,
+    "motor_calculo/diagnostico5.py": true,
+    "motor_calculo/graficos.py": true,
+    "motor_calculo/graficos4.py": true,
+    "motor_calculo/graficos5.py": true,
+    "motor_calculo/informe.py": true,
+    "motor_calculo/informe4.py": true,
+    "motor_calculo/informe5.py": true,
+    "motor_calculo/informe_first_order.py": true,
+    "motor_calculo/informe_mejorado.py": true,
+    "motor_calculo/integrado.py": true,
+    "motor_calculo/integrado5.py": true,
+    "motor_calculo/solver.py": true,
+    "herramientas/auditar_raymer.py": true,
+    "herramientas/comparar_excel_mejorado.py": true,
+    "herramientas/consultar_raymer.py": true,
+    "herramientas/documentar_mejorado.py": true,
+    "herramientas/graficas_raymer.py": true,
+    "herramientas/resolver_zara.py": true,
+    "herramientas/validar_contexto5.py": true,
+    "validacion/analizar_reabastecimiento.py": true,
+    "validacion/auditar_excel.py": true,
+    "validacion/auditar_first_order51.py": true,
+    "validacion/auditar_historicos_mejorado.py": true,
+    "validacion/auditar_swet51.py": true,
+    "validacion/benchmark_datos51.py": true,
+    "validacion/campo_bench51.py": true,
+    "validacion/carga_cli_mejorado.py": true,
+    "validacion/comparar_747_raymer.py": true,
+    "validacion/convergencia_revision51.py": true,
+    "validacion/ejecutar_pruebas5.py": true,
+    "validacion/ensayo_revision51.py": true,
+    "validacion/grafica_energia51.py": true,
+    "validacion/graficas_revision51.py": true,
+    "validacion/preparar_casos51.py": true,
+    "validacion/preparar_vvip51.py": true,
+    "validacion/pruebas_mejorado.py": true,
+    "validacion/recomprobar_cierres5.py": true,
+    "validacion/resumir_entrega5.py": true,
+    "validacion/resumir_revision51.py": true,
+    "validacion/sensibilidad_first_order51.py": true,
+    "validacion/validar_raymer.py": true,
+    "validacion/validar_regresion.py": true,
+    "validacion/validar_revision51.py": true,
+    "validacion/variantes51.py": true,
+    "validacion/verificar_entrega51.py": true
+  },
+  "referencias_origen_hash_correcto": true,
+  "referencias": [
+    {
+      "id": "b737_800",
+      "roles": {
+        "mtow_kg": "limite",
+        "oew_kg": "referencia_publicada",
+        "S_m2": "referencia_publicada",
+        "b_m": "referencia_publicada",
+        "empuje_motor_n": "limite",
+        "mlw_kg": "limite",
+        "mzfw_kg": "limite",
+        "combustible_util_kg": "limite"
+      },
+      "fuentes_resueltas": true,
+      "numero_fuentes": 2
+    },
+    {
+      "id": "b777_300er",
+      "roles": {
+        "mtow_kg": "limite",
+        "oew_kg": "referencia_publicada",
+        "S_m2": "referencia_publicada",
+        "b_m": "referencia_publicada",
+        "empuje_motor_n": "limite",
+        "mlw_kg": "limite",
+        "mzfw_kg": "limite",
+        "combustible_util_kg": "limite"
+      },
+      "fuentes_resueltas": true,
+      "numero_fuentes": 3
+    },
+    {
+      "id": "b787_8",
+      "roles": {
+        "mtow_kg": "limite",
+        "oew_kg": "referencia_publicada",
+        "S_m2": "referencia_publicada",
+        "b_m": "referencia_publicada",
+        "empuje_motor_n": "limite",
+        "mlw_kg": "limite",
+        "mzfw_kg": "limite",
+        "combustible_util_kg": "limite"
+      },
+      "fuentes_resueltas": true,
+      "numero_fuentes": 3
+    },
+    {
+      "id": "b747_8i",
+      "roles": {
+        "mtow_kg": "limite",
+        "oew_kg": "referencia_publicada",
+        "S_m2": "referencia_publicada",
+        "b_m": "referencia_publicada",
+        "empuje_motor_n": "limite",
+        "mlw_kg": "limite",
+        "mzfw_kg": "limite",
+        "combustible_util_kg": "limite"
+      },
+      "fuentes_resueltas": true,
+      "numero_fuentes": 2
+    }
+  ],
+  "validacion_proyectos": {
+    "ejemplo_academicos_docentes.json": {
+      "valido": true,
+      "errores": [],
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ],
+      "contexto": {
+        "etapa": "initial_sizing",
+        "modo": "dimensionar",
+        "filas_mision": 12,
+        "archivos_embebidos": 0,
+        "md2": "no"
+      }
+    },
+    "ejemplo_integrado_zara.json": {
+      "valido": true,
+      "errores": [],
+      "avisos": [
+        "Integrado utiliza los tramos CSV; Mach y altitud de cada fila prevalecen sobre los valores generales"
+      ],
+      "contexto": {
+        "etapa": "integrado",
+        "modo": "verificar_aeronave",
+        "filas_mision": 12,
+        "archivos_embebidos": 0,
+        "md2": "no"
+      }
+    },
+    "ejemplo_zara_historico6.json": {
+      "valido": true,
+      "errores": [],
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ],
+      "contexto": {
+        "etapa": "first_order",
+        "modo": "dimensionar",
+        "filas_mision": 12,
+        "archivos_embebidos": 0,
+        "md2": "no"
+      }
+    },
+    "ejemplo_zara_inicial.json": {
+      "valido": true,
+      "errores": [],
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ],
+      "contexto": {
+        "etapa": "initial_sizing",
+        "modo": "dimensionar",
+        "filas_mision": 12,
+        "archivos_embebidos": 0,
+        "md2": "no"
+      }
+    }
+  },
+  "schema_formal_informe": "datos/menu/VALIDACION_ESQUEMA.json",
+  "cumple": true
+}

@@ -1,0 +1,360 @@
+{
+  "nombre": "VVIP — Raymer6 inicial5.1, dos contactos",
+  "nota": "Caso adicional5.1: We refinada previa a layout, polar inicial coherente, ascensos por potencia disponible. Conserva misión VVIP y AAR. No acredita estructura de colas ni disponibilidad del cisterna; revisar todas las comprobaciones.",
+  "masas": {
+    "_ayuda": {
+      "ocupantes": "ocupantes_totales incluye tripulantes. Los pasajeros y equipajes se enumeran en archivo_payload; no se crean automáticamente desde el total de ocupantes.",
+      "carga": "Con archivo_payload, payload_kg y su CG nominal se calculan desde el CSV. La tripulación se calcula aparte.",
+      "inventario": "Con archivo_inventario_vvip, el CSV sustituye interior_vvip_adicional_kg, sistemas_adicionales_kg y redundancia_adicional_kg.",
+      "peso_vacio": "metodo_oew=componentes usa datos/modelo_componentes.json. We manual, fracción vacía global y componentes históricos son alternativas; no los sume.",
+      "referencia": "En método estadistico, crew_incluido_oew_referencia_kg descuenta tripulación del ancla. En componentes se usa modelo_componentes.referencia.crew_kg. Los incrementos VVIP son adicionales netos.",
+      "factores": "factor_tecnologia_oew, factor_sistemas, factor_tren y n_ultimo son hipótesis del cálculo de masas, no resultados de la misión."
+    },
+    "ocupantes_totales": 100,
+    "tripulantes": 12,
+    "masa_por_tripulante_kg": 100,
+    "crew_incluido_oew_referencia_kg": 1200,
+    "payload_kg": 30000,
+    "interior_vvip_adicional_kg": 25000,
+    "sistemas_adicionales_kg": 5000,
+    "redundancia_adicional_kg": 2000,
+    "factor_tecnologia_oew": 1.0,
+    "metodo_oew": "componentes",
+    "factor_sistemas": 1.0,
+    "n_ultimo": 3.75,
+    "factor_tren": 1.0,
+    "archivo_payload": "datos/carga_pago.csv",
+    "archivo_inventario_vvip": "datos/inventario_vvip.csv"
+  },
+  "mision": {
+    "_ayuda": {
+      "perfil": "archivo_segmentos define el orden de ascensos, cruceros, reservas y contactos. El caso integrado no crea estos tramos sólo desde el JSON.",
+      "alcance": "Se mantiene la entrada anterior: alcance_nmi=8000 de crucero. Para pedir alcance al destino añada alcance_transporte_objetivo_nmi; el programa descontará las transiciones.",
+      "reservas": "alternativo_nmi y espera_min actúan en sus filas explícitas. reserva_final_kg permanece tras esas reservas; contingencia_fraccion_trip se aplica al consumo de misión.",
+      "paso": "paso_integracion_s controla la discretización temporal. Reducirlo sirve para contrastar convergencia numérica y aumenta el tiempo de cálculo.",
+      "condiciones": "Mach y altitud escritos en el CSV prevalecen sobre los valores por defecto. taxi_previo_kg es combustible de rodaje antes del vuelo."
+    },
+    "alcance_nmi": 8000,
+    "mach_crucero": 0.85,
+    "alternativo_nmi": 250,
+    "espera_min": 30,
+    "contingencia_fraccion_trip": 0.03,
+    "taxi_previo_kg": 1200,
+    "paso_integracion_s": 120,
+    "metodo": "integrada",
+    "archivo_segmentos": "datos/segmentos_mision_refuelling.csv",
+    "reserva_final_kg": 1000.0,
+    "fraccion_empuje_idle": 0.04,
+    "modelo_idle": "fraccion_empuje_disponible",
+    "perfil_ascenso": "energia_disponible",
+    "fraccion_empuje_ascenso": 0.94,
+    "paso_altitud_energia_m": 100.0
+  },
+  "aerodinamica": {
+    "_ayuda": {
+      "metodo": "metodo=buildup calcula CD0 mediante datos/modelo_componentes.json; Actual conserva este método, no fuerza el cd0 numérico de aquí.",
+      "parametros": "ar es b²/S; e es eficiencia de Oswald. cd0 es resistencia parásita limpia; sufijos to, landing, approach distinguen fases.",
+      "sustentacion": "clmax_* son coeficientes máximos de sustentación de cada configuración. Use coeficientes, no porcentajes.",
+      "selector": "Para fijar CD0 o AR desde el selector, elija Manual o Raymer. CD0 global y factores de forma del desglose son rutas alternativas."
+    },
+    "ar": 8.5,
+    "e": 0.85,
+    "cd0": 0.019,
+    "cd0_to": 0.038,
+    "cd0_landing": 0.065,
+    "cd0_approach": 0.045,
+    "clmax_clean": 1.4,
+    "clmax_to": 2.1,
+    "clmax_landing": 2.8,
+    "clmax_approach": 2.6,
+    "metodo": "buildup"
+  },
+  "propulsion": {
+    "_ayuda": {
+      "ratings": "Las restricciones y trayectorias usan rating explícito. Factor MCT constante es un proxy si el CSV no distingue ratings.",
+      "idle": "La fracción idle multiplica empuje disponible local. No equivale a consumo idle real.",
+      "motor": "modo_empuje=fijo usa N*empuje_motor_sin_instalar_n*eta; dimensionado obtiene el empuje del matching.",
+      "datos": "El mapa sintético no es un deck real. TSFC no depende de throttle salvo tabla específica; ratio es demanda/disponibilidad."
+    },
+    "numero_motores": 4,
+    "eta_instalacion_sl": 0.97,
+    "factor_max_continuo": 0.9,
+    "factor_tsfc": 1.0,
+    "nota_mapa": "Mapa sintético de hipótesis, relativo a empuje NETO instalado SL. No es un deck GEnx ni datos EASA.",
+    "modo_empuje": "dimensionado",
+    "rating_ascenso": "max_continuo",
+    "limite_tiempo_takeoff_s": 300.0,
+    "limite_tiempo_takeoff_oei_s": 600.0,
+    "archivo_mapa_motor": "datos/mapa_motor.csv"
+  },
+  "aeropuerto": {
+    "_ayuda": {
+      "entorno": "altitud_m y delta_isa_k fijan las condiciones de pista. pista_to_m y pista_landing_m son longitudes disponibles.",
+      "metodo": "metodo_despegue=campo_compensado considera decisión/fallo motor; reaccion_fallo_s y cd0_motor_parado son hipótesis explícitas.",
+      "rodaje": "mu_rodaje y mu_frenada son coeficientes de rozamiento; cl_rodaje y cl_frenada son coeficientes CL adimensionales durante el recorrido.",
+      "velocidades": "factor_vlof_vs, factor_v2_vs, factor_vtd_vs y factor_vga_vs multiplican la velocidad de pérdida; vs_*_max_m_s son límites exigidos.",
+      "aterrizaje": "beta_landing_diseno es masa/MTOW de referencia. distancia_aerea_landing_m y factor_pista_landing completan la estimación de aterrizaje.",
+      "pantalla": "altura_pantalla_m y tiempo_rotacion_s intervienen en despegue. Son hipótesis del modelo, no una verificación de certificación completa."
+    },
+    "altitud_m": 0,
+    "delta_isa_k": 0,
+    "pista_to_m": 3000,
+    "pista_landing_m": 2500,
+    "altura_pantalla_m": 10.668,
+    "mu_rodaje": 0.02,
+    "cl_rodaje": 0.7,
+    "factor_vlof_vs": 1.12,
+    "factor_v2_vs": 1.2,
+    "tiempo_rotacion_s": 3,
+    "mu_frenada": 0.3,
+    "cl_frenada": 0.25,
+    "factor_vtd_vs": 1.15,
+    "factor_vga_vs": 1.3,
+    "distancia_aerea_landing_m": 300,
+    "factor_pista_landing": 1.67,
+    "beta_landing_diseno": 0.75,
+    "vs_limpio_max_m_s": 130,
+    "vs_to_max_m_s": 90,
+    "vs_landing_max_m_s": 65,
+    "metodo_despegue": "campo_compensado",
+    "reaccion_fallo_s": 2.0,
+    "cd0_motor_parado": 0.003
+  },
+  "ascenso": {
+    "_ayuda": {
+      "condiciones": "altitud_aeo_m, mach_aeo y gradiente_aeo definen la exigencia con todos los motores. techo_m y roc_techo_m_s definen el techo.",
+      "masas": "beta_techo, beta_aeo y beta_final_to son razones masa/MTOW usadas en restricciones.",
+      "velocidad": "factor_vfinal_vs_clean fija la velocidad de ascenso final respecto a pérdida limpia; no sustituye los tramos de ascenso del CSV."
+    },
+    "altitud_aeo_m": 1500,
+    "mach_aeo": 0.35,
+    "gradiente_aeo": 0.04,
+    "techo_m": 12500,
+    "roc_techo_m_s": 0.5,
+    "beta_techo": 0.7,
+    "beta_aeo": 0.97,
+    "beta_final_to": 0.97,
+    "factor_vfinal_vs_clean": 1.6
+  },
+  "geometria": {
+    "_ayuda": {
+      "ala": "taper=c_punta/c_raíz; flecha a cuarto de cuerda en grados; espesor_relativo=t/c. envergadura_max_m es una restricción.",
+      "colas": "vh y vv son volúmenes de cola; brazo_horizontal_m y brazo_vertical_m son sus brazos. El control puede aumentar las colas hasta los límites configurados.",
+      "fuselaje": "nariz_m + suma de zonas_cabina.csv + cono_cola_m fija un mínimo de longitud. diametro_m es una hipótesis geométrica."
+    },
+    "taper": 0.28,
+    "flecha_cuarto_cuerda_deg": 37.5,
+    "espesor_relativo": 0.12,
+    "envergadura_max_m": 80,
+    "vh": 0.9,
+    "vv": 0.08,
+    "brazo_horizontal_m": 29,
+    "brazo_vertical_m": 27,
+    "nariz_m": 8,
+    "cono_cola_m": 12,
+    "diametro_m": 6.5
+  },
+  "combustible": {
+    "_ayuda": {
+      "volumen": "inicio_tanque_semiala y fin_tanque_semiala son fracciones de semienvergadura. factor_area_seccion y utilizacion_volumen son hipótesis de volumen utilizable.",
+      "masa": "densidad_kg_m3 convierte volumen a masa. tanque_central_util_m3 ya es volumen útil; revise coherencia geométrica y de capacidad."
+    },
+    "densidad_kg_m3": 800,
+    "inicio_tanque_semiala": 0.12,
+    "fin_tanque_semiala": 0.9,
+    "factor_area_seccion": 0.55,
+    "utilizacion_volumen": 0.72,
+    "tanque_central_util_m3": 80
+  },
+  "estabilidad": {
+    "_ayuda": {
+      "posiciones": "Los campos *_fraccion_lf son fracciones de longitud de fuselaje; *_mac son fracciones de cuerda aerodinámica media. No mezcle referencias.",
+      "carga": "El CG nominal de payload puede venir del CSV. Los extremos delantero/trasero se prescriben aquí para estudiar la envolvente.",
+      "derivadas": "eta_h, a_h_por_rad, a_wf_por_rad y downwash_derivada son hipótesis aerodinámicas; las derivadas por rad usan radianes.",
+      "criterios": "margen_estatico_min exige margen estático; posición lateral de motor, cy_delta_r_por_rad y delta_r_max_deg intervienen en control con motor inoperativo."
+    },
+    "x_lemac_fraccion_lf": 0.42,
+    "x_vacio_fraccion_lf": 0.46,
+    "x_vvip_fraccion_lf": 0.45,
+    "x_sistemas_fraccion_lf": 0.35,
+    "x_redundancia_fraccion_lf": 0.48,
+    "x_crew_fraccion_lf": 0.12,
+    "x_payload_fraccion_lf": 0.45,
+    "x_payload_delantero_fraccion_lf": 0.4,
+    "x_payload_trasero_fraccion_lf": 0.5,
+    "x_fuel_fraccion_mac": 0.45,
+    "eta_h": 0.9,
+    "a_h_por_rad": 4.0,
+    "a_wf_por_rad": 5.5,
+    "downwash_derivada": 0.35,
+    "xac_wf_mac": 0.25,
+    "correccion_fuselaje_mac": -0.05,
+    "margen_estatico_min": 0.05,
+    "y_motor_fraccion_semienvergadura": 0.55,
+    "cy_delta_r_por_rad": 0.8,
+    "delta_r_max_deg": 30
+  },
+  "seleccion": {
+    "_ayuda": {
+      "malla": "ws_min_n_m2, ws_max_n_m2 y paso_ws_n_m2 definen la malla W/S en N/m2, no kg/m2. ws_objetivo_n_m2 debe estar dentro del rango.",
+      "empuje": "tw_min y tw_max son límites T/W adimensionales. margen_tw y margen_ws añaden holguras; un caso sin región factible requiere revisar hipótesis."
+    },
+    "ws_min_n_m2": 4500,
+    "ws_max_n_m2": 10500,
+    "paso_ws_n_m2": 300,
+    "ws_objetivo_n_m2": 7000,
+    "tw_min": 0.27,
+    "tw_max": 0.65,
+    "margen_tw": 0.05,
+    "margen_ws": 0.03
+  },
+  "solver": {
+    "_ayuda": {
+      "semilla": "semilla_mtow_kg inicia la iteración; no fija la MTOW final. Previsualizar usa esta masa semilla.",
+      "convergencia": "relajacion está en (0,1]; tolerancia_relativa es el residuo relativo admisible; max_iteraciones limita intentos. No relaje tolerancias para ocultar divergencia."
+    },
+    "semilla_mtow_kg": 400000,
+    "relajacion": 0.35,
+    "tolerancia_relativa": 1e-05,
+    "max_iteraciones": 250,
+    "estrategia": "candidato_objetivo",
+    "numero_vecinos": 2,
+    "max_iteraciones_por_candidato": 120,
+    "semilla_tw": 0.35
+  },
+  "sensibilidad": {
+    "alcances_nmi": [
+      8000
+    ],
+    "interiores_kg": [
+      25000.0
+    ],
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ]
+  },
+  "version_modelo": "5.1",
+  "control": {
+    "_ayuda": {
+      "colas": "activo habilita comprobaciones; redimensionar_colas permite aumentarlas por factor_aumento_cola hasta vh_max y vv_max.",
+      "trim": "Incidencias y deflexiones en grados, eficacia_elevador adimensional y cl_h_min/max delimitan autoridad. cm0_* y downwash_cero_deg son hipótesis.",
+      "tanques": "x_tanque_ala_mac y x_tanque_central_mac son posiciones en MAC. consumo_tanques fija el orden de consumo; altitud_trim_crucero_m fija condición de trim.",
+      "colas5": "Redimensionado reversible desde mínimos originales. factor_aumento_cola es legado sin efecto en5. No es optimización estructural."
+    },
+    "activo": true,
+    "redimensionar_colas": true,
+    "vh_max": 1.5,
+    "vv_max": 0.16,
+    "factor_aumento_cola": 1.04,
+    "incidencia_h_min_deg": -12.0,
+    "incidencia_h_max_deg": 4.0,
+    "eficacia_elevador": 0.45,
+    "elevador_max_deg": 25.0,
+    "cl_h_min": -1.1,
+    "cl_h_max": 1.1,
+    "cl0_ala": 0.2,
+    "downwash_cero_deg": 0.0,
+    "cm0_limpio": -0.06,
+    "cm0_to": -0.2,
+    "cm0_landing": -0.4,
+    "x_tanque_ala_mac": 0.4,
+    "x_tanque_central_mac": 0.55,
+    "consumo_tanques": "central_primero",
+    "altitud_trim_crucero_m": 11000
+  },
+  "reabastecimiento": {
+    "_ayuda": {
+      "contactos": "Los contactos se definen como filas reabastecimiento en el CSV de misión. Este bloque no crea contactos ni calcula disponibilidad de cisterna.",
+      "receptor": "masa_sistema_kg se añade si el perfil contiene contactos. No vuelva a incluirla en inventario_vvip.csv. delta_cd0_receptor añade resistencia.",
+      "limites": "factor_masa_max_vuelo multiplica MTOW para limitar masa en vuelo. capacidad_limitante es un campo legado sin efecto: no desactiva el límite físico de depósitos."
+    },
+    "factor_masa_max_vuelo": 1.0,
+    "capacidad_limitante": true,
+    "nota": "Receptor conceptual: disponibilidad y compatibilidad del cisterna son entradas, no una capacidad certificada.",
+    "masa_sistema_kg": 2500.0,
+    "delta_cd0_receptor": 0.0003
+  },
+  "maniobras": {
+    "_ayuda": {
+      "giro": "incluir_giro añade restricción de giro con inclinacion_deg, altitud_m, mach y beta=masa/MTOW. No crea un giro ni su consumo en el perfil de misión."
+    },
+    "incluir_giro": true,
+    "inclinacion_deg": 30.0,
+    "altitud_m": 6000.0,
+    "mach": 0.6,
+    "beta": 0.9
+  },
+  "estimaciones": {
+    "archivo": "datos/casos/revision51/opciones_inicial6.json",
+    "opciones": {
+      "parametros": {
+        "seleccion.tw_min": {
+          "modo": "historico",
+          "correlacion": "tw_referencia"
+        },
+        "geometria.longitud_fuselaje_m": {
+          "modo": "modelo_actual"
+        },
+        "aerodinamica.ar": {
+          "modo": "modelo_actual"
+        }
+      }
+    }
+  },
+  "_ayuda": {
+    "inicio": "Lea COMO_USAR_CODIGO_5.txt y use Configurar_codigo_5.bat para elegir el caso.",
+    "edicion": "JSON válido: comillas dobles, punto decimal, sin comas finales ni comentarios # o //. Estas claves _ayuda son notas ignoradas por el cálculo.",
+    "prioridad": "Los CSV indicados sustituyen las masas resumidas del JSON. Las opciones Manual/Raymer activas pueden sustituir parámetros. No borre los campos numéricos base.",
+    "unidades": "Masas kg; longitudes m; superficies m2; velocidades m/s; ángulos deg salvo campos por_rad; alcance nmi; W/S N/m2; fracciones entre 0 y 1 cuando corresponda.",
+    "version5": "COMO_USAR_CODIGO_5.txt. Dimensionar cierra masa/ala/motor; verificar_aeronave mantiene los valores fijados."
+  },
+  "analisis": {
+    "modo": "dimensionar",
+    "etapa": "initial_sizing"
+  },
+  "calidad_datos": {
+    "mapa_motor": "sintetico",
+    "polar": "hipotesis_conceptual",
+    "geometria": "estimacion",
+    "control": "derivadas_suplidas",
+    "pesos": "ancla_o_correlacion"
+  },
+  "oei_ruta": {
+    "activo": true,
+    "exigir_mantener_crucero": false,
+    "paso_s": 30.0,
+    "duracion_max_s": 3600.0,
+    "beta": 0.9,
+    "simular_descenso": true,
+    "altitud_fallo_m": 11000.0
+  },
+  "analisis_adicionales": {
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "factores_cd0": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "fracciones_payload": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "rango_payload_range_nmi": [
+      100.0,
+      12000.0
+    ],
+    "iteraciones_payload_range": 14,
+    "pasos_integracion_s": [
+      120.0,
+      60.0,
+      30.0
+    ]
+  }
+}

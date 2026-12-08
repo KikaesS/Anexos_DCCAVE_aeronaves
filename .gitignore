@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.DS_Store
+target/
+*.exe
+*.blend
+*.blend1
+*.zip
+*.pdf
+config.json
+sesion_local.json
+# Salidas que se regeneran
+aircraft_cfd_drag_simple/runs/*/processor*/
+aircraft_cfd_drag_simple/runs/*/constant/polyMesh/
+09_Aerodinamica/optimizacion_perfiles_mk2/resultados/
+codigo/Codigo_4_Mejorado_con_menu/ejecuciones_menu/
+codigo/Codigo_4_Mejorado_con_menu/proyectos/
+# Programas de terceros: se instalan aparte (véase README.md)
+06_Herramientas/*
+!06_Herramientas/ALAS/
+06_Herramientas/ALAS/*
+!06_Herramientas/ALAS/alas/
+!06_Herramientas/ALAS/biblioteca/
+!verificacion_md1/calculos_comprobacion/aerodinamica_13.zip

@@ -1,0 +1,56 @@
+{
+  "final_iteration": 300,
+  "reached_requested_end": true,
+  "limits": {
+    "Cl": 0.005,
+    "Cd": 0.0005,
+    "Cm": 0.002
+  },
+  "preceding_case": null,
+  "mass_limit": 1e-05,
+  "windows": [
+    {
+      "first": 101,
+      "last": 200,
+      "complete": true,
+      "mean": {
+        "Cl": 0.5114931462011,
+        "Cd": 0.1108641432764,
+        "Cm": -0.1240284268857
+      },
+      "range": {
+        "Cl": 0.034712060809999945,
+        "Cd": 0.0020295031699999883,
+        "Cm": 0.005424021239999993
+      },
+      "max_mass_imbalance": 5.873283211294965e-08,
+      "limiter_steps": 0,
+      "passed": false
+    },
+    {
+      "first": 201,
+      "last": 300,
+      "complete": true,
+      "mean": {
+        "Cl": 0.5290452913565,
+        "Cd": 0.112277603288,
+        "Cm": -0.1261236361458
+      },
+      "range": {
+        "Cl": 0.008075364490000014,
+        "Cd": 0.0007114794600000113,
+        "Cm": 0.0016317990499999935
+      },
+      "max_mass_imbalance": 9.86243305779061e-09,
+      "limiter_steps": 0,
+      "passed": false
+    }
+  ],
+  "mean_drift": {
+    "Cl": 0.017552145155400045,
+    "Cd": 0.001413460011600004,
+    "Cm": 0.0020952092600999978
+  },
+  "iteratively_converged": false,
+  "extended_mesh_ok": false
+}

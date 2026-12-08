@@ -1,0 +1,32 @@
+{
+  "fuentes": [
+    {
+      "archivo": "NASA_TM_89659_Energy_Climb_1987.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19880002303/downloads/19880002303.pdf",
+      "sha256": "85808ae2f8a634a50910e20a8124f98c6d008e34b4eb6ff9aa778f8f09d5ab83",
+      "uso": "Exceso de potencia específica y ascenso energético, pp46–48, ecuaciones26–27.",
+      "fecha_descarga": "2026-10-17"
+    },
+    {
+      "archivo": "Raymer_How_ADACA_2024.pdf",
+      "url": "https://aircraftdesign.com/wp-content/uploads/2024/04/HowRaymerWroteADACA.pdf",
+      "sha256": "9fe10f5aa5729fa75de713f984b3a66a50428469d1f6443d56796fc3ba27ed3d",
+      "uso": "Presentación del autor: sizing y balance global de masas; no tabla alternativa de coeficientes.",
+      "fecha_descarga": "2026-10-17"
+    },
+    {
+      "archivo": "EASA_CFM56_7B_E004_Issue07_2023.pdf",
+      "url": "https://www.easa.europa.eu/en/downloads/7795/en",
+      "sha256": "34b207437bd3303ca2032320aed0bef6aae5ef88d2bc2a4f6c8c5903441975db",
+      "uso": "Ratings estáticos certificados CFM56-7B; no mapa de vuelo ni TSFC.",
+      "fecha_descarga": "2026-10-17"
+    },
+    {
+      "archivo": "EASA_GE90_IME002_Issue05_2023.pdf",
+      "url": "https://www.easa.europa.eu/en/downloads/7799/en",
+      "sha256": "d421cf170bb6c79ec1f57b21e24c38dbbec7d1b880f09a85fe3cf7482c73a025",
+      "uso": "Ratings estáticos certificados GE90; no mapa de vuelo ni TSFC.",
+      "fecha_descarga": "2026-10-17"
+    }
+  ]
+}

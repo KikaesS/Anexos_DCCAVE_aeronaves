@@ -1,0 +1,317 @@
+{
+  "nombre": "777-300ER GE90-115BL,775000lbMTOW — sizing inicial5.1 condicional",
+  "nota": "Contraste sin ajuste a esta aeronave. W/S, AR, longitud y condiciones de misión son entradas; no se validan como resultados independientes. Reservas, Swet/S, polar de flaps y mapa sintético son hipótesis.",
+  "masas": {
+    "ocupantes_totales": 100,
+    "tripulantes": 0,
+    "masa_por_tripulante_kg": 100.0,
+    "crew_incluido_oew_referencia_kg": 0.0,
+    "payload_kg": 65317.30128,
+    "interior_vvip_adicional_kg": 0.0,
+    "sistemas_adicionales_kg": 0.0,
+    "redundancia_adicional_kg": 0.0,
+    "factor_tecnologia_oew": 1.0,
+    "metodo_oew": "raymer_historico",
+    "factor_sistemas": 1.0,
+    "n_ultimo": 3.75,
+    "factor_tren": 1.0,
+    "archivo_payload": "",
+    "archivo_inventario_vvip": "",
+    "nota_crew": "No se inventa crew de fabricante. We Raymer sincrew se contrasta contra OEW publicada incluyendo personal: incertidumbre de convención explícita."
+  },
+  "mision": {
+    "alcance_nmi": 6000,
+    "mach_crucero": 0.84,
+    "alternativo_nmi": 250.0,
+    "espera_min": 30.0,
+    "contingencia_fraccion_trip": 0.03,
+    "taxi_previo_kg": 0.0,
+    "paso_integracion_s": 60.0,
+    "metodo": "integrada",
+    "archivo_segmentos": "datos/casos/revision51/b777_300er_mision.csv",
+    "reserva_final_kg": 0.0,
+    "fraccion_empuje_idle": 0.04,
+    "modelo_idle": "fraccion_empuje_disponible",
+    "alcance_transporte_objetivo_nmi": 6000,
+    "perfil_ascenso": "energia_disponible",
+    "fraccion_empuje_ascenso": 0.94,
+    "paso_altitud_energia_m": 100.0
+  },
+  "aerodinamica": {
+    "ar": 9.613186813186813,
+    "e": 0.85,
+    "cd0": 0.019,
+    "cd0_to": 0.038,
+    "cd0_landing": 0.065,
+    "cd0_approach": 0.045,
+    "clmax_clean": 1.4,
+    "clmax_to": 2.1,
+    "clmax_landing": 2.8,
+    "clmax_approach": 2.6,
+    "metodo": "buildup"
+  },
+  "propulsion": {
+    "numero_motores": 2,
+    "eta_instalacion_sl": 0.97,
+    "factor_max_continuo": 0.952038136005448,
+    "factor_tsfc": 1.0,
+    "nota_mapa": "Mapa sintético de hipótesis, relativo a empuje NETO instalado SL. No es un deck GEnx ni datos EASA.",
+    "modo_empuje": "dimensionado",
+    "rating_ascenso": "max_continuo",
+    "limite_tiempo_takeoff_s": 300.0,
+    "limite_tiempo_takeoff_oei_s": 600.0,
+    "archivo_mapa_motor": "datos/mapa_motor.csv",
+    "_ayuda": {
+      "ratings": "Las restricciones y trayectorias usan rating explícito. Factor MCT constante es un proxy si el CSV no distingue ratings.",
+      "idle": "La fracción idle multiplica empuje disponible local. No equivale a consumo idle real.",
+      "motor": "modo_empuje=fijo usa N*empuje_motor_sin_instalar_n*eta; dimensionado obtiene el empuje del matching.",
+      "datos": "El mapa sintético no es un deck real. TSFC no depende de throttle salvo tabla específica; ratio es demanda/disponibilidad."
+    },
+    "motor_referencia": "GE90-115B (ACAP nombra GE90-115BL)"
+  },
+  "aeropuerto": {
+    "altitud_m": 0.0,
+    "delta_isa_k": 0.0,
+    "pista_to_m": 3075.0,
+    "pista_landing_m": 1800.0,
+    "altura_pantalla_m": 10.668,
+    "mu_rodaje": 0.02,
+    "cl_rodaje": 0.7,
+    "factor_vlof_vs": 1.12,
+    "factor_v2_vs": 1.2,
+    "tiempo_rotacion_s": 3,
+    "mu_frenada": 0.3,
+    "cl_frenada": 0.25,
+    "factor_vtd_vs": 1.15,
+    "factor_vga_vs": 1.3,
+    "distancia_aerea_landing_m": 300,
+    "factor_pista_landing": 1.67,
+    "beta_landing_diseno": 0.7148383940102522,
+    "vs_limpio_max_m_s": 130,
+    "vs_to_max_m_s": 90,
+    "vs_landing_max_m_s": 65,
+    "metodo_despegue": "campo_compensado",
+    "reaccion_fallo_s": 2.0,
+    "cd0_motor_parado": 0.003
+  },
+  "ascenso": {
+    "altitud_aeo_m": 1500,
+    "mach_aeo": 0.35,
+    "gradiente_aeo": 0.04,
+    "techo_m": 12500,
+    "roc_techo_m_s": 0.5,
+    "beta_techo": 0.7,
+    "beta_aeo": 0.97,
+    "beta_final_to": 0.97,
+    "factor_vfinal_vs_clean": 1.6
+  },
+  "geometria": {
+    "taper": 0.28,
+    "flecha_cuarto_cuerda_deg": 31.64,
+    "espesor_relativo": 0.12,
+    "envergadura_max_m": 64.8,
+    "vh": 0.9,
+    "vv": 0.08,
+    "brazo_horizontal_m": 28.0668,
+    "brazo_vertical_m": 26.14644,
+    "nariz_m": 7.7553,
+    "cono_cola_m": 11.625564,
+    "diametro_m": 6.2,
+    "archivo_zonas_cabina": "datos/casos/revision51/b777_300er_zonas.csv"
+  },
+  "combustible": {
+    "densidad_kg_m3": 800,
+    "inicio_tanque_semiala": 0.12,
+    "fin_tanque_semiala": 0.9,
+    "factor_area_seccion": 0.55,
+    "utilizacion_volumen": 0.72,
+    "tanque_central_util_m3": 63.07581227436823
+  },
+  "estabilidad": {
+    "x_lemac_fraccion_lf": 0.42,
+    "x_vacio_fraccion_lf": 0.46,
+    "x_vvip_fraccion_lf": 0.45,
+    "x_sistemas_fraccion_lf": 0.35,
+    "x_redundancia_fraccion_lf": 0.48,
+    "x_crew_fraccion_lf": 0.12,
+    "x_payload_fraccion_lf": 0.45,
+    "x_payload_delantero_fraccion_lf": 0.4,
+    "x_payload_trasero_fraccion_lf": 0.5,
+    "x_fuel_fraccion_mac": 0.45,
+    "eta_h": 0.9,
+    "a_h_por_rad": 4.0,
+    "a_wf_por_rad": 5.5,
+    "downwash_derivada": 0.35,
+    "xac_wf_mac": 0.25,
+    "correccion_fuselaje_mac": -0.05,
+    "margen_estatico_min": 0.05,
+    "y_motor_fraccion_semienvergadura": 0.55,
+    "cy_delta_r_por_rad": 0.8,
+    "delta_r_max_deg": 30
+  },
+  "seleccion": {
+    "ws_min_n_m2": 6313.866119230769,
+    "ws_max_n_m2": 9470.799178846153,
+    "paso_ws_n_m2": 789.2332649038461,
+    "ws_objetivo_n_m2": 7892.332649038461,
+    "tw_min": 0.25,
+    "tw_max": 0.65,
+    "margen_tw": 0.05,
+    "margen_ws": 0.03
+  },
+  "solver": {
+    "semilla_mtow_kg": 351534,
+    "relajacion": 0.35,
+    "tolerancia_relativa": 1e-05,
+    "max_iteraciones": 250,
+    "semilla_ws_n_m2": 7924.888396660649,
+    "semilla_tw": 0.32,
+    "estrategia": "candidato_objetivo",
+    "max_iteraciones_por_candidato": 120,
+    "numero_vecinos": 2
+  },
+  "sensibilidad": {
+    "alcances_nmi": [
+      6552.471477003524
+    ],
+    "interiores_kg": [
+      0.0
+    ],
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "nota": "Los lanzadores omiten sensibilidad; cada ejecución de main cierra la aeronave."
+  },
+  "version_modelo": "5.1",
+  "control": {
+    "activo": false,
+    "redimensionar_colas": false,
+    "vh_max": 1.5,
+    "vv_max": 0.16,
+    "factor_aumento_cola": 1.04,
+    "incidencia_h_min_deg": -12.0,
+    "incidencia_h_max_deg": 4.0,
+    "eficacia_elevador": 0.45,
+    "elevador_max_deg": 25.0,
+    "cl_h_min": -1.1,
+    "cl_h_max": 1.1,
+    "cl0_ala": 0.2,
+    "downwash_cero_deg": 0.0,
+    "cm0_limpio": -0.06,
+    "cm0_to": -0.2,
+    "cm0_landing": -0.4,
+    "x_tanque_ala_mac": 0.4,
+    "x_tanque_central_mac": 0.55,
+    "consumo_tanques": "central_primero",
+    "altitud_trim_crucero_m": 11000,
+    "_ayuda": {
+      "colas5": "Redimensionado reversible desde mínimos originales. factor_aumento_cola es legado sin efecto en5. No es optimización estructural."
+    }
+  },
+  "reabastecimiento": {
+    "factor_masa_max_vuelo": 1.0,
+    "capacidad_limitante": true,
+    "nota": "Receptor conceptual: disponibilidad y compatibilidad del cisterna son entradas, no una capacidad certificada.",
+    "masa_sistema_kg": 0.0,
+    "delta_cd0_receptor": 0.0,
+    "cd0_contacto_adicional": 0.0
+  },
+  "maniobras": {
+    "incluir_giro": false,
+    "inclinacion_deg": 30.0,
+    "altitud_m": 6000.0,
+    "mach": 0.6,
+    "beta": 0.9
+  },
+  "estimaciones": {
+    "archivo": "datos/casos/revision51/opciones_inicial6.json",
+    "opciones": {
+      "entradas": {
+        "mach_max": 0.9,
+        "kvs": 1.0,
+        "altitud_referencia_motor_m": 11000.0
+      }
+    }
+  },
+  "_ayuda": {
+    "ejecucion": "Configurar_codigo_5.bat o main.py --config datos/casos/codigo5/747_dimensionamiento.json",
+    "objetivo": "7000nmi al destino se descompone automáticamente en crucero y transiciones; reservas fuera del alcance al destino.",
+    "cargas": "Payload agregado aproximado de la curva Boeing; sin CSV de inventario ni carga VVIP. ocupantes_totales se hereda como metadato y no define una cabina comercial.",
+    "no_fijados": "MTOW, S y empuje son resultados. W/S es objetivo, T/W es mínimo y la semilla no fija MTOW. b_max limita envergadura.",
+    "hipotesis": "S554, crew1200, perfil/reservas, polar, motor sintético, colas, CG/trim y tanques siguen siendo hipótesis. Ver referencias_747.json.",
+    "version5": "COMO_USAR_CODIGO_5.txt. Dimensionar cierra masa/ala/motor; verificar_aeronave mantiene los valores fijados.",
+    "cabina": "CSV agregado específico de longitud 747; no distribución comercial ni validación del interior.",
+    "inicio": "Lea COMO_USAR_CODIGO_5.txt y use Configurar_codigo_5.bat para elegir el caso."
+  },
+  "analisis": {
+    "modo": "dimensionar",
+    "etapa": "initial_sizing"
+  },
+  "calidad_datos": {
+    "mapa_motor": "sintetico",
+    "polar": "hipotesis_conceptual",
+    "geometria": "estimacion",
+    "control": "derivadas_suplidas",
+    "pesos": "ancla_o_correlacion"
+  },
+  "oei_ruta": {
+    "activo": false,
+    "exigir_mantener_crucero": false,
+    "paso_s": 30.0,
+    "duracion_max_s": 3600.0,
+    "beta": 0.9,
+    "simular_descenso": true,
+    "altitud_fallo_m": 11000.0
+  },
+  "analisis_adicionales": {
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "factores_cd0": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "fracciones_payload": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "rango_payload_range_nmi": [
+      100.0,
+      12000.0
+    ],
+    "iteraciones_payload_range": 14,
+    "pasos_integracion_s": [
+      120.0,
+      60.0,
+      30.0
+    ]
+  },
+  "referencias_comparacion": {
+    "mtow_kg": 351534,
+    "oew_kg": 167829.17690000002,
+    "superficie_alar_m2": 436.8,
+    "envergadura_m": 64.8,
+    "longitud_m": 73.86,
+    "empuje_motor_sin_instalar_n": 513950,
+    "capacidad_combustible_kg": 145570
+  },
+  "referencias_archivo": "datos/benchmarks51/benchmarks51.json",
+  "primer_orden": {
+    "metodo_vacio": "basico",
+    "modelo_ascenso": "jet_inicial",
+    "reservas": "explicitas"
+  },
+  "limites_aeronave": {
+    "mtow_kg": 351534,
+    "mlw_kg": 251290,
+    "mzfw_kg": 237682,
+    "capacidad_combustible_kg": 145570,
+    "empuje_motor_sin_instalar_n": 513950
+  }
+}

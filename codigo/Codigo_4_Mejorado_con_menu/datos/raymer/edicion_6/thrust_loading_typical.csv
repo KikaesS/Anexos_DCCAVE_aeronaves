@@ -1,0 +1,6 @@
+﻿id;source_id;aircraft_class;valor_min;valor_max;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_tw_typical_1;raymer_6_2018;jet_trainer;0.4;0.4;1;"Sea-level static standard day installed max-throttle T/W at design takeoff weight; transport higher value for fewer engines";117;147;Table 5.1;tabla_publicada;True
+raymer6_tw_typical_2;raymer_6_2018;jet_fighter_dogfighter;0.9;0.9;1;"Sea-level static standard day installed max-throttle T/W at design takeoff weight; transport higher value for fewer engines";117;147;Table 5.1;tabla_publicada;True
+raymer6_tw_typical_3;raymer_6_2018;jet_fighter_other;0.6;0.6;1;"Sea-level static standard day installed max-throttle T/W at design takeoff weight; transport higher value for fewer engines";117;147;Table 5.1;tabla_publicada;True
+raymer6_tw_typical_4;raymer_6_2018;military_cargo_bomber;0.25;0.25;1;"Sea-level static standard day installed max-throttle T/W at design takeoff weight; transport higher value for fewer engines";117;147;Table 5.1;tabla_publicada;True
+raymer6_tw_typical_5;raymer_6_2018;jet_transport;0.25;0.4;1;"Sea-level static standard day installed max-throttle T/W at design takeoff weight; transport higher value for fewer engines";117;147;Table 5.1;tabla_publicada;True

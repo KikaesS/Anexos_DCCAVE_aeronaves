@@ -1,0 +1,145 @@
+OPTIMIZADOR DE PERFILES MK2: PREPARACION Y USO
+Entrega para un companero con ALAS - 29 de octubre de 2026
+Version del programa: 0.2.0. Plataforma: Windows de 64 bits.
+
+1. CONTENIDO Y REQUISITOS
+
+Se incluyen el ejecutable MK2, interfaz web local, datos de aplicaciones de
+perfiles, ejemplos, codigo fuente Rust, dependencias fijadas en Cargo.lock,
+licencias y documentacion. No se incluyen campañas ni resultados personales.
+Los filtros de aplicaciones no son una certificacion de idoneidad del perfil.
+
+Debes disponer de:
+- ALAS para Windows; esta version de MK2 se ha comprobado con ALAS 1.4.0.
+  Conserva su distribucion completa: assets, configs y catalogo, no solo el EXE.
+  Otra version puede tener una CLI o salidas diferentes y requiere comprobarse.
+- Tu propia instalacion autorizada de MSES para Windows y sus requisitos.
+  MK2 comprueba mset.exe, mses.exe y mplot.exe; conserva todo el paquete MSES.
+  El ZIP no incluye MSES ni concede licencias para usarlo.
+- El catalogo selig.txt y osmapDP.dat de la distribucion correspondiente de ALAS.
+- Un navegador y una carpeta local donde puedas escribir resultados.
+
+Para usar MK2 NO necesitas Rust, Cargo, Python ni Visual Studio.
+Si Windows indica que falta VCRUNTIME140.dll, instala el redistribuible oficial
+de Microsoft Visual C++ v14 para x64 y vuelve a abrir MK2:
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/
+Enlace oficial x64: https://aka.ms/vc14/vc_redist.x64.exe
+MSES puede requerir otros componentes propios de su distribucion.
+
+2. EXTRAER Y CONFIGURAR
+
+Extrae TODO el ZIP antes de abrirlo; no ejecutes desde la vista del comprimido.
+Puedes dejar MK2 junto a ALAS, por ejemplo:
+
+  D:\Aerodinamica\alas-v1.4.0-windows-x86_64\ALAS.exe
+  D:\Aerodinamica\externos\MSES\mses.exe
+  D:\Aerodinamica\optimizacion_perfiles_mk2\Iniciar.bat
+
+Cierra una interfaz MK2 que ya este abierta. Ejecuta Configurar.bat.
+Introduce la ruta completa de ALAS.exe y la carpeta que contiene los ejecutables
+de MSES. Puedes pegar las rutas con espacios, con o sin comillas.
+El asistente detecta, cuando existen:
+
+  <carpeta ALAS>\source\alas\crates\alas-geom\data\selig.txt
+  <carpeta ALAS>\assets\mses\osmapDP.dat
+
+Si no los encuentra, solicita sus rutas. Si tu ALAS no incluye source, localiza
+el catalogo oficial de esa distribucion y facilita su ruta; el archivo de datos
+de aplicaciones incluido en MK2 no sustituye las coordenadas de selig.txt.
+El corpus usado en la validacion contenia 1.665 perfiles de ALAS.
+
+El asistente solo escribe las rutas en config.json y en examples/*.json de MK2.
+Guarda una copia del config.json anterior. No altera ALAS, MSES, certificados,
+preferencias globales ni protecciones de Windows. No solicita administracion.
+Al mover MK2 o las herramientas a otra ruta, vuelve a ejecutar Configurar.bat.
+
+Alternativa manual: edita config.json con el Bloc de notas y agrega estas cuatro
+propiedades al objeto JSON, conservando las comas y el resto de parametros:
+
+  "alas_exe": "D:/Aerodinamica/alas-v1.4.0-windows-x86_64/ALAS.exe",
+  "mses_dir": "D:/Aerodinamica/externos/MSES",
+  "catalog_path": "D:/Aerodinamica/alas-v1.4.0-windows-x86_64/source/alas/crates/alas-geom/data/selig.txt",
+  "osmap_path": "D:/Aerodinamica/alas-v1.4.0-windows-x86_64/assets/mses/osmapDP.dat"
+
+Son ejemplos de rutas; sustituyelos por los tuyos. En JSON usa / o duplica cada
+barra invertida. Si configuras manualmente y vas a ejecutar un ejemplo con
+--config, incluye tambien estas rutas en el ejemplo cuando no haya autodeteccion.
+
+3. DIAGNOSTICO Y PRIMER USO
+
+Ejecuta Comprobar.bat. Doctor debe mostrar engine_available: true y los archivos
+necesarios disponibles; despues se comprueba el catalogo y la preseleccion.
+Esto verifica archivos y configuracion, no licencia, ejecucion o convergencia
+real de MSES. La primera simulacion piloto permite comprobar el funcionamiento.
+
+Abre Iniciar.bat. La interfaz usa http://127.0.0.1:8766/.
+Si no se abre el navegador, introduce esa direccion manualmente.
+La ventana de consola debe permanecer abierta mientras uses el programa.
+La configuracion inicial es un PILOTO de 3 perfiles, un trabajador y sin
+refinamientos ni optimizaciones automaticas adicionales.
+
+Antes de pulsar Iniciar:
+- Revisa avion, Mach, altitud, secciones, barrido y objetivos locales de Cl.
+- Los Cl del A320 incluidos son EJEMPLOS; no una distribucion de cargas validada.
+- Elige criterios y pesos. No actives Cm seccional si ALAS no lo exporta.
+- Actualiza la preseleccion y comprueba los perfiles incluidos/excluidos.
+- Inicia el piloto y revisa polares, convergencia y cobertura del Cl objetivo.
+
+Para una campaña amplia selecciona Catalogo elegible completo, revisa otra vez
+la preseleccion e inicia expresamente el analisis. Calcula los elegibles y deja
+constancia de los excluidos: no simula indiscriminadamente todos los perfiles.
+El catalogo es el local de ALAS, no una sincronizacion de todo AirfoilTools.
+El catalogo completo puede requerir horas o dias segun condiciones y equipo.
+
+4. RESULTADOS Y LIMITES
+
+Los resultados nuevos se guardan en resultados/ dentro de MK2, con configuracion,
+polares y archivos originales. Puedes exportar CSV/JSON y cambiar pesos sobre
+un caso guardado sin repetir MSES. Reanudar exige el mismo caso fisico/catalogo;
+una campaña nueva no cuenta aun con cache global de otras campañas.
+Los escenarios fisicos adicionales, refinamientos y variantes añaden calculos.
+
+MSES proporciona secciones 2D en las condiciones locales de ALAS. El maximo de
+Cl muestreado no demuestra el maximo fisico ni la perdida del ala. El winglet
+3D usa VLM y correlaciones de resistencia; no CFD viscoso ni analisis estructural.
+Las aplicaciones desconocidas y las formas nuevas pueden quedar provisionales.
+Los fallos o un Cl fuera del intervalo no deben interpretarse como un mal perfil.
+
+README.md explica las funciones y los 14 criterios. VALIDACION_MK2.md conserva
+el informe historico de las pruebas de la version; los resultados de aquellas
+campañas no se incluyen en este paquete ligero. No se ha ejecutado el catalogo
+completo desde MK2. MEJORAS_RENDIMIENTO.txt detalla las mejoras de tiempo futuras.
+
+5. PROBLEMAS HABITUALES
+
+- Motor no disponible: ejecuta Configurar.bat y Comprobar.bat. Comprueba las
+  rutas y los archivos; disponer de ALAS no implica tener MSES instalado.
+- Puerto ocupado: cierra tu otra instancia MK2 o abre PowerShell en esta carpeta:
+  .\OptimizadorPerfilesMK2.exe gui --project . --port 8767
+  Despues abre http://127.0.0.1:8767/.
+- Sin resultados validos: revisa polares, mensajes y cobertura del Cl; consulta
+  los archivos de cada caso. No basta con que termine el proceso ALAS.
+- Windows bloquea un archivo: anota el mensaje exacto y comprueba su origen.
+  No desactives las protecciones ni importes certificados para este paquete.
+  El ejecutable MK2 incluido no tiene firma de editor comercial.
+
+6. RECOMPILAR (OPCIONAL)
+
+El codigo fuente completo del wrapper esta en src/, web/ y data/.
+Para modificarlo necesitas Rust con destino MSVC para Windows x64 y Visual
+Studio Build Tools con C++ y Windows SDK. Sigue los instaladores oficiales:
+https://rust-lang.org/tools/install/
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+Ejecuta Compilar.bat. Cargo puede necesitar Internet para descargar dependencias.
+Pruebas ordinarias desde PowerShell: cargo test --locked
+Las pruebas reales de integracion con herramientas externas no forman parte de
+la ejecucion ordinaria y pueden requerir preparar rutas/solvers expresamente.
+
+7. INTEGRIDAD Y ATRIBUCIONES
+
+MANIFIESTO_SHA256.txt lista las huellas de los archivos de la entrega.
+LICENSE cubre el wrapper; THIRD_PARTY_NOTICES.txt y licenses/ conservan avisos
+de dependencias incluidas. ALAS es de Marcos Quiroga Rodriguez y mantiene su
+licencia. MSES y los datos de terceros mantienen sus propias condiciones.
+No se incluye ALAS ni MSES en este ZIP, ni se modifican sus instalaciones.

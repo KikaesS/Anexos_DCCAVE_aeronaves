@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-10-18T14:02:42.268028+00:00",
+  "default_identico": true,
+  "diferencias_sin_opcion": {
+    "fuel_requerido_kg": 0.0,
+    "fuel_consumido_kg": 0.0,
+    "trip_kg": 0.0,
+    "reserva_segmentos_kg": 0.0,
+    "fuel_final_kg": 0.0,
+    "masa_despegue_requerida_kg": 0.0,
+    "residuo_alcance_m": 0.0
+  },
+  "fuel_sin_onda_kg": 166162.518526145,
+  "fuel_onda_hipotesis_kg": 184078.03874785855,
+  "delta_fuel_onda_pct": 10.781926261483953,
+  "onda_solicitada_no_activada_por_defecto": true,
+  "tabla_onda_validada": false,
+  "nota": "Contraste end-to-end de selección; no valida la tabla física. La variante onda requiere masa mayor que MTOW publicado bajo estas hipótesis."
+}

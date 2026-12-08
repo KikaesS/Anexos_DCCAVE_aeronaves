@@ -1,0 +1,479 @@
+{
+  "name": "Transporte cuatrimotor conceptual de clase 747",
+  "model": "geometry",
+  "source": "Supuestos didácticos para un transporte de fuselaje ancho. No representan geometría, masas ni derivados certificados de Boeing. El benchmark está en 747_publicado.json.",
+  "aircraft": {
+    "S_m2": 505,
+    "b_m": 61,
+    "c_m": 8.25,
+    "LEMAC_m": 27
+  },
+  "geometry": {
+    "AR_h": 4.5,
+    "AR_v": 1.75,
+    "taper_h": 0.35,
+    "taper_v": 0.32,
+    "Sh_m2": 134,
+    "Sv_m2": 78,
+    "lh_m": 30.8,
+    "lv_m": 28.6,
+    "zv_m": 5.6,
+    "xac_v_MAC": 0.12,
+    "elev_chord": 0.32,
+    "elev_span_fraction": 0.85,
+    "rud_chord": 0.37,
+    "rud_span_fraction": 0.87,
+    "ail_chord": 0.3,
+    "ail_span": 0.24,
+    "ail_start": 0.65,
+    "wing_taper": 0.27,
+    "ih_deg": -1.6,
+    "yaw_gain_s": 0.36
+  },
+  "yaw_damper": {
+    "washout_s": 4,
+    "rudder_tau_s": 0.17
+  },
+  "loads": {
+    "crucero_del": {
+      "m_kg": 300000,
+      "cg_mac": 0.19,
+      "Ix": 25000000,
+      "Iy": 45000000,
+      "Iz": 67000000,
+      "Ixz": -2500000
+    },
+    "crucero_tra": {
+      "m_kg": 289000,
+      "cg_mac": 0.35,
+      "Ix": 24000000,
+      "Iy": 45000000,
+      "Iz": 66000000,
+      "Ixz": -2000000
+    },
+    "despegue_tra": {
+      "m_kg": 338000,
+      "cg_mac": 0.34,
+      "Ix": 26000000,
+      "Iy": 49000000,
+      "Iz": 71000000,
+      "Ixz": -2000000
+    },
+    "aterrizaje_del": {
+      "m_kg": 255000,
+      "cg_mac": 0.18,
+      "Ix": 21000000,
+      "Iy": 40000000,
+      "Iz": 58000000,
+      "Ixz": -2000000
+    }
+  },
+  "targets": {
+    "sm_min": 0.07,
+    "Cn_b_min": 0.08,
+    "minus_Cl_b_min": 0.04,
+    "zeta_sp_min": 0.35,
+    "zeta_sp_max": 0.95,
+    "wn_sp_min": 0.4,
+    "zeta_ph_min": 0.008,
+    "zeta_dr_min": 0.095,
+    "wn_dr_min": 0.35,
+    "zeta_wn_dr_min": 0.047,
+    "roll_tau_max_s": 3,
+    "spiral_double_min_s": 22,
+    "roll_acc_min_deg_s2": 4,
+    "roll_rate_min_deg_s": 5.5
+  },
+  "cases": [
+    {
+      "id": "Crucero · CG delantero",
+      "load_id": "crucero_del",
+      "a_w": 5.16,
+      "a_h": 4.1,
+      "a_v": 3.05,
+      "eta_h": 0.92,
+      "eta_v": 0.95,
+      "deps_da": 0.39,
+      "xac_MAC": 0.12,
+      "CL0_w": 0.22,
+      "Cm0": -0.085,
+      "eps0_deg": 1.25,
+      "CD0": 0.022,
+      "k_w": 0.045,
+      "k_h": 0.1,
+      "k_de": 0.027,
+      "Cm_q_w": -3,
+      "lateral_wb": {
+        "CY_b": -0.23,
+        "Cl_b": -0.1,
+        "Cn_b": -0.05,
+        "Cl_p": -0.35,
+        "Cl_r": 0.13,
+        "Cn_p": -0.025,
+        "Cn_r": -0.055
+      },
+      "factor_e": 0.85,
+      "factor_r": 0.79,
+      "factor_a": 0.76,
+      "yaw_per_ail": -0.12,
+      "de_deg": [
+        -24,
+        22
+      ],
+      "da_deg": [
+        -24,
+        24
+      ],
+      "dr_deg": [
+        -25,
+        25
+      ],
+      "beta_max_deg": 7,
+      "CL_w": [
+        -0.25,
+        1.42
+      ],
+      "CL_h": [
+        -1.03,
+        1.04
+      ],
+      "alpha_deg": [
+        -5,
+        13
+      ],
+      "T_max_N": 320000,
+      "alt_m": 10670,
+      "Mach": 0.8,
+      "CL_M": 0.1,
+      "CD_M": 0.035,
+      "Cm_M": -0.075
+    },
+    {
+      "id": "Crucero · CG trasero",
+      "load_id": "crucero_tra",
+      "a_w": 5.16,
+      "a_h": 4.1,
+      "a_v": 3.05,
+      "eta_h": 0.92,
+      "eta_v": 0.95,
+      "deps_da": 0.39,
+      "xac_MAC": 0.12,
+      "CL0_w": 0.22,
+      "Cm0": -0.085,
+      "eps0_deg": 1.25,
+      "CD0": 0.022,
+      "k_w": 0.045,
+      "k_h": 0.1,
+      "k_de": 0.027,
+      "Cm_q_w": -3,
+      "lateral_wb": {
+        "CY_b": -0.23,
+        "Cl_b": -0.1,
+        "Cn_b": -0.05,
+        "Cl_p": -0.35,
+        "Cl_r": 0.13,
+        "Cn_p": -0.025,
+        "Cn_r": -0.055
+      },
+      "factor_e": 0.85,
+      "factor_r": 0.79,
+      "factor_a": 0.76,
+      "yaw_per_ail": -0.12,
+      "de_deg": [
+        -24,
+        22
+      ],
+      "da_deg": [
+        -24,
+        24
+      ],
+      "dr_deg": [
+        -25,
+        25
+      ],
+      "beta_max_deg": 7,
+      "CL_w": [
+        -0.25,
+        1.42
+      ],
+      "CL_h": [
+        -1.03,
+        1.04
+      ],
+      "alpha_deg": [
+        -5,
+        13
+      ],
+      "T_max_N": 320000,
+      "alt_m": 10670,
+      "Mach": 0.8,
+      "CL_M": 0.1,
+      "CD_M": 0.035,
+      "Cm_M": -0.075
+    },
+    {
+      "id": "Despegue · OEI",
+      "load_id": "despegue_tra",
+      "a_w": 5.1,
+      "a_h": 4.1,
+      "a_v": 3.05,
+      "eta_h": 0.92,
+      "eta_v": 0.95,
+      "deps_da": 0.46,
+      "xac_MAC": 0.12,
+      "CL0_w": 0.45,
+      "Cm0": -0.2,
+      "eps0_deg": 1.25,
+      "CD0": 0.041,
+      "k_w": 0.051,
+      "k_h": 0.1,
+      "k_de": 0.027,
+      "Cm_q_w": -3,
+      "lateral_wb": {
+        "CY_b": -0.23,
+        "Cl_b": -0.1,
+        "Cn_b": -0.05,
+        "Cl_p": -0.35,
+        "Cl_r": 0.13,
+        "Cn_p": -0.025,
+        "Cn_r": -0.055
+      },
+      "factor_e": 0.85,
+      "factor_r": 0.79,
+      "factor_a": 0.76,
+      "yaw_per_ail": -0.12,
+      "de_deg": [
+        -24,
+        22
+      ],
+      "da_deg": [
+        -24,
+        24
+      ],
+      "dr_deg": [
+        -25,
+        25
+      ],
+      "beta_max_deg": 7,
+      "CL_w": [
+        -0.25,
+        1.88
+      ],
+      "CL_h": [
+        -1.03,
+        1.04
+      ],
+      "alpha_deg": [
+        -5,
+        14
+      ],
+      "T_max_N": 670000,
+      "alt_m": 700,
+      "V_m_s": 93,
+      "ih_offset_deg": -0.5,
+      "oei": {
+        "thrust_lost_N": 245000,
+        "drag_dead_N": 16000,
+        "y_engine_m": 19.5,
+        "bank_range_deg": [
+          -5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "Aproximación · CG delantero",
+      "sideslip_deg": [-3, 3],
+      "bank_abs_max_deg": 5,
+      "load_id": "aterrizaje_del",
+      "a_w": 5.15,
+      "a_h": 4.1,
+      "a_v": 3.05,
+      "eta_h": 0.92,
+      "eta_v": 0.95,
+      "deps_da": 0.49,
+      "xac_MAC": 0.12,
+      "CL0_w": 0.62,
+      "Cm0": -0.33,
+      "eps0_deg": 1.25,
+      "CD0": 0.06,
+      "k_w": 0.051,
+      "k_h": 0.1,
+      "k_de": 0.027,
+      "Cm_q_w": -3,
+      "lateral_wb": {
+        "CY_b": -0.23,
+        "Cl_b": -0.1,
+        "Cn_b": -0.05,
+        "Cl_p": -0.35,
+        "Cl_r": 0.13,
+        "Cn_p": -0.025,
+        "Cn_r": -0.055
+      },
+      "factor_e": 0.85,
+      "factor_r": 0.79,
+      "factor_a": 0.76,
+      "yaw_per_ail": -0.12,
+      "de_deg": [
+        -24,
+        22
+      ],
+      "da_deg": [
+        -24,
+        24
+      ],
+      "dr_deg": [
+        -25,
+        25
+      ],
+      "beta_max_deg": 7,
+      "CL_w": [
+        -0.25,
+        2.25
+      ],
+      "CL_h": [
+        -1.03,
+        1.04
+      ],
+      "alpha_deg": [
+        -6,
+        15
+      ],
+      "T_max_N": 560000,
+      "alt_m": 150,
+      "V_m_s": 81,
+      "ih_offset_deg": -1.5,
+      "trim_n": [
+        1.15
+      ]
+    }
+  ],
+  "uncertainty": [
+    {
+      "id": "cola degradada",
+      "cases": [
+        "Aproximación · CG delantero",
+        "Crucero · CG trasero"
+      ],
+      "scale": {
+        "eta_h": 0.9,
+        "eta_v": 0.9
+      },
+      "set": {
+        "deps_da": 0.52
+      }
+    },
+    {
+      "id": "OEI desfavorable",
+      "cases": [
+        "Despegue · OEI"
+      ],
+      "scale": {
+        "eta_v": 0.9
+      },
+      "set": {
+        "oei": {
+          "thrust_lost_N": 261000,
+          "drag_dead_N": 21000,
+          "y_engine_m": 19.5,
+          "bank_range_deg": [
+            -5,
+            5
+          ]
+        }
+      }
+    }
+  ],
+  "sizing": {
+    "budget": 640,
+    "bounds": {
+      "Sh_m2": [
+        70,
+        160
+      ],
+      "Sv_m2": [
+        45,
+        114
+      ],
+      "lh_m": [
+        27.5,
+        34
+      ],
+      "lv_m": [
+        24,
+        31
+      ],
+      "elev_chord": [
+        0.18,
+        0.44
+      ],
+      "rud_chord": [
+        0.24,
+        0.5
+      ],
+      "ail_chord": [
+        0.16,
+        0.38
+      ],
+      "ail_span": [
+        0.12,
+        0.34
+      ],
+      "ih_deg": [
+        -4,
+        1.2
+      ],
+      "yaw_gain_s": [
+        0,
+        0.95
+      ]
+    },
+    "weights": {
+      "Sh_m2": 1,
+      "Sv_m2": 1,
+      "lh_m": 0.24,
+      "lv_m": 0.25,
+      "ail_chord": 0.2,
+      "ail_span": 0.2,
+      "yaw_gain_s": 0.1
+    }
+  },
+  "scissors": {
+    "cg_MAC": [
+      0.08,
+      0.49
+    ],
+    "Sh_m2": [
+      45,
+      195
+    ]
+  },
+  "responses": [
+    {
+      "case": "Aproximación · CG delantero",
+      "axis": "longitudinal",
+      "duration_s": 70,
+      "dt_s": 0.25,
+      "initial": [
+        0.01,
+        0,
+        0,
+        0
+      ],
+      "pulses": [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          -1
+        ]
+      ]
+    }
+  ]
+}

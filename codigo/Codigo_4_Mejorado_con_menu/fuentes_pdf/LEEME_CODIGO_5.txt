@@ -1,0 +1,15 @@
+FUENTES AÑADIDAS EN CÓDIGO5
+
+manifest_oei_ruta5.json y manifest_propulsion_codigo5.json identifican los PDF
+oficiales25.109/111/113/123 y121.191, edición anual2025 de govinfo, con URL,
+fecha de consulta, uso y SHA256. Se conservan referencias de las ecuaciones;
+el programa no verifica automáticamente normativa vigente ni acredita cumplimiento.
+
+Boeing747 ACAP RevE2026, EASA GEnx Issue12 y datasheetGE están identificados
+en manifest_reproduccion_747.json. Su rating de banco no es un mapa instalado.
+El mapa CSV del caso sigue siendo sintético y está etiquetado como hipótesis.
+
+Las transcripciones Raymer, páginas, ediciones y convenciones están en
+datos/raymer/catalogo.json y sus CSV. Se conservan los PDF7 aportados y la
+referencia/hash del libro6 del usuario en manifest_raymer.json. Los originales
+del usuario no se descargan de terceros ni se altera su contenido.

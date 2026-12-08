@@ -1,0 +1,79 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 10-e450dce21ea5
+Exec   : surfaceCheck -checkSelfIntersection constant/triSurface/aircraft.stl
+Date   : Nov 12 2026
+Time   : 09:47:07
+Host   : "ubuntu18"
+PID    : 11879
+I/O    : uncollated
+Case   : /home/alumno/aircraft_cfd_drag_simple/runs/mi_crucero_800
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surface from "constant/triSurface/aircraft.stl" ...
+
+Statistics:
+Triangles    : 132664
+Vertices     : 66334
+Bounding Box : (0 -34.2041 0.96) (76.1764 34.2041 19.1808)
+
+Region	Size
+------	----
+patch0	132664
+
+
+Surface has no illegal triangles.
+
+Triangle quality (equilateral=1, collapsed=0):
+    0 .. 0.05  : 0.00386691
+    0.05 .. 0.1  : 0.00198999
+    0.1 .. 0.15  : 0.00125128
+    0.15 .. 0.2  : 0.00122113
+    0.2 .. 0.25  : 0.00150757
+    0.25 .. 0.3  : 0.00157541
+    0.3 .. 0.35  : 0.00208044
+    0.35 .. 0.4  : 0.0022312
+    0.4 .. 0.45  : 0.00295483
+    0.45 .. 0.5  : 0.0040629
+    0.5 .. 0.55  : 0.00487698
+    0.55 .. 0.6  : 0.00638455
+    0.6 .. 0.65  : 0.00992734
+    0.65 .. 0.7  : 0.0137867
+    0.7 .. 0.75  : 0.0207743
+    0.75 .. 0.8  : 0.034169
+    0.8 .. 0.85  : 0.0538579
+    0.85 .. 0.9  : 0.0878008
+    0.9 .. 0.95  : 0.1475
+    0.95 .. 1  : 0.59818
+
+    min 1.96617e-08 for triangle 62277
+    max 1 for triangle 2938
+
+Edges:
+    min 0.000258446 for edge 182182 points (28.622 12.0293 4.42315)(28.622 12.0296 4.42315)
+    max 1.39747 for edge 13296 points (34.444 2.51087 7.9064)(34.327 1.43774 8.79389)
+
+Checking for points less than 1e-6 of bounding box ((76.1764 68.4083 18.2208) metre) apart.
+Found 0 nearby points.
+
+Surface is closed. All edges connected to two faces.
+
+Number of unconnected parts : 1
+
+Number of zones (connected area with consistent normal) : 1
+
+Checking self-intersection.
+Surface is not self-intersecting
+
+
+End
+

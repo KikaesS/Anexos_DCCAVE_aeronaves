@@ -1,0 +1,20 @@
+﻿Elemento;Grupo;Masa (kg);Estación (m);Altura (m);Origen
+Cabina de vuelo;RF-02;400;6.97;3.34;asientos del CAD
+Centro de comunicaciones;RF-03;800;15.39;3.36;asientos del CAD
+Suite presidencial;RF-01;210;4.67;0.69;asientos del CAD
+Puerta 1;RF-02;200;9.11;1.00;asientos del CAD
+Despacho presidencial;RF-01;315;12.72;0.79;asientos del CAD
+Sala de conferencias;RF-01;1050;18.23;0.78;asientos del CAD
+Puerta 2;RF-02;200;23.10;1.00;asientos del CAD
+Estado mayor;RF-03;2000;29.14;0.78;asientos del CAD
+Puerta 3;RF-02;200;35.05;1.00;asientos del CAD
+Suite médica;RF-04;420;36.84;0.89;asientos del CAD
+Seguridad;RF-04;1260;43.43;0.75;asientos del CAD
+Puerta 4;RF-02;200;45.80;1.00;asientos del CAD
+Descanso de relevo;RF-02;1600;51.55;1.89;asientos del CAD
+Prensa y acompañantes;RF-05;1200;57.48;0.84;asientos del CAD
+Puerta 5;RF-02;200;61.47;1.00;asientos del CAD
+Equipaje facturado;RF-07;3030;44.76;-1.09;contenedores del CAD
+Suministros y material para 72 h;RF-07;2500;44.76;-1.09;hipótesis: bodega trasera
+Equipos de mando, HEMP y UARRSI;RF-08;11600;18.28;-1.05;hipótesis: bastidores C3 de la bodega delantera
+Configuración presidencial;RF-08;6400;35.19;1.20;hipótesis: repartida a lo largo de la cubierta principal

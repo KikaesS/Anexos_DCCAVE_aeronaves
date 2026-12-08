@@ -1,0 +1,10 @@
+{
+  "zara": {
+    "md2": {
+      "duracion_contacto_s": 1800.0,
+      "caudal_cisterna_kg_s": 80.0,
+      "eficiencia_transferencia": 0.95,
+      "nota": "Caudal ilustrativo, no especificación de cisterna real. Sustituir por datos de compatibilidad demostrados."
+    }
+  }
+}

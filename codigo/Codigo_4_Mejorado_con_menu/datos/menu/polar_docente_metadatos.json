@@ -1,0 +1,9 @@
+{
+  "naturaleza": "ejemplo_sintetico_docente",
+  "fuente": "Curva matemática CD=0.015+0.05 CL²; no ensayo ni CFD",
+  "Sref_m2": 50.0,
+  "mach": null,
+  "reynolds": null,
+  "configuracion": "no especificada; únicamente demostración del importador",
+  "uso": "Prueba del formato e importación; no sustituir una polar real ni usar como validación."
+}

@@ -1,0 +1,26 @@
+{
+  "source": "B-747-8i_cfd_simple.vsp3",
+  "sha256": "8a4b62349928b2edbaa5acf48b550522b5ca3495d1a5f7f144a52ec52fd3e512",
+  "openvsp_version": "OpenVSP 3.51.2",
+  "groups": {
+    "fuselaje": [
+      "Fuselaje",
+      "Carenado_ala_fuselaje"
+    ],
+    "ala": [
+      "Ala"
+    ],
+    "cola": [
+      "Estabilizador_horizontal",
+      "Deriva"
+    ],
+    "gondolas": [
+      "Gondola_interior",
+      "Gondola_exterior"
+    ],
+    "pilones": [
+      "Pilon_interior",
+      "Pilon_exterior"
+    ]
+  }
+}

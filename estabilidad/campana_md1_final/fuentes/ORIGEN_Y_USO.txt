@@ -1,0 +1,56 @@
+ESTABILIDAD MD-1 FINAL - 24/11/2026
+
+FUENTES DEL AVION Y PROCEDENCIA
+1. Usuario: C:\Users\<usuario>\Downloads\aerodinamica_13.zip.
+   Solo se copian los archivos necesarios del caso casos/MD1_ih30 y los resúmenes
+   correspondientes. No se usan A_*, B_*, MD1_final ni MD1_ih35 como avión final.
+   design_database.json: referencias geométricas, polar, estados con CG y tensor,
+   curva de combustible, inventario de tanques, hallazgos y despacho.
+   AVL original: planta tridimensional y perfiles en línea. Modelo de superficies
+   sustentadoras, sin fuselaje ni góndolas en el cálculo potencial.
+   plots/dynamic_modes.json y modos_dinamicos.json: polos publicados del caso final.
+   plots/stability_side_view.json: punto neutro x=38.7550197887 m y referencias.
+   No se deducen derivadas de una tabla de autovalores.
+2. Usuario: MD1_ih30.json y MD1_configuracion_final_ALAS.json.
+   Las diferencias halladas afectan nombres de zonas, codificación de acentos y
+   ruta de MSES; no a las cantidades geométricas, de masa o de control.
+   Se ejecuta con la versión de configuración final sin rutas del autor original.
+3. Memoria_Aeronave_DCCAVE actualizada: capítulos 7, 8, 9, 10, 11 y 13.
+   Se excluyen expresamente los capítulos 12 y 14 por instrucción del usuario.
+   La MAC del trapecio del capítulo 9 no se mezcla con la MAC de ALAS.
+   Los textos describen limitaciones transónicas y la diferencia de M de ruta.
+   Se registran huellas SHA256 de los archivos leídos en datos/trazabilidad.json.
+
+PAPERS Y APUNTES REUTILIZADOS DE LA BIBLIOGRAFIA YA EXISTENTE EN estabilidad/fuentes
+4. Caughey, D. A. (2011), Introduction to Aircraft Stability and Control, Cornell.
+   Cornell_Caughey_2011.pdf. Caps. 2 y 4-6: ejes, derivadas, ecuaciones y modos.
+   https://courses.cit.cornell.edu/mae5070/Caughey_2011_04.pdf
+   Cornell_B747_Datos.pdf: contraste matemático del motor general con un 747 clásico;
+   NO aporta masas ni inercias del avión MD-1 final.
+   https://courses.cit.cornell.edu/mae5070/B747_Data.pdf
+5. DCCAVE Tema 4 HTP y Tema 5 VTP: trimado, margen estático, contribuciones de cola
+   y equilibrio lateral. Copias ya presentes del material de las fuentes del proyecto.
+6. Scholz (2021), Empennage sizing with the tail volume complemented with a method
+   for dorsal fin layout, INCAS Bulletin 13(3), 149-164.
+   DOI 10.13111/2066-8201.2021.13.3.13.
+   Contraste del significado del dimensionado por volumen; no impone validación
+   dinámica o control OEI. Se conserva la copia bibliográfica anterior.
+
+CODIGO REUTILIZADO
+7. Del programa existente estabilidad: flight.py, study.py, report.py y
+   geometry.py (pendiente finita, equilibrio lateral). Se reutiliza el motor
+   matemático y sus verificaciones, no datos numéricos del avión antiguo.
+8. De campana_7478i_md1/avl_modelo.py se extraen solo funciones de construcción
+   de controles, invocación y lectura AVL, y rotación del tensor.
+   La nueva copia es modelo_avl.py. NO se carga el ZIP antiguo ni sus masas.
+9. El cálculo AVL se realiza con avl352.exe ya instalado en el equipo.
+   Su ruta se puede cambiar con la variable ESTABILIDAD_AVL.
+   Referencia del método: Drela y Youngren, Athena Vortex Lattice (AVL),
+   https://web.mit.edu/drela/Public/web/avl/
+   No se ha descargado una nueva versión ni se altera la instalación.
+
+ALCANCE
+Las distribuciones y tensores de ALAS son salidas de un modelo de diseño, no medidas
+del avión real. Los estados originales se usan sin interpolación; los intermedios
+requieren una aproximación explícita documentada en la memoria. Topes de mandos,
+retardo de estela y modelo de actuador son hipótesis modificables del estudio.

@@ -1,0 +1,7 @@
+﻿id;source_id;aircraft_class;k_ld;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_ld_wetted_1;raymer_6_2018;civil_jet;15.5;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True
+raymer6_ld_wetted_2;raymer_6_2018;military_jet;14.0;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True
+raymer6_ld_wetted_3;raymer_6_2018;prop_retractable;11.0;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True
+raymer6_ld_wetted_4;raymer_6_2018;prop_fixed_gear;9.0;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True
+raymer6_ld_wetted_5;raymer_6_2018;high_aspect_ratio;13.0;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True
+raymer6_ld_wetted_6;raymer_6_2018;sailplane;15.0;1;"Published KLD, not a curve fit performed by this project; jet cruise L/D=.866*maximum per p120";40;70;Equation 3.12;formula_publicada;True

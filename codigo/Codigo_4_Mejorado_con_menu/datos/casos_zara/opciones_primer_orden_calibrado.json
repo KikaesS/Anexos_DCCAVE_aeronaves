@@ -1,0 +1,59 @@
+{
+  "activo": true,
+  "edicion": "edicion_6",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "permitir_fuera_dominio": false,
+  "estrategia_aerodinamica": "raymer_first_order",
+  "entradas": {
+    "mach_max": 0.9,
+    "kvs": 1.0
+  },
+  "parametros": {
+    "aerodinamica.ar": {
+      "modo": "manual",
+      "valor": 8.44505415162455
+    },
+    "aerodinamica.swet_s": {
+      "modo": "manual",
+      "valor": 6.0,
+      "nota": "Hipótesis del PDF Zara, p34; figura Raymer6 leída~6.3, no confundir."
+    },
+    "aerodinamica.cfe": {
+      "modo": "historico",
+      "correlacion": "cf_equivalente"
+    },
+    "aerodinamica.k_ld": {
+      "modo": "historico",
+      "correlacion": "k_ld"
+    },
+    "aerodinamica.ld_max": {
+      "modo": "manual",
+      "valor": 18.25
+    },
+    "aerodinamica.cd0": {
+      "modo": "historico",
+      "correlacion": "cd0"
+    },
+    "masas.fraccion_vacio": {
+      "modo": "historico",
+      "correlacion": "fraccion_vacio_basica"
+    },
+    "masas.vacio_sin_crew_kg": {
+      "modo": "modelo_actual"
+    },
+    "geometria.longitud_fuselaje_m": {
+      "modo": "manual",
+      "valor": 74.22
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "modo": "manual",
+      "valor": 6717.555249999999
+    },
+    "seleccion.tw_min": {
+      "modo": "manual",
+      "valor": 0.285
+    }
+  },
+  "componentes": {}
+}

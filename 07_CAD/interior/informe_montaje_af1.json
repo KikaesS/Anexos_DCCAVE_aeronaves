@@ -1,0 +1,2658 @@
+{
+ "avisos": [
+  "Cubierta principal: la piel limita el tramo útil a s = 2.00-63.90 m (documento: 2.0-65.5 m).",
+  "Cubierta inferior_proa: la piel limita el tramo útil a s = 8.05-23.50 m (documento: 6.5-23.5 m).",
+  "Cubierta inferior_popa: la piel limita el tramo útil a s = 41.45-54.20 m (documento: 38.5-57.0 m).",
+  "'fuselage.001' (revestimiento de bodega del modelo base) atraviesa el suelo principal: se oculta, sin borrar."
+ ],
+ "unidades_base": {
+  "sistema": "METRIC",
+  "escala": 1.0,
+  "longitud": "METERS"
+ },
+ "escala_base_aplicada": {
+  "x": 1.0605887396398972,
+  "y": 1.044407894736842,
+  "z": 1.044407894736842
+ },
+ "piel": [
+  "fuselage",
+  "cargo1",
+  "cargo2",
+  "cargo3",
+  "noseDoorL1",
+  "noseDoorL2",
+  "noseDoorR1",
+  "noseDoorR2"
+ ],
+ "limites_cubierta_s_doc": {
+  "principal": [
+   2.0,
+   63.9
+  ],
+  "superior": [
+   4.5,
+   22.6
+  ],
+  "inferior_proa": [
+   8.05,
+   23.5
+  ],
+  "inferior_popa": [
+   41.45,
+   54.2
+  ]
+ },
+ "cotas": {
+  "z_suelo_principal": 0.27511223086124403,
+  "z_ventana_principal": 1.2033667763157894,
+  "z_techo_principal": 2.8058758672248802,
+  "z_techo_bajo_superior": 2.7105698788875596,
+  "z_suelo_superior": 2.8505698788875597,
+  "z_suelo_inferior": -1.8,
+  "z_techo_inferior": -0.12488776913875599,
+  "cara_revestimiento_principal": 2.83,
+  "fachada_salas": 2.23
+ },
+ "puerta_superior": {
+  "lados": [
+   "babor",
+   "estribor"
+  ],
+  "s_borde_delantero": 14.54,
+  "s_borde_trasero": 15.81,
+  "s_borde_delantero_interior": 14.57,
+  "s_borde_trasero_interior": 15.75,
+  "s_centro": 15.175,
+  "anchura": 1.27,
+  "anchura_interior": 1.18,
+  "umbral_sobre_suelo_superior": [
+   -0.08,
+   0.0
+  ],
+  "dintel_sobre_suelo_superior": [
+   1.95,
+   2.01
+  ],
+  "fuente": "texture_0.jpg proyectada sobre la piel; sin geometría propia"
+ },
+ "ventanas": {
+  "UD_L": 23,
+  "UD_R": 23,
+  "MD_L": 83,
+  "MD_R": 83,
+  "LD_L_1": 0,
+  "LD_R_1": 0,
+  "LD_L_2": 0,
+  "LD_R_2": 0
+ },
+ "ventanas_omitidas": {
+  "superior_izquierdo_12.09": [
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.184,
+    "fuera del tramo"
+   ],
+   [
+    9.052,
+    "fuera del tramo"
+   ],
+   [
+    8.536,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.184,
+    "fuera del tramo"
+   ],
+   [
+    9.052,
+    "fuera del tramo"
+   ],
+   [
+    8.536,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.184,
+    "fuera del tramo"
+   ],
+   [
+    9.052,
+    "fuera del tramo"
+   ],
+   [
+    8.536,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.184,
+    "fuera del tramo"
+   ],
+   [
+    9.052,
+    "fuera del tramo"
+   ],
+   [
+    8.536,
+    "fuera del tramo"
+   ]
+  ],
+  "superior_derecho_12.09": [
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.185,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.185,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.185,
+    "fuera del tramo"
+   ],
+   [
+    12.218,
+    "fuera del tramo"
+   ],
+   [
+    11.703,
+    "fuera del tramo"
+   ],
+   [
+    11.185,
+    "fuera del tramo"
+   ]
+  ],
+  "principal_izquierdo_-29.67": [
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ]
+  ],
+  "principal_derecho_-29.67": [
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ],
+   [
+    33.252,
+    "fuera del tramo"
+   ],
+   [
+    32.732,
+    "fuera del tramo"
+   ],
+   [
+    32.216,
+    "fuera del tramo"
+   ],
+   [
+    25.21,
+    "puerta"
+   ],
+   [
+    24.828,
+    "puerta"
+   ],
+   [
+    11.881,
+    "puerta"
+   ],
+   [
+    11.534,
+    "puerta"
+   ],
+   [
+    -0.059,
+    "puerta"
+   ],
+   [
+    -0.461,
+    "puerta"
+   ],
+   [
+    -11.845,
+    "puerta"
+   ],
+   [
+    -26.341,
+    "puerta"
+   ],
+   [
+    -26.78,
+    "puerta"
+   ]
+  ]
+ },
+ "ventanillas_de_puerta": {
+  "L_25.02": 2,
+  "L_11.71": 2,
+  "L_-0.26": 2,
+  "L_-11.67": 1,
+  "L_-26.57": 2,
+  "R_25.02": 2,
+  "R_11.71": 2,
+  "R_-0.26": 2,
+  "R_-11.67": 1,
+  "R_-26.57": 2
+ },
+ "puertas_interiores": 16,
+ "puertas_abiertas_enclavadas_despegue_aterrizaje": {
+  "criterio": "CS 25.813(e) y (f): puertas de salas con plazas ocupadas en despegue y aterrizaje, abiertas y enclavadas; hoja corredera alojada en el tabique, sin invadir el pasillo lateral",
+  "puertas": [
+   {
+    "tabique": "MD_Bulkhead_Suite",
+    "sala": "Suite presidencial",
+    "tipo": "corredera",
+    "centro_y_m": 0.0,
+    "recorrido_m": 0.8
+   },
+   {
+    "tabique": "MD_Bulkhead_15.4",
+    "sala": "Despacho presidencial / Sala de conferencias",
+    "tipo": "corredera",
+    "centro_y_m": 0.0,
+    "recorrido_m": 0.8
+   },
+   {
+    "tabique": "MD_Facade_Despacho presidencial_L",
+    "sala": "Despacho presidencial",
+    "tipo": "corredera",
+    "centro_s_doc_m": 12.75,
+    "recorrido_x_m": -0.795
+   },
+   {
+    "tabique": "MD_Facade_Despacho presidencial_R",
+    "sala": "Despacho presidencial",
+    "tipo": "corredera",
+    "centro_s_doc_m": 12.75,
+    "recorrido_x_m": -0.795
+   },
+   {
+    "tabique": "MD_Facade_Sala de conferencias_L",
+    "sala": "Sala de conferencias",
+    "tipo": "corredera",
+    "centro_s_doc_m": 18.2,
+    "recorrido_x_m": -0.795
+   },
+   {
+    "tabique": "MD_Facade_Sala de conferencias_R",
+    "sala": "Sala de conferencias",
+    "tipo": "corredera",
+    "centro_s_doc_m": 18.2,
+    "recorrido_x_m": -0.795
+   },
+   {
+    "tabique": "MD_Facade_Suite médica_L",
+    "sala": "Suite médica",
+    "tipo": "corredera",
+    "centro_s_doc_m": 36.9,
+    "recorrido_x_m": -0.787
+   },
+   {
+    "tabique": "MD_Facade_Suite médica_R",
+    "sala": "Suite médica",
+    "tipo": "corredera",
+    "centro_s_doc_m": 36.9,
+    "recorrido_x_m": -0.787
+   },
+   {
+    "tabique": "MD_Facade_Seguridad_L",
+    "sala": "Seguridad",
+    "tipo": "corredera",
+    "centro_s_doc_m": 43.0,
+    "recorrido_x_m": -0.787
+   },
+   {
+    "tabique": "MD_Facade_Seguridad_R",
+    "sala": "Seguridad",
+    "tipo": "corredera",
+    "centro_s_doc_m": 43.0,
+    "recorrido_x_m": -0.787
+   },
+   {
+    "tabique": "MD_Partition_Medical",
+    "sala": "Suite médica",
+    "tipo": "corredera",
+    "centro_y_m": 0.0,
+    "recorrido_m": 0.8
+   }
+  ]
+ },
+ "append": {
+  "objetos": 1809,
+  "materiales": 114
+ },
+ "plantilla_asiento_m": [
+  0.652,
+  0.565,
+  1.12
+ ],
+ "modelos_externos": {
+  "asiento_business": {
+   "fichero": "ojv_asiento_business/ojv_asiento_business.glb",
+   "dimensiones_m": [
+    0.652,
+    0.565,
+    1.12
+   ],
+   "caras": 23248
+  },
+  "colchon": {
+   "fichero": "ojv_colchon/ojv_colchon.glb",
+   "dimensiones_m": [
+    146.955,
+    99.476,
+    30.014
+   ],
+   "caras": 34368
+  },
+  "mesa_quirofano": {
+   "fichero": "ojv_mesa_exploracion/ojv_mesa_exploracion.glb",
+   "dimensiones_m": [
+    0.939,
+    1.95,
+    0.941
+   ],
+   "caras": 7940
+  },
+  "camilla": {
+   "fichero": "ojv_camilla/ojv_camilla.glb",
+   "dimensiones_m": [
+    2.0,
+    0.899,
+    1.121
+   ],
+   "caras": 1552
+  },
+  "monitor_medico": {
+   "fichero": "ojv_monitor_medico/ojv_monitor_medico.glb",
+   "dimensiones_m": [
+    0.612,
+    0.633,
+    1.3
+   ],
+   "caras": 4921
+  },
+  "bombona_oxigeno": {
+   "fichero": "ojv_bombona_oxigeno/ojv_bombona_oxigeno.glb",
+   "dimensiones_m": [
+    0.271,
+    0.271,
+    0.9
+   ],
+   "caras": 2070
+  },
+  "mesa_reuniones": {
+   "fichero": "ojv_mesa_reuniones/ojv_mesa_reuniones.glb",
+   "dimensiones_m": [
+    2.0,
+    0.95,
+    0.735
+   ],
+   "caras": 38992
+  },
+  "silla_oficina": {
+   "fichero": "oga_office_chair/Office_Chair/Office_Chair.fbx",
+   "dimensiones_m": [
+    0.543,
+    0.552,
+    1.014
+   ],
+   "caras": 2812
+  },
+  "television": {
+   "fichero": "ojv_television/ojv_television.glb",
+   "dimensiones_m": [
+    0.102,
+    1.6,
+    0.98
+   ],
+   "caras": 2538
+  },
+  "sillon_presidencial": {
+   "fichero": "mid_century_lounge_chair/mid_century_lounge_chair.gltf",
+   "dimensiones_m": [
+    1.19,
+    1.009,
+    1.169
+   ],
+   "caras": 6148
+  },
+  "escritorio": {
+   "fichero": "metal_office_desk/metal_office_desk.gltf",
+   "dimensiones_m": [
+    0.947,
+    2.0,
+    0.788
+   ],
+   "caras": 6898
+  },
+  "butaca_clasica": {
+   "fichero": "ArmChair_01/ArmChair_01.gltf",
+   "dimensiones_m": [
+    0.766,
+    0.848,
+    1.065
+   ],
+   "caras": 5626
+  },
+  "sofa_clasico": {
+   "fichero": "Sofa_01/Sofa_01.gltf",
+   "dimensiones_m": [
+    0.658,
+    1.571,
+    0.797
+   ],
+   "caras": 4101
+  },
+  "mesa_baja": {
+   "fichero": "modern_coffee_table_01/modern_coffee_table_01.gltf",
+   "dimensiones_m": [
+    0.6,
+    1.202,
+    0.39
+   ],
+   "caras": 4504
+  },
+  "armario_ropero": {
+   "fichero": "ojv_armario_ropero/ojv_armario_ropero.glb",
+   "dimensiones_m": [
+    0.82,
+    1.35,
+    1.969
+   ],
+   "caras": 2432
+  },
+  "armario_metalico": {
+   "fichero": "ojv_armario_metalico/ojv_armario_metalico.glb",
+   "dimensiones_m": [
+    0.575,
+    1.13,
+    1.993
+   ],
+   "caras": 4579
+  },
+  "cama": {
+   "fichero": "ojv_cama_chelsea/ojv_cama_chelsea.glb",
+   "dimensiones_m": [
+    2.05,
+    1.691,
+    0.941
+   ],
+   "caras": 119770
+  },
+  "mesilla": {
+   "fichero": "ojv_mesilla_clasica/ojv_mesilla_clasica.glb",
+   "dimensiones_m": [
+    0.373,
+    0.364,
+    0.66
+   ],
+   "caras": 93378
+  },
+  "puf": {
+   "fichero": "Ottoman_01/Ottoman_01.gltf",
+   "dimensiones_m": [
+    0.885,
+    0.621,
+    0.624
+   ],
+   "caras": 4240
+  },
+  "sofa_capitone": {
+   "fichero": "sofa_02/sofa_02.gltf",
+   "dimensiones_m": [
+    0.818,
+    1.807,
+    0.709
+   ],
+   "caras": 2728
+  },
+  "monitor": {
+   "fichero": "ojv_monitor_dell/ojv_monitor_dell.glb",
+   "dimensiones_m": [
+    0.18,
+    0.54,
+    0.43
+   ],
+   "caras": 884
+  },
+  "teclado": {
+   "fichero": "ojv_teclado_raton/ojv_teclado_raton.glb",
+   "dimensiones_m": [
+    0.185,
+    0.62,
+    0.038
+   ],
+   "caras": 13121
+  },
+  "velador": {
+   "fichero": "ojv_mesa_velador/ojv_mesa_velador.glb",
+   "dimensiones_m": [
+    0.498,
+    0.5,
+    0.42
+   ],
+   "caras": 15240
+  },
+  "armario_cajones": {
+   "fichero": "drawer_cabinet/drawer_cabinet.gltf",
+   "dimensiones_m": [
+    0.488,
+    1.141,
+    1.881
+   ],
+   "caras": 26406
+  },
+  "cabina_mandos": {
+   "fichero": "ojv_cabina_a350/ojv_cabina_a350_recorte.glb",
+   "dimensiones_m": [
+    2.086,
+    2.319,
+    1.385
+   ],
+   "caras": 31955
+  },
+  "asiento_piloto": {
+   "fichero": "ojv_asiento_piloto_v2/modelo.glb",
+   "dimensiones_m": [
+    0.877,
+    0.758,
+    1.25
+   ],
+   "caras": 173427
+  },
+  "litera": {
+   "fichero": "ojv_litera/ojv_litera.glb",
+   "dimensiones_m": [
+    2.106,
+    0.935,
+    1.792
+   ],
+   "caras": 2328,
+   "escala_en_descanso": 0.875
+  },
+  "mesa_trabajo": {
+   "fichero": "ojv_mesa_ascend/ojv_mesa_ascend.glb",
+   "dimensiones_m": [
+    1.4,
+    0.62,
+    0.74
+   ],
+   "caras": 43520
+  },
+  "bastidor": {
+   "fichero": "ojv_bastidor/ojv_bastidor.glb",
+   "dimensiones_m": [
+    0.485,
+    0.485,
+    1.5
+   ],
+   "caras": 744
+  },
+  "deco_made_in_heaven": {
+   "fichero": "mmd_deco_made_in_heaven/modelo.pmx",
+   "dimensiones_m": [
+    0.238,
+    0.143,
+    0.28
+   ],
+   "caras": 9086
+  },
+  "deco_dio": {
+   "fichero": "ojv_deco_dio/modelo.glb",
+   "dimensiones_m": [
+    0.145,
+    0.112,
+    0.22
+   ],
+   "caras": 37517
+  },
+  "deco_jonathan": {
+   "fichero": "ojv_deco_jonathan/modelo.glb",
+   "dimensiones_m": [
+    0.126,
+    0.106,
+    0.23
+   ],
+   "caras": 11936
+  },
+  "deco_abbacchio": {
+   "fichero": "ojv_deco_abbacchio/modelo.glb",
+   "dimensiones_m": [
+    0.076,
+    0.07,
+    0.22
+   ],
+   "caras": 9706
+  },
+  "deco_jolyne": {
+   "fichero": "ojv_deco_jolyne/modelo.glb",
+   "dimensiones_m": [
+    0.103,
+    0.079,
+    0.22
+   ],
+   "caras": 16075
+  },
+  "deco_pucci": {
+   "fichero": "ojv_deco_pucci_p6/modelo.glb",
+   "dimensiones_m": [
+    0.076,
+    0.077,
+    0.22
+   ],
+   "caras": 9184
+  },
+  "deco_gyro": {
+   "fichero": "ojv_deco_gyro/modelo.glb",
+   "dimensiones_m": [
+    0.075,
+    0.109,
+    0.22
+   ],
+   "caras": 17325
+  },
+  "deco_echoes_act3": {
+   "fichero": "ojv_deco_echoes_act3/modelo.glb",
+   "dimensiones_m": [
+    0.063,
+    0.1,
+    0.15
+   ],
+   "caras": 170254
+  },
+  "deco_iggy": {
+   "fichero": "ojv_deco_iggy/modelo.glb",
+   "dimensiones_m": [
+    0.06,
+    0.114,
+    0.118
+   ],
+   "caras": 65758
+  },
+  "deco_fumo_jotaro": {
+   "fichero": "ojv_deco_fumo_jotaro/modelo.glb",
+   "dimensiones_m": [
+    0.176,
+    0.194,
+    0.3
+   ],
+   "caras": 673192
+  },
+  "deco_trump_sentado": {
+   "fichero": "ojv_deco_trump_sentado/modelo.glb",
+   "dimensiones_m": [
+    5.574,
+    4.768,
+    10.0
+   ],
+   "caras": 72835
+  }
+ },
+ "mobiliario_vc25a": {
+  "piezas": 598,
+  "grupos": 96,
+  "colocados": 0,
+  "descartes_de_pieza": {
+   "fuera de la cabina en el asset": 5,
+   "estructura del VC-25A (sustituida)": 735,
+   "paneles y puertas delgados": 11,
+   "divisiones altas": 1,
+   "elementos de techo": 10
+  },
+  "grupos_retirados": {
+   "zona rehecha: Sala de conferencias": 2,
+   "zona rehecha: Despacho presidencial": 4,
+   "zona rehecha: Seguridad": 11,
+   "zona rehecha: Prensa y acompañantes": 4,
+   "zona rehecha: Descanso de relevo": 9,
+   "zona rehecha: Cocina central y aseos": 1,
+   "zona rehecha: Estado mayor": 46,
+   "zona rehecha: Escalera y cocina delantera": 2,
+   "zona rehecha: Suite médica": 11,
+   "zona rehecha: Puerta 3": 1,
+   "zona rehecha: Suite presidencial": 4,
+   "zona rehecha: Puerta 2": 1
+  }
+ },
+ "contenedores_bodega_trasera": {
+  "tipo": "AKE (LD-3)",
+  "numero": 6,
+  "base_m": 1.562,
+  "anchura_m": 2.007,
+  "altura_m": 1.626,
+  "fondo_m": 1.534,
+  "altura_chaflan_m_hipotesis": 0.66
+ },
+ "zonas_completadas": {
+  "Descanso de relevo": {
+   "asientos": 16,
+   "paso_m": 1.506,
+   "literas_sobre_techo": 12
+  },
+  "Prensa y acompañantes": {
+   "asientos": 12,
+   "paso_m": 0.976
+  },
+  "Suite médica": {
+   "plazas": 4,
+   "camillas": 2,
+   "mesa_quirofano": 1,
+   "monitor": 1,
+   "oxigeno": 1,
+   "antesala_m": 2.2
+  },
+  "mobiliario_de_diseño": {
+   "Sala de conferencias": "mesa de juntas 3.0 x 1.1 m y 10 sillas de oficina",
+   "Despacho presidencial": "escritorio, sillón de dirección, 2 butacas, sofá y mesa baja",
+   "Suite presidencial": "cama de matrimonio tapizada, 2 mesillas, puf y sofá capitoné",
+   "Centro de comunicaciones": "8 puestos con mesa, 2 monitores de 23 pulgadas, teclado, ratón y silla de oficina",
+   "Estado mayor": "6 escritorios enfrentados (12 puestos con monitor, teclado y ratón) y mesa de reuniones con 8 sillas",
+   "Seguridad": "3 grupos club de 4 asientos con 2 veladores y 2 armarios"
+  },
+  "asientos_TCP": 10,
+  "cabina_de_vuelo": "panel A350 recortado a escala 0.80 y bancada de 1.71 m",
+  "Descanso de tripulación de vuelo": {
+   "objetos_litera": [
+    "UD_Bunk_L",
+    "UD_Bunk_R"
+   ],
+   "niveles_por_litera": 2,
+   "plazas": 4,
+   "altura_litera_m": 1.568
+  }
+ },
+ "verificacion": {
+  "vertices_fuera_de_la_piel": {},
+  "muestras_fuera": {},
+  "candidatas_coplanarias_descartadas": {
+   "MD_Window_Glass_L / MD_Window_Bezels_L": 3,
+   "MD_Window_Glass_R / MD_Window_Bezels_R": 2,
+   "MD_Sidewall_L / MD_Window_Bezels_L": 9,
+   "MD_Sidewall_R / MD_Window_Bezels_R": 10,
+   "UD_Sidewall_L / UD_Window_Bezels_L": 30,
+   "UD_Sidewall_R / UD_Window_Bezels_R": 27,
+   "UD_Window_Glass_L / UD_Window_Bezels_L": 6,
+   "UD_Window_Glass_R / UD_Window_Bezels_R": 10,
+   "UD_Comms_Desk_2R / UD_Comms_Keyboard_2R": 2,
+   "MD_Bunk_LR1 / MD_Bunk_Mattress_LR1": 2,
+   "MD_Staff_Desk_1L / MD_Staff_Keyboard_1Lb": 1,
+   "MD_Staff_Desk_1L / MD_Staff_Keyboard_1La": 1,
+   "MD_Staff_Desk_2L / MD_Staff_Keyboard_2Lb": 4,
+   "UD_Instrument_Panel / UD_Instrument_Panel_Base_R": 4,
+   "UD_Instrument_Panel / UD_Instrument_Panel_Base_L": 4
+  },
+  "caras_coplanarias_solapadas": {},
+  "muebles_que_cortan_estructura": {},
+  "muebles_que_se_cortan": [],
+  "muebles_en_pasillos": [],
+  "muebles_en_salida_superior": [],
+  "transformaciones_no_aplicadas": []
+ },
+ "objetos": {
+  "estructura": 80,
+  "mobiliario": 261,
+  "caras_totales": 3819428
+ },
+ "colecciones": {
+  "AF1_Interior_Walls": [
+   "Walls_Upper_deck",
+   "Walls_Main_deck",
+   "Walls_Lower_deck"
+  ],
+  "AF1_Furniture": [
+   "Furniture_Upper_deck",
+   "Furniture_Main_deck",
+   "Furniture_Lower_deck"
+  ]
+ },
+ "poses_figuras": {
+  "deco_dio": {
+   "pose": "mano_en_la_cara",
+   "metodo": "giro de malla por segmentos (hombro, codo, cuello, cintura)",
+   "brazo_inicial_bajo_horizontal_deg": 30.9
+  },
+  "deco_jonathan": {
+   "pose": "senala",
+   "metodo": "giro de malla por segmentos (hombro, codo, cuello, cintura)",
+   "brazo_inicial_bajo_horizontal_deg": 1.1
+  },
+  "deco_abbacchio": {
+   "pose": "brazos_cruzados",
+   "metodo": "giro de malla por segmentos (hombro, codo, cuello, cintura)",
+   "brazo_inicial_bajo_horizontal_deg": 1.6
+  },
+  "deco_pucci": {
+   "pose": "brazo_en_alto",
+   "metodo": "giro de malla por segmentos (hombro, codo, cuello, cintura)",
+   "brazo_inicial_bajo_horizontal_deg": 2.1
+  },
+  "deco_gyro": {
+   "pose": "sombrero",
+   "metodo": "giro de malla por segmentos (hombro, codo, cuello, cintura)",
+   "brazo_inicial_bajo_horizontal_deg": 0.1
+  }
+ },
+ "decoracion": {
+  "objetos": [
+   {
+    "nombre": "Deco_Figure_1",
+    "tipo": "figura",
+    "sala": "Sala de conferencias",
+    "soporte": "MD_Conference_Table",
+    "s": [
+     19.236,
+     19.473
+    ],
+    "y": [
+     -0.09,
+     0.053
+    ],
+    "z": [
+     1.024,
+     1.304
+    ],
+    "modelo": "mmd_deco_made_in_heaven/modelo.pmx"
+   },
+   {
+    "nombre": "Deco_Figure_2",
+    "tipo": "figura",
+    "sala": "Sala de conferencias",
+    "soporte": "MD_Conference_Table",
+    "s": [
+     18.761,
+     18.873
+    ],
+    "y": [
+     -0.37,
+     -0.225
+    ],
+    "z": [
+     1.024,
+     1.244
+    ],
+    "modelo": "ojv_deco_dio/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_3",
+    "tipo": "figura",
+    "sala": "Sala de conferencias",
+    "soporte": "MD_Conference_Table",
+    "s": [
+     18.167,
+     18.273
+    ],
+    "y": [
+     0.23,
+     0.356
+    ],
+    "z": [
+     1.024,
+     1.254
+    ],
+    "modelo": "ojv_deco_jonathan/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_4",
+    "tipo": "figura",
+    "sala": "Sala de conferencias",
+    "soporte": "MD_Conference_Table",
+    "s": [
+     17.643,
+     17.713
+    ],
+    "y": [
+     -0.33,
+     -0.254
+    ],
+    "z": [
+     1.024,
+     1.244
+    ],
+    "modelo": "ojv_deco_abbacchio/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_5",
+    "tipo": "figura",
+    "sala": "Sala de conferencias",
+    "soporte": "MD_Conference_Table",
+    "s": [
+     17.034,
+     17.113
+    ],
+    "y": [
+     0.23,
+     0.333
+    ],
+    "z": [
+     1.024,
+     1.244
+    ],
+    "modelo": "ojv_deco_jolyne/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_6",
+    "tipo": "figura",
+    "sala": "Despacho presidencial",
+    "soporte": "MD_Office_Desk",
+    "s": [
+     11.559,
+     11.635
+    ],
+    "y": [
+     0.58,
+     0.657
+    ],
+    "z": [
+     1.065,
+     1.285
+    ],
+    "modelo": "ojv_deco_pucci_p6/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_7",
+    "tipo": "figura",
+    "sala": "Despacho presidencial",
+    "soporte": "MD_Office_Desk",
+    "s": [
+     12.12,
+     12.195
+    ],
+    "y": [
+     0.54,
+     0.649
+    ],
+    "z": [
+     1.065,
+     1.285
+    ],
+    "modelo": "ojv_deco_gyro/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_8",
+    "tipo": "figura",
+    "sala": "Despacho presidencial",
+    "soporte": "MD_Office_Coffee_Table",
+    "s": [
+     14.604,
+     14.667
+    ],
+    "y": [
+     -1.092,
+     -0.992
+    ],
+    "z": [
+     0.668,
+     0.818
+    ],
+    "modelo": "ojv_deco_echoes_act3/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Figure_9",
+    "tipo": "figura",
+    "sala": "Suite presidencial",
+    "soporte": "MD_Suite_Ottoman",
+    "s": [
+     4.498,
+     4.559
+    ],
+    "y": [
+     -0.062,
+     0.052
+    ],
+    "z": [
+     0.901,
+     1.019
+    ],
+    "modelo": "ojv_deco_iggy/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Plush_1",
+    "tipo": "peluche",
+    "sala": "Suite presidencial",
+    "soporte": "MD_Suite_Bed",
+    "s": [
+     2.782,
+     2.958
+    ],
+    "y": [
+     -0.106,
+     0.088
+    ],
+    "z": [
+     0.775,
+     1.075
+    ],
+    "modelo": "ojv_deco_fumo_jotaro/modelo.glb"
+   },
+   {
+    "nombre": "Deco_Poster_1",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_Forward",
+    "soporte": "MD_Bulkhead_Forward",
+    "s": [
+     2.071,
+     2.091
+    ],
+    "y": [
+     -0.58,
+     -0.08
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_01_Exposicion_Araki_Ripples.png",
+    "y_centro_m": -0.33
+   },
+   {
+    "nombre": "Deco_Poster_2",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_21.0",
+    "soporte": "MD_Bulkhead_21.0",
+    "s": [
+     20.801,
+     20.821
+    ],
+    "y": [
+     -2.055,
+     -1.555
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_02_JoJo_Magazine_2022_Invierno.png",
+    "y_centro_m": -1.805
+   },
+   {
+    "nombre": "Deco_Poster_3",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_21.0",
+    "soporte": "MD_Bulkhead_21.0",
+    "s": [
+     20.801,
+     20.821
+    ],
+    "y": [
+     1.22,
+     1.72
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_03_Stone_Ocean_Jolyne.png",
+    "y_centro_m": 1.47
+   },
+   {
+    "nombre": "Deco_Poster_4",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_15.4",
+    "soporte": "MD_Bulkhead_15.4",
+    "s": [
+     15.345,
+     15.365
+    ],
+    "y": [
+     -1.605,
+     -1.105
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_04_Phantom_Blood_Anime.png",
+    "y_centro_m": -1.355
+   },
+   {
+    "nombre": "Deco_Poster_5",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_15.4",
+    "soporte": "MD_Bulkhead_15.4",
+    "s": [
+     15.345,
+     15.365
+    ],
+    "y": [
+     1.095,
+     1.595
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_05_Steel_Ball_Run_Vol1.png",
+    "y_centro_m": 1.345
+   },
+   {
+    "nombre": "Deco_Poster_6",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_10.1",
+    "soporte": "MD_Bulkhead_10.1",
+    "s": [
+     10.08,
+     10.101
+    ],
+    "y": [
+     -2.005,
+     -1.505
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_06_JoJo_Magazine_2022_Primavera.png",
+    "y_centro_m": -1.755
+   },
+   {
+    "nombre": "Deco_Poster_7",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_10.1",
+    "soporte": "MD_Bulkhead_10.1",
+    "s": [
+     10.08,
+     10.101
+    ],
+    "y": [
+     0.645,
+     1.145
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_07_Stardust_Crusaders_Vol2.png",
+    "y_centro_m": 0.895
+   },
+   {
+    "nombre": "Deco_Poster_8",
+    "tipo": "póster",
+    "sala": "MD_Partition_Staff",
+    "soporte": "MD_Partition_Staff",
+    "s": [
+     23.297,
+     23.317
+    ],
+    "y": [
+     -1.855,
+     -1.355
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_08_JoJoLands_Ultra_Jump.png",
+    "y_centro_m": -1.605
+   },
+   {
+    "nombre": "Deco_Poster_9",
+    "tipo": "póster",
+    "sala": "MD_Partition_Staff",
+    "soporte": "MD_Partition_Staff",
+    "s": [
+     23.297,
+     23.317
+    ],
+    "y": [
+     1.37,
+     1.87
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_09_Jotaro_Kakyoin.png",
+    "y_centro_m": 1.62
+   },
+   {
+    "nombre": "Deco_Poster_10",
+    "tipo": "póster",
+    "sala": "MD_Partition_Press",
+    "soporte": "MD_Partition_Press",
+    "s": [
+     54.597,
+     54.618
+    ],
+    "y": [
+     -1.105,
+     -0.605
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_10_Battle_Tendency_Anime.png",
+    "y_centro_m": -0.855
+   },
+   {
+    "nombre": "Deco_Poster_11",
+    "tipo": "póster",
+    "sala": "UD_Bulkhead_Aft",
+    "soporte": "UD_Bulkhead_Aft",
+    "s": [
+     22.35,
+     22.371
+    ],
+    "y": [
+     -1.3,
+     -0.8
+    ],
+    "z": [
+     3.926,
+     4.676
+    ],
+    "imagen": "Deco_Poster_11_Stardust_Crusaders_Grupo.png",
+    "y_centro_m": -1.05
+   },
+   {
+    "nombre": "Deco_Poster_12",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_Forward",
+    "soporte": "MD_Bulkhead_Forward",
+    "s": [
+     2.071,
+     2.091
+    ],
+    "y": [
+     0.07,
+     0.57
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_12_Diamond_Morioh_Anime.png",
+    "y_centro_m": 0.32
+   },
+   {
+    "nombre": "Deco_Poster_13",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_10.1",
+    "soporte": "MD_Bulkhead_10.1",
+    "s": [
+     10.08,
+     10.101
+    ],
+    "y": [
+     -1.355,
+     -0.455
+    ],
+    "z": [
+     1.425,
+     2.025
+    ],
+    "imagen": "Deco_Poster_13_Diamond_Manga_Panoramica.png",
+    "y_centro_m": -0.905
+   },
+   {
+    "nombre": "Deco_Poster_14",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_10.1",
+    "soporte": "MD_Bulkhead_10.1",
+    "s": [
+     10.08,
+     10.101
+    ],
+    "y": [
+     1.295,
+     1.795
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_14_Diamond_Is_Unbreakable_Anime.png",
+    "y_centro_m": 1.545
+   },
+   {
+    "nombre": "Deco_Poster_15",
+    "tipo": "póster",
+    "sala": "MD_Partition_Press",
+    "soporte": "MD_Partition_Press",
+    "s": [
+     54.597,
+     54.618
+    ],
+    "y": [
+     -0.455,
+     0.045
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_15_Golden_Wind_Vol7.png",
+    "y_centro_m": -0.205
+   },
+   {
+    "nombre": "Deco_Poster_16",
+    "tipo": "póster",
+    "sala": "UD_Bulkhead_Aft",
+    "soporte": "UD_Bulkhead_Aft",
+    "s": [
+     22.35,
+     22.371
+    ],
+    "y": [
+     -0.65,
+     0.25
+    ],
+    "z": [
+     4.001,
+     4.601
+    ],
+    "imagen": "Deco_Poster_16_Golden_Wind_Anime.png",
+    "y_centro_m": -0.2
+   },
+   {
+    "nombre": "Deco_Poster_17",
+    "tipo": "póster",
+    "sala": "MD_Partition_Press",
+    "soporte": "MD_Partition_Press",
+    "s": [
+     54.597,
+     54.618
+    ],
+    "y": [
+     0.195,
+     1.095
+    ],
+    "z": [
+     1.425,
+     2.025
+    ],
+    "imagen": "Deco_Poster_17_Stone_Ocean_Final.png",
+    "y_centro_m": 0.645
+   },
+   {
+    "nombre": "Deco_Poster_18",
+    "tipo": "póster",
+    "sala": "UD_Bulkhead_Aft",
+    "soporte": "UD_Bulkhead_Aft",
+    "s": [
+     22.35,
+     22.371
+    ],
+    "y": [
+     0.4,
+     1.3
+    ],
+    "z": [
+     4.001,
+     4.601
+    ],
+    "imagen": "Deco_Poster_18_Stone_Ocean_Anime.png",
+    "y_centro_m": 0.85
+   },
+   {
+    "nombre": "Deco_Poster_19",
+    "tipo": "póster",
+    "sala": "MD_Bulkhead_21.0",
+    "soporte": "MD_Bulkhead_21.0",
+    "s": [
+     20.801,
+     20.821
+    ],
+    "y": [
+     -1.405,
+     -0.905
+    ],
+    "z": [
+     1.35,
+     2.1
+    ],
+    "imagen": "Deco_Poster_19_Steel_Ball_Run_Contraportada.png",
+    "y_centro_m": -1.155
+   },
+   {
+    "nombre": "Deco_Flagpole",
+    "tipo": "mástil",
+    "sala": "Suite presidencial",
+    "soporte": null,
+    "s": [
+     4.7,
+     5.04
+    ],
+    "y": [
+     1.38,
+     1.72
+    ],
+    "z": [
+     0.277,
+     2.435
+    ]
+   },
+   {
+    "nombre": "Deco_Flag_US",
+    "tipo": "bandera",
+    "sala": "Suite presidencial",
+    "soporte": "Deco_Flagpole",
+    "s": [
+     4.89,
+     6.03
+    ],
+    "y": [
+     1.5,
+     1.6
+    ],
+    "z": [
+     1.655,
+     2.295
+    ]
+   },
+   {
+    "nombre": "Deco_Figure_Exterior",
+    "tipo": "figura",
+    "sala": "Exterior: ala izquierda",
+    "soporte": "wing",
+    "s": [
+     24.414,
+     29.988
+    ],
+    "y": [
+     4.316,
+     9.084
+    ],
+    "z": [
+     -2.12,
+     7.88
+    ],
+    "modelo": "ojv_deco_trump_sentado/modelo.glb"
+   }
+  ],
+  "tapizados": {},
+  "descartes": [],
+  "patrones": {
+   "pared Suite presidencial: MD_Sidewall_L": 2665,
+   "pared Suite presidencial: MD_Sidewall_R": 2665,
+   "pared Suite presidencial: MD_Bulkhead_Forward": 1,
+   "pared Suite presidencial: MD_Bulkhead_Suite": 3,
+   "pared Despacho presidencial: MD_Bulkhead_10.1": 1,
+   "pared Despacho presidencial: MD_Bulkhead_15.4": 3,
+   "pared Despacho presidencial: MD_Facade_Despacho presidencial_L": 3,
+   "pared Despacho presidencial: MD_Facade_Despacho presidencial_R": 3,
+   "pared Despacho presidencial: MD_Facade_Sala de conferencias_L": 1,
+   "pared Despacho presidencial: MD_Facade_Sala de conferencias_R": 1,
+   "pared Sala de conferencias: MD_Bulkhead_15.4": 3,
+   "pared Sala de conferencias: MD_Facade_Despacho presidencial_L": 1,
+   "pared Sala de conferencias: MD_Facade_Despacho presidencial_R": 1,
+   "pared Sala de conferencias: MD_Bulkhead_21.0": 1,
+   "pared Sala de conferencias: MD_Facade_Sala de conferencias_L": 3,
+   "pared Sala de conferencias: MD_Facade_Sala de conferencias_R": 3
+  },
+  "suelos_zonas": {
+   "materiales": {
+    "Deco_Suelo_Ejecutiva": {
+     "color": "#c9a66b",
+     "motivo": "rombos"
+    },
+    "Deco_Suelo_Conferencias": {
+     "color": "#e2cf9f",
+     "motivo": "rombos"
+    },
+    "Deco_Suelo_Estado_mayor": {
+     "color": "#7f9db5",
+     "motivo": "emblemas"
+    },
+    "Deco_Suelo_Medica": {
+     "color": "#d8a39e",
+     "motivo": "circulos_cruces"
+    },
+    "Deco_Suelo_Seguridad": {
+     "color": "#b8b585",
+     "motivo": "cuadrados"
+    },
+    "Deco_Suelo_Descanso": {
+     "color": "#9fc0a6",
+     "motivo": "gotas"
+    },
+    "Deco_Suelo_Prensa": {
+     "color": "#b7a6c8",
+     "motivo": "circulos_cruces"
+    },
+    "Deco_Suelo_Comunicaciones": {
+     "color": "#a8bfd1",
+     "motivo": "emblemas"
+    },
+    "Deco_Suelo_Cabina_de_vuelo": {
+     "color": "#a3a3a3",
+     "motivo": "cuadrados"
+    },
+    "Deco_Suelo_Servicio": {
+     "color": "#d9d6d0",
+     "motivo": "gotas"
+    },
+    "Deco_Suelo_Equipos_C3": {
+     "color": "#6f9088",
+     "motivo": "liso"
+    },
+    "Deco_Suelo_Bodega_trasera": {
+     "color": "#7d766a",
+     "motivo": "liso"
+    },
+    "Deco_Suelo_Servicio_inferior": {
+     "color": "#8c877f",
+     "motivo": "liso"
+    }
+   },
+   "neutro": "AF1_Carpet (principal y superior), AF1_Hold_Floor (inferior)",
+   "tesela_m": 1.2,
+   "caras": {
+    "UD_Floor": {
+     "Deco_Suelo_Descanso": 1438,
+     "Deco_Suelo_Comunicaciones": 6648,
+     "Deco_Suelo_Cabina_de_vuelo": 1188,
+     "Deco_Suelo_Servicio": 862
+    },
+    "MD_Floor": {
+     "Deco_Suelo_Ejecutiva": 6036,
+     "Deco_Suelo_Conferencias": 2904,
+     "Deco_Suelo_Estado_mayor": 6438,
+     "Deco_Suelo_Medica": 2420,
+     "Deco_Suelo_Seguridad": 2464,
+     "Deco_Suelo_Descanso": 4408,
+     "Deco_Suelo_Prensa": 3678,
+     "Deco_Suelo_Servicio": 2355
+    },
+    "LD_Floor_1": {
+     "Deco_Suelo_Equipos_C3": 3132,
+     "Deco_Suelo_Servicio_inferior": 1168
+    },
+    "LD_Floor_2": {
+     "Deco_Suelo_Bodega_trasera": 1476,
+     "Deco_Suelo_Servicio_inferior": 2066
+    }
+   },
+   "recoloreados": [
+    "AF1_Gal_Floor",
+    "AF1_Lav_Floor"
+   ]
+  },
+  "bandera": {
+   "s_mastil_m": 4.87,
+   "y_mastil_m": 1.55,
+   "alto_mastil_m": 2.05,
+   "bandera_m": [
+    0.6,
+    1.14
+   ],
+   "ondea_hacia": "popa",
+   "fuente": "Executive Order 10834 (1959); 4 U.S.C. §1-2"
+  },
+  "figura_exterior": {
+   "objeto": "Deco_Figure_Exterior",
+   "y_m": 6.7,
+   "x_borde_ataque_m": 7.67,
+   "s_borde_ataque_m": 26.791,
+   "z_asiento_m": 0.796,
+   "alto_m": 10.0,
+   "rodillas_delante_del_borde_m": 1.35,
+   "y_figura_m": [
+    4.316,
+    9.084
+   ],
+   "z_figura_m": [
+    -2.12,
+    7.88
+   ],
+   "cruces_con_el_avion": []
+  },
+  "verificacion": {
+   "cortan_estructura_o_muebles": [],
+   "en_pasillos": [],
+   "en_salida_superior": [],
+   "en_huecos_de_puerta": []
+  }
+ },
+ "librea": {
+  "fuente": "texture_made_in_heaven.png",
+  "textura": "texture_made_in_heaven_aberturas.png",
+  "capa_editable": "aberturas_librea_4096.png",
+  "resolucion_px": 4096,
+  "ventana_exterior_m": [
+   0.24,
+   0.34
+  ],
+  "puertas": [
+   {
+    "nombre": "Puerta 1",
+    "lado": "babor",
+    "s_delantero": 8.901,
+    "s_trasero": 9.981,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 2",
+    "lado": "babor",
+    "s_delantero": 22.212,
+    "s_trasero": 23.292,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 3",
+    "lado": "babor",
+    "s_delantero": 34.18,
+    "s_trasero": 35.26,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 4",
+    "lado": "babor",
+    "s_delantero": 45.587,
+    "s_trasero": 46.667,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 5",
+    "lado": "babor",
+    "s_delantero": 60.488,
+    "s_trasero": 61.568,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Salida de la cubierta superior",
+    "lado": "babor",
+    "s_delantero": 14.57,
+    "s_trasero": 15.75,
+    "z_umbral": 2.851,
+    "z_dintel": 4.801
+   },
+   {
+    "nombre": "Puerta 1",
+    "lado": "estribor",
+    "s_delantero": 8.901,
+    "s_trasero": 9.981,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 2",
+    "lado": "estribor",
+    "s_delantero": 22.212,
+    "s_trasero": 23.292,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 3",
+    "lado": "estribor",
+    "s_delantero": 34.18,
+    "s_trasero": 35.26,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 4",
+    "lado": "estribor",
+    "s_delantero": 45.587,
+    "s_trasero": 46.667,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Puerta 5",
+    "lado": "estribor",
+    "s_delantero": 60.488,
+    "s_trasero": 61.568,
+    "z_umbral": 0.275,
+    "z_dintel": 2.215
+   },
+   {
+    "nombre": "Salida de la cubierta superior",
+    "lado": "estribor",
+    "s_delantero": 14.57,
+    "s_trasero": 15.75,
+    "z_umbral": 2.851,
+    "z_dintel": 4.801
+   },
+   {
+    "nombre": "Carga delantera",
+    "lado": "estribor",
+    "s_delantero": 11.931,
+    "s_trasero": 14.715,
+    "z_umbral": -1.967,
+    "z_dintel": 0.072
+   },
+   {
+    "nombre": "Carga trasera",
+    "lado": "estribor",
+    "s_delantero": 49.257,
+    "s_trasero": 52.044,
+    "z_umbral": -1.967,
+    "z_dintel": 0.072
+   },
+   {
+    "nombre": "Granel",
+    "lado": "estribor",
+    "s_delantero": 53.682,
+    "s_trasero": 54.84,
+    "z_umbral": -1.589,
+    "z_dintel": -0.303
+   }
+  ],
+  "ventanas": {
+   "principal_izquierdo": {
+    "cabina": [
+     2.723,
+     3.255,
+     3.762,
+     4.286,
+     4.823,
+     5.339,
+     5.816,
+     6.334,
+     6.849,
+     7.367,
+     7.881,
+     11.454,
+     11.97,
+     12.496,
+     13.005,
+     13.528,
+     14.035,
+     14.557,
+     15.042,
+     15.548,
+     16.094,
+     16.611,
+     17.127,
+     17.636,
+     18.157,
+     18.638,
+     19.153,
+     19.669,
+     20.186,
+     20.701,
+     21.218,
+     25.305,
+     25.821,
+     26.337,
+     26.868,
+     27.387,
+     27.902,
+     28.419,
+     28.929,
+     29.468,
+     29.982,
+     31.015,
+     32.047,
+     33.08,
+     36.32,
+     36.838,
+     37.352,
+     37.889,
+     38.403,
+     38.919,
+     39.43,
+     39.949,
+     40.482,
+     40.999,
+     41.514,
+     42.028,
+     42.546,
+     43.062,
+     43.579,
+     47.663,
+     48.18,
+     48.695,
+     49.214,
+     49.724,
+     50.245,
+     50.761,
+     51.28,
+     51.792,
+     52.308,
+     52.824,
+     53.341,
+     53.855,
+     54.372,
+     54.904,
+     55.422,
+     55.935,
+     56.45,
+     56.97,
+     57.485,
+     57.996,
+     58.518,
+     59.03,
+     59.565
+    ],
+    "ventanilla_de_puerta": [
+     9.251,
+     9.633,
+     22.58,
+     22.927,
+     34.52,
+     34.921,
+     46.305,
+     60.802,
+     61.241
+    ],
+    "sin_hueco_interior": [
+     1.209,
+     1.729,
+     2.244
+    ],
+    "omitida_por_puerta": [],
+    "sin_piel": []
+   },
+   "principal_derecho": {
+    "cabina": [
+     2.723,
+     3.255,
+     3.762,
+     4.286,
+     4.823,
+     5.339,
+     5.816,
+     6.334,
+     6.849,
+     7.367,
+     7.881,
+     11.454,
+     11.97,
+     12.496,
+     13.005,
+     13.528,
+     14.035,
+     14.557,
+     15.042,
+     15.548,
+     16.094,
+     16.611,
+     17.127,
+     17.636,
+     18.157,
+     18.638,
+     19.153,
+     19.669,
+     20.186,
+     20.701,
+     21.218,
+     25.305,
+     25.821,
+     26.337,
+     26.868,
+     27.387,
+     27.902,
+     28.419,
+     28.929,
+     29.468,
+     29.982,
+     31.015,
+     32.047,
+     33.08,
+     36.32,
+     36.838,
+     37.352,
+     37.889,
+     38.403,
+     38.919,
+     39.43,
+     39.949,
+     40.482,
+     40.999,
+     41.514,
+     42.028,
+     42.546,
+     43.062,
+     43.579,
+     47.663,
+     48.18,
+     48.695,
+     49.214,
+     49.724,
+     50.245,
+     50.761,
+     51.28,
+     51.792,
+     52.308,
+     52.824,
+     53.341,
+     53.855,
+     54.372,
+     54.904,
+     55.422,
+     55.935,
+     56.45,
+     56.97,
+     57.485,
+     57.996,
+     58.518,
+     59.03,
+     59.565
+    ],
+    "ventanilla_de_puerta": [
+     9.251,
+     9.633,
+     22.58,
+     22.927,
+     34.52,
+     34.921,
+     46.305,
+     60.802,
+     61.241
+    ],
+    "sin_hueco_interior": [
+     1.209,
+     1.729,
+     2.244
+    ],
+    "omitida_por_puerta": [],
+    "sin_piel": []
+   },
+   "superior_izquierdo": {
+    "cabina": [
+     9.458,
+     9.975,
+     10.452,
+     10.968,
+     11.486,
+     11.963,
+     12.478,
+     13.002,
+     13.517,
+     14.035,
+     16.095,
+     16.612,
+     17.09,
+     17.606,
+     18.13,
+     18.647,
+     19.16,
+     19.676,
+     20.192,
+     20.669,
+     21.187,
+     21.729
+    ],
+    "ventanilla_de_puerta": [
+     15.009
+    ],
+    "sin_hueco_interior": [
+     22.243,
+     22.757,
+     23.276,
+     23.703,
+     24.129,
+     24.556,
+     24.982,
+     25.409,
+     25.925
+    ],
+    "omitida_por_puerta": [],
+    "sin_piel": []
+   },
+   "superior_derecho": {
+    "cabina": [
+     9.458,
+     9.975,
+     10.452,
+     10.968,
+     11.486,
+     11.963,
+     12.478,
+     13.002,
+     13.517,
+     14.035,
+     16.095,
+     16.612,
+     17.09,
+     17.606,
+     18.13,
+     18.647,
+     19.16,
+     19.676,
+     20.192,
+     20.669,
+     21.187,
+     21.729
+    ],
+    "ventanilla_de_puerta": [
+     15.009
+    ],
+    "sin_hueco_interior": [
+     22.243,
+     22.757,
+     23.276,
+     23.703,
+     24.129,
+     24.556,
+     24.982,
+     25.409,
+     25.925
+    ],
+    "omitida_por_puerta": [],
+    "sin_piel": []
+   }
+  },
+  "ventanas_dentro_de_puertas": [],
+  "materiales_con_librea": [
+   "Material"
+  ]
+ },
+ "radomo_satcom": {
+  "objeto": "SATCOM_Radome_Dorsal",
+  "coleccion": "AF1_Exterior_Antennas",
+  "s_documento_m": [
+   10.6,
+   21.0
+  ],
+  "s_modelo_m": [
+   10.534,
+   20.864
+  ],
+  "longitud_m": 10.33,
+  "anchura_m": 1.4,
+  "altura_sobre_piel_m": 0.55,
+  "espesor_maximo_en": 0.35,
+  "caja_mundo": {
+   "min": [
+    13.596,
+    -0.7,
+    5.142
+   ],
+   "max": [
+    23.927,
+    0.7,
+    5.781
+   ]
+  },
+  "z_piel_en_el_eje_m": [
+   5.231,
+   5.231
+  ],
+  "hipotesis": "cotas de diseño conceptual; referencia de terminal comercial Ku/Ka: Viasat GAT-5530"
+ },
+ "antenas": [
+  {
+   "nombre": "SATCOM_AEHF",
+   "tipo": "terminal SATCOM protegido AEHF",
+   "s_documento_m": [
+    13.111,
+    13.889
+   ],
+   "x_m": [
+    20.66,
+    21.432
+   ],
+   "y_m": [
+    -0.4,
+    0.4
+   ],
+   "z_m": [
+    5.211,
+    5.685
+   ],
+   "aristas_no_variedad": 0,
+   "holgura_min_al_radomo_m": 0.043,
+   "cota_hipotesis": {
+    "antena": "plato",
+    "largo_m": 0.8,
+    "ancho_m": 0.8,
+    "inclinacion_deg": 20.0,
+    "pedestal_alto_m": 0.12
+   }
+  },
+  {
+   "nombre": "SATCOM_KuKa",
+   "tipo": "terminal SATCOM Ku/Ka",
+   "s_documento_m": [
+    17.66,
+    18.34
+   ],
+   "x_m": [
+    16.239,
+    16.914
+   ],
+   "y_m": [
+    -0.175,
+    0.175
+   ],
+   "z_m": [
+    5.211,
+    5.58
+   ],
+   "aristas_no_variedad": 0,
+   "holgura_min_al_radomo_m": 0.035,
+   "cota_hipotesis": {
+    "antena": "panel",
+    "largo_m": 0.7,
+    "ancho_m": 0.35,
+    "inclinacion_deg": 20.0,
+    "pedestal_alto_m": 0.06
+   }
+  },
+  {
+   "nombre": "Antena_VHF_Ventral_1",
+   "tipo": "pala VHF",
+   "s_documento_m": [
+    19.305,
+    19.817
+   ],
+   "x_m": [
+    14.771,
+    15.28
+   ],
+   "y_m": [
+    -0.032,
+    0.032
+   ],
+   "z_m": [
+    -2.873,
+    -2.507
+   ],
+   "aristas_no_variedad": 0
+  },
+  {
+   "nombre": "Antena_VHF_Dorsal_1",
+   "tipo": "pala VHF",
+   "s_documento_m": [
+    48.385,
+    48.88
+   ],
+   "x_m": [
+    -14.318,
+    -13.809
+   ],
+   "y_m": [
+    -0.032,
+    0.032
+   ],
+   "z_m": [
+    4.177,
+    4.544
+   ],
+   "aristas_no_variedad": 0
+  },
+  {
+   "nombre": "Antena_UHF_Dorsal_2",
+   "tipo": "pala UHF",
+   "s_documento_m": [
+    57.369,
+    57.744
+   ],
+   "x_m": [
+    -23.427,
+    -23.042
+   ],
+   "y_m": [
+    -0.024,
+    0.024
+   ],
+   "z_m": [
+    4.177,
+    4.455
+   ],
+   "aristas_no_variedad": 0
+  },
+  {
+   "nombre": "Antena_VHF_Ventral_2",
+   "tipo": "pala VHF",
+   "s_documento_m": [
+    49.644,
+    50.139
+   ],
+   "x_m": [
+    -15.611,
+    -15.103
+   ],
+   "y_m": [
+    -0.032,
+    0.032
+   ],
+   "z_m": [
+    -2.777,
+    -2.411
+   ],
+   "aristas_no_variedad": 0
+  },
+  {
+   "nombre": "Antena_UHF_Dorsal_1",
+   "tipo": "pala UHF",
+   "s_documento_m": [
+    44.086,
+    45.998
+   ],
+   "x_m": [
+    -11.37,
+    -9.489
+   ],
+   "y_m": [
+    -0.301,
+    0.301
+   ],
+   "z_m": [
+    4.12,
+    4.329
+   ],
+   "aristas_no_variedad": 0
+  },
+  {
+   "nombre": "Antena_HF",
+   "tipo": "sonda HF",
+   "s_documento_m": [
+    69.161,
+    70.62
+   ],
+   "x_m": [
+    -36.66,
+    -35.16
+   ],
+   "y_m": [
+    -0.05,
+    0.05
+   ],
+   "z_m": [
+    13.033,
+    13.133
+   ],
+   "aristas_no_variedad": 0,
+   "cota_hipotesis": {
+    "largo_m": 1.5,
+    "radio_m": 0.05,
+    "empotrada_en_el_borde_de_ataque_m": 0.1,
+    "bajo_extremo_del_estabilizador_m": 1.0
+   }
+  }
+ ],
+ "antenas_palas_rakes": {
+  "eliminadas": [
+   17.26,
+   74.12
+  ],
+  "no_reconocidas": []
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "parametros": {
+    "masas.vacio_sin_crew_kg": {
+      "modo": "manual",
+      "valor": 184206.45554934815
+    },
+    "masas.fraccion_vacio": {
+      "modo": "modelo_actual"
+    }
+  },
+  "nota": "We de un caso calculado, sólo ejemplo de alternativa de entrada; no predicción histórica ni masa medida del VVIP."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "USAF E-4B Fact Sheet",
+    "url": "https://www.af.mil/News/Article-Display/Article/104503/e-4b/",
+    "uso": "Aeronave real con reabastecimiento en vuelo, dimensiones y masa publicada; sin engine deck."
+  },
+  {
+    "titulo": "KC-46 conducts flight tests with E-4B",
+    "url": "https://www.aftc.af.mil/News/Article/2537412/kc-46-conducts-flight-tests-with-e-4b/",
+    "uso": "Evidencia de ensayos de compatibilidad AAR; no se atribuye al VVIP."
+  },
+  {
+    "titulo": "NASA OpenVSP Parasite Drag Tool",
+    "url": "https://www.nasa.gov/reference/openvsp-parasite-drag-tool/",
+    "uso": "Método de buildup por componentes; geometría y onda propias no validadas."
+  }
+]

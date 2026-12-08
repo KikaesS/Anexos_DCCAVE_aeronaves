@@ -1,0 +1,12 @@
+{
+  "academicos": {
+    "pendiente_ala": {
+      "ar": 8.0,
+      "mach": 0.3,
+      "flecha_50_deg": 25.0,
+      "eta_perfil": 0.95,
+      "s_expuesta_s": 0.8,
+      "factor_fuselaje": 1.0
+    }
+  }
+}

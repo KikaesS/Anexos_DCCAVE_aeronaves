@@ -1,0 +1,13 @@
+{
+  "casos": 11,
+  "todos_trim_cerrados": true,
+  "max_error_CL_peso": 2.220446049250313e-16,
+  "elementos_fuente": "SHA256 en datos/trazabilidad.json",
+  "pruebas_matematicas": "verificar.py en raíz",
+  "residuo_EA_menos_F": 1.3877787807814457e-17,
+  "residuo_EB_menos_H": 0.0,
+  "elevador_derivada_por_grado_fd": -0.04,
+  "elevador_error_relativo_fd": 0.00022505063639322032,
+  "estados_originales_recuperados_exactamente": true,
+  "rotacion_tensor_conserva_autovalores": true
+}

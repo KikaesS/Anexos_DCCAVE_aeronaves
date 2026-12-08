@@ -1,0 +1,481 @@
+{
+  "entrada": {
+    "name": "Sensibilidad aislada a Xnp ALAS; no derivadas completas de ALAS",
+    "model": "derivatives",
+    "aircraft": {
+      "S_m2": 519.683321872,
+      "b_m": 65.0,
+      "c_m": 9.814650989085004,
+      "LEMAC_m": 33.0223168155845
+    },
+    "targets": {
+      "sm_min": 0.05,
+      "all_modes_stable": true
+    },
+    "cases": [
+      {
+        "id": "sensibilidad_neutro_ALAS",
+        "alt_m": 10668,
+        "Mach": 0.85,
+        "load": {
+          "m_kg": 271005.95793668047,
+          "cg_mac": 0.2927756158827088,
+          "Ix": 40206188.53163543,
+          "Iy": 45681811.49666864,
+          "Iz": 83624497.53547144,
+          "Ixz": -9495.180613866247
+        },
+        "derivatives": {
+          "CL_a": 5.958431,
+          "CD_a": 0.19714873655923262,
+          "Cm_a": -1.735815193631678,
+          "CL_q": 13.163201,
+          "CD_q": 0.222762,
+          "Cm_q": -30.25894,
+          "CY_b": -0.347001,
+          "Cl_b": -0.216572,
+          "Cn_b": 0.148919,
+          "CY_p": -0.038129,
+          "Cl_p": -0.456352,
+          "Cn_p": -0.024871,
+          "CY_r": 0.399114,
+          "Cl_r": 0.18499,
+          "Cn_r": -0.189037,
+          "CL": 0.42410870690645336,
+          "CD": 0.02539398090016309,
+          "CL_M": 0.4814999999999986,
+          "CD_M": 0.01670500000000002,
+          "Cm_M": -0.14550000000000002,
+          "CL_de": 0.6571825910150542,
+          "CD_de": 0.0032658594322456927,
+          "Cm_de": -2.291315518507675,
+          "CY_da": 0.0226891286871806,
+          "Cl_da": 0.11940440450526356,
+          "Cn_da": -0.007047380880109126,
+          "CY_dr": 0.19469105878545373,
+          "Cl_dr": 0.023949635836468412,
+          "Cn_dr": -0.10657014989433312,
+          "CL_adot": 2.048285614480076,
+          "Cm_adot": -6.732025673175632
+        },
+        "source": "Geometría y masas del caso MD1_ih30, nuevos derivados AVL. CG: primer momento de curva ALAS; tensor: segundos momentos interpolados entre estados ALAS (aproximación)."
+      }
+    ]
+  },
+  "resultado": {
+    "nombre": "Sensibilidad aislada a Xnp ALAS; no derivadas completas de ALAS",
+    "modelo": "derivatives",
+    "geometria": null,
+    "casos": [
+      {
+        "id": "sensibilidad_neutro_ALAS",
+        "fuente": "Geometría y masas del caso MD1_ih30, nuevos derivados AVL. CG: primer momento de curva ALAS; tensor: segundos momentos interpolados entre estados ALAS (aproximación).",
+        "vuelo": {
+          "S": 519.683321872,
+          "b": 65.0,
+          "c": 9.814650989085004,
+          "V": 252.0550995701496,
+          "Mach": 0.85,
+          "rho": 0.3795968196295939,
+          "Q": 12058.229529740864,
+          "h": 10668.0,
+          "m": 271005.95793668047,
+          "Ix": 40206188.53163543,
+          "Iy": 45681811.49666864,
+          "Iz": 83624497.53547144,
+          "Ixz": -9495.180613866247,
+          "cg": 0.2927756158827088
+        },
+        "geometria_local": null,
+        "derivadas": {
+          "CL": 0.42410870690645336,
+          "CD": 0.02539398090016309,
+          "CL_a": 5.958431,
+          "CD_a": 0.19714873655923262,
+          "Cm_a": -1.735815193631678,
+          "CL_q": 13.163201,
+          "Cm_q": -30.25894,
+          "CL_adot": 2.048285614480076,
+          "Cm_adot": -6.732025673175632,
+          "CL_de": 0.6571825910150542,
+          "Cm_de": -2.291315518507675,
+          "CY_b": -0.347001,
+          "Cl_b": -0.216572,
+          "Cn_b": 0.148919,
+          "Cl_p": -0.456352,
+          "Cn_p": -0.024871,
+          "Cl_r": 0.18499,
+          "Cn_r": -0.189037,
+          "Cl_da": 0.11940440450526356,
+          "Cn_da": -0.007047380880109126,
+          "CY_dr": 0.19469105878545373,
+          "Cl_dr": 0.023949635836468412,
+          "Cn_dr": -0.10657014989433312,
+          "CL_M": 0.4814999999999986,
+          "CD_M": 0.01670500000000002,
+          "Cm_M": -0.14550000000000002,
+          "CT_u": 0.0,
+          "Cm_u": 0.0,
+          "CD_de": 0.0032658594322456927,
+          "CD_q": 0.222762,
+          "CD_adot": 0.0,
+          "CY_p": -0.038129,
+          "CY_r": 0.399114,
+          "CY_da": 0.0226891286871806
+        },
+        "estatica": {
+          "margen_MAC": 0.29132085168590155,
+          "punto_neutro_MAC": 0.5840964675686103,
+          "Cm_alpha": -1.735815193631678,
+          "CL_alpha": 5.958431,
+          "Cn_beta": 0.148919,
+          "Cl_beta": -0.216572,
+          "longitudinal_restaurador": true,
+          "direccional_restaurador": true,
+          "lateral_restaurador": true
+        },
+        "mando_libre": null,
+        "trim": [],
+        "OEI": null,
+        "resbalamiento": [],
+        "control_alabeo": null,
+        "dinamica": {
+          "longitudinal": {
+            "estados": [
+              "du/V",
+              "dalpha_rad",
+              "q_rad_s",
+              "dtheta_rad"
+            ],
+            "mandos_rad": [
+              "elevador"
+            ],
+            "A": [
+              [
+                -0.00596177941263458,
+                0.020820792910235666,
+                -0.0003978675168044354,
+                -0.038906770847818954
+              ],
+              [
+                -0.11493901222764752,
+                -0.5469416157846629,
+                0.9729303199365438,
+                0.0
+              ],
+              [
+                -0.14622599633593059,
+                -2.24047876743283,
+                -0.9648373365800864,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "B": [
+              [
+                -0.0002996025369967188
+              ],
+              [
+                -0.060068686725067516
+              ],
+              [
+                -3.0742836973667
+              ],
+              [
+                0.0
+              ]
+            ],
+            "modos": [
+              {
+                "modo": "fugoide",
+                "sigma": -0.002202568979788419,
+                "wd": 0.05044177589038888,
+                "wn": 0.05048984120679073,
+                "zeta": 0.043624002911147604,
+                "periodo_s": 124.56312642189859,
+                "tau_s": 454.01529267703614,
+                "mitad_s": 314.699420050186,
+                "duplicacion_s": null,
+                "estado": "estable",
+                "multiplicidad": 2,
+                "forma_relativa": [
+                  0.7665641936301548,
+                  0.07175097333193482,
+                  0.0009829996909089668,
+                  1.0
+                ]
+              },
+              {
+                "modo": "corto_periodo",
+                "sigma": -0.7566677969089048,
+                "wd": 1.461891042542324,
+                "wn": 1.6461080083471007,
+                "zeta": 0.45967080718396747,
+                "periodo_s": 4.297984681712474,
+                "tau_s": 1.3215839290176503,
+                "mitad_s": 0.9160521742719192,
+                "duplicacion_s": null,
+                "estado": "estable",
+                "multiplicidad": 2,
+                "forma_relativa": [
+                  0.010441270774204665,
+                  1.0,
+                  0.029559059024446433,
+                  0.9223227063024341
+                ]
+              }
+            ],
+            "estable_asintotico": true,
+            "descriptor": {
+              "E": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0036583722140195,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.1764611108948046,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "F": [
+                [
+                  -0.00596177941263458,
+                  0.020820792910235666,
+                  -0.0003978675168044354,
+                  -0.038906770847818954
+                ],
+                [
+                  -0.11535950191628801,
+                  -0.5489425317945406,
+                  0.9764896611851768,
+                  0.0
+                ],
+                [
+                  -0.1665082621187728,
+                  -2.336992692548791,
+                  -0.7931529715008463,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "H": [
+                [
+                  -0.0002996025369967188
+                ],
+                [
+                  -0.06028844033951515
+                ],
+                [
+                  -3.0848834845561974
+                ],
+                [
+                  0.0
+                ]
+              ]
+            }
+          },
+          "lateral": {
+            "estados": [
+              "beta_rad",
+              "p_rad_s",
+              "r_rad_s",
+              "phi_rad"
+            ],
+            "mandos_rad": [
+              "aleron",
+              "timón"
+            ],
+            "A": [
+              [
+                -0.03183308470472383,
+                -0.0004510153118231585,
+                -0.9952790126894755,
+                0.038906770847818954
+              ],
+              [
+                -2.1942141079337754,
+                -0.5961120933019102,
+                0.24167365048551062,
+                0.0
+              ],
+              [
+                0.7256069210053211,
+                -0.015552395168363839,
+                -0.11875098435468505,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "B": [
+              [
+                0.0020814492043982565,
+                0.017860516152892112
+              ],
+              [
+                1.209667594896514,
+                0.24275102665832107
+              ],
+              [
+                -0.034463882342216055,
+                -0.5191116769701113
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "modos": [
+              {
+                "modo": "balanceo_holandes",
+                "sigma": -0.02138606828799465,
+                "wd": 0.8852696169006354,
+                "wn": 0.8855278982190321,
+                "zeta": 0.02415064317115945,
+                "periodo_s": 7.097482153716368,
+                "tau_s": 46.759413022232,
+                "mitad_s": 32.411155300998104,
+                "duplicacion_s": null,
+                "estado": "estable",
+                "multiplicidad": 2,
+                "forma_relativa": [
+                  0.42711986626956694,
+                  0.11418002151592593,
+                  0.04613155349553508,
+                  1.0
+                ]
+              },
+              {
+                "modo": "espiral",
+                "sigma": -0.006057781996070031,
+                "wd": 0.0,
+                "wn": 0.006057781996070031,
+                "zeta": null,
+                "periodo_s": null,
+                "tau_s": 165.0769209999216,
+                "mitad_s": 114.4226023666125,
+                "duplicacion_s": null,
+                "estado": "estable",
+                "multiplicidad": 1,
+                "forma_relativa": [
+                  0.005918012497325981,
+                  0.0007810907821663931,
+                  0.0050210295888515185,
+                  1.0
+                ]
+              },
+              {
+                "modo": "amortiguamiento_alabeo",
+                "sigma": -0.6978662437892601,
+                "wd": 0.0,
+                "wn": 0.6978662437892601,
+                "zeta": null,
+                "periodo_s": null,
+                "tau_s": 1.4329393474746968,
+                "mitad_s": 0.9932378686154938,
+                "duplicacion_s": null,
+                "estado": "estable",
+                "multiplicidad": 1,
+                "forma_relativa": [
+                  0.030252094680469358,
+                  0.08998291628231353,
+                  0.0024708899644825012,
+                  1.0
+                ]
+              }
+            ],
+            "estable_asintotico": true
+          }
+        },
+        "criterios": [
+          {
+            "criterio": "desequilibrio_CL_rel",
+            "valor": 0.0,
+            "limite": 0.05,
+            "sentido": "max",
+            "reserva": 0.05,
+            "reserva_normalizada": 1.0,
+            "cumple": true,
+            "nota": "Consistencia vertical de un trim aportado; no se recalculan mandos."
+          },
+          {
+            "criterio": "margen_MAC",
+            "valor": 0.29132085168590155,
+            "limite": 0.05,
+            "sentido": "min",
+            "reserva": 0.24132085168590156,
+            "reserva_normalizada": 4.826417033718031,
+            "cumple": true,
+            "nota": null
+          },
+          {
+            "criterio": "Cn_beta",
+            "valor": 0.148919,
+            "limite": 2e-08,
+            "sentido": "min",
+            "reserva": 0.14891898,
+            "reserva_normalizada": 1.4891898,
+            "cumple": true,
+            "nota": null
+          },
+          {
+            "criterio": "menos_Cl_beta",
+            "valor": 0.216572,
+            "limite": 2e-08,
+            "sentido": "min",
+            "reserva": 0.21657198,
+            "reserva_normalizada": 2.1657197999999998,
+            "cumple": true,
+            "nota": null
+          },
+          {
+            "criterio": "máxima parte real",
+            "valor": -0.002202568979788419,
+            "limite": -2e-08,
+            "sentido": "max",
+            "reserva": 0.002202548979788419,
+            "reserva_normalizada": 0.04405097959576838,
+            "cumple": true,
+            "nota": null
+          }
+        ],
+        "avisos": [
+          "Equilibrio de referencia prescrito; no se deduce deflexión ni fuerzas de mando."
+        ],
+        "cumple_criterios": true
+      }
+    ],
+    "cumple_criterios": true
+  },
+  "nota": "Se conserva el resto de derivados AVL: estudio de sensibilidad, no reconstrucción del modelo ALAS."
+}

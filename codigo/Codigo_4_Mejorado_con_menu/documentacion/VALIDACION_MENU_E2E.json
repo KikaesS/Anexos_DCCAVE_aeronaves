@@ -1,0 +1,1844 @@
+{
+  "fecha": "2026-10-20 11:25:23",
+  "casos": {
+    "initial": {
+      "id": "20261020_112523_55e224e34f",
+      "estado": "completado",
+      "resumen": {
+        "mtow_kg": 369232.3930607538,
+        "oew_kg": 197206.45554934815,
+        "We_kg": 184206.45554934815,
+        "payload_kg": 12785.0,
+        "combustible_kg": 159240.9375319194,
+        "combustible_consumido_kg": 150227.2995584145,
+        "combustible_util_kg": 183200.22210029856,
+        "S_m2": 539.0253913295677,
+        "b_m": 67.46924202092991,
+        "ar": 8.44505415162455,
+        "ws_n_m2": 6717.555249999999,
+        "tw": 0.3311853741938411,
+        "empuje_total_neto_n": 1199200.0,
+        "empuje_motor_n": 299800.0,
+        "cd0": 0.0144,
+        "k": 0.050797668935633755,
+        "e": 0.742,
+        "ld_max": 18.487018108802232,
+        "ld_crucero": 18.109852931589497,
+        "tsfc_crucero_h_inv": 0.57
+      },
+      "comprobaciones": {
+        "filas": [
+          {
+            "nombre": "Balance de masas",
+            "cumple": true,
+            "detalle": {
+              "residuo_kg": 2.0513718482106924e-05,
+              "tolerancia_kg": 3.692323930607538e-05,
+              "balance_cumple": true,
+              "fracciones_admisibles": true
+            }
+          },
+          {
+            "nombre": "balance de masas",
+            "cumple": true
+          },
+          {
+            "nombre": "capacidad de combustible conceptual",
+            "cumple": true,
+            "valor_kg": 159240.9375319194,
+            "limite_kg": 183200.22210029856
+          },
+          {
+            "nombre": "empuje en matching académico",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura máxima",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura mínima de la configuración",
+            "cumple": true
+          }
+        ],
+        "factible_comprobaciones_implementadas": true,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "integrado": {
+      "id": "20261020_112523_ecf05f8ec1",
+      "estado": "completado",
+      "resumen": {
+        "mtow_kg": 369232.3930607538,
+        "oew_kg": 197206.45554934815,
+        "We_kg": 184206.45554934815,
+        "payload_kg": 12785.0,
+        "combustible_kg": 159240.9375319194,
+        "combustible_consumido_kg": 151888.66378746307,
+        "combustible_final_kg": 7352.2737444563245,
+        "combustible_recibido_kg": 0.0,
+        "combustible_util_kg": 197031.72363535792,
+        "S_m2": 539.0253913295677,
+        "b_m": 67.46924202092991,
+        "ar": 8.445054151624552,
+        "ws_n_m2": 6717.5552499999985,
+        "tw": 0.3311853741938411,
+        "empuje_total_neto_n": 1199200.0,
+        "empuje_motor_n": 299800.0,
+        "cd0": 0.0144,
+        "k": 0.05079766893563375,
+        "ld_max": 18.487018108802232,
+        "alcance_destino_nmi": 5979.999999999994,
+        "duracion_total_h": 15.446236728851057
+      },
+      "comprobaciones": {
+        "filas": [
+          {
+            "comprobacion": "Balance de masa inicial",
+            "valor": 2.0513718482106924e-05,
+            "limite": 0.1,
+            "unidad": "kg",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Conservación de combustible",
+            "valor": 0.0,
+            "limite": 0.1,
+            "unidad": "kg",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Balance y reservas de misión",
+            "valor": [],
+            "limite": [],
+            "unidad": "sin violaciones de combustible/reserva precontacto",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Reserva final y contingencia",
+            "valor": 7352.2737444563245,
+            "limite": 0.0,
+            "unidad": "kg mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Combustible no agotado",
+            "valor": 7352.2737444563245,
+            "limite": 0.0,
+            "unidad": "kg mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Envergadura",
+            "valor": 67.46924202092991,
+            "limite": 80.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_limpio con margen",
+            "valor": 6717.5552499999985,
+            "limite": 13373.487200838877,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_despegue con margen",
+            "valor": 6717.5552499999985,
+            "limite": 10209.86049487543,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_aterrizaje con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9074.866314854953,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: pista_aterrizaje con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9667.159370297975,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_trayectoria con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9253.344465052545,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Capacidad efectiva de combustible",
+            "valor": 159240.9375319194,
+            "limite": 197031.72363535792,
+            "unidad": "kg máximo incluido margen",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Masa máxima de vuelo",
+            "valor": 369232.39308126754,
+            "limite": 369232.3930607538,
+            "unidad": "kg máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "T/W cubre restricciones con margen",
+            "valor": 0.3311853741938411,
+            "limite": 0.26055793619155887,
+            "unidad": "mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Empuje disponible en toda trayectoria",
+            "valor": 0.94,
+            "limite": 1.0,
+            "unidad": "ratio máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "CL no supera CLmax por fase",
+            "valor": 0.7048152509184513,
+            "limite": 1.0,
+            "unidad": "ratio máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Límites temporales de rating conocidos",
+            "valor": 0,
+            "limite": 0,
+            "unidad": "condiciones fuera de límite conocido",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Resistencia adicional de descenso disponible",
+            "valor": 49315.77169110783,
+            "limite": 1.0,
+            "unidad": "N sin dimensionar máximo",
+            "cumple": false
+          },
+          {
+            "comprobacion": "Campo compensado conceptual",
+            "valor": 2013.1989970272125,
+            "limite": 2900.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Pista de aterrizaje conceptual",
+            "valor": 1647.2214890393868,
+            "limite": 2200.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Margen estático",
+            "valor": 0.3519283534941005,
+            "limite": 0.05,
+            "unidad": "MAC mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Trim lineal",
+            "valor": 9,
+            "limite": 0,
+            "unidad": "casos no cumplidos",
+            "cumple": false
+          },
+          {
+            "comprobacion": "Cola vertical OEI simplificada",
+            "valor": 107.75595432012166,
+            "limite": 94.97982186624178,
+            "unidad": "m² mínimo",
+            "cumple": true
+          }
+        ],
+        "factible_comprobaciones_implementadas": false,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "primer_orden": {
+      "id": "20261020_112550_e14973a437",
+      "estado": "completado",
+      "resumen": {
+        "mtow_kg": 220330.34379882074,
+        "oew_kg": 115155.46092127748,
+        "We_kg": 102155.46092127748,
+        "payload_kg": 12785.0,
+        "combustible_kg": 92389.88287624302,
+        "combustible_consumido_kg": 87160.2668643802,
+        "S_m2": 321.65013693258504,
+        "b_m": 52.1186418114779,
+        "ar": 8.44505415162455,
+        "ws_n_m2": 6717.555249999999,
+        "tw": 0.285,
+        "empuje_total_neto_n": 615800.2313141909,
+        "empuje_motor_n": 153950.05782854772,
+        "cd0": 0.0156,
+        "k": 0.04739154045960687,
+        "e": 0.7953290816188192,
+        "ld_max": 18.388965259668627,
+        "ld_crucero": 15.92484391487303,
+        "tsfc_crucero_h_inv": 0.5
+      },
+      "comprobaciones": {
+        "filas": [
+          {
+            "nombre": "Balance de masas",
+            "cumple": true,
+            "detalle": {
+              "residuo_kg": -1.300242729485035e-06,
+              "tolerancia_kg": 2.2033034379882076e-05,
+              "fracciones_admisibles": true,
+              "balance_cumple": true
+            }
+          }
+        ],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "historico_6": {
+      "id": "20261020_112550_7a2cd48c09",
+      "estado": "completado",
+      "resumen": {
+        "mtow_kg": 223310.96441477956,
+        "oew_kg": 116453.9741480977,
+        "We_kg": 103453.9741480977,
+        "payload_kg": 12785.0,
+        "combustible_kg": 94071.99026558817,
+        "combustible_consumido_kg": 88747.16062791336,
+        "S_m2": 381.07673108324155,
+        "b_m": 57.744449057709126,
+        "ar": 8.75,
+        "ws_n_m2": 5746.6969,
+        "tw": 0.2569811642148388,
+        "empuje_total_neto_n": 562771.3954812898,
+        "empuje_motor_n": 140692.84887032246,
+        "cd0": 0.01638,
+        "k": 0.04573990005831837,
+        "e": 0.7953290816188194,
+        "ld_max": 18.26692518065248,
+        "ld_crucero": 15.819157206445047,
+        "tsfc_crucero_h_inv": 0.5
+      },
+      "comprobaciones": {
+        "filas": [
+          {
+            "nombre": "Balance de masas",
+            "cumple": true,
+            "detalle": {
+              "residuo_kg": -1.0936928447335958e-06,
+              "tolerancia_kg": 2.2331096441477956e-05,
+              "fracciones_admisibles": true,
+              "balance_cumple": true
+            }
+          }
+        ],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "academicos": {
+      "id": "20261020_112612_7f8deed3d6",
+      "estado": "completado",
+      "resumen": {},
+      "comprobaciones": {
+        "filas": [],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": null,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "auditoria_historicos": {
+      "id": "20261020_112613_08dcdf5e68",
+      "estado": "completado",
+      "resumen": {},
+      "comprobaciones": {
+        "filas": [],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": null,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "galeria_raymer": {
+      "id": "20261020_112614_d39cd5f06c",
+      "estado": "completado",
+      "resumen": {},
+      "comprobaciones": {
+        "filas": [],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": null,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "benchmarks": {
+      "id": "20261020_112623_96306b5b14",
+      "estado": "completado",
+      "resumen": {},
+      "comprobaciones": {
+        "filas": [],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": null,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "casos_zara": {
+      "id": "20261020_112624_cdabb8d496",
+      "estado": "completado",
+      "resumen": {},
+      "comprobaciones": {
+        "filas": [],
+        "factible_comprobaciones_implementadas": null,
+        "convergido": null,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      }
+    },
+    "aar_multitramos": {
+      "id": "20261020_113106_1bdc463bd2",
+      "estado": "completado",
+      "resumen": {
+        "mtow_kg": 369232.3930607538,
+        "oew_kg": 199706.45554934815,
+        "We_kg": 184206.45554934815,
+        "payload_kg": 12785.0,
+        "combustible_kg": 159240.9375319194,
+        "combustible_consumido_kg": 153166.15644592405,
+        "combustible_final_kg": 7974.781085995346,
+        "combustible_recibido_kg": 1900.0,
+        "combustible_util_kg": 197031.72363535792,
+        "S_m2": 539.0253913295677,
+        "b_m": 67.46924202092991,
+        "ar": 8.445054151624552,
+        "ws_n_m2": 6717.5552499999985,
+        "tw": 0.3311853741938411,
+        "empuje_total_neto_n": 1199200.0,
+        "empuje_motor_n": 299800.0,
+        "cd0": 0.0144,
+        "k": 0.05079766893563375,
+        "ld_max": 18.487018108802232,
+        "alcance_destino_nmi": 5980.000000000002,
+        "duracion_total_h": 15.448421045992443
+      },
+      "comprobaciones": {
+        "filas": [
+          {
+            "comprobacion": "Balance de masa inicial",
+            "valor": 2500.0000205137185,
+            "limite": 0.1,
+            "unidad": "kg",
+            "cumple": false
+          },
+          {
+            "comprobacion": "Conservación de combustible",
+            "valor": 0.0,
+            "limite": 0.1,
+            "unidad": "kg",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Balance y reservas de misión",
+            "valor": [],
+            "limite": [],
+            "unidad": "sin violaciones de combustible/reserva precontacto",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Reserva final y contingencia",
+            "valor": 7974.781085995346,
+            "limite": 0.0,
+            "unidad": "kg mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Combustible no agotado",
+            "valor": 7974.781085995346,
+            "limite": 0.0,
+            "unidad": "kg mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Envergadura",
+            "valor": 67.46924202092991,
+            "limite": 80.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_limpio con margen",
+            "valor": 6717.5552499999985,
+            "limite": 13373.487200838877,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_despegue con margen",
+            "valor": 6717.5552499999985,
+            "limite": 10209.86049487543,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_aterrizaje con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9074.866314854953,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: pista_aterrizaje con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9667.159370297975,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "W/S: perdida_trayectoria con margen",
+            "valor": 6717.5552499999985,
+            "limite": 9124.671349815515,
+            "unidad": "N/m² máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Capacidad efectiva de combustible",
+            "valor": 159240.9375319194,
+            "limite": 197031.72363535792,
+            "unidad": "kg máximo incluido margen",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Masa máxima de vuelo",
+            "valor": 371732.39308126754,
+            "limite": 369232.3930607538,
+            "unidad": "kg máximo",
+            "cumple": false
+          },
+          {
+            "comprobacion": "T/W cubre restricciones con margen",
+            "valor": 0.3311853741938411,
+            "limite": 0.26055793619155887,
+            "unidad": "mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Empuje disponible en toda trayectoria",
+            "valor": 0.94,
+            "limite": 1.0,
+            "unidad": "ratio máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "CL no supera CLmax por fase",
+            "valor": 0.71475432384781,
+            "limite": 1.0,
+            "unidad": "ratio máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Límites temporales de rating conocidos",
+            "valor": 0,
+            "limite": 0,
+            "unidad": "condiciones fuera de límite conocido",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Resistencia adicional de descenso disponible",
+            "valor": 49184.19759611403,
+            "limite": 1.0,
+            "unidad": "N sin dimensionar máximo",
+            "cumple": false
+          },
+          {
+            "comprobacion": "Campo compensado conceptual",
+            "valor": 2013.1989970272125,
+            "limite": 2900.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Pista de aterrizaje conceptual",
+            "valor": 1647.2214890393868,
+            "limite": 2200.0,
+            "unidad": "m máximo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Margen estático",
+            "valor": 0.35870019818298426,
+            "limite": 0.05,
+            "unidad": "MAC mínimo",
+            "cumple": true
+          },
+          {
+            "comprobacion": "Trim lineal",
+            "valor": 14,
+            "limite": 0,
+            "unidad": "casos no cumplidos",
+            "cumple": false
+          },
+          {
+            "comprobacion": "Cola vertical OEI simplificada",
+            "valor": 107.75595432012166,
+            "limite": 94.97982186624178,
+            "unidad": "m² mínimo",
+            "cumple": true
+          }
+        ],
+        "factible_comprobaciones_implementadas": false,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      },
+      "nota": "Dos contactos numéricos a las condiciones del crucero, sin validar la envolvente operativa de cisterna; conserva incumplimientos físicos."
+    }
+  },
+  "comprobaciones": [
+    {
+      "nombre": "initial sin error de ejecución",
+      "cumple": true,
+      "detalle": "M0 conceptual: 369.232 t. Empuje de referencia por motor: 299.80 kN.\r\nInitial sizing y matching académico. Revise comprobaciones y datos pendientes. Resultados: C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\ejecuciones_menu\\20261020_112523_55e224e34f\\resultados\r\n"
+    },
+    {
+      "nombre": "Initial reproduce 369232.39306 kg",
+      "cumple": true,
+      "detalle": {
+        "mtow_kg": 369232.3930607538,
+        "oew_kg": 197206.45554934815,
+        "We_kg": 184206.45554934815,
+        "payload_kg": 12785.0,
+        "combustible_kg": 159240.9375319194,
+        "combustible_consumido_kg": 150227.2995584145,
+        "combustible_util_kg": 183200.22210029856,
+        "S_m2": 539.0253913295677,
+        "b_m": 67.46924202092991,
+        "ar": 8.44505415162455,
+        "ws_n_m2": 6717.555249999999,
+        "tw": 0.3311853741938411,
+        "empuje_total_neto_n": 1199200.0,
+        "empuje_motor_n": 299800.0,
+        "cd0": 0.0144,
+        "k": 0.050797668935633755,
+        "e": 0.742,
+        "ld_max": 18.487018108802232,
+        "ld_crucero": 18.109852931589497,
+        "tsfc_crucero_h_inv": 0.57
+      }
+    },
+    {
+      "nombre": "Gráficas generadas",
+      "cumple": true,
+      "detalle": null
+    },
+    {
+      "nombre": "integrado sin error de ejecución",
+      "cumple": true,
+      "detalle": "ementadas: hay condiciones NO satisfechas\r\nResultados: C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\ejecuciones_menu\\20261020_112523_ecf05f8ec1\\resultados\r\nAVISO: Ascensos por energía disponible; tiempos calculados. Polar y mapa motor requieren datos independientes.\r\nAVISO: Ascenso cuasiestacionario con L aproximadamente W; sin optimizar velocidad, sin viento ni AFM.\r\nAVISO: Tiempo calculado con empuje disponible; no se aumenta el motor para cumplir una duración de ascenso.\r\nAVISO: TSFC de rating conservada a empuje parcial: no existe dependencia throttle independiente en este modelo.\r\nAVISO: MCT aproximado con factor SL y mismo lapse/TSFC legado; no deck continuo validado\r\nAVISO: Límites diferidos al solver: evaluación interna, no declara factibilidad global.\r\nAVISO: Descenso prescrito requiere drag adicional/airbrakes no dimensionados.\r\nAVISO: Ascenso por energía: demanda observada sólo diagnóstica; dimensiona la potencia mínima D/(fracción·alpha) con ROC mínimo explícito, sin duración CSV. Empuje, CLmax y rating se comprueban en el vuelo integrado.\r\nAVISO: Primer segmento: falta drag de tren explícito; delta_cd_tren_to=0 es hipótesis no validada\r\nAVISO: Drag de trim/yaw OEI no definido: se usa cero; no acredita equilibrio lateral\r\nAVISO: Corrección de día cálido por densidad: aproximación, no deck térmico\r\nAVISO: Duración del rating no verificada: falta límite documentado o tiempo acumulado\r\nAVISO: Go-around usa rating takeoff legado; no respuesta transitoria de motor\r\nAVISO: Cobertura temporal de ratings incompleta: hay condiciones sin límite documentado o tiempo conocido; no se declaran verificadas.\r\nAVISO: No satisface: Resistencia adicional de descenso disponible\r\nAVISO: No satisface: Trim lineal\r\n"
+    },
+    {
+      "nombre": "Integrado conserva diagnóstico no factible",
+      "cumple": true,
+      "detalle": null
+    },
+    {
+      "nombre": "primer_orden sin error de ejecución",
+      "cumple": true,
+      "detalle": "M0 conceptual: 220.330 t. Empuje de referencia por motor: 153.95 kN.\r\nSólo balance de primer orden. Revise comprobaciones y datos pendientes. Resultados: C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\ejecuciones_menu\\20261020_112550_e14973a437\\resultados\r\n"
+    },
+    {
+      "nombre": "historico_6 sin error de ejecución",
+      "cumple": true,
+      "detalle": "M0 conceptual: 223.311 t. Empuje de referencia por motor: 140.69 kN.\r\nSólo balance de primer orden. Revise comprobaciones y datos pendientes. Resultados: C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\ejecuciones_menu\\20261020_112550_7a2cd48c09\\resultados\r\n"
+    },
+    {
+      "nombre": "Primer orden reproduce masa",
+      "cumple": true,
+      "detalle": {
+        "mtow_kg": 220330.34379882074,
+        "oew_kg": 115155.46092127748,
+        "We_kg": 102155.46092127748,
+        "payload_kg": 12785.0,
+        "combustible_kg": 92389.88287624302,
+        "combustible_consumido_kg": 87160.2668643802,
+        "S_m2": 321.65013693258504,
+        "b_m": 52.1186418114779,
+        "ar": 8.44505415162455,
+        "ws_n_m2": 6717.555249999999,
+        "tw": 0.285,
+        "empuje_total_neto_n": 615800.2313141909,
+        "empuje_motor_n": 153950.05782854772,
+        "cd0": 0.0156,
+        "k": 0.04739154045960687,
+        "e": 0.7953290816188192,
+        "ld_max": 18.388965259668627,
+        "ld_crucero": 15.92484391487303,
+        "tsfc_crucero_h_inv": 0.5
+      }
+    },
+    {
+      "nombre": "Históricos se distinguen del manual",
+      "cumple": true,
+      "detalle": {
+        "mtow_kg": 223310.96441477956,
+        "oew_kg": 116453.9741480977,
+        "We_kg": 103453.9741480977,
+        "payload_kg": 12785.0,
+        "combustible_kg": 94071.99026558817,
+        "combustible_consumido_kg": 88747.16062791336,
+        "S_m2": 381.07673108324155,
+        "b_m": 57.744449057709126,
+        "ar": 8.75,
+        "ws_n_m2": 5746.6969,
+        "tw": 0.2569811642148388,
+        "empuje_total_neto_n": 562771.3954812898,
+        "empuje_motor_n": 140692.84887032246,
+        "cd0": 0.01638,
+        "k": 0.04573990005831837,
+        "e": 0.7953290816188194,
+        "ld_max": 18.26692518065248,
+        "ld_crucero": 15.819157206445047,
+        "tsfc_crucero_h_inv": 0.5
+      }
+    },
+    {
+      "nombre": "academicos sin error de ejecución",
+      "cumple": true,
+      "detalle": "Bloques académicos: ala_multitramo=calculado, pendiente_ala=calculado, aleron=calculado, aeroelasticidad=calculado, scissors=calculado, vtp=calculado, trim_lateral=calculado, viento_cruzado=calculado, cabina=calculado, tren=calculado, lifting_line=calculado, perfil_naca4=calculado, cargas_ala=calculado, estructura_1d=calculado, dinamica=calculado, sistemas=calculado, costes=calculado, polar_externa=calculado, certificacion=fuera_alcance\r\n"
+    },
+    {
+      "nombre": "18 ejemplos académicos calculados",
+      "cumple": true,
+      "detalle": {
+        "ala_multitramo": "calculado",
+        "pendiente_ala": "calculado",
+        "aleron": "calculado",
+        "aeroelasticidad": "calculado",
+        "scissors": "calculado",
+        "vtp": "calculado",
+        "trim_lateral": "calculado",
+        "viento_cruzado": "calculado",
+        "cabina": "calculado",
+        "tren": "calculado",
+        "lifting_line": "calculado",
+        "perfil_naca4": "calculado",
+        "cargas_ala": "calculado",
+        "estructura_1d": "calculado",
+        "dinamica": "calculado",
+        "sistemas": "calculado",
+        "costes": "calculado",
+        "polar_externa": "calculado",
+        "certificacion": "fuera_alcance"
+      }
+    },
+    {
+      "nombre": "auditoria_historicos sin error de ejecución",
+      "cumple": true,
+      "detalle": "Auditoría histórica: satisfecha\r\n"
+    },
+    {
+      "nombre": "galeria_raymer sin error de ejecución",
+      "cumple": true,
+      "detalle": "{\"figuras\": 11, \"ajustes_propios\": 9, \"paginas_originales\": 7, \"galeria_bytes\": 9987417, \"alcance\": \"Generación de gráficos y trazabilidad; no validación física.\"}\r\nGalería Raymer generada\r\n"
+    },
+    {
+      "nombre": "benchmarks sin error de ejecución",
+      "cumple": true,
+      "detalle": "Benchmark b737_800\r\nBenchmark b777_300er\r\nBenchmark b787_8\r\nBenchmark b747_8i\r\n"
+    },
+    {
+      "nombre": "casos_zara sin error de ejecución",
+      "cumple": true,
+      "detalle": "Resolviendo primer_orden\r\nResolviendo primer_orden_calibrado\r\nResolviendo initial_sin_calibrar\r\nResolviendo initial_calibrado\r\nResolviendo historico_6\r\nResolviendo primer_orden_sin_6pct\r\nResolviendo initial_polar_analitica\r\nCasos resueltos: C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\ejecuciones_menu\\20261020_112624_cdabb8d496\\resultados\\RESUMEN_ZARA.html\r\n"
+    },
+    {
+      "nombre": "Comparación produce magnitudes",
+      "cumple": true,
+      "detalle": null
+    },
+    {
+      "nombre": "ZIP contiene proyecto y resultados",
+      "cumple": true,
+      "detalle": null
+    },
+    {
+      "nombre": "JSON exportado conserva configuración",
+      "cumple": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Cancelación de proceso propio",
+      "cumple": true,
+      "detalle": "20261020_112930_bc0658c6d3"
+    },
+    {
+      "nombre": "239 fórmulas Excel evaluadas en cada comparación",
+      "cumple": true
+    },
+    {
+      "nombre": "Dos contactos por tramos reciben exactamente 1900 kg netos",
+      "cumple": true,
+      "detalle": 1900.0
+    }
+  ],
+  "comparacion": {
+    "version": 1,
+    "trabajos": [
+      {
+        "id": "20261020_112523_55e224e34f",
+        "nombre": "Validación menú · initial sizing",
+        "etapa": "initial_sizing",
+        "modo": "dimensionar",
+        "factible_comprobaciones_implementadas": true
+      },
+      {
+        "id": "20261020_112550_7a2cd48c09",
+        "nombre": "Validación menú · históricos sexta edición",
+        "etapa": "first_order",
+        "modo": "dimensionar",
+        "factible_comprobaciones_implementadas": null
+      }
+    ],
+    "referencia": {
+      "id": "b747_8i",
+      "nombre": "747-8 Intercontinental GEnx-2B67",
+      "fuente": "BOEING747_E2026, EASA_GENX2026",
+      "fuentes": [
+        {
+          "id": "BOEING747_E2026",
+          "titulo": "D6-58326-3 747-8 ACAP",
+          "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+          "archivo": "Boeing_747_8_ACAP_Rev_E_2026.pdf",
+          "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a"
+        },
+        {
+          "id": "EASA_GENX2026",
+          "titulo": "TCDS IM.E.102 GEnx",
+          "url": "https://www.easa.europa.eu/en/downloads/7641/en",
+          "archivo": "EASA_GEnx_IM_E102_Issue12_2026.pdf",
+          "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a"
+        }
+      ],
+      "condiciones": {
+        "cabina": "OEW estándar estimado2026; disposición mostrada515 plazas, sin detalle de crew en kg.",
+        "motor": {
+          "tipo": "rating_banco_SL_estatico",
+          "neto_o_bruto_explicitamente_rotulado": null,
+          "instalado_en_vuelo": false,
+          "condiciones": "Banco calibrado sin cargas/sangrados cliente; recuperación100%. CFM: esquina definida por Production Test Requirements. GE: SLestático15C, cowling/instrumentación producción.",
+          "duracion_to_min": 5,
+          "duracion_to_oei_min": 10,
+          "pagina_condiciones": 17,
+          "fuente": "EASA_GENX2026",
+          "tsfc_crucero_primario": null,
+          "mapa_vuelo_primario": null,
+          "factor_instalacion_publicado": null
+        },
+        "payload_range": {
+          "alcance_nmi": 7000,
+          "brake_release_lb": 987000,
+          "zfw_lb_aprox": 606000,
+          "incertidumbre_zfw_lb": 2000,
+          "incertidumbre_alcance_nmi": 75,
+          "mach": 0.855,
+          "motor_curva": "GEnx-2B67",
+          "pagina_pdf": 35,
+          "pagina_impresa": "3-3",
+          "zfw_kg_aprox": 274876.97622,
+          "payload_kg_aprox": 54748.599059,
+          "combustible_al_soltar_frenos_kg_aprox": 172818.69297,
+          "reservas_cuantificadas": null,
+          "reglas": "typical mission rules",
+          "comparabilidad_mision": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo",
+          "fuente": "BOEING747_E2026",
+          "metodo": "Lectura visual manual, no tabla digital ni ajuste.",
+          "payload_depende_oew_historico": false,
+          "combustible_nota": "BRGW−ZFW es fuel cargado al soltar frenos, NO consumo de viaje; incluye reserva no publicada y excluye taxi previo.",
+          "incertidumbre_nota": "Incertidumbre visual orientativa; no estadística, no tolerancia Boeing; no cubre desconocimiento de cabina/reglas.",
+          "perfil_publicado": {
+            "isa": true,
+            "viento_kt": 0,
+            "mach": 0.855,
+            "step_climb_ft": 2000,
+            "potencia_sangrado": "Normal power extraction and air conditioning bleed",
+            "reglas": "typical mission rules",
+            "reservas_cuantificadas": null,
+            "alternativo_nmi": null,
+            "holding_min": null,
+            "altitud_crucero_inicial_ft": null
+          },
+          "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p035.png"
+        },
+        "pistas": {
+          "pista_to": {
+            "peso_kg": 447695,
+            "intervalo_m": [
+              3050,
+              3150
+            ],
+            "motor_curva": "GEnx-2B67",
+            "pagina_pdf": 40,
+            "pagina_impresa": "3-8",
+            "fuente": "BOEING747_E2026",
+            "metodo": "Lectura visual manual; intervalo orientativo",
+            "tipo": "balanced_field_length",
+            "isa": true,
+            "viento_kt": 0,
+            "altitud_presion_m": 0,
+            "pista": "seca",
+            "pendiente": 0,
+            "uso": "Planificación, no despacho",
+            "aire_acondicionado": "OFF",
+            "flaps": "óptimo o ramas publicadas; ver gráfica",
+            "cg": "forward limit",
+            "nota": "Cuadro interior747-8; encabezado3.3.5 dice747-8F, inconsistencia editorial conservada.",
+            "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p040.png",
+            "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+          },
+          "pista_landing": {
+            "peso_kg": 312071,
+            "intervalo_m": [
+              1930,
+              2030
+            ],
+            "flaps_deg": 30,
+            "pagina_pdf": 44,
+            "pagina_impresa": "3-12",
+            "fuente": "BOEING747_E2026",
+            "metodo": "Lectura visual manual; intervalo orientativo",
+            "tipo": "landing_field_length",
+            "isa": true,
+            "viento_kt": 0,
+            "altitud_presion_m": 0,
+            "pista": "seca",
+            "pendiente": 0,
+            "uso": "Planificación, no despacho",
+            "auto_spoilers": true,
+            "antiskid": true,
+            "a_mtow": "NO_APLICA: sólo curva hastaMLW. No extrapolar aterrizaje aMTOW.",
+            "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p044.png",
+            "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+          }
+        },
+        "faltantes": [
+          "Masa de crew incluida en OEW, desglose de OEW del operador",
+          "Superficie alar verificada en fuente primaria inspeccionada",
+          "Mapa motor específico en vuelo y TSFC absoluto a las condiciones de misión",
+          "Reservas/alternativo/espera de typical mission rules",
+          "Altitud inicial y programa exacto de ascenso/crucero/descenso"
+        ],
+        "trazabilidad": {
+          "mtow_kg": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "kg",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "mtow_lb": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "lb",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "mlw_kg": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "kg",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "mzfw_kg": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "kg",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "combustible_util_kg": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "kg",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "combustible_util_l": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "L",
+            "metodo": "transcripción tabla/columna seleccionada"
+          },
+          "envergadura_m": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 16,
+            "pagina_impresa": "2-5",
+            "unidad": "m",
+            "metodo": "cota rotulada, no medida del dibujo"
+          },
+          "longitud_m": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 16,
+            "pagina_impresa": "2-5",
+            "unidad": "m",
+            "metodo": "cota rotulada, no medida del dibujo"
+          },
+          "diametro_m": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 16,
+            "pagina_impresa": "2-5",
+            "unidad": "m",
+            "metodo": "cota rotulada, no medida del dibujo"
+          },
+          "oew_kg": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "kg",
+            "metodo": "kg/lb publicados",
+            "nota": "ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+          },
+          "oew_lb": {
+            "rol": "referencia_publicada",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 14,
+            "pagina_impresa": "2-3",
+            "unidad": "lb",
+            "metodo": "kg/lb publicados",
+            "nota": "ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+          },
+          "superficie_alar_m2": {
+            "rol": "no_disponible",
+            "fuente": null,
+            "pagina_pdf": null,
+            "pagina_impresa": null,
+            "unidad": "m2",
+            "nota": "No localizada en fuentes primarias inspeccionadas."
+          },
+          "superficie_auxiliar_m2": {
+            "rol": "hipotesis_entrada",
+            "fuente": null,
+            "pagina_pdf": null,
+            "pagina_impresa": null,
+            "unidad": "m2",
+            "nota": "Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción."
+          },
+          "empuje_to_por_motor_n": {
+            "rol": "referencia_rating_banco",
+            "fuente": "EASA_GENX2026",
+            "pagina_pdf": 9,
+            "pagina_impresa": "9",
+            "unidad": "N",
+            "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+          },
+          "empuje_mct_por_motor_n": {
+            "rol": "referencia_rating_banco",
+            "fuente": "EASA_GENX2026",
+            "pagina_pdf": 9,
+            "pagina_impresa": "9",
+            "unidad": "N",
+            "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+          },
+          "mach_crucero": {
+            "rol": "condicion_publicada_curva",
+            "fuente": "BOEING747_E2026",
+            "pagina_pdf": 35,
+            "pagina_impresa": "3-3",
+            "unidad": "1",
+            "nota": "Condición de curva payload/range."
+          }
+        }
+      },
+      "datos": {
+        "mtow_kg": 447695,
+        "oew_kg": 220128,
+        "S_m2": null,
+        "b_m": 68.4,
+        "empuje_motor_n": 299800,
+        "mlw_kg": 312071,
+        "mzfw_kg": 295288,
+        "combustible_util_kg": 191603
+      },
+      "roles": {
+        "mtow_kg": "limite",
+        "oew_kg": "referencia_publicada",
+        "S_m2": "referencia_publicada",
+        "b_m": "referencia_publicada",
+        "empuje_motor_n": "limite",
+        "mlw_kg": "limite",
+        "mzfw_kg": "limite",
+        "combustible_util_kg": "limite"
+      },
+      "nota": "Referencia publicada, no peso medido de matrícula. OEW/geometría fijados no son predicciones. ACAP2026 PDF14/2-3 OEW estándar estimado, no peso de matrícula. Payloadtabla76067kg difiere deMZFW−OEW75160kg. Superficie primaria no verificada: S_m2 permanece null; superficie auxiliar 554.0 m² es hipótesis, no objetivo independiente. Misión y pista requieren equivalencia de condiciones; ratings estáticos no sustituyen deck instalado.",
+      "particion": "holdout",
+      "particion_estado": "Propuesta previa para eventual calibración nueva; no se han ajustado coeficientes en este menú.",
+      "naturaleza": "referencia_publicada_con_limitaciones"
+    },
+    "filas": [
+      {
+        "id": "mtow_kg",
+        "magnitud": "Masa conceptual / masa del avión fijado",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 369232.3930607538,
+          "20261020_112550_7a2cd48c09": 223310.96441477956
+        },
+        "referencia": 447695,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": -17.52590646293708,
+          "20261020_112550_7a2cd48c09": -50.119843997636885
+        },
+        "rol_referencia": "limite",
+        "interpretacion": "Desviación respecto a un límite publicado; no error de predicción",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "oew_kg",
+        "magnitud": "Masa operativa en vacío del modelo",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 197206.45554934815,
+          "20261020_112550_7a2cd48c09": 116453.9741480977
+        },
+        "referencia": 220128,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": -10.412825470022835,
+          "20261020_112550_7a2cd48c09": -47.09715522418879
+        },
+        "rol_referencia": "referencia_publicada",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "We_kg",
+        "magnitud": "Vacío sin tripulación",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 184206.45554934815,
+          "20261020_112550_7a2cd48c09": 103453.9741480977
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "payload_kg",
+        "magnitud": "Carga de pago",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 12785.0,
+          "20261020_112550_7a2cd48c09": 12785.0
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "combustible_kg",
+        "magnitud": "Combustible inicial / dimensionado",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 159240.9375319194,
+          "20261020_112550_7a2cd48c09": 94071.99026558817
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "combustible_consumido_kg",
+        "magnitud": "Combustible consumido",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 150227.2995584145,
+          "20261020_112550_7a2cd48c09": 88747.16062791336
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "combustible_util_kg",
+        "magnitud": "Capacidad útil de combustible",
+        "unidad": "kg",
+        "valores": {
+          "20261020_112523_55e224e34f": 183200.22210029856,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "referencia": 191603,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": -4.385514788234756,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "limite",
+        "interpretacion": "Desviación respecto a un límite publicado; no error de predicción",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "S_m2",
+        "magnitud": "Superficie alar de referencia",
+        "unidad": "m²",
+        "valores": {
+          "20261020_112523_55e224e34f": 539.0253913295677,
+          "20261020_112550_7a2cd48c09": 381.07673108324155
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_publicada",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "b_m",
+        "magnitud": "Envergadura",
+        "unidad": "m",
+        "valores": {
+          "20261020_112523_55e224e34f": 67.46924202092991,
+          "20261020_112550_7a2cd48c09": 57.744449057709126
+        },
+        "referencia": 68.4,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": -1.3607572793422396,
+          "20261020_112550_7a2cd48c09": -15.578290851302457
+        },
+        "rol_referencia": "referencia_publicada",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "ar",
+        "magnitud": "Alargamiento alar",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 8.44505415162455,
+          "20261020_112550_7a2cd48c09": 8.75
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": [
+          "20261020_112523_55e224e34f"
+        ]
+      },
+      {
+        "id": "ws_n_m2",
+        "magnitud": "Carga alar",
+        "unidad": "N/m²",
+        "valores": {
+          "20261020_112523_55e224e34f": 6717.555249999999,
+          "20261020_112550_7a2cd48c09": 5746.6969
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "tw",
+        "magnitud": "Relación empuje instalado / peso",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 0.3311853741938411,
+          "20261020_112550_7a2cd48c09": 0.2569811642148388
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "empuje_total_neto_n",
+        "magnitud": "Empuje total neto instalado de referencia",
+        "unidad": "N",
+        "valores": {
+          "20261020_112523_55e224e34f": 1199200.0,
+          "20261020_112550_7a2cd48c09": 562771.3954812898
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": [
+          "20261020_112523_55e224e34f"
+        ]
+      },
+      {
+        "id": "empuje_motor_n",
+        "magnitud": "Empuje por motor sin instalar de referencia",
+        "unidad": "N",
+        "valores": {
+          "20261020_112523_55e224e34f": 299800.0,
+          "20261020_112550_7a2cd48c09": 140692.84887032246
+        },
+        "referencia": 299800,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": 0.0,
+          "20261020_112550_7a2cd48c09": -53.071097775075906
+        },
+        "rol_referencia": "limite",
+        "interpretacion": "Desviación respecto a un límite publicado; no error de predicción; rating sin instalar, distinto del empuje neto instalado",
+        "entradas_impuestas": [
+          "20261020_112523_55e224e34f"
+        ]
+      },
+      {
+        "id": "cd0",
+        "magnitud": "CD0 limpio",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 0.0144,
+          "20261020_112550_7a2cd48c09": 0.01638
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "k",
+        "magnitud": "Factor de resistencia inducida",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 0.050797668935633755,
+          "20261020_112550_7a2cd48c09": 0.04573990005831837
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "e",
+        "magnitud": "Eficiencia de Oswald",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 0.742,
+          "20261020_112550_7a2cd48c09": 0.7953290816188194
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "ld_max",
+        "magnitud": "L/D máximo de la polar",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 18.487018108802232,
+          "20261020_112550_7a2cd48c09": 18.26692518065248
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "ld_crucero",
+        "magnitud": "L/D de crucero del sizing",
+        "unidad": "1",
+        "valores": {
+          "20261020_112523_55e224e34f": 18.109852931589497,
+          "20261020_112550_7a2cd48c09": 15.819157206445047
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      },
+      {
+        "id": "tsfc_crucero_h_inv",
+        "magnitud": "TSFC de crucero del sizing",
+        "unidad": "h⁻¹",
+        "valores": {
+          "20261020_112523_55e224e34f": 0.57,
+          "20261020_112550_7a2cd48c09": 0.5
+        },
+        "referencia": null,
+        "diferencia_pct": {
+          "20261020_112523_55e224e34f": null,
+          "20261020_112550_7a2cd48c09": null
+        },
+        "rol_referencia": "referencia_documental",
+        "interpretacion": "Diferencia descriptiva; requiere condiciones equivalentes",
+        "entradas_impuestas": []
+      }
+    ],
+    "avisos": [
+      "Comparar magnitudes no homologa modelos: iguale misión, reservas, cabina, convención de OEW, rating e instalación del motor.",
+      "Masa conceptual, combustible dimensionado y capacidad del tanque son magnitudes distintas; un dato ausente permanece vacío.",
+      "Los MTOW/MLW/MZFW y ratings publicados son límites; su desviación porcentual no mide exactitud para una misión VVIP distinta.",
+      "Referencia publicada, no peso medido de matrícula. OEW/geometría fijados no son predicciones. ACAP2026 PDF14/2-3 OEW estándar estimado, no peso de matrícula. Payloadtabla76067kg difiere deMZFW−OEW75160kg. Superficie primaria no verificada: S_m2 permanece null; superficie auxiliar 554.0 m² es hipótesis, no objetivo independiente. Misión y pista requieren equivalencia de condiciones; ratings estáticos no sustituyen deck instalado.",
+      "Se comparan etapas distintas: primer orden no simula trayectoria, y initial sizing y el integrado pueden emplear hipótesis diferentes.",
+      "Las filas identifican entradas impuestas por ejecución (anclas). Una coincidencia de vacío, geometría o motor manual con la referencia no valida su estimación.",
+      "El balance de primer orden no demuestra actuaciones de pista, AAR, estabilidad ni capacidad del motor.",
+      "Excel / 20261020_112523_55e224e34f: balance Loftin no físico para estas entradas; no se fuerza equivalencia con una masa negativa.",
+      "Excel: se evalúan las fórmulas del libro con el adaptador existente; el banco de ecuaciones comunes comprueba álgebra, y la comparación entre modelos conserva sus distintas hipótesis. No es ejecución nativa de Microsoft Excel."
+    ],
+    "excel": [
+      {
+        "trabajo": "20261020_112523_55e224e34f",
+        "html_url": "/archivos/20261020_112523_55e224e34f/comparaciones/20261020_112634_854360b5/excel_20261020_112523_55e224e34f/comparacion_excel.html",
+        "informe": {
+          "fuente": "C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\datos\\referencia\\A-C_Preliminary_Sizing.xlsx",
+          "sha256": "c6184259286ef50a30e717c675f26af17957e0e3f38dc7fb5a6ce7b65cc046ab",
+          "formulas_originales_verificadas": 239,
+          "origen_tsfc": "salida de sizing",
+          "entradas_excel": [
+            {
+              "hoja": "1.) Preliminary Sizing I",
+              "celda": "C49",
+              "valor": 8.44505415162455
+            },
+            {
+              "hoja": "1.) Preliminary Sizing I",
+              "celda": "C59",
+              "valor": 4
+            },
+            {
+              "hoja": "2.) Max. Glide Ratio in Cruise",
+              "celda": "C25",
+              "valor": 18.487018108802232
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C9",
+              "valor": 0.742
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C12",
+              "valor": 0.85
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C16",
+              "valor": 9.80665
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C43",
+              "valor": 685.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C44",
+              "valor": 0.3311853741938411
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C47",
+              "valor": 10668.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C52",
+              "valor": 252.0550995701496
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C55",
+              "valor": 6578.000000000001
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C57",
+              "valor": 320.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C59",
+              "valor": "no"
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C61",
+              "valor": 0.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C64",
+              "valor": 1.6145506705483865e-05
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C70",
+              "valor": 1800.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C95",
+              "valor": 0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C96",
+              "valor": 12785.0
+            }
+          ],
+          "comparacion_modelos_distintos": [
+            {
+              "magnitud": "mtow_kg",
+              "excel": -593573.756530163,
+              "codigo": 369232.3930607538,
+              "diferencia": 962806.1495909168,
+              "diferencia_pct": -162.20497267587518
+            },
+            {
+              "magnitud": "oew_kg",
+              "excel": -340968.22853674693,
+              "codigo": 197206.45554934815,
+              "diferencia": 538174.6840860951,
+              "diferencia_pct": -157.837193921455
+            },
+            {
+              "magnitud": "fuel_kg",
+              "excel": -265390.52799341606,
+              "codigo": 159240.9375319194,
+              "diferencia": 424631.46552533546,
+              "diferencia_pct": -160.00249471445716
+            },
+            {
+              "magnitud": "S_m2",
+              "excel": -866.5310314308949,
+              "codigo": 539.0253913295677,
+              "diferencia": 1405.5564227604627,
+              "diferencia_pct": -162.20497267587518
+            },
+            {
+              "magnitud": "T_instalado_n",
+              "excel": -1927820.153942585,
+              "codigo": 1199200.0,
+              "diferencia": 3127020.153942585,
+              "diferencia_pct": -162.20497267587518
+            }
+          ],
+          "equivalencia_ecuaciones_comunes": [
+            {
+              "magnitud": "mtow_kg",
+              "excel": -593573.756530163,
+              "codigo": null,
+              "diferencia": null,
+              "diferencia_pct": null
+            },
+            {
+              "magnitud": "oew_kg",
+              "excel": -340968.22853674693,
+              "codigo": null,
+              "diferencia": null,
+              "diferencia_pct": null
+            },
+            {
+              "magnitud": "fuel_kg",
+              "excel": -265390.52799341606,
+              "codigo": null,
+              "diferencia": null,
+              "diferencia_pct": null
+            },
+            {
+              "magnitud": "S_m2",
+              "excel": -866.5310314308949,
+              "codigo": null,
+              "diferencia": null,
+              "diferencia_pct": null
+            },
+            {
+              "magnitud": "T_instalado_n",
+              "excel": -1927820.153942585,
+              "codigo": null,
+              "diferencia": null,
+              "diferencia_pct": null
+            }
+          ],
+          "equivalencia_cumple": null,
+          "balance_excel_admisible": false,
+          "denominador_loftin": -0.021539025031593217,
+          "diagnostico": "Loftin + combustible >=1: la hoja devuelve masa negativa/no física. El solver no se fuerza a reproducir un avión imposible.",
+          "limitaciones": [
+            "El libro original usa Loftin; el modelo seleccionado puede usar Raymer o componentes.",
+            "El banco conserva vacío Loftin sin crew/equipos adicionales; no valida la predicción VVIP.",
+            "T/W, W/S y aerodinámica son entradas comunes; no se compara la selección automática del matching.",
+            "c_espera_efectivo=c_crucero/(sqrt(3)/2) conserva c/L/D; no representa el motor físico.",
+            "Espera nativa del libro=30min internacional. No se añade otra vez la contingencia como distancia.",
+            "No es ejecución nativa de Microsoft Excel. Ninguna fórmula o archivo de entrada se modifica."
+          ],
+          "original_intacto": true
+        }
+      },
+      {
+        "trabajo": "20261020_112550_7a2cd48c09",
+        "html_url": "/archivos/20261020_112523_55e224e34f/comparaciones/20261020_112634_854360b5/excel_20261020_112550_7a2cd48c09/comparacion_excel.html",
+        "informe": {
+          "fuente": "C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\Codigo_4_Mejorado_con_menu\\datos\\referencia\\A-C_Preliminary_Sizing.xlsx",
+          "sha256": "c6184259286ef50a30e717c675f26af17957e0e3f38dc7fb5a6ce7b65cc046ab",
+          "formulas_originales_verificadas": 239,
+          "origen_tsfc": "salida de sizing",
+          "entradas_excel": [
+            {
+              "hoja": "1.) Preliminary Sizing I",
+              "celda": "C49",
+              "valor": 8.75
+            },
+            {
+              "hoja": "1.) Preliminary Sizing I",
+              "celda": "C59",
+              "valor": 4
+            },
+            {
+              "hoja": "2.) Max. Glide Ratio in Cruise",
+              "celda": "C25",
+              "valor": 18.26692518065248
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C9",
+              "valor": 0.7953290816188194
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C12",
+              "valor": 0.85
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C16",
+              "valor": 9.80665
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C43",
+              "valor": 586.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C44",
+              "valor": 0.2569811642148388
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C47",
+              "valor": 10668.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C52",
+              "valor": 252.0550995701496
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C55",
+              "valor": 6578.000000000001
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C57",
+              "valor": 320.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C59",
+              "valor": "no"
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C61",
+              "valor": 0.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C64",
+              "valor": 1.4162725180249005e-05
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C70",
+              "valor": 1800.0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C95",
+              "valor": 0
+            },
+            {
+              "hoja": "3.) Preliminary Sizing II",
+              "celda": "C96",
+              "valor": 12785.0
+            }
+          ],
+          "comparacion_modelos_distintos": [
+            {
+              "magnitud": "mtow_kg",
+              "excel": 143976.3269196783,
+              "codigo": 223310.96441477956,
+              "diferencia": 79334.63749510125,
+              "diferencia_pct": 55.102556921986604
+            },
+            {
+              "magnitud": "oew_kg",
+              "excel": 71593.727467169,
+              "codigo": 116453.9741480977,
+              "diferencia": 44860.2466809287,
+              "diferencia_pct": 62.65946510677269
+            },
+            {
+              "magnitud": "fuel_kg",
+              "excel": 59597.59945250931,
+              "codigo": 94071.99026558817,
+              "diferencia": 34474.39081307886,
+              "diferencia_pct": 57.845267476838515
+            },
+            {
+              "magnitud": "S_m2",
+              "excel": 245.6933906479152,
+              "codigo": 381.07673108324155,
+              "diferencia": 135.38334043532635,
+              "diferencia_pct": 55.102556921986576
+            },
+            {
+              "magnitud": "T_instalado_n",
+              "excel": 362838.24499705207,
+              "codigo": 562771.3954812898,
+              "diferencia": 199933.15048423776,
+              "diferencia_pct": 55.102556921986576
+            }
+          ],
+          "equivalencia_ecuaciones_comunes": [
+            {
+              "magnitud": "mtow_kg",
+              "excel": 143976.3269196783,
+              "codigo": 143976.3269641741,
+              "diferencia": 4.449579864740372e-05,
+              "diferencia_pct": 3.0904945269583095e-08
+            },
+            {
+              "magnitud": "oew_kg",
+              "excel": 71593.727467169,
+              "codigo": 71593.727489295,
+              "diferencia": 2.212599792983383e-05,
+              "diferencia_pct": 3.0904945269583095e-08
+            },
+            {
+              "magnitud": "fuel_kg",
+              "excel": 59597.59945250931,
+              "codigo": 59597.59947487911,
+              "diferencia": 2.2369800717569888e-05,
+              "diferencia_pct": 3.753473087897419e-08
+            },
+            {
+              "magnitud": "S_m2",
+              "excel": 245.6933906479152,
+              "codigo": 245.6933907238466,
+              "diferencia": 7.593138207084849e-08,
+              "diferencia_pct": 3.0904945269583095e-08
+            },
+            {
+              "magnitud": "T_instalado_n",
+              "excel": 362838.24499705207,
+              "codigo": 362838.24510918703,
+              "diferencia": 0.00011213496327400208,
+              "diferencia_pct": 3.0904945269583095e-08
+            }
+          ],
+          "equivalencia_cumple": true,
+          "balance_excel_admisible": true,
+          "denominador_loftin": 0.08879932051004824,
+          "diagnostico": "Banco armonizado calculado.",
+          "limitaciones": [
+            "El libro original usa Loftin; el modelo seleccionado puede usar Raymer o componentes.",
+            "El banco conserva vacío Loftin sin crew/equipos adicionales; no valida la predicción VVIP.",
+            "T/W, W/S y aerodinámica son entradas comunes; no se compara la selección automática del matching.",
+            "c_espera_efectivo=c_crucero/(sqrt(3)/2) conserva c/L/D; no representa el motor físico.",
+            "Espera nativa del libro=30min internacional. No se añade otra vez la contingencia como distancia.",
+            "No es ejecución nativa de Microsoft Excel. Ninguna fórmula o archivo de entrada se modifica."
+          ],
+          "original_intacto": true
+        }
+      }
+    ],
+    "convencion": "100*(valor/referencia-1); null si no hay referencia o es cero",
+    "html_url": "/archivos/20261020_112523_55e224e34f/comparaciones/20261020_112634_854360b5/comparacion_menu.html"
+  },
+  "cumple": true
+}

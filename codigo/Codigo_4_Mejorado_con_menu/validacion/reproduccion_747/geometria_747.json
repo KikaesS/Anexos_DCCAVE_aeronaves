@@ -1,0 +1,70 @@
+{
+  "masa_diseno_kg": 447695.0,
+  "ala": {
+    "superficie_m2": 554.0,
+    "envergadura_m": 68.4,
+    "cuerda_raiz_m": 12.65533625730994,
+    "cuerda_punta_m": 3.5434941520467835,
+    "mac_m": 8.953650402046783,
+    "ar": 8.44505415162455,
+    "espesor_relativo": 0.12,
+    "flecha_cuarto_cuerda_deg": 37.5,
+    "superficie_mojada_m2": 1130.16,
+    "x_lemac_m": 32.025
+  },
+  "empenajes": {
+    "horizontal_m2": 140.0,
+    "vertical_m2": 80.0
+  },
+  "fuselaje": {
+    "longitud_cabina_m": 56.25,
+    "longitud_m": 76.25,
+    "diametro_equivalente_m": 6.5,
+    "longitud_regresion_m": 76.25,
+    "superficie_mojada_cilindro_m2": 1148.6448139687682,
+    "superficie_mojada_m2": 1363.745399915938,
+    "volumen_cilindro_cabina_m3": 1866.5478226992482,
+    "superficie_piso_cabina_aprox_m2": 365.625
+  },
+  "combustible": {
+    "alas_util_m3": 173.26707457554647,
+    "central_util_m3": 80,
+    "total_util_m3": 253.26707457554647,
+    "capacidad_kg": 202613.65966043717,
+    "longitud_central_cilindro_equivalente_m": 2.4108677770133258
+  },
+  "propulsion": {
+    "empuje_total_neto_n": 1163224.0000000002,
+    "empuje_motor_neto_n": 290806.00000000006,
+    "empuje_motor_sin_instalar_n": 299800.00000000006
+  },
+  "superficies_detalle": {
+    "horizontal": {
+      "superficie_m2": 140.0,
+      "envergadura_m": 23.664319132398465,
+      "cuerda_raiz_m": 8.764562641629059,
+      "cuerda_punta_m": 3.0675969245701706,
+      "mac_m": 6.373243698666068,
+      "ar": 4.0,
+      "espesor_relativo": 0.1,
+      "superficie_mojada_m2": 282.8
+    },
+    "vertical": {
+      "superficie_m2": 80.0,
+      "envergadura_m": 11.661903789690601,
+      "cuerda_raiz_m": 9.799919151000505,
+      "cuerda_punta_m": 3.9199676604002023,
+      "mac_m": 7.279939940743234,
+      "ar": 1.7,
+      "espesor_relativo": 0.1,
+      "superficie_mojada_m2": 161.6
+    }
+  },
+  "nacelas": {
+    "diametro_m": 3.1718000686795627,
+    "longitud_m": 4.96911539724594,
+    "numero": 4,
+    "superficie_mojada_total_m2": 198.05907692305843
+  },
+  "nota_geometria_auxiliar": "Mojadas, nacelas y cono equivalentes; no CAD, no disposición estructural ni comprobación de interferencias del tanque central."
+}

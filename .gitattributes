@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.stl -text
+*.vsp3 -text
+*.vtp -text
+*.npz -text
+*.xlsx -text
+*.zip -text

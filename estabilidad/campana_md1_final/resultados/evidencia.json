@@ -1,0 +1,356 @@
+{
+  "estado": "Modelo de anteproyecto rígido; no validación transónica ni certificación.",
+  "referencias": {
+    "S_m2": 519.683321872,
+    "b_m": 65.0,
+    "c_m": 9.814650989085004,
+    "LEMAC_m": 33.0223168155845
+  },
+  "base_ALAS": {
+    "modos": {
+      "caso": "MD1_ih30",
+      "modos": [
+        {
+          "modo": "Fugoide",
+          "polo_real_1_s": -0.00048088275902089846,
+          "polo_imag_1_s": 0.0476679587110115,
+          "frecuencia_natural_rad_s": 0.047670384264264336,
+          "amortiguamiento": 0.010087662737415518,
+          "periodo_s": 131.8115035147948,
+          "tiempo_a_la_mitad_s": 1441.405763789968,
+          "estable": true
+        },
+        {
+          "modo": "Corto período",
+          "polo_real_1_s": -0.26907419014560946,
+          "polo_imag_1_s": 1.607146863103692,
+          "frecuencia_natural_rad_s": 1.6295158665648375,
+          "amortiguamiento": 0.16512523484219976,
+          "periodo_s": 3.909527779586749,
+          "tiempo_a_la_mitad_s": 2.576044845419209,
+          "estable": true
+        },
+        {
+          "modo": "Convergencia en balance",
+          "polo_real_1_s": -0.40475151465737397,
+          "polo_imag_1_s": 0.0,
+          "amortiguamiento": null,
+          "periodo_s": null,
+          "tiempo_a_la_mitad_s": 1.7125252295762279,
+          "estable": true
+        },
+        {
+          "modo": "Balanceo holandés",
+          "polo_real_1_s": -0.06119334585706269,
+          "polo_imag_1_s": 0.7697203019722161,
+          "frecuencia_natural_rad_s": 0.7721489291874862,
+          "amortiguamiento": 0.07925070351577768,
+          "periodo_s": 8.162946061160778,
+          "tiempo_a_la_mitad_s": 11.327165900995508,
+          "estable": true
+        },
+        {
+          "modo": "Espiral",
+          "polo_real_1_s": -0.036664921641451215,
+          "polo_imag_1_s": 0.0,
+          "amortiguamiento": null,
+          "periodo_s": null,
+          "tiempo_a_la_mitad_s": 18.904913730302745,
+          "estable": true
+        }
+      ]
+    },
+    "static_margin_reference": 0.32471949800590477,
+    "x_neutro_m": 38.75501978872782,
+    "margen_TOW_ruta": 0.28483240111245434,
+    "findings": [
+      {
+        "actual": 0.19511963947953426,
+        "code": "StructuralLinearModelDomain",
+        "limit": 0.05,
+        "message": "ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review",
+        "severity": "Warning",
+        "unit": "fraction"
+      },
+      {
+        "actual": 0.85,
+        "code": "AeroLinearModelDomain",
+        "limit": 0.8,
+        "message": "the reported polar is a linear Prandtl-Glauert solve at Mach 0.85, above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8); lift slope, induced drag and trim are not validated there",
+        "severity": "Warning",
+        "unit": "Mach"
+      },
+      {
+        "actual": 0.9099999999999999,
+        "code": "AeroLinearModelDomain",
+        "limit": 0.8,
+        "message": "the mission drag table reaches Mach 0.91 (cruise Mach 0.85 plus 0.06), above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8): above the cruise Mach the compressible part of the trimmed induced drag is not solved but extrapolated, at the top by a factor of 1.57 on the cruise-Mach value; mission fuel flown above Mach 0.8 is not validated",
+        "severity": "Warning",
+        "unit": "Mach"
+      },
+      {
+        "actual": null,
+        "code": "EngineOversize",
+        "limit": null,
+        "message": "the held-engine oversize check could not be evaluated: drag_table: drag-table VLM solve failed: the panel influence matrix is too ill-conditioned to trust: pivot ratio 1.628e4 against a limit of 1e4. A control point lies almost on another panel's vortex, because a trailing wake runs through a lifting surface behind it or because the panels are far finer than the geometry supports; change the tail height, incidence or dihedral, or the aerodynamic panel resolution (centre of gravity at x = 35.57 m, cruise CL 0.528)",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": 9.81207782448272,
+        "code": "ModelCgForwardRangeViolation",
+        "limit": 30.0,
+        "message": "analyzed TOW loading state's usable CG range is 9.81 % MAC, below the configured requirement of 30.00 % MAC (cg_range_pct_mac; a configured assumption, not a physical limit -- the physical forward/aft boundaries themselves are unaffected); the forward limit of this state is governed by nose-wheel liftoff (rotation) and its aft limit by minimum nose-gear load",
+        "severity": "Warning",
+        "unit": "% MAC"
+      },
+      {
+        "actual": 22.449003736345162,
+        "code": "ModelCgForwardRangeViolation",
+        "limit": 26.333145659570377,
+        "message": "fuel-vector point at 210577 kg lies at 22.45 % MAC, outside the physical [26.33, 33.80] % MAC band of the fuel loading to takeoff phase (the forward limit is governed by nose-wheel liftoff (rotation))",
+        "severity": "Warning",
+        "unit": "% MAC"
+      },
+      {
+        "actual": null,
+        "code": "TakeoffClimbOutPolarDomain",
+        "limit": null,
+        "message": "engine-out second-segment climb: no leading-edge device is stated (the high-lift chord extension is the class default and the preset declares no high-lift system): the V2 climb-out drag locus (Torenbeek 1982, Eq. 5-29) is taken as the higher of its slats-extended pair (C0 0.018, E 0.70) and its no-slat pair (C0 0.005, E 0.61) at the flown lift coefficient; state the slat chord extension (zero without slats) to select one",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": null,
+        "code": "PropulsionDeckExtrapolated",
+        "limit": null,
+        "message": "the native flight flew 21 of 512 control points outside the propulsion deck's evidence domain (segments: final_landing_path_entry, final_landing): thrust and fuel flow there are extrapolated; first reason: Mach 0.282 is outside the maximum-climb charts' 0.3-0.9",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": 132588.08412663906,
+        "code": "CruisePointUnpriced",
+        "limit": null,
+        "message": "the design mission could not be closed, so the reported cruise point is the mean of the take-off and zero-fuel masses with all loaded fuel burned, not a flown mission: its lift coefficient, lift-to-drag ratio and trip fuel are not a mission result",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 23724.217897488965,
+        "code": "StructuralMassModelDifference",
+        "limit": 37061.79750887953,
+        "message": "native primary structure 23724.218 kg differs from the empirical FLOPS complete-wing estimate 37061.798 kg by -13337.580 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty.",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 22900.192572248845,
+        "code": "StructuralMassModelDifference",
+        "limit": 37061.79750887953,
+        "message": "FE primary material 22900.193 kg differs from the empirical FLOPS complete-wing estimate 37061.798 kg by -14161.605 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty.",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 0.19511963947953426,
+        "code": "StructuralLinearModelDomain",
+        "limit": 0.05,
+        "message": "ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review",
+        "severity": "Warning",
+        "unit": "fraction"
+      },
+      {
+        "actual": 0.1319827495611401,
+        "code": "StructuralFemModelDomain",
+        "limit": 0.05,
+        "message": "MSC Nastran pull-up sampled front-spar bending rotation or translation gradient exceeds the linear curvature error budget",
+        "severity": "Warning",
+        "unit": "fraction"
+      }
+    ]
+  },
+  "casos": [
+    {
+      "id": "crucero_diseno",
+      "masa_kg": 271005.95793668047,
+      "cg_m": [
+        35.8958073035877,
+        0.0,
+        -0.9088569792150978
+      ],
+      "metodo_inercial": "CG: primer momento de curva ALAS; tensor: segundos momentos interpolados entre estados ALAS (aproximación).",
+      "alpha_deg": 1.17302,
+      "elevator_deg": 2.34775,
+      "ih_deg": -3.0,
+      "CL": 0.42411,
+      "Cm_residuo": 0.0,
+      "paneles": 1780.0,
+      "Xnp_AVL_m": 40.565669,
+      "margen_AVL": 0.47580529169507874,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "crucero_grueso",
+      "masa_kg": 271005.95793668047,
+      "cg_m": [
+        35.8958073035877,
+        0.0,
+        -0.9088569792150978
+      ],
+      "metodo_inercial": "CG: primer momento de curva ALAS; tensor: segundos momentos interpolados entre estados ALAS (aproximación).",
+      "alpha_deg": 1.16687,
+      "elevator_deg": 2.39914,
+      "ih_deg": -3.0,
+      "CL": 0.42411,
+      "Cm_residuo": 0.0,
+      "paneles": 1040.0,
+      "Xnp_AVL_m": 40.582256,
+      "margen_AVL": 0.47749511615818524,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "crucero_fino",
+      "masa_kg": 271005.95793668047,
+      "cg_m": [
+        35.8958073035877,
+        0.0,
+        -0.9088569792150978
+      ],
+      "metodo_inercial": "CG: primer momento de curva ALAS; tensor: segundos momentos interpolados entre estados ALAS (aproximación).",
+      "alpha_deg": 1.17513,
+      "elevator_deg": 2.29304,
+      "ih_deg": -3.0,
+      "CL": 0.42411,
+      "Cm_residuo": 0.0,
+      "paneles": 2664.0,
+      "Xnp_AVL_m": 40.557233,
+      "margen_AVL": 0.4749457613580369,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "crucero_MTOW",
+      "masa_kg": 337300.00000000023,
+      "cg_m": [
+        35.672040178837136,
+        0.0,
+        -1.0056336912744022
+      ],
+      "metodo_inercial": "Estado original ALAS: maximum fuel takeoff",
+      "alpha_deg": 2.36858,
+      "elevator_deg": 0.56221,
+      "ih_deg": -3.0,
+      "CL": 0.52786,
+      "Cm_residuo": 0.0,
+      "paneles": 1780.0,
+      "Xnp_AVL_m": 40.603348,
+      "margen_AVL": 0.5024435752963056,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "crucero_llegada",
+      "masa_kg": 218498.5093157845,
+      "cg_m": [
+        35.573427820773425,
+        0.0,
+        -0.8680932676375728
+      ],
+      "metodo_inercial": "Estado original ALAS: flown landing",
+      "alpha_deg": 0.2946,
+      "elevator_deg": 3.15185,
+      "ih_deg": -3.0,
+      "CL": 0.34194,
+      "Cm_residuo": 0.0,
+      "paneles": 1780.0,
+      "Xnp_AVL_m": 40.544168,
+      "margen_AVL": 0.5064612360212798,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "baja_limpia_TOW_ruta",
+      "masa_kg": 322012.3392657678,
+      "cg_m": [
+        35.959489181426015,
+        0.0,
+        -0.956151574235916
+      ],
+      "metodo_inercial": "Estado original ALAS: flown takeoff",
+      "alpha_deg": 10.0944,
+      "elevator_deg": -8.18659,
+      "ih_deg": -3.0,
+      "CL": 0.95191,
+      "Cm_residuo": -0.0,
+      "paneles": 1780.0,
+      "Xnp_AVL_m": 40.767656,
+      "margen_AVL": 0.48989678186351693,
+      "trim_dentro_tope_supuesto": true
+    },
+    {
+      "id": "baja_limpia_llegada",
+      "masa_kg": 218498.5093157845,
+      "cg_m": [
+        35.573427820773425,
+        0.0,
+        -0.8680932676375728
+      ],
+      "metodo_inercial": "Estado original ALAS: flown landing",
+      "alpha_deg": 5.78568,
+      "elevator_deg": -3.4589,
+      "ih_deg": -3.0,
+      "CL": 0.64591,
+      "Cm_residuo": -0.0,
+      "paneles": 1780.0,
+      "Xnp_AVL_m": 40.593318,
+      "margen_AVL": 0.5114691378689604,
+      "trim_dentro_tope_supuesto": true
+    }
+  ],
+  "ground": {
+    "x_nlg_m": 7.740403799999999,
+    "x_mlg_efectivo_m": 37.844778,
+    "criterio_minimo_morro": 0.05,
+    "cg_trasero_pct_MAC": 33.79888371073653,
+    "supuesto": "Reacción equivalente con carga igual entre las cuatro patas principales; no es modelo elástico del tren.",
+    "estados": [
+      {
+        "estado": "operating empty",
+        "masa_kg": 188926.880873361,
+        "cg_pct_MAC": 17.96968207771434,
+        "fraccion_morro": 0.10160648363983178
+      },
+      {
+        "estado": "zero fuel",
+        "masa_kg": 204711.9158733611,
+        "cg_pct_MAC": 20.011450243719807,
+        "fraccion_morro": 0.09494989552514915
+      },
+      {
+        "estado": "flown takeoff",
+        "masa_kg": 322012.3392657678,
+        "cg_pct_MAC": 29.926406645615604,
+        "fraccion_morro": 0.06262507920108111
+      },
+      {
+        "estado": "flown landing",
+        "masa_kg": 218498.5093157845,
+        "cg_pct_MAC": 25.99288561586188,
+        "fraccion_morro": 0.07544917440026284
+      },
+      {
+        "estado": "maximum fuel takeoff",
+        "masa_kg": 337300.00000000023,
+        "cg_pct_MAC": 26.997632072698494,
+        "fraccion_morro": 0.07217349235457159
+      }
+    ]
+  },
+  "incertidumbres": [
+    "Derivadas AVL de superficies sustentadoras: fuselaje y góndolas no incluidos.",
+    "M 0.85: modelo potencial lineal; no ondas de choque ni separación.",
+    "Retardo de estela epsilon_alpha=0.37; sensibilidad 0.25-0.55.",
+    "Inercias intermedias interpoladas; sensibilidad +/-20%.",
+    "Topes supuestos: elevador +/-25 grados, alerón +/-20, timón +/-30, beta +/-5.",
+    "Baja velocidad limpia; no valida configuración hipersustentada ni VMC certificada.",
+    "Sin modelo propulsivo de derivadas en velocidad: CT_u=Cm_u=0."
+  ]
+}

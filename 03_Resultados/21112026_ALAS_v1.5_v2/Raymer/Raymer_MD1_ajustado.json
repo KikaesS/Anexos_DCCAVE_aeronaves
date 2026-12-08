@@ -1,0 +1,1891 @@
+{
+  "preset": "",
+  "requirements": {
+    "cruise_mach": 0.85,
+    "cruise_altitude_m": 10668.0,
+    "mtow_kg": 337300.0,
+    "aircraft_type": "passenger",
+    "cabin_preset": "Custom",
+    "num_passengers": 101,
+    "cargo_payload_kg": 0.0,
+    "cargo_objective_kg": 0.0,
+    "max_structural_payload_kg": 76067.0,
+    "min_passenger_capacity": 0,
+    "ultimate_load_factor": 3.75,
+    "dive_speed_m_s": 210.0,
+    "max_operating_mach": 0.9,
+    "limit_load_factor_neg": -1.0,
+    "max_wing_area_m2": 620.0,
+    "min_wing_loading_kg_m2": 485.0,
+    "max_cruise_cl": 0.95,
+    "target_static_margin": 0.1,
+    "cg_range_pct_mac": 30.0,
+    "min_physical_static_margin": 0.05,
+    "passenger_mass_kg": 131.535,
+    "gravity_m_s2": 9.80665
+  },
+  "geometry": {
+    "wing": {
+      "root_datum_x_m": 22.1265,
+      "root_z_m": -2.122,
+      "root_twist_deg": 1.865,
+      "break_span_fraction": 0.368421,
+      "kink_span_fraction": 0.368421,
+      "break_z_m": -1.0934,
+      "break_twist_deg": 1.074,
+      "tip_z_m": 0.8833,
+      "side_of_body_span_fraction": null,
+      "side_of_body_chord_ratio": null,
+      "outboard_sweep_decrement_deg": 0.0,
+      "inboard_le_sweep_deg": 43.0714,
+      "outboard_le_sweep_deg": 41.5921,
+      "tip_rake_start_span_fraction": 0.940643,
+      "tip_rake_tip_chord_m": 0.8302,
+      "te_break_span_fraction": 0.906433,
+      "te_break_chord_offset_m": -0.1997,
+      "te_break_2_span_fraction": null,
+      "te_break_2_chord_offset_m": null,
+      "dihedral_stations": [
+        {
+          "span_fraction": 0.116959,
+          "z_m": -1.802
+        },
+        {
+          "span_fraction": 0.175439,
+          "z_m": -1.6419
+        },
+        {
+          "span_fraction": 0.233918,
+          "z_m": -1.4839
+        },
+        {
+          "span_fraction": 0.292398,
+          "z_m": -1.3219
+        },
+        {
+          "span_fraction": 0.411696,
+          "z_m": -0.9621
+        },
+        {
+          "span_fraction": 0.497076,
+          "z_m": -0.693
+        },
+        {
+          "span_fraction": 0.584795,
+          "z_m": -0.4039
+        },
+        {
+          "span_fraction": 0.672515,
+          "z_m": -0.1256
+        },
+        {
+          "span_fraction": 0.760234,
+          "z_m": 0.1486
+        },
+        {
+          "span_fraction": 0.847953,
+          "z_m": 0.4313
+        },
+        {
+          "span_fraction": 0.906433,
+          "z_m": 0.6122
+        },
+        {
+          "span_fraction": 0.935673,
+          "z_m": 0.7003
+        },
+        {
+          "span_fraction": 0.959064,
+          "z_m": 0.77
+        },
+        {
+          "span_fraction": 0.979532,
+          "z_m": 0.8239
+        },
+        {
+          "span_fraction": 0.994152,
+          "z_m": 0.8697
+        }
+      ],
+      "thickness_stations": [
+        {
+          "span_fraction": 0.0,
+          "thickness_scale": 1.00629
+        },
+        {
+          "span_fraction": 0.116959,
+          "thickness_scale": 0.98544
+        },
+        {
+          "span_fraction": 0.175439,
+          "thickness_scale": 0.9545
+        },
+        {
+          "span_fraction": 0.233918,
+          "thickness_scale": 0.92369
+        },
+        {
+          "span_fraction": 0.292398,
+          "thickness_scale": 0.89271
+        },
+        {
+          "span_fraction": 0.368421,
+          "thickness_scale": 0.85254
+        },
+        {
+          "span_fraction": 0.411696,
+          "thickness_scale": 0.83942
+        },
+        {
+          "span_fraction": 0.497076,
+          "thickness_scale": 0.83411
+        },
+        {
+          "span_fraction": 0.584795,
+          "thickness_scale": 0.82849
+        },
+        {
+          "span_fraction": 0.672515,
+          "thickness_scale": 0.82264
+        },
+        {
+          "span_fraction": 0.760234,
+          "thickness_scale": 0.8164
+        },
+        {
+          "span_fraction": 0.847953,
+          "thickness_scale": 0.80988
+        },
+        {
+          "span_fraction": 0.906433,
+          "thickness_scale": 0.80503
+        },
+        {
+          "span_fraction": 0.935673,
+          "thickness_scale": 0.80146
+        },
+        {
+          "span_fraction": 0.959064,
+          "thickness_scale": 0.79841
+        },
+        {
+          "span_fraction": 0.979532,
+          "thickness_scale": 0.79601
+        },
+        {
+          "span_fraction": 0.994152,
+          "thickness_scale": 0.79517
+        }
+      ],
+      "wing_profile_interpolation": "linear",
+      "root_airfoil": "sc20712",
+      "tip_airfoil": "sc20610",
+      "airfoil_class": "supercritical",
+      "n_subdivisions": 24
+    },
+    "empennage": {
+      "tail_airfoil": "naca0010",
+      "n_subdivisions": 6,
+      "hstab_offset_from_tail_m": 9.9784,
+      "hstab_root_le_x_m": 64.2416,
+      "hstab_root_station_y_m": 2.0,
+      "hstab_z_m": 1.7464,
+      "hstab_root_chord_m": 8.5426,
+      "hstab_tip_chord_m": 2.3423,
+      "hstab_root_twist_deg": -2.0,
+      "hstab_tip_twist_deg": -2.0,
+      "hstab_tip_le_m": [
+        8.5047,
+        10.5433,
+        1.1723
+      ],
+      "vstab_offset_from_tail_m": 11.2632,
+      "vstab_root_le_x_m": 62.9568,
+      "vstab_z_m": 5.9459,
+      "vstab_root_chord_m": 10.5045,
+      "vstab_tip_chord_m": 4.2394,
+      "vstab_tip_le_m": [
+        9.5238,
+        0.0,
+        7.9881
+      ],
+      "vstab_dorsal_x_start_m": 58.3306,
+      "vstab_dorsal_height_m": 2.6767,
+      "vstab_dorsal_in_aero": false
+    },
+    "fuselage": {
+      "diameter_m": 6.5,
+      "height_m": 6.7571,
+      "nose_z_m": 0.1773,
+      "cabin_start_x_m": 6.0,
+      "cabin_z_m": 0.0,
+      "tailcone_length_m": 17.0,
+      "tail_z_m": 2.4742,
+      "belly_upsweep_length_m": 17.0,
+      "hump_height_m": 1.027,
+      "hump_start_x_m": 6.0,
+      "hump_crown_start_x_m": 12.0,
+      "hump_crown_end_x_m": 22.5,
+      "hump_end_x_m": 34.0,
+      "hump_fairing_exponent": 2.0,
+      "upper_deck_floor_height_m": 2.74,
+      "upper_deck_start_x_m": 7.3,
+      "upper_deck_end_x_m": 30.4,
+      "custom_sections": [
+        {
+          "x_fraction": 0.0020224,
+          "width_m": 0.7508,
+          "height_m": 0.7612,
+          "z_m": 0.0591,
+          "shape": 2.01
+        },
+        {
+          "x_fraction": 0.005393,
+          "width_m": 1.2744,
+          "height_m": 1.3017,
+          "z_m": 0.0556,
+          "shape": 2.017
+        },
+        {
+          "x_fraction": 0.0107859,
+          "width_m": 1.8435,
+          "height_m": 1.9021,
+          "z_m": 0.0553,
+          "shape": 2.015
+        },
+        {
+          "x_fraction": 0.0175271,
+          "width_m": 2.3808,
+          "height_m": 2.5025,
+          "z_m": 0.0658,
+          "shape": 2.006
+        },
+        {
+          "x_fraction": 0.0269648,
+          "width_m": 2.9653,
+          "height_m": 3.228,
+          "z_m": 0.106,
+          "shape": 1.985
+        },
+        {
+          "x_fraction": 0.0377507,
+          "width_m": 3.4866,
+          "height_m": 3.975,
+          "z_m": 0.1922,
+          "shape": 1.96
+        },
+        {
+          "x_fraction": 0.0498849,
+          "width_m": 3.9631,
+          "height_m": 4.7539,
+          "z_m": 0.331,
+          "shape": 1.932
+        },
+        {
+          "x_fraction": 0.0620191,
+          "width_m": 4.3768,
+          "height_m": 5.4643,
+          "z_m": 0.4873,
+          "shape": 2.205
+        },
+        {
+          "x_fraction": 0.0741532,
+          "width_m": 4.7474,
+          "height_m": 6.0728,
+          "z_m": 0.6213,
+          "shape": 2.269
+        },
+        {
+          "x_fraction": 0.0808407,
+          "width_m": 4.9218,
+          "height_m": 6.34,
+          "z_m": 0.6647,
+          "shape": 2.286
+        },
+        {
+          "x_fraction": 0.0876356,
+          "width_m": 5.0988,
+          "height_m": 6.6111,
+          "z_m": 0.7086,
+          "shape": 2.296
+        },
+        {
+          "x_fraction": 0.0943142,
+          "width_m": 5.2457,
+          "height_m": 6.8076,
+          "z_m": 0.7204,
+          "shape": 2.293
+        },
+        {
+          "x_fraction": 0.101118,
+          "width_m": 5.3953,
+          "height_m": 7.0076,
+          "z_m": 0.7324,
+          "shape": 2.281
+        },
+        {
+          "x_fraction": 0.1077877,
+          "width_m": 5.5139,
+          "height_m": 7.1336,
+          "z_m": 0.7216,
+          "shape": 2.26
+        },
+        {
+          "x_fraction": 0.1212611,
+          "width_m": 5.7526,
+          "height_m": 7.3859,
+          "z_m": 0.6992,
+          "shape": 2.231
+        },
+        {
+          "x_fraction": 0.1213416,
+          "width_m": 5.7543,
+          "height_m": 7.3881,
+          "z_m": 0.6992,
+          "shape": 2.222
+        },
+        {
+          "x_fraction": 0.1347346,
+          "width_m": 5.94,
+          "height_m": 7.508,
+          "z_m": 0.6482,
+          "shape": 2.198
+        },
+        {
+          "x_fraction": 0.1415652,
+          "width_m": 6.034,
+          "height_m": 7.5687,
+          "z_m": 0.6224,
+          "shape": 2.178
+        },
+        {
+          "x_fraction": 0.148208,
+          "width_m": 6.1072,
+          "height_m": 7.6088,
+          "z_m": 0.6025,
+          "shape": 2.176
+        },
+        {
+          "x_fraction": 0.1616815,
+          "width_m": 6.2569,
+          "height_m": 7.6889,
+          "z_m": 0.5623,
+          "shape": 2.162
+        },
+        {
+          "x_fraction": 0.1617888,
+          "width_m": 6.2587,
+          "height_m": 7.6901,
+          "z_m": 0.5619,
+          "shape": 2.16
+        },
+        {
+          "x_fraction": 0.1820124,
+          "width_m": 6.45,
+          "height_m": 7.7796,
+          "z_m": 0.5169,
+          "shape": 1.919
+        },
+        {
+          "x_fraction": 0.202236,
+          "width_m": 6.4984,
+          "height_m": 7.7847,
+          "z_m": 0.5139,
+          "shape": 1.947
+        },
+        {
+          "x_fraction": 0.2224596,
+          "width_m": 6.5009,
+          "height_m": 7.7848,
+          "z_m": 0.5138,
+          "shape": 2.152
+        },
+        {
+          "x_fraction": 0.2426832,
+          "width_m": 6.4619,
+          "height_m": 7.7848,
+          "z_m": 0.5138,
+          "shape": 2.169
+        },
+        {
+          "x_fraction": 0.2629069,
+          "width_m": 6.5114,
+          "height_m": 7.7848,
+          "z_m": 0.5138,
+          "shape": 2.132
+        },
+        {
+          "x_fraction": 0.2831305,
+          "width_m": 6.4908,
+          "height_m": 7.7848,
+          "z_m": 0.5138,
+          "shape": 2.121
+        },
+        {
+          "x_fraction": 0.3031528,
+          "width_m": 6.5246,
+          "height_m": 7.7848,
+          "z_m": 0.5139,
+          "shape": 2.106
+        },
+        {
+          "x_fraction": 0.3033541,
+          "width_m": 6.5249,
+          "height_m": 7.7847,
+          "z_m": 0.5138,
+          "shape": 1.903
+        },
+        {
+          "x_fraction": 0.3225209,
+          "width_m": 6.4747,
+          "height_m": 7.7409,
+          "z_m": 0.4919,
+          "shape": 2.128
+        },
+        {
+          "x_fraction": 0.3235777,
+          "width_m": 6.4749,
+          "height_m": 7.7383,
+          "z_m": 0.4906,
+          "shape": 2.121
+        },
+        {
+          "x_fraction": 0.341889,
+          "width_m": 6.5307,
+          "height_m": 7.6461,
+          "z_m": 0.4445,
+          "shape": 2.119
+        },
+        {
+          "x_fraction": 0.3438013,
+          "width_m": 6.5358,
+          "height_m": 7.6365,
+          "z_m": 0.4397,
+          "shape": 2.123
+        },
+        {
+          "x_fraction": 0.3612571,
+          "width_m": 6.5193,
+          "height_m": 7.5485,
+          "z_m": 0.3957,
+          "shape": 2.118
+        },
+        {
+          "x_fraction": 0.3640249,
+          "width_m": 6.5202,
+          "height_m": 7.5346,
+          "z_m": 0.3887,
+          "shape": 2.118
+        },
+        {
+          "x_fraction": 0.3806252,
+          "width_m": 6.5045,
+          "height_m": 7.4209,
+          "z_m": 0.3319,
+          "shape": 2.086
+        },
+        {
+          "x_fraction": 0.3842485,
+          "width_m": 6.5018,
+          "height_m": 7.3961,
+          "z_m": 0.3195,
+          "shape": 2.079
+        },
+        {
+          "x_fraction": 0.3999933,
+          "width_m": 6.4921,
+          "height_m": 7.2848,
+          "z_m": 0.2638,
+          "shape": 2.074
+        },
+        {
+          "x_fraction": 0.4044721,
+          "width_m": 6.4894,
+          "height_m": 7.2528,
+          "z_m": 0.2479,
+          "shape": 2.073
+        },
+        {
+          "x_fraction": 0.4193614,
+          "width_m": 6.4813,
+          "height_m": 7.1223,
+          "z_m": 0.1826,
+          "shape": 2.051
+        },
+        {
+          "x_fraction": 0.4246957,
+          "width_m": 6.4787,
+          "height_m": 7.0755,
+          "z_m": 0.1591,
+          "shape": 2.04
+        },
+        {
+          "x_fraction": 0.4387295,
+          "width_m": 6.4944,
+          "height_m": 6.9477,
+          "z_m": 0.0953,
+          "shape": 2.017
+        },
+        {
+          "x_fraction": 0.4449193,
+          "width_m": 6.5014,
+          "height_m": 6.8914,
+          "z_m": 0.0671,
+          "shape": 1.959
+        },
+        {
+          "x_fraction": 0.4580975,
+          "width_m": 6.5005,
+          "height_m": 6.8039,
+          "z_m": 0.0234,
+          "shape": 1.986
+        },
+        {
+          "x_fraction": 0.4651429,
+          "width_m": 6.5,
+          "height_m": 6.7575,
+          "z_m": 0.0002,
+          "shape": 2.006
+        },
+        {
+          "x_fraction": 0.4853665,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.006
+        },
+        {
+          "x_fraction": 0.5055901,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.001
+        },
+        {
+          "x_fraction": 0.5258137,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 1.995
+        },
+        {
+          "x_fraction": 0.5460373,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 1.996
+        },
+        {
+          "x_fraction": 0.5662609,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.009
+        },
+        {
+          "x_fraction": 0.5864845,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.008
+        },
+        {
+          "x_fraction": 0.6067081,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.006
+        },
+        {
+          "x_fraction": 0.6269317,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.008
+        },
+        {
+          "x_fraction": 0.6471553,
+          "width_m": 6.5,
+          "height_m": 6.7571,
+          "z_m": -0.0,
+          "shape": 2.009
+        },
+        {
+          "x_fraction": 0.6673789,
+          "width_m": 6.4542,
+          "height_m": 6.6677,
+          "z_m": 0.0367,
+          "shape": 2.006
+        },
+        {
+          "x_fraction": 0.6876025,
+          "width_m": 6.3875,
+          "height_m": 6.5372,
+          "z_m": 0.0904,
+          "shape": 2.004
+        },
+        {
+          "x_fraction": 0.7078261,
+          "width_m": 6.3353,
+          "height_m": 6.39,
+          "z_m": 0.1574,
+          "shape": 2.001
+        },
+        {
+          "x_fraction": 0.7280497,
+          "width_m": 6.3354,
+          "height_m": 6.1831,
+          "z_m": 0.2732,
+          "shape": 1.986
+        },
+        {
+          "x_fraction": 0.7482734,
+          "width_m": 6.3354,
+          "height_m": 5.9756,
+          "z_m": 0.3893,
+          "shape": 2.002
+        },
+        {
+          "x_fraction": 0.768497,
+          "width_m": 6.2088,
+          "height_m": 5.7089,
+          "z_m": 0.5394,
+          "shape": 1.995
+        },
+        {
+          "x_fraction": 0.7887206,
+          "width_m": 6.0375,
+          "height_m": 5.4216,
+          "z_m": 0.7014,
+          "shape": 2.018
+        },
+        {
+          "x_fraction": 0.8089442,
+          "width_m": 5.7056,
+          "height_m": 5.136,
+          "z_m": 0.8622,
+          "shape": 2.018
+        },
+        {
+          "x_fraction": 0.8291678,
+          "width_m": 5.2393,
+          "height_m": 4.8204,
+          "z_m": 1.0169,
+          "shape": 2.007
+        },
+        {
+          "x_fraction": 0.8493914,
+          "width_m": 4.7082,
+          "height_m": 4.4417,
+          "z_m": 1.1571,
+          "shape": 2.002
+        },
+        {
+          "x_fraction": 0.869615,
+          "width_m": 4.175,
+          "height_m": 4.1174,
+          "z_m": 1.3099,
+          "shape": 1.999
+        },
+        {
+          "x_fraction": 0.8898386,
+          "width_m": 3.645,
+          "height_m": 3.803,
+          "z_m": 1.4651,
+          "shape": 2.003
+        },
+        {
+          "x_fraction": 0.9100622,
+          "width_m": 3.1144,
+          "height_m": 3.4895,
+          "z_m": 1.6208,
+          "shape": 1.99
+        },
+        {
+          "x_fraction": 0.9302858,
+          "width_m": 2.4935,
+          "height_m": 3.3349,
+          "z_m": 1.8943,
+          "shape": 1.96
+        },
+        {
+          "x_fraction": 0.9505094,
+          "width_m": 1.9898,
+          "height_m": 3.0278,
+          "z_m": 2.0532,
+          "shape": 2.076
+        },
+        {
+          "x_fraction": 0.970733,
+          "width_m": 1.4912,
+          "height_m": 2.7196,
+          "z_m": 2.2114,
+          "shape": 2.084
+        },
+        {
+          "x_fraction": 0.9882601,
+          "width_m": 1.0524,
+          "height_m": 2.3231,
+          "z_m": 2.3238,
+          "shape": 2.02
+        },
+        {
+          "x_fraction": 0.9963496,
+          "width_m": 0.6765,
+          "height_m": 1.4708,
+          "z_m": 2.3475,
+          "shape": 2.006
+        }
+      ],
+      "generated_sections": [
+        {
+          "x_fraction": 0.0,
+          "width_m": 0.02,
+          "height_m": 0.02,
+          "z_m": 0.1773,
+          "shape": 2.0
+        },
+        {
+          "x_fraction": 0.0012282,
+          "width_m": 0.4513,
+          "height_m": 0.4576,
+          "z_m": 0.1056,
+          "shape": 2.011
+        },
+        {
+          "x_fraction": 0.0048753,
+          "width_m": 1.1939,
+          "height_m": 1.2185,
+          "z_m": 0.0561,
+          "shape": 2.017
+        },
+        {
+          "x_fraction": 0.0108306,
+          "width_m": 1.8464,
+          "height_m": 1.9055,
+          "z_m": 0.0555,
+          "shape": 2.015
+        },
+        {
+          "x_fraction": 0.0189131,
+          "width_m": 2.4667,
+          "height_m": 2.609,
+          "z_m": 0.0717,
+          "shape": 2.003
+        },
+        {
+          "x_fraction": 0.0288773,
+          "width_m": 3.0578,
+          "height_m": 3.3605,
+          "z_m": 0.1213,
+          "shape": 1.984
+        },
+        {
+          "x_fraction": 0.0404204,
+          "width_m": 3.5915,
+          "height_m": 4.1464,
+          "z_m": 0.2227,
+          "shape": 1.949
+        },
+        {
+          "x_fraction": 0.0531916,
+          "width_m": 4.0761,
+          "height_m": 4.9479,
+          "z_m": 0.3735,
+          "shape": 1.926
+        },
+        {
+          "x_fraction": 0.0668029,
+          "width_m": 4.5228,
+          "height_m": 5.7045,
+          "z_m": 0.5403,
+          "shape": 2.234
+        },
+        {
+          "x_fraction": 0.0808407,
+          "width_m": 4.9218,
+          "height_m": 6.34,
+          "z_m": 0.6646,
+          "shape": 2.286
+        },
+        {
+          "x_fraction": 0.7709512,
+          "width_m": 6.1885,
+          "height_m": 5.6742,
+          "z_m": 0.5591,
+          "shape": 1.999
+        },
+        {
+          "x_fraction": 0.7964011,
+          "width_m": 5.9123,
+          "height_m": 5.3132,
+          "z_m": 0.7625,
+          "shape": 2.018
+        },
+        {
+          "x_fraction": 0.821851,
+          "width_m": 5.4083,
+          "height_m": 4.9348,
+          "z_m": 0.9609,
+          "shape": 2.012
+        },
+        {
+          "x_fraction": 0.8473008,
+          "width_m": 4.7631,
+          "height_m": 4.4802,
+          "z_m": 1.1425,
+          "shape": 2.002
+        },
+        {
+          "x_fraction": 0.8727507,
+          "width_m": 4.0929,
+          "height_m": 4.0686,
+          "z_m": 1.334,
+          "shape": 1.999
+        },
+        {
+          "x_fraction": 0.8982005,
+          "width_m": 3.4257,
+          "height_m": 3.673,
+          "z_m": 1.5292,
+          "shape": 1.995
+        },
+        {
+          "x_fraction": 0.9236504,
+          "width_m": 2.6965,
+          "height_m": 3.3861,
+          "z_m": 1.8049,
+          "shape": 1.964
+        },
+        {
+          "x_fraction": 0.9491003,
+          "width_m": 2.0248,
+          "height_m": 3.0492,
+          "z_m": 2.0422,
+          "shape": 2.071
+        },
+        {
+          "x_fraction": 0.9745501,
+          "width_m": 1.3955,
+          "height_m": 2.6332,
+          "z_m": 2.2358,
+          "shape": 2.065
+        },
+        {
+          "x_fraction": 1.0,
+          "width_m": 0.02,
+          "height_m": 0.02,
+          "z_m": 2.4742,
+          "shape": 2.0
+        }
+      ],
+      "n_subdivisions": 12
+    },
+    "engine": {
+      "engine_name": "GEnx-1B",
+      "turbofan": {
+        "rated_thrust_kn": 299.8,
+        "bypass_ratio": 7.4,
+        "takeoff_bypass_ratio": 8.0,
+        "overall_pressure_ratio": 44.7,
+        "fan_pressure_ratio": 1.644,
+        "turbine_inlet_temp_k": 1574.5,
+        "cruise_tsfc_kg_kgf_hr": 0.5,
+        "part_power_fuel_flow_ratios": [
+          0.08812729,
+          0.28600571,
+          0.82088943,
+          1.0
+        ],
+        "takeoff_fuel_flow_kg_s": 2.451,
+        "part_power_source": "ICAO EEDB 11/2026 (v32B), UID 11GE139 GEnx-2B67: consumo en nivel del mar estático a 7, 30, 85 y 100 % del empuje nominal (299.8 kN): 0.216, 0.701, 2.012 y 2.451 kg/s por motor",
+        "off_design": {
+          "cruise_reference_thrust_n": 59960.0,
+          "cruise_reference_altitude_m": 10668.0,
+          "cruise_reference_mach": 0.85,
+          "evidence": "aircraft-requirement-calibration",
+          "source": "Memoria cap. 8: alfa = 0.20 del empuje de despegue a FL350 y M 0.85 (Scholz)"
+        }
+      },
+      "nacelle_profile": [
+        [
+          0.0,
+          0.7603
+        ],
+        [
+          0.012,
+          0.8081
+        ],
+        [
+          0.025,
+          0.8257
+        ],
+        [
+          0.062,
+          0.8501
+        ],
+        [
+          0.162,
+          0.885
+        ],
+        [
+          0.287,
+          0.9165
+        ],
+        [
+          0.649,
+          0.9642
+        ],
+        [
+          1.261,
+          0.9984
+        ],
+        [
+          2.36,
+          0.9993
+        ],
+        [
+          3.096,
+          0.9705
+        ],
+        [
+          3.833,
+          0.9687
+        ],
+        [
+          5.293,
+          0.8991
+        ],
+        [
+          5.343,
+          0.8326
+        ],
+        [
+          5.356,
+          0.5367
+        ],
+        [
+          5.618,
+          0.5042
+        ],
+        [
+          6.043,
+          0.4332
+        ],
+        [
+          6.08,
+          0.4207
+        ],
+        [
+          6.305,
+          0.2794
+        ],
+        [
+          7.216,
+          0.0951
+        ],
+        [
+          7.478,
+          0.0
+        ]
+      ],
+      "radius_scale_m": 1.7331,
+      "spanwise_positions_m": [
+        11.337,
+        -11.337,
+        20.1272,
+        -20.1272
+      ],
+      "z_m": -2.0197,
+      "z_per_engine_m": [
+        -2.0159,
+        -2.0159,
+        -2.0235,
+        -2.0235
+      ],
+      "inlet_x_offset_m": 5.1476,
+      "thrust_kn": 299.8,
+      "bypass_ratio": 7.4,
+      "overall_pressure_ratio": 44.7,
+      "fan_pressure_ratio": 1.644,
+      "turbine_inlet_temp_k": 1574.5,
+      "cruise_tsfc_kg_kgf_hr": 0.5,
+      "fan_diameter_m": 2.659,
+      "part_power_fuel_flow_ratios": [
+        0.08812729,
+        0.28600571,
+        0.82088943,
+        1.0
+      ],
+      "part_power_source": "ICAO EEDB 11/2026 (v32B), UID 11GE139 GEnx-2B67: consumo en nivel del mar estático a 7, 30, 85 y 100 % del empuje nominal (299.8 kN): 0.216, 0.701, 2.012 y 2.451 kg/s por motor"
+    },
+    "wing_wetted_area_factor": 2.05,
+    "fuselage_wetted_factor": 0.9
+  },
+  "optimizer": {
+    "weights": {
+      "transport_planform_constraints_enabled": true,
+      "transport_shape_priors_enabled": false,
+      "geometric_body_alpha_min_deg": 2.0,
+      "geometric_body_alpha_max_deg": 4.0,
+      "min_root_wingbox_depth_m": 1.2,
+      "min_break_wingbox_depth_m": 0.65,
+      "min_break_wingbox_width_m": 2.5,
+      "min_flap_area_fraction": 0.11,
+      "max_root_bending_box_slenderness": 700.0,
+      "tankable_span_start_fraction": 0.1,
+      "tankable_span_end_fraction": 0.75,
+      "max_break_root_chord_ratio": 0.65,
+      "min_break_root_chord_ratio": 0.4,
+      "min_tip_root_chord_ratio": 0.16,
+      "min_inboard_te_sweep_deg": 0.0,
+      "max_inboard_te_sweep_deg": 22.0,
+      "failure_cost": 1000.0
+    },
+    "solver": {
+      "method": "differential_evolution",
+      "screening": {
+        "max_evaluations": 20000,
+        "time_limit_s": 30.0,
+        "max_pregate_rejects": null
+      },
+      "refinement": {
+        "max_evaluations": 20000,
+        "time_limit_s": 120.0,
+        "max_pregate_rejects": null
+      },
+      "tolerance": 0.02,
+      "seed": null,
+      "workers": 0
+    },
+    "objective": {
+      "kind": "block_fuel",
+      "design_range_nmi": 5980.0,
+      "mtow_sizing": "payload_adjusted",
+      "mtow_target_kg": 0.0,
+      "mtow_band_fraction": 0.05,
+      "sizing_max_iterations": 30,
+      "sizing_tolerance_kg": 1.0,
+      "retrim_cg_tolerance_pct_mac": 0.1,
+      "aerodrome_reference_code": "F",
+      "max_approach_speed_kt": 0.0,
+      "preference_weight": 10.0
+    },
+    "design_space": {
+      "mode": "clean_sheet",
+      "fuselage_sized_by_cabin": false,
+      "engine_sized_by_requirements": false,
+      "clean_sheet_brief": false,
+      "initial_design": {
+        "span_m": 65.0,
+        "root_chord_m": 15.7702,
+        "break_chord_m": 8.757,
+        "tip_chord_m": 2.6007,
+        "sweep_deg": 41.5921,
+        "tip_twist_deg": 0.895,
+        "wing_x_shift_m": 0.0,
+        "tail_scale": 1.0,
+        "fuselage_length_m": 74.22,
+        "tail_x_shift_m": 0.0,
+        "airfoil_thickness_scale": 1.0,
+        "airfoil_camber_scale": 1.0
+      }
+    }
+  },
+  "analysis": {
+    "avl_timeout_s": 600.0,
+    "sweep_alpha_min_deg": -4.0,
+    "sweep_alpha_max_deg": 10.0,
+    "sweep_n_points": 15,
+    "spanwise_resolution": 1,
+    "chordwise_resolution": 8,
+    "fine_spanwise_resolution": 1,
+    "fine_chordwise_resolution": 16,
+    "probe_alpha_low_deg": 2.0,
+    "probe_alpha_high_deg": 3.0,
+    "trim_incidence_probe_delta_deg": 1.0,
+    "autobalance_velocity_m_s": 250.0,
+    "autobalance_alpha_low_deg": 0.0,
+    "autobalance_alpha_high_deg": 2.0,
+    "tail_efficiency": 0.9,
+    "include_fuselage_stability": true,
+    "polar_fit_cl_min": 0.3,
+    "polar_fit_cl_max": 0.6,
+    "polar_fit_cl_min_fallback": 0.1,
+    "polar_fit_cl_max_fallback": 0.8
+  },
+  "drag_model": {
+    "schema_version": 2,
+    "exclude_buried_main_wing_area": true,
+    "max_thickness_chordwise_loc": 0.35,
+    "interference_factor_wing": 1.0,
+    "interference_factor_fuselage": 1.25,
+    "viscous_margin": null,
+    "interference_factor_nacelle": 1.3,
+    "wave_drag_onset_mach": 0.6,
+    "wave_drag_coefficient": 20.0
+  },
+  "performance": {
+    "cl_max_to": 2.23,
+    "cl_max_to_source": "CALIBRATED: reproduces the ACAP D6-58326-3 Rev E Fig. 3.3.5 takeoff field length at 987,000 lb, sea level, standard day (about 3094 m)",
+    "cl_max_land": 2.13,
+    "cl_max_land_source": "ESTIMATE: B747-400 ALAS preset value recovered from the 747-400 approach speed; not a 747-8 measurement",
+    "legacy_field_correlations": false,
+    "propeller_takeoff_rolling_friction": 0.02,
+    "propeller_takeoff_stop_deceleration_g": 0.37,
+    "propeller_takeoff_inertia_distance_m": 200.0,
+    "propeller_landing_mean_drag_to_weight": 0.1,
+    "propeller_landing_deceleration_g": 0.4,
+    "propeller_dry_landing_distance_share": 0.7,
+    "cl_max_clean": 1.5,
+    "cl_min_clean": -1.0,
+    "thrust_lapse": 0.26,
+    "oei_gradient": 0.027,
+    "k_land": 0.63,
+    "oei_climb_cl": 1.35,
+    "oei_climb_delta_cd": 0.03,
+    "ws_min_pa": 2000.0,
+    "ws_max_pa": 10000.0,
+    "bfl_factor": 1.18,
+    "vmc_vstall_factor": 1.13,
+    "vr_vmc_factor": 1.05,
+    "vr_vstall_factor": 1.1,
+    "v2_vstall_factor": 1.2,
+    "v1_vr_factor": 0.95,
+    "vapp_vstall_land_factor": 1.23,
+    "vtd_vstall_land_factor": 1.15,
+    "matching_chart_resolution": 150,
+    "main_gear_truck_wheels": 4
+  },
+  "mass_model": {
+    "schema_version": 2,
+    "mass_architecture": "pure_flops_transport_v1",
+    "flops_transport": {
+      "maximum_mach": 0.9,
+      "design_range_nmi": 5980.0,
+      "flight_crew_count": 2,
+      "flight_attendant_count": 10,
+      "galley_crew_count": 0,
+      "first_class_passenger_count": 0,
+      "business_class_passenger_count": 31,
+      "tourist_class_passenger_count": 70,
+      "hydraulic_pressure_pa": 20684271.879504,
+      "variable_sweep_penalty": 0.0,
+      "wing_mounted_engine_count": 4,
+      "fuselage_mounted_engine_count": 0,
+      "fuel_tank_count": 8,
+      "maximum_fuel_capacity_kg": 164454,
+      "apu_installed": true,
+      "containerized_cargo_kg": 0.0,
+      "cargo_loading": "containerized",
+      "containerized_baggage_fraction": null,
+      "cabin_equipment_method": "lth_civil_transport_v1",
+      "haul_class": "long_haul",
+      "provenance": {
+        "mission": {
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "location": "memoria RP-01 (cap. 7), alcance minimo de 5980 nmi; ACAP section 3.2.2 (MZFW corner at about 5,900 nmi) as reference",
+          "applicability": "747-8 Intercontinental / GEnx-2B67 at 987,000 lb brake-release weight; maximum Mach 0.90 from EASA TCDS IM.A.196 Issue 19 section 7",
+          "evidence": "user_declared",
+          "uncertainty": "MMO unverified; reserves not fully specified by the ACAP"
+        },
+        "cabin": {
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "location": "section 2.1.2 typical seating capacity",
+          "applicability": "747-8; 19 first, 96 business and 352 economy, 467 seats including the upper deck",
+          "evidence": "source_backed",
+          "uncertainty": "typical Boeing layout; the ALAS cabin model has a single deck"
+        },
+        "architecture": {
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "location": "sections 1.3, 2.1.2 and 2.2.2",
+          "applicability": "four wing-mounted GEnx-2B67; 3,000 psi hydraulics and eight tanks are estimates",
+          "evidence": "user_declared",
+          "uncertainty": "hydraulic pressure and tank count unverified"
+        }
+      }
+    },
+    "flops_structure": {
+      "wing_bending_method": "simplified",
+      "composite_utilization": 0.0,
+      "aeroelastic_tailoring": 0.0,
+      "strut_bracing": 0.0,
+      "wing_load_fraction": 1.0,
+      "military_cargo_floor": 0.0,
+      "design_gross_mass_kg": null,
+      "design_landing_mass_kg": null,
+      "main_gear_oleo_length_m": null,
+      "nose_gear_oleo_length_m": null,
+      "maximum_operating_altitude_m": null,
+      "design_zero_fuel_mass_kg": null,
+      "paint_area_density_kg_m2": 0.18064982254617284,
+      "pylon_mass_method": "lth_box_beam_v1",
+      "baseline_engine_mass_kg": 5613.2,
+      "baseline_engine_thrust_kn": 299.8,
+      "engine_mass_scaling_exponent": 1.15,
+      "starter_scope": "separate_equation89",
+      "baseline_inlet_mass_kg": null,
+      "inlet_mass_scaling_exponent": 1.0,
+      "baseline_nozzle_mass_kg": null,
+      "nozzle_scope": "included_in_baseline",
+      "nozzle_mass_scaling_exponent": 1.0,
+      "thrust_reversers_installed": true,
+      "misc_propulsion_mass_kg": 0.0,
+      "empty_mass_margin_fraction": 0.0
+    },
+    "suspended_mass_fraction": 0.75,
+    "max_airspeed_for_flaps_ms": 90.0,
+    "flap_deflection_angle_deg": 40.0,
+    "landing_gear_mass_fraction": 0.04,
+    "propulsion_twr_factor": 6.0,
+    "propulsion_installation_factor": 1.3,
+    "propulsion_mass_fallback_fraction": 0.07,
+    "systems_mass_fraction": 0.11,
+    "furnishings_mass_fraction": 0.1,
+    "cabin_payload_density_kg_m": 800.0,
+    "nlg_x_fraction": 0.104,
+    "mlg_x_fraction_mac": 0.5,
+    "pct_load_nlg_max": 0.1,
+    "pct_load_mlg_max": 0.9469,
+    "pct_load_nlg_min": 0.0531,
+    "pct_load_nlg_max_handling": 0.2,
+    "mlw_fraction_mtow": 0.7,
+    "fuel_density_kg_m3": 803.0,
+    "fuel_tank_usable_fraction": 0.85
+  },
+  "landing_gear": {
+    "tire_safety_factor": 1.07,
+    "n_nlg_wheels": 2,
+    "nlg_dual_wheel_mtow_kg": 15000.0,
+    "n_mlg_struts": 4,
+    "mlg_body_gear_mtow_kg": 300000.0,
+    "wheels_per_mlg_strut": 0,
+    "mlg_strut_bogie_wheels": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "track_diameter_factor": 1.6908,
+    "reference_wheelbase_m": 28.57,
+    "reference_station_frame": "nose_tip_drawing_reference",
+    "reference_station_fuselage_length_m": 74.22,
+    "reference_nlg_x_fraction": 0.10429,
+    "reference_mlg_x_fractions": [
+      0.48922,
+      0.48922,
+      0.53058,
+      0.53058
+    ],
+    "reference_body_wheelbase_m": 31.64,
+    "reference_track_m": 11.0,
+    "tire_class": "auto",
+    "strut_material": "auto",
+    "turnover_angle_limit_deg": 63.0,
+    "nlg_dynamic_braking_decel_g": 0.31,
+    "tire_dynamic_rating_factor": 1.5,
+    "min_tip_back_deg": 0.0,
+    "required_rotation_angle_deg": 10.0,
+    "fuselage_ground_clearance_m": 2.98,
+    "rotation_pitch_acceleration_deg_s2": null,
+    "pitch_radius_of_gyration_frac_mac": null,
+    "takeoff_stabilizer_nose_up_deg": 4.3,
+    "elevator_up_travel_deg": null,
+    "cl_ground_attitude_frac_of_cl_max_to": 0.4,
+    "rotation_rolling_friction_coefficient": 0.02
+  },
+  "cabin": {
+    "passenger": {
+      "class_mix_mode": "count",
+      "first": {
+        "share_pct": 0.0,
+        "count": 0,
+        "abreast": 0,
+        "pitch_m": 1.93,
+        "width_m": 0.95,
+        "mass_per_pax_kg": 96.0
+      },
+      "business": {
+        "share_pct": 0.0,
+        "count": 31,
+        "abreast": 0,
+        "pitch_m": 1.55,
+        "width_m": 0.7,
+        "mass_per_pax_kg": 105.0
+      },
+      "premium": {
+        "share_pct": 0.0,
+        "count": 0,
+        "abreast": 0,
+        "pitch_m": 0.97,
+        "width_m": 0.52,
+        "mass_per_pax_kg": 86.0
+      },
+      "economy": {
+        "share_pct": 0.0,
+        "count": 70,
+        "abreast": 0,
+        "pitch_m": 0.79,
+        "width_m": 0.46,
+        "mass_per_pax_kg": 100.0
+      },
+      "aisle_width_m": 0.0,
+      "galley_count": 0,
+      "lavatory_count": 0,
+      "checked_bag_mass_kg": 30.0,
+      "belly_cargo_kg": 2008.0,
+      "wall_thickness_m": 0.15,
+      "min_exit_pair_spacing_m": 11.0,
+      "exit_capacity_realism_factor": 0.478
+    },
+    "cargo": {
+      "use_main_deck": false,
+      "main_deck_uld": "PMC",
+      "lower_deck_uld": "LD3",
+      "loading_strategy": "target_cg",
+      "target_cg_pct_mac": 25.0,
+      "main_door_x_m": 0.0,
+      "fwd_door_x_m": 0.0,
+      "aft_door_x_m": 0.0,
+      "cg_trim_step_kg": 50.0,
+      "cg_trim_max_iterations": 2000
+    },
+    "payload_items": {
+      "custom_only": true,
+      "zones": [
+        {
+          "name": "Cabina de vuelo",
+          "kind": "custom",
+          "deck": "upper",
+          "x_start_m": 4.5,
+          "x_end_m": 8.0,
+          "width_m": 2.87,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 185.7,
+          "occupants": 4
+        },
+        {
+          "name": "Descanso de tripulación de vuelo",
+          "kind": "bedroom",
+          "deck": "upper",
+          "x_start_m": 8.0,
+          "x_end_m": 10.6,
+          "width_m": 3.55,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 170.7,
+          "occupants": 0
+        },
+        {
+          "name": "Centro de comunicaciones",
+          "kind": "ops",
+          "deck": "upper",
+          "x_start_m": 10.6,
+          "x_end_m": 21.0,
+          "width_m": 3.6,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 692.3,
+          "occupants": 8
+        },
+        {
+          "name": "Escalera",
+          "kind": "custom",
+          "deck": "upper",
+          "x_start_m": 21.0,
+          "x_end_m": 22.6,
+          "width_m": 3.6,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 106.5,
+          "occupants": 0
+        },
+        {
+          "name": "Suite presidencial",
+          "kind": "bedroom",
+          "deck": "main",
+          "x_start_m": 2.0,
+          "x_end_m": 8.9,
+          "width_m": 3.79,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 483.6,
+          "occupants": 2
+        },
+        {
+          "name": "Puerta 1",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 8.9,
+          "x_end_m": 10.1,
+          "width_m": 5.36,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 118.9,
+          "occupants": 2
+        },
+        {
+          "name": "Despacho presidencial",
+          "kind": "office",
+          "deck": "main",
+          "x_start_m": 10.1,
+          "x_end_m": 15.4,
+          "width_m": 4.42,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 433.2,
+          "occupants": 3
+        },
+        {
+          "name": "Sala de conferencias",
+          "kind": "office",
+          "deck": "main",
+          "x_start_m": 15.4,
+          "x_end_m": 21.0,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 461.8,
+          "occupants": 10
+        },
+        {
+          "name": "Escalera y cocina delantera",
+          "kind": "galley",
+          "deck": "main",
+          "x_start_m": 21.0,
+          "x_end_m": 22.3,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 107.2,
+          "occupants": 0
+        },
+        {
+          "name": "Puerta 2",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 22.3,
+          "x_end_m": 23.5,
+          "width_m": 5.66,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 125.6,
+          "occupants": 2
+        },
+        {
+          "name": "Estado mayor",
+          "kind": "ops",
+          "deck": "main",
+          "x_start_m": 23.5,
+          "x_end_m": 34.1,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 874.2,
+          "occupants": 20
+        },
+        {
+          "name": "Puerta 3",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 34.1,
+          "x_end_m": 35.3,
+          "width_m": 5.66,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 125.6,
+          "occupants": 2
+        },
+        {
+          "name": "Suite médica",
+          "kind": "custom",
+          "deck": "main",
+          "x_start_m": 35.3,
+          "x_end_m": 40.3,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 412.4,
+          "occupants": 4
+        },
+        {
+          "name": "Seguridad",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 40.3,
+          "x_end_m": 45.7,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 445.3,
+          "occupants": 12
+        },
+        {
+          "name": "Puerta 4",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 45.7,
+          "x_end_m": 46.9,
+          "width_m": 5.66,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 125.6,
+          "occupants": 2
+        },
+        {
+          "name": "Cocina central y aseos",
+          "kind": "galley",
+          "deck": "main",
+          "x_start_m": 46.9,
+          "x_end_m": 48.3,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 115.5,
+          "occupants": 0
+        },
+        {
+          "name": "Descanso de relevo",
+          "kind": "bedroom",
+          "deck": "main",
+          "x_start_m": 48.3,
+          "x_end_m": 54.5,
+          "width_m": 4.46,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 511.3,
+          "occupants": 16
+        },
+        {
+          "name": "Prensa y acompañantes",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 54.5,
+          "x_end_m": 60.2,
+          "width_m": 4.36,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 459.5,
+          "occupants": 12
+        },
+        {
+          "name": "Puerta 5",
+          "kind": "seats",
+          "deck": "main",
+          "x_start_m": 60.2,
+          "x_end_m": 61.4,
+          "width_m": 5.02,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 111.4,
+          "occupants": 2
+        },
+        {
+          "name": "Cocina trasera y almacén",
+          "kind": "galley",
+          "deck": "main",
+          "x_start_m": 61.4,
+          "x_end_m": 65.5,
+          "width_m": 4.4,
+          "y_center_m": 0.0,
+          "furnishing_kg_per_m2": 0.0,
+          "total_mass_kg": 333.6,
+          "occupants": 0
+        }
+      ],
+      "point_masses": [
+        {
+          "id": "equipaje_1",
+          "name": "Equipaje facturado 1",
+          "x_m": 39.3,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 1010.0,
+          "category": "payload"
+        },
+        {
+          "id": "equipaje_2",
+          "name": "Equipaje facturado 2",
+          "x_m": 40.9,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 1010.0,
+          "category": "payload"
+        },
+        {
+          "id": "equipaje_3",
+          "name": "Equipaje facturado 3",
+          "x_m": 42.5,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 1010.0,
+          "category": "payload"
+        },
+        {
+          "id": "suministros_1",
+          "name": "Suministros 72 h 1",
+          "x_m": 44.1,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 1250.0,
+          "category": "payload"
+        },
+        {
+          "id": "suministros_2",
+          "name": "Suministros 72 h 2",
+          "x_m": 45.7,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 1250.0,
+          "category": "payload"
+        },
+        {
+          "id": "rf08_mando",
+          "name": "RF-08 mando y receptáculo UARRSI",
+          "x_m": 17.25,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 5000.0,
+          "category": "equipment"
+        },
+        {
+          "id": "rf08_blindaje_c3",
+          "name": "RF-08 blindaje HEMP, bodega C3",
+          "x_m": 17.25,
+          "y_m": 0.0,
+          "z_m": -1.44,
+          "mass_kg": 3602.6,
+          "category": "equipment"
+        },
+        {
+          "id": "rf08_blindaje_com",
+          "name": "RF-08 blindaje HEMP, comunicaciones",
+          "x_m": 15.8,
+          "y_m": 0.0,
+          "z_m": 3.61,
+          "mass_kg": 2997.4,
+          "category": "equipment"
+        }
+      ]
+    }
+  },
+  "mission": {
+    "enabled": true,
+    "timeout_s": 900.0,
+    "navdata_dir": "alas/data/navdata",
+    "texture_path": "alas/data/textures/earth_blue_marble.jpg",
+    "routes_dir": "alas/data/routes",
+    "great_circle_points": 50,
+    "max_airway_stretch": 1.2,
+    "use_airway_endpoint_coordinates": true,
+    "simbrief_username": "",
+    "simbrief_timeout_s": 15.0,
+    "simbrief_overrides_airports": true,
+    "profile": {
+      "takeoff_altitude_gain_m": 457.20000000000005,
+      "takeoff_air_speed_m_s": 128.6,
+      "takeoff_climb_rate_m_s": 10.0,
+      "initial_climb_air_speed_m_s": 170.0,
+      "initial_climb_rate_m_s": 12.0,
+      "initial_climb_altitude_fraction": 0.885714,
+      "step_climb_1_air_speed_m_s": 250.0,
+      "step_climb_1_rate_m_s": 3.0,
+      "step_climb_1_altitude_fraction": 0.942857,
+      "step_climb_2_air_speed_m_s": 248.0,
+      "step_climb_2_rate_m_s": 2.5,
+      "cruise_1_air_speed_m_s": 256.58,
+      "cruise_1_distance_fraction": 0.28169,
+      "cruise_2_air_speed_m_s": 254.33,
+      "cruise_2_distance_fraction": 0.33803,
+      "cruise_3_air_speed_m_s": 252.06,
+      "cruise_3_distance_fraction": 0.38028,
+      "cruise_altitude_policy": "optimum_step",
+      "max_operating_mach": 0.9,
+      "max_operating_cas_m_s": 187.772,
+      "descent_1_altitude_ft": 30000.0,
+      "descent_1_air_speed_m_s": 220.0,
+      "descent_1_rate_m_s": 4.5,
+      "descent_2_altitude_ft": 17000.0,
+      "descent_2_air_speed_m_s": 195.0,
+      "descent_2_rate_m_s": 5.0,
+      "descent_3_altitude_ft": 10000.0,
+      "descent_3_air_speed_m_s": 170.0,
+      "descent_3_rate_m_s": 5.0,
+      "descent_4_altitude_ft": 3000.0,
+      "descent_4_air_speed_m_s": 150.0,
+      "descent_4_rate_m_s": 5.0,
+      "landing_air_speed_m_s": 83.6,
+      "landing_descent_rate_m_s": 3.0
+    }
+  },
+  "mses": {
+    "enabled": true,
+    "mses_dir": "<RAIZ_PROYECTO>\\06_Herramientas\\mses",
+    "timeout_mset_s": 30.0,
+    "timeout_mses_s": 60.0,
+    "max_iterations": 100,
+    "n_crit": 9.0,
+    "xtr_upper": 1.0,
+    "xtr_lower": 1.0,
+    "alpha_sweep_halfwidth_deg": 3.0,
+    "alpha_sweep_n_points": 7,
+    "mset_n": 141,
+    "mset_e": 0.4
+  },
+  "control_surfaces": {
+    "slat_chord_fraction": 0.15,
+    "slat_span_start_frac": 0.08,
+    "slat_span_end_frac": 0.95,
+    "flap_chord_fraction": 0.25,
+    "flap_span_start_frac": 0.1,
+    "flap_span_end_frac": 0.62,
+    "aileron_chord_fraction": 0.2,
+    "aileron_span_start_frac": 0.66,
+    "aileron_span_end_frac": 0.95,
+    "spoiler_chord_fraction": 0.1,
+    "spoiler_span_start_frac": 0.1,
+    "spoiler_span_end_frac": 0.64,
+    "elevator_chord_fraction": 0.35,
+    "elevator_span_start_frac": 0.05,
+    "elevator_span_end_frac": 0.95,
+    "rudder_chord_fraction": 0.35,
+    "rudder_span_start_frac": 0.1,
+    "rudder_span_end_frac": 0.9
+  },
+  "propulsion_cycle": {
+    "turboprop_overall_pressure_ratio": 15.0,
+    "turboprop_turbine_inlet_temperature_k": 1400.0,
+    "inlet_pressure_recovery": 0.98,
+    "lpc_pressure_ratio_split": 1.2,
+    "lpc_polytropic_efficiency": 0.91,
+    "hpc_polytropic_efficiency": 0.93,
+    "fan_polytropic_efficiency": 0.93,
+    "combustor_pressure_ratio": 0.95,
+    "combustor_efficiency": 0.99,
+    "hpt_polytropic_efficiency": 0.95,
+    "lpt_polytropic_efficiency": 0.95,
+    "turbine_mechanical_efficiency": 0.99,
+    "core_nozzle_pressure_ratio": 0.99,
+    "fan_nozzle_pressure_ratio": 0.99,
+    "core_nozzle_efficiency": 0.95,
+    "fan_nozzle_efficiency": 0.95,
+    "fuel_heating_value_kj_kg": 42800.0,
+    "cp_cold_j_kgk": 1004.5,
+    "gamma_cold": 1.4,
+    "cp_hot_j_kgk": 1156.9,
+    "gamma_hot": 1.33
+  },
+  "structures": {
+    "enabled": true,
+    "spar_chord_fractions": [
+      0.25,
+      0.7
+    ],
+    "te_rib_mode": "all",
+    "center_spar_enabled": false,
+    "center_spar_chord_fraction": 0.5,
+    "skin_material": "Al 7075-T6",
+    "spar_web_material": "Al 7075-T6",
+    "spar_cap_material": "CFRP UD",
+    "rib_material": "Al 7075-T6",
+    "additional_safety_factor": 1.0,
+    "t_skin_min_m": 0.006,
+    "t_web_min_m": 0.002,
+    "t_rib_m": 0.004,
+    "t_te_strip_m": 0.002,
+    "cap_taper_eta_lock": 0.4,
+    "cap_taper_tip_fraction": 0.2,
+    "rib_buckling_coeff": 1.5,
+    "rib_radius_of_gyration_m": 0.03,
+    "num_ribs_override": null,
+    "spanwise_stations": 200,
+    "mesh_chordwise_points": 50,
+    "nastran_exe_path": "",
+    "run_nastran": true,
+    "run_sol_static": true,
+    "run_sol_modes": true,
+    "run_sol_vibration_sine": true,
+    "run_sol_vibration_random": true,
+    "timeout_s": 3600.0,
+    "nastran_memory_mb": 2048,
+    "n_modes": 16,
+    "freq_sweep_max_hz": 60.0,
+    "freq_step_hz": 1.0,
+    "modal_damping_ratio": 0.02,
+    "random_force_psd_n2_per_hz": 1.0,
+    "psd_base_g2_per_hz": 0.01,
+    "patran_exe_path": "",
+    "run_patran_export": true
+  },
+  "downstream": {
+    "openvsp": true,
+    "vspaero": true,
+    "avl": true,
+    "flowunsteady": true
+  },
+  "fuel_tanks": {
+    "inner_wing": {
+      "enabled": true,
+      "span_start_fraction": 0.1,
+      "span_end_fraction": 0.6,
+      "usable_fraction": 0.92,
+      "burn_priority": 3,
+      "published_usable_volume_l": 100126
+    },
+    "outer_wing": {
+      "enabled": true,
+      "span_start_fraction": 0.6,
+      "span_end_fraction": 0.85,
+      "usable_fraction": 0.92,
+      "burn_priority": 4,
+      "published_usable_volume_l": 34830
+    },
+    "center": {
+      "enabled": true,
+      "usable_fraction": 0.8,
+      "burn_priority": 2,
+      "published_usable_volume_l": 59122
+    },
+    "trim": {
+      "enabled": true,
+      "burn_priority": 1,
+      "published_usable_volume_l": 10722
+    },
+    "calibrate_to_published_capacity": true
+  },
+  "fuel_policy": {
+    "scheme": "faa_flag_supplemental",
+    "alternate_distance_nmi": 33.0,
+    "final_reserve_hold_min": 30.0,
+    "flag_flight_time_fraction": 0.1,
+    "holding_altitude_ft": 1500.0
+  },
+  "departure_airport": "KADW",
+  "arrival_airport": "Tokyo Haneda (RJTT)",
+  "alas_workspace": {
+    "version": 1,
+    "mode": "sandbox",
+    "design_vector": {
+      "span_m": 65.0,
+      "root_chord_m": 15.7702,
+      "break_chord_m": 8.757,
+      "tip_chord_m": 2.6007,
+      "sweep_deg": 41.5921,
+      "tip_twist_deg": 0.895,
+      "wing_x_shift_m": 0.0,
+      "tail_scale": 1.0,
+      "fuselage_length_m": 74.22,
+      "tail_x_shift_m": 0.0,
+      "airfoil_thickness_scale": 1.0,
+      "airfoil_camber_scale": 1.0,
+      "bump_upper_front": 0.0,
+      "bump_upper_rear": 0.0,
+      "bump_lower_mid": 0.0,
+      "bump_lower_rear": 0.0
+    }
+  }
+}

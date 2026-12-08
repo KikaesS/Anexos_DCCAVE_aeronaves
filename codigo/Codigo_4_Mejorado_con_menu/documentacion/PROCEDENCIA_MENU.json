@@ -1,0 +1,1777 @@
+{
+  "base": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\codigo\\codigo_4_MEJORADO",
+  "archivos": [
+    {
+      "archivo": "analisis.py",
+      "sha256": "b2d9f0e70210283d413b3c6d8a86e8fc0e286356a89a28fb26d36e379761d8c9"
+    },
+    {
+      "archivo": "Cargar_requisitos_y_calcular.bat",
+      "sha256": "e5ea43dd5672d212b9d469f62614f2b460088b58da0c3bc8c8d6f336a264ac65"
+    },
+    {
+      "archivo": "COMO_USAR_CODIGO_4.txt",
+      "sha256": "cc06945dc3b03da472f2d883daad4510e6c6759f36ec6b53e1ca3840f996243d"
+    },
+    {
+      "archivo": "COMO_USAR_CODIGO_4_MEJORADO.txt",
+      "sha256": "75bf0cd22bb5bbf83729ae530baa5f26d8d7dccf2f67dbd5ad4a433d4fdee68a"
+    },
+    {
+      "archivo": "COMPROBACION_INSTALACION_MEJORADO.json",
+      "sha256": "4a7ccd8c22f14b754ef0f7914385079a37ccb5f5d72b665922ffa56471a7ca41"
+    },
+    {
+      "archivo": "configurar_caso.py",
+      "sha256": "5038cd50559de98ac2283c7fae6d55e60f795366e81c2e3a5a0efa5593815c22"
+    },
+    {
+      "archivo": "configurar_codigo5.py",
+      "sha256": "b23420db523a40b67ae28b5a267f7800f10771b3830784af6df6503e63249943"
+    },
+    {
+      "archivo": "Configurar_codigo_5.bat",
+      "sha256": "5c3cd620b4bd84daf4294b5b7587d86e1b3e6b5e017a0f18b3ca4711d3231516"
+    },
+    {
+      "archivo": "configurar_estimaciones.py",
+      "sha256": "65f49c3c71793631774b6b2596b5b9cd81714e00241143d868523eb5974ab73c"
+    },
+    {
+      "archivo": "Configurar_parametros.bat",
+      "sha256": "5c3cd620b4bd84daf4294b5b7587d86e1b3e6b5e017a0f18b3ca4711d3231516"
+    },
+    {
+      "archivo": "descargar_fuentes.py",
+      "sha256": "0ce28a864f0772c8f251dce80c2f14767e8868b89ce23144c55034281b305343"
+    },
+    {
+      "archivo": "Ejecutar_analisis.bat",
+      "sha256": "3acab83e268b6e836a351bfab226438618bee59a25c4b50340ec57b8bc6d2c30"
+    },
+    {
+      "archivo": "ejecutar_codigo51.py",
+      "sha256": "c824410e56e11603a9f3ceb653aeed8e0bf69e689df1a7828d503dd557c0e8a3"
+    },
+    {
+      "archivo": "Ejecutar_codigo_5.bat",
+      "sha256": "3acab83e268b6e836a351bfab226438618bee59a25c4b50340ec57b8bc6d2c30"
+    },
+    {
+      "archivo": "Ejecutar_programa.bat",
+      "sha256": "00917760850ef55e706866f38963411ba91848a3d07a56f281d82f9ac5f9fbcc"
+    },
+    {
+      "archivo": "Ejecutar_pruebas.bat",
+      "sha256": "1f913551763bc2b4a5f3b4e338e519e2206762150b3c0bea41afde7732fda8a9"
+    },
+    {
+      "archivo": "INICIO.html",
+      "sha256": "491e9fed495ae1a7f15bb1ecd47426e5920e0b6d70e32b69f0870d27d2f17e91"
+    },
+    {
+      "archivo": "Instalar_dependencias.bat",
+      "sha256": "9ab407af04acc88c052a95ff6243d4ff24214da632d336a0207d346eac379720"
+    },
+    {
+      "archivo": "main.py",
+      "sha256": "79f7ae7dbf23a7f7657a0aa328f474889277a0be7a6bc3dfb8cd15c40f113b88"
+    },
+    {
+      "archivo": "MANIFEST_ENTREGA_MEJORADO.json",
+      "sha256": "0fbaf8e26913557067c26a7515807cb95d0581ebbdff0afc8b3470438bead728"
+    },
+    {
+      "archivo": "README.md",
+      "sha256": "a91996f2ade4a5abbfe0205dd3d57a1c7dde154ba49ba74ea401e8cb6eb6a517"
+    },
+    {
+      "archivo": "requirements.txt",
+      "sha256": "e8f79a0354db25a37e045fd7c9de6e9724d54639fd8f39d80cb28e50178f35ce"
+    },
+    {
+      "archivo": "Resolver_casos_Zara.bat",
+      "sha256": "a11cb8050c100aae0d5905502b8853cf47f1a748a7ce28c550a1476f16c1b511"
+    },
+    {
+      "archivo": "Validar_codigo_5.bat",
+      "sha256": "62ed710883df3683864aa4a9c54c70066f77d214959d78686a66a36ee7203c5b"
+    },
+    {
+      "archivo": "datos/analogos.csv",
+      "sha256": "f23aadbb7903b2c1e5adcc3657f55442693cbc6ef6d69086f2fc18413318ab3b"
+    },
+    {
+      "archivo": "datos/carga_pago.csv",
+      "sha256": "4c24e761d9df764b6fc156149868cb6bb10701ccc9641677ee28da278b07a494"
+    },
+    {
+      "archivo": "datos/escenario_0_contactos.json",
+      "sha256": "33e92658d0f9b3876807e131983d090db488e89b355049b4efeff6ac78bf5897"
+    },
+    {
+      "archivo": "datos/escenario_1_contactos.json",
+      "sha256": "caa81c685721216cf56149741e905b50579a8d8a8f648ebbd649431490606bf0"
+    },
+    {
+      "archivo": "datos/escenario_8000_sin_reabastecimiento.json",
+      "sha256": "f1b48791a68c72b1252adfbb3269248d3376ef6f2dfa2a5c863d22c84a587347"
+    },
+    {
+      "archivo": "datos/escenario_dos_reabastecimientos.json",
+      "sha256": "fad77701838affbb32800e98bc6260c20ca9910fe3c7c21f3057599ab5830e4d"
+    },
+    {
+      "archivo": "datos/escenario_escala_747.json",
+      "sha256": "a8e544ced6f7d5184aef55e9a1d40ecb2779744ba207dbb7ca7ae3301ac0dfcc"
+    },
+    {
+      "archivo": "datos/escenario_legado.json",
+      "sha256": "65ca63d2aaae8e756e68a76dc010440784d6ccd7c954a92506cff34b8c3434de"
+    },
+    {
+      "archivo": "datos/fuentes.json",
+      "sha256": "d3139bea7e7dee60715ab53d93a3bf029f5e40bb815beb6327611519b1ee8585"
+    },
+    {
+      "archivo": "datos/inventario_vvip.csv",
+      "sha256": "bf0d8f543c03461b42d35270310af8268898b0beba12048b81dc804c821f4ef7"
+    },
+    {
+      "archivo": "datos/LEEME_DATOS.txt",
+      "sha256": "a983d4a06da62762e7a6fc7a59b1cabba5848d4c011d4395a1948bf6dac41a87"
+    },
+    {
+      "archivo": "datos/mapa_motor.csv",
+      "sha256": "519536b4d4d716b4ce1a65e13ef82fca3165f59891102ab496adf2ad9e25de05"
+    },
+    {
+      "archivo": "datos/modelo_componentes.json",
+      "sha256": "17144017cba76dde90aa4facee781ea34bdd9bb8dd5333d95247fab28d6375a4"
+    },
+    {
+      "archivo": "datos/opciones_estimacion.json",
+      "sha256": "4556053daae42dafad22b479f7a0e9a8b2cec54a007d41d18da42c8929cfc21e"
+    },
+    {
+      "archivo": "datos/reparto_vacio.csv",
+      "sha256": "3306967ad4b1fd449374e3903577752ffdeddb0edd3f827cc53af14550880d5e"
+    },
+    {
+      "archivo": "datos/requisitos.json",
+      "sha256": "829b4cafc8cd962be4cdd19f6f77e023025d83f7faaa26b0abbeeb661719dbb8"
+    },
+    {
+      "archivo": "datos/requisitos_base_heredado.json",
+      "sha256": "829b4cafc8cd962be4cdd19f6f77e023025d83f7faaa26b0abbeeb661719dbb8"
+    },
+    {
+      "archivo": "datos/requisitos_codigo3.json",
+      "sha256": "8ee956bd9c36c9107daa2bbc33294839ad98a11cc549c5c1450ff6001416ec9e"
+    },
+    {
+      "archivo": "datos/segmentos_mision.csv",
+      "sha256": "78411d1e73e6e606fc9f5a872e34ae43004c6c4038b0183fcc4cd2995d79728f"
+    },
+    {
+      "archivo": "datos/segmentos_mision_integrada.csv",
+      "sha256": "60da4f136543b3c6473e67a505be8a44f12a53a0933d497df3f3e6b61f6e07a4"
+    },
+    {
+      "archivo": "datos/segmentos_mision_refuelling.csv",
+      "sha256": "84c1fa09cc844ba0624a46d539df90e23f7e8114a3e87e344faca7056cb21bbb"
+    },
+    {
+      "archivo": "datos/tablas.json",
+      "sha256": "8a86489d076d4d99474c360120487ba52639cd5ed657a6bab0bed4bf980fff99"
+    },
+    {
+      "archivo": "datos/validacion_benchmarks.json",
+      "sha256": "284e8890d601dbbbf68a0771f4aba66e4dc34cbc0c8fc50e13f8f1e964c4c15c"
+    },
+    {
+      "archivo": "datos/zonas_cabina.csv",
+      "sha256": "ec6b18b7bc1d09a945882658c3b0203e0ecdf6a8ed775f88dbee74621e26994c"
+    },
+    {
+      "archivo": "documentacion/CAMBIOS_MEJORADO.md",
+      "sha256": "1ef6589eeaa8921de0134c31e472de7a23752a8db86e57f502757bba84a9bf1b"
+    },
+    {
+      "archivo": "documentacion/COBERTURA_TEMAS.csv",
+      "sha256": "f80d4ba9b1ed005621a9d6277ab7c9da35eaddf4f9e556f4f7a4f0e73d72d86c"
+    },
+    {
+      "archivo": "documentacion/COBERTURA_TEMAS.html",
+      "sha256": "d0bc7637c966ba6a19a3de8e41529eb7f15874ed01819a995d5ac3d77725c6ae"
+    },
+    {
+      "archivo": "documentacion/COBERTURA_TEMAS.json",
+      "sha256": "ed1b1e29d5b251538b24286204216a8a873e9c4a6cb9c20a91b8a2c4fc455c10"
+    },
+    {
+      "archivo": "documentacion/FUENTES_PROYECTO.json",
+      "sha256": "719554f10f37536d5300abbf52810affa545e7dd74fbe17090088f99206abecd"
+    },
+    {
+      "archivo": "documentacion/INVENTARIO_HISTORICOS.csv",
+      "sha256": "78ccdf391e13adb60893723afa11bcde736a073643156f1731257ed1b3ada2dc"
+    },
+    {
+      "archivo": "documentacion/METODOS_Y_DATOS.md",
+      "sha256": "bad38c343a43e67f2979beca948a3fd2b585dba06940f3e02f270365a3399aeb"
+    },
+    {
+      "archivo": "documentacion/PENDIENTES_ZARA.md",
+      "sha256": "448a7d5a6c03261bf9c77f4c11529d822330bcf9bbac943362c6023d8ed36aa4"
+    },
+    {
+      "archivo": "documentacion/PROCEDENCIA_CODIGO.json",
+      "sha256": "9159b734ae454581e8031a47f3e804ded60fe2f9db4b028e1e8b16671d49c7e0"
+    },
+    {
+      "archivo": "documentacion/RESULTADOS_Y_VALIDEZ.md",
+      "sha256": "7c70c290eb8d5afdfa9419b554c800f0b6f97cc0cd28e8a6eded25dea7cd4214"
+    },
+    {
+      "archivo": "documentacion/VERIFICACION_ENTREGA.json",
+      "sha256": "9fa65aa4aceaae32fcfd89bb4a1bfc4ca2174cd7876cc87e1bd3fee174778a8d"
+    },
+    {
+      "archivo": "ecuaciones/academicos_mejorado.py",
+      "sha256": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698"
+    },
+    {
+      "archivo": "ecuaciones/actuaciones.py",
+      "sha256": "b6cbbe7b5c866e7da0932c5f8da6587354570b947084c18d85a2dda5ed91865c"
+    },
+    {
+      "archivo": "ecuaciones/aerodinamica.py",
+      "sha256": "1d21f37f1d50be466d51b655463fea7bcb1dcfc2bc1fcc3c1eea26a5a6ff84e7"
+    },
+    {
+      "archivo": "ecuaciones/ascenso_energia.py",
+      "sha256": "f82b2b256326f75f743797bb9ed0e4ba1dbf8cbda7e6ca701d0a3579bd94f3fb"
+    },
+    {
+      "archivo": "ecuaciones/atmosfera.py",
+      "sha256": "ce97f840c16ef8d6f3a27bb6f36bf5af8158615a321259306f3da09a0ed5637d"
+    },
+    {
+      "archivo": "ecuaciones/campo.py",
+      "sha256": "21c69aba9ad4f626eea15db361c0d03b435fb1cfc273f14e1546063148f841ae"
+    },
+    {
+      "archivo": "ecuaciones/catalogo_motor.py",
+      "sha256": "ba07313a94e5fc485e05b82710a766b0ce3118a7946e2ec1478593aa9bc53751"
+    },
+    {
+      "archivo": "ecuaciones/componentes.py",
+      "sha256": "522c0f9b09dcc53604b37a5c4e13324f576ef830a851a7ea7ce28028e25a6d87"
+    },
+    {
+      "archivo": "ecuaciones/control.py",
+      "sha256": "325feabb333023a8675b4d8a8df77596d55d597e964e56e6507de2088c311c82"
+    },
+    {
+      "archivo": "ecuaciones/convenciones_masas.py",
+      "sha256": "2ffac22953bb672be0ee0da82cdc2d14c4ca88890c371ac2d071d17eddd3a2dd"
+    },
+    {
+      "archivo": "ecuaciones/convenciones_mision.py",
+      "sha256": "e5e56e0cb7763549e2195925e9a8dd764a563487ef519e8e6865f7fd78a77d55"
+    },
+    {
+      "archivo": "ecuaciones/entradas_mejorado.py",
+      "sha256": "62cd2ec32aa8eb09e14c147a96e048804b0064901d9a7f072fa06cdd3e0781e9"
+    },
+    {
+      "archivo": "ecuaciones/estabilidad.py",
+      "sha256": "11441a54f9ea49097cfb222ef3c293a63e1b9f25c9c36fd1cfe11e8fb97d5e7e"
+    },
+    {
+      "archivo": "ecuaciones/excel_hoja.py",
+      "sha256": "94201957538c1bf16e46399c6fbee960cc76d5c8bc7cc6dfed9687d3378edd7a"
+    },
+    {
+      "archivo": "ecuaciones/first_order.py",
+      "sha256": "ed3f5c6e34486e7f95eb5aea7a363a0704eda41e25a887bbe4e533ab978780b7"
+    },
+    {
+      "archivo": "ecuaciones/geometria.py",
+      "sha256": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029"
+    },
+    {
+      "archivo": "ecuaciones/initial_sizing_mejorado.py",
+      "sha256": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e"
+    },
+    {
+      "archivo": "ecuaciones/md2_mejorado.py",
+      "sha256": "ab94970cfcbc86030c701d7155400be3400837eb54133afe595c3f54b9674663"
+    },
+    {
+      "archivo": "ecuaciones/mision.py",
+      "sha256": "44202544e68947947f3da0f8f1cd27035f6d38191252674546e8b6d1cf469106"
+    },
+    {
+      "archivo": "ecuaciones/oei_ruta.py",
+      "sha256": "c37a5681a9950826f29736ee4b5b2d78bf5e3837831f61b8f79fde50b12afd3a"
+    },
+    {
+      "archivo": "ecuaciones/pesos.py",
+      "sha256": "6b332bde7f7d1f5462abcdb11371229145721964d25d3b0b92e94bab516198aa"
+    },
+    {
+      "archivo": "ecuaciones/plan_mision.py",
+      "sha256": "22043c942a7c3a5b50f103f0302e0f491d37cd6ae1ac2ad811292787ef84e43e"
+    },
+    {
+      "archivo": "ecuaciones/propulsion.py",
+      "sha256": "1db189bc9eeb5abc1129914ed2c1a63cb3f9fe60474721e8559f4ea350835433"
+    },
+    {
+      "archivo": "ecuaciones/raymer.py",
+      "sha256": "08adeec242ae330771c4b19757e5cc089d5de3c175c5177133162587833d2d8a"
+    },
+    {
+      "archivo": "ecuaciones/raymer_componentes.py",
+      "sha256": "48d355c1190e8d08f0b5c81b83dc323e65cda56146fe7bfbcac490887ee2c2a4"
+    },
+    {
+      "archivo": "ecuaciones/reabastecimiento.py",
+      "sha256": "25e4f7556894beea3a85e4b19a10b52c8af55c3dc3a93300a60f3acff64098ad"
+    },
+    {
+      "archivo": "ecuaciones/regresiones.py",
+      "sha256": "82193a3f4a89d73f2e2a144721b4558f4335150cf5307346edbd792405499668"
+    },
+    {
+      "archivo": "ecuaciones/trayectoria.py",
+      "sha256": "383c99d8da83db70c0713aafc2d4d13712ce918edbe7b22cc3dd1a5abd74267f"
+    },
+    {
+      "archivo": "ecuaciones/__init__.py",
+      "sha256": "30ef8e6ca4a19e53d5e0b0129737f54488f3dceea93d7dea1be6eef0bd62573e"
+    },
+    {
+      "archivo": "fuentes_pdf/20260923_Cambios_Raymer_v7(1).pdf",
+      "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031"
+    },
+    {
+      "archivo": "fuentes_pdf/Aircraft Design. A Conceptual Approach (1).pdf",
+      "sha256": "5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_737NG_ACAP_Rev_C_2025.pdf",
+      "sha256": "22b1746201262dc34bb3ea46ae710b8802aff5c7df45ee73106f6f5ce9eb65bf"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_747_8_ACAP_Rev_E_2026.pdf",
+      "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_777_200LR_300ER_F_ACAP_Rev_G_2024.pdf",
+      "sha256": "9c98f2e9c013615c0eaa9dc87ccb82544b7a3333ed1b725d996e283d50da142a"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_787_ACAP_Rev_Q_2025.pdf",
+      "sha256": "b9f0398de13da78aa0391b9aefa32b1ecdecf5032d83413381018aeae81c57f6"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_FAQ_LCG_LCN_2014.pdf",
+      "sha256": "18989078c5bf1a371deded9f332f7b634c083d3c6bbcf4b8a31ca2c5a9113d9a"
+    },
+    {
+      "archivo": "fuentes_pdf/Boeing_FAQ_Utilizar_Curvas_ACAP_2014.pdf",
+      "sha256": "f225e3882daf34a634f91e7ac390a81a4e06940d2e022d0de44fdc5f8406897e"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_121_191_edicion_2025.pdf",
+      "sha256": "3b9b2526d5214143a4d9dad678917b7661655045019e138ae4530932cebb2c4d"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_25_109_edicion_2025.pdf",
+      "sha256": "452b0982871bc58df43de5e75e6be515478159f6aa870f77119b570e05a74b9a"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_25_111_edicion_2025.pdf",
+      "sha256": "b0c1c4812bd3df2d93802ff11d0b4b6074ab0725be1e2c5af89950ba41bffb12"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_25_113_edicion_2025.pdf",
+      "sha256": "9df347b24414a2f1751c973897749e5555ba907b06ccd828d9fd21004f32c058"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_25_121_edicion_2025.pdf",
+      "sha256": "55afb097932f45d8ca3214b6333788e38dd7f607b744050869b15886b683cccd"
+    },
+    {
+      "archivo": "fuentes_pdf/CFR_25_123_edicion_2025.pdf",
+      "sha256": "910c3553237aafef3ac351d72133dc3a4a45cf748d33788d60ec98c649d26438"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 1 Aeronaves - Fundamentos.pdf",
+      "sha256": "a74ff9b02b279e5fcdc7e404940565f6964f205181d9f4f04478e017f0fa9fc2"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 2 Diseño del ala.pdf",
+      "sha256": "a9c6c985d2c9b03b10d2233846269a83df56e350e3585382244a8e902e64ec09"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 3 Superficies de Control del Ala.pdf",
+      "sha256": "226b9789940e74048a1c31860a9a7c7f708cb0676d2288c2413f089b7202c3b4"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 4. HTP.pdf",
+      "sha256": "86e2f71eaf3419783e2bb9c696d8942c9097c07e571d3ccbdd27815fe301a0f8"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 5 VTP.pdf",
+      "sha256": "6088d97be0b98fc5023eec2877ced37e94e1b142c83bd5632e90a3f1b8bac34b"
+    },
+    {
+      "archivo": "fuentes_pdf/DCCAVE. Tema 6 Configuración de cabina.pdf",
+      "sha256": "dcf3593038aa3b314838cf2e892b71da823333f0715c36c1ce9105a4c387709c"
+    },
+    {
+      "archivo": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b"
+    },
+    {
+      "archivo": "fuentes_pdf/EASA_CFM56_7B_E004_Issue07_2023.pdf",
+      "sha256": "34b207437bd3303ca2032320aed0bef6aae5ef88d2bc2a4f6c8c5903441975db"
+    },
+    {
+      "archivo": "fuentes_pdf/EASA_GE90_IME002_Issue05_2023.pdf",
+      "sha256": "d421cf170bb6c79ec1f57b21e24c38dbbec7d1b880f09a85fe3cf7482c73a025"
+    },
+    {
+      "archivo": "fuentes_pdf/EASA_GEnx_IM_E102_Issue12_2026.pdf",
+      "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a"
+    },
+    {
+      "archivo": "fuentes_pdf/FAST_Journal_of_Aircraft.pdf",
+      "sha256": "30d75876d20529045f5654f86624481bb3dc2e4453591d199e029ed4a6394517"
+    },
+    {
+      "archivo": "fuentes_pdf/fuentes_nuevas_codigo4.json",
+      "sha256": "33370d6730bafd771fe3b2e8075e89e866201da1d9769596b0318bfa8410f691"
+    },
+    {
+      "archivo": "fuentes_pdf/Geometria_FAST_Khailany.pdf",
+      "sha256": "d062fa1283d0981d0aa22d4943ff8af0a28ed371b5e058c87cf933e5a13cdaa0"
+    },
+    {
+      "archivo": "fuentes_pdf/GE_GEnx_Datasheet.pdf",
+      "sha256": "4ed08c4b836e9b3fa3dc3f4e26929d16821eb4698b716d6c67f2b33e6b509422"
+    },
+    {
+      "archivo": "fuentes_pdf/INDICE_FUENTES.txt",
+      "sha256": "e11f7e6736d43c01ac95dc5eaef9f2df949df6030018f8c56074751cc64d6e0f"
+    },
+    {
+      "archivo": "fuentes_pdf/LEEME_CODIGO_5.txt",
+      "sha256": "2f444a6f80265a1697433910709127d1aec3df779cb1695d31523944f179567f"
+    },
+    {
+      "archivo": "fuentes_pdf/LEEME_MEJORADO.txt",
+      "sha256": "da417779eb05361f581ef31848126c7aae950308f1656b008968d50ffd7b3b96"
+    },
+    {
+      "archivo": "fuentes_pdf/LEEME_RAYMER.txt",
+      "sha256": "828447f808e381d377a4458afc6fd039e41b02204114c6d396b7d622b359bd65"
+    },
+    {
+      "archivo": "fuentes_pdf/main_informe_zara-1.pdf",
+      "sha256": "50e0f5402ef283f98ccaf4f1736d73d52dec758eb429f057fcaab604e95a27d4"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_benchmarks51.json",
+      "sha256": "7d7dacd27d5a7196ee860a91180d6ad935302e82eb9ce39ef336025e56202ce6"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_fuentes.json",
+      "sha256": "1fdf23e377217d8c8843b8973d0b31376d6ca630304306d2ad4db294f55fb077"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_oei_ruta5.json",
+      "sha256": "00f94595f6ee50d8a91a88349c24cf397e9bae0ca301b330d8c1e284837d0b06"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_propulsion_codigo5.json",
+      "sha256": "ef314bf9d7950c855440ca8d73bc42b2fd3eea29194aa9833b15f41f2de0cf81"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_raymer.json",
+      "sha256": "51311e30f9596ea646cd790388feacf37fe0dcc078c8eca07b3d898ae29ac938"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_reproduccion_747.json",
+      "sha256": "091ea51ef9aa84c569fa4e0c4630bca334bea1aa2ea11acf8cb09b2f58399018"
+    },
+    {
+      "archivo": "fuentes_pdf/manifest_revision51.json",
+      "sha256": "f0b5f6dab7f3b387f66b9324058506a333dcfe798dd52f7a657a450e927af4c0"
+    },
+    {
+      "archivo": "fuentes_pdf/Memoria_trabajo_aeronaves.pdf",
+      "sha256": "fad22592d5aa097aaf2cffd01ae763ab3331c13310861c61713983d58fe0caa2"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_Campo_Despegue_1976.pdf",
+      "sha256": "f3f0d1786d68b66a23a9cb55326d9dbae186760fd3ef288d1b50d71b6d209a98"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_Comparacion_Metodos_Pesos_2019.pdf",
+      "sha256": "3690e6b138c3590a4f52a3c85299d7dedf3a7ae9df2aaaa516139b6b384541ab"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_Dryden_Aerial_Refueling_2005.pdf",
+      "sha256": "aa6ab14cbc82c7e0daceebe1a4e061a9bf3a6e540a363f587e50f70df78383cc"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_FLOPS_2017.pdf",
+      "sha256": "819a48fc9c8f34f14595d93f3e3d54dc8454298e83e64048c14ac7bda00bb51d"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_TM_20205007448_Engine_2020.pdf",
+      "sha256": "1941000095cf3eed9fcecfdc9915e7e99c90cd14a9be0bac429489e0534e4449"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_TM_89659_Energy_Climb_1987.pdf",
+      "sha256": "85808ae2f8a634a50910e20a8124f98c6d008e34b4eb6ff9aa778f8f09d5ab83"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_TP1837_Mision_Reabastecimiento_1981.pdf",
+      "sha256": "505c1adef6a407becb60660ff789224dfca8924e5f456111c916c6cc9f027953"
+    },
+    {
+      "archivo": "fuentes_pdf/NASA_VSP_Diseno_Conceptual_2010.pdf",
+      "sha256": "f217e5ccd951d224f772032aa546a27557169fa97a809556ceb5cc9b8eff85d7"
+    },
+    {
+      "archivo": "fuentes_pdf/Raymer7_Apunte_V4_usuario.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b"
+    },
+    {
+      "archivo": "fuentes_pdf/Raymer7_Capturas_usuario.pdf",
+      "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031"
+    },
+    {
+      "archivo": "fuentes_pdf/Raymer_How_ADACA_2024.pdf",
+      "sha256": "9fe10f5aa5729fa75de713f984b3a66a50428469d1f6443d56796fc3ba27ed3d"
+    },
+    {
+      "archivo": "fuentes_pdf/REFERENCIAS_DE_ENTREGA.json",
+      "sha256": "a953f5424ac6a1cf19429600174d408cf540c1c387c6b364e646c96b49e8c875"
+    },
+    {
+      "archivo": "fuentes_pdf/referencias_web_codigo4.json",
+      "sha256": "4e84d7529e81b5abd57e4efaf9df6a207458ec70e15b4117839c8f8609086ad8"
+    },
+    {
+      "archivo": "fuentes_pdf/Regresiones_Gaussianas_Arnson.pdf",
+      "sha256": "4a64141f7396cbab0a58a64d9a572046e74b86a96b2cdff18cf8aa5f38c0544f"
+    },
+    {
+      "archivo": "fuentes_pdf/Tendencias_historicas_Acar.pdf",
+      "sha256": "e48836aa3597a474024a3b3225471dc745c20b832775db563b84d39a93596dc6"
+    },
+    {
+      "archivo": "herramientas/auditar_raymer.py",
+      "sha256": "50e79363af3da5fca554b2f67c0ba6b4ea293371bc2adf870ca71d59429b3721"
+    },
+    {
+      "archivo": "herramientas/comparar_excel_mejorado.py",
+      "sha256": "b0de566e2e9479f7326dff9bcb7aaeabb31cad29be1ebf45c702e6a36ab937be"
+    },
+    {
+      "archivo": "herramientas/consultar_raymer.py",
+      "sha256": "d83bcdadcf51841cc7072caa66a1e1b2d640459e33dc8885a454bc91f3ac809b"
+    },
+    {
+      "archivo": "herramientas/documentar_mejorado.py",
+      "sha256": "ce515dd183c30a040becd994b49f8a7f3ffec4d85ec533da547b8ae9be4f10b6"
+    },
+    {
+      "archivo": "herramientas/graficas_raymer.py",
+      "sha256": "481b739c5d24b49a5009f4bdd23e624d298e08793720fe17c5d931c95549cc47"
+    },
+    {
+      "archivo": "herramientas/python_local.bat",
+      "sha256": "3a0dedf225f7705b8c2ff8a06a9dc70beb56646d1b17677a169b2a374a051e27"
+    },
+    {
+      "archivo": "herramientas/resolver_zara.py",
+      "sha256": "a3683261f68e684f0f388c8a4d173e9b30e197cd68e46d4a274ae92cab7a3fd1"
+    },
+    {
+      "archivo": "herramientas/validar_contexto5.py",
+      "sha256": "924f8d72bd5415bd907d1319d7d508b2374eda10a2ea825fca35827feaac7c98"
+    },
+    {
+      "archivo": "motor_calculo/analisis5.py",
+      "sha256": "2d329742826ea0efb9a39e4044a930c14fc6f20d7ac1d98c1a6b51274ee276e7"
+    },
+    {
+      "archivo": "motor_calculo/diagnostico5.py",
+      "sha256": "49bae1f6274df8b514261afd803877251e09559358edcad2f08ee4ee517a63a6"
+    },
+    {
+      "archivo": "motor_calculo/graficos.py",
+      "sha256": "6f5b43bd808635790eca427d20e985411d489033eff3113a1d53c92fbfaf419c"
+    },
+    {
+      "archivo": "motor_calculo/graficos4.py",
+      "sha256": "c935e69487e32549c6d65c4e5627fedec686ea70b23bf8b8e8a63badbc6b6d48"
+    },
+    {
+      "archivo": "motor_calculo/graficos5.py",
+      "sha256": "d7dbab43a362fc38301fdb3acdffd02ec42245b3968756b097d71a899d97a60d"
+    },
+    {
+      "archivo": "motor_calculo/informe.py",
+      "sha256": "75a2dd6f15c541c2cd88498a39070018bac2bcf734aaa93b6379e23e053fc942"
+    },
+    {
+      "archivo": "motor_calculo/informe4.py",
+      "sha256": "87c1bb284e25f4b3b362b8af9257a223e3260cd2c02e2f76edacac5978fc9ef4"
+    },
+    {
+      "archivo": "motor_calculo/informe5.py",
+      "sha256": "d60d29f5ce413ff7ba255b994bcc5088936e2157193bea652988b00b7f7c47c4"
+    },
+    {
+      "archivo": "motor_calculo/informe_first_order.py",
+      "sha256": "e173a2096cf3eeb6e9f993d69c4c573ed2c579b87f3281a1c268873bcc579235"
+    },
+    {
+      "archivo": "motor_calculo/informe_mejorado.py",
+      "sha256": "a49883f719ecfff243f2909f4a300ef9818bf54b954d82fcecf8824941ef9a3b"
+    },
+    {
+      "archivo": "motor_calculo/integrado.py",
+      "sha256": "f5f21333aec21cf96dd1f70ee47005ff053ffa86986399095507975597d66a3e"
+    },
+    {
+      "archivo": "motor_calculo/integrado5.py",
+      "sha256": "afff224013ce1c3ee173a0132c290067458e63d1b92643f48f4fdb4231297f09"
+    },
+    {
+      "archivo": "motor_calculo/solver.py",
+      "sha256": "a42758fd338c5e98ffe3f9834122e6b3542a0bcb52594c0bbb3039e26b4f6fd2"
+    },
+    {
+      "archivo": "motor_calculo/__init__.py",
+      "sha256": "1d683bde398adff28ae2c120a753c526435c9cd1befda005e7d926b6293e6289"
+    },
+    {
+      "archivo": "tests/test_analisis_codigo5.py",
+      "sha256": "2ab64aae5a2b40ec9a78de18d572965f012de60d3098892cab5d97609c1c8c63"
+    },
+    {
+      "archivo": "tests/test_ascenso_energia.py",
+      "sha256": "eb985d5f8ee9cef2c5929f8abceadbcf4457a3a525d20c752632390fda35edc9"
+    },
+    {
+      "archivo": "tests/test_auditoria_first_order51.py",
+      "sha256": "0ce0648ca036b590a244b1fc877bbc7418542bed83dfaa2d2f8ffd131494cb72"
+    },
+    {
+      "archivo": "tests/test_campo_control.py",
+      "sha256": "15dd55d8f8dc73a2c929d70ed527730cee12eadc276dc68ec1257c964ba70512"
+    },
+    {
+      "archivo": "tests/test_campo_suelo51.py",
+      "sha256": "ae47573468c8116f31bc8c6fa25f2308516a9b2647ad3bb8246fe902eb4f511a"
+    },
+    {
+      "archivo": "tests/test_caso_747_main.py",
+      "sha256": "4ab92ec431c05f3a9d86b5a3b69eec72ec0e3825bac76f4c54f8fe2b198849a3"
+    },
+    {
+      "archivo": "tests/test_catalogo_motor51.py",
+      "sha256": "292cc4522ddc0dff382df21d0754259671cb9f67f19d68a37c3eaa9cab258197"
+    },
+    {
+      "archivo": "tests/test_componentes.py",
+      "sha256": "1e9af42956f7d6016e14540b9bead5d51575c4a92ce4366e7aeec070271ca952"
+    },
+    {
+      "archivo": "tests/test_control_4.py",
+      "sha256": "a8ab149ee2ef76df42e2b0ce4009e67627f3ce2c4f3dd7306e07cf13ba25a0c2"
+    },
+    {
+      "archivo": "tests/test_entradas4.py",
+      "sha256": "ad7d07f6af770577d255614db5586358c3765a183a99653289eff365d7a52dfd"
+    },
+    {
+      "archivo": "tests/test_excel_validacion.py",
+      "sha256": "829624e66c646d065a72b44e0cdb973db39e9f8de5509291d4e7dea8eb03cb70"
+    },
+    {
+      "archivo": "tests/test_first_order.py",
+      "sha256": "c56b5e35f06fb7c431688e574a49f3ba93ff1204f04b29cf2af09e878f01f57c"
+    },
+    {
+      "archivo": "tests/test_identidad_familia.py",
+      "sha256": "df3e7eba7ee9b85b8683f69afa1cc666ac8928ebfd5eee4e46f8cc4a7a578662"
+    },
+    {
+      "archivo": "tests/test_integracion_trayectoria5.py",
+      "sha256": "990f842b6cb5f662c915c5ae89eb2cf9c045dca41c6df5837fd37d87e3487118"
+    },
+    {
+      "archivo": "tests/test_mejorado.py",
+      "sha256": "09535196e8dc500178c5ab36ad2549e0aca2b37da34f39587536e48b9a6e93d1"
+    },
+    {
+      "archivo": "tests/test_mision_4.py",
+      "sha256": "1947ecd0f23679740373e4b548f4c94c9c149cf24de0cb3f6970459d667f205f"
+    },
+    {
+      "archivo": "tests/test_mision_energia.py",
+      "sha256": "569ab80c2b9d5ec273ca6fce6843fa002f2f3a62dcce78d4c698c4d1ac47cd42"
+    },
+    {
+      "archivo": "tests/test_modelo.py",
+      "sha256": "112a7866b14d36145d04a45871945b6479e6ac9b7dc0f94f5a09fdb0084d4d6a"
+    },
+    {
+      "archivo": "tests/test_potencia_minima_energia51.py",
+      "sha256": "1e87d07de4bd4f878fb4a64193392fac50d4fffdc9df4a9506c07f6cc799afe8"
+    },
+    {
+      "archivo": "tests/test_propulsion_oei5.py",
+      "sha256": "39fd7dbb342b956b61b0bbf4e4f3aecbfd5602c0f0dfafd0ff91a4f667b6670e"
+    },
+    {
+      "archivo": "tests/test_raymer_adicionales.py",
+      "sha256": "9d85db38f6878d7f39fa12ae6e48ed49de741acf1355380fe5441edb44d871c1"
+    },
+    {
+      "archivo": "tests/test_raymer_componentes.py",
+      "sha256": "24a1f3d49eea2601da22dfd0bda3cc48aecc06fecdd1492ef36511c319003ca4"
+    },
+    {
+      "archivo": "tests/test_raymer_componentes_integracion.py",
+      "sha256": "35070bc2e1ef26ab604df4f6dec2bd8451c39e755a71934cb910a3d7cda52cd7"
+    },
+    {
+      "archivo": "tests/test_raymer_estrategias_codigo5.py",
+      "sha256": "8c1c421637d18a818583de8cd9f0af7399d33847261763891aa5d5cf8acaffac"
+    },
+    {
+      "archivo": "tests/test_raymer_first_order.py",
+      "sha256": "51099301f97f9d9d982ca84f8c6804c8324c08f275ac75562300f0d15fe7d7f6"
+    },
+    {
+      "archivo": "tests/test_raymer_validacion.py",
+      "sha256": "029062d86f19e21c8041be70da2f8cd070f7e1a79872fefb4203cb83f42873ff"
+    },
+    {
+      "archivo": "tests/test_recuperacion_semilla51.py",
+      "sha256": "b6302eaf469ea83c7612e027739d26a2205fe2e5cfdc85493e773ed5642fe4d3"
+    },
+    {
+      "archivo": "tests/test_seleccion_estimaciones.py",
+      "sha256": "58fcca8ec3428fb655ebde1536d98a1eb51eec39238c5e2df8d47b60f86d46b7"
+    },
+    {
+      "archivo": "tests/test_swet_geometria51.py",
+      "sha256": "3d776057b8673dc43e9252af51c242bad5854edc66b005fad52cf3eec8670358"
+    },
+    {
+      "archivo": "tests/test_validacion_raymer5.py",
+      "sha256": "0afdfe12e7ae2b4d578623dbffe3a0b78a50ebb0995e838d5a946d442ac37e67"
+    },
+    {
+      "archivo": "validacion/analizar_reabastecimiento.py",
+      "sha256": "73c6a5cc7f9c073795076a4ea53fd59b2634cd787a007b7b070b67adaca5fa1a"
+    },
+    {
+      "archivo": "validacion/auditar_excel.py",
+      "sha256": "340f0019fcef22647811a87db6346cc28e01a9c97c36a8ef81e4659efaf6aff8"
+    },
+    {
+      "archivo": "validacion/auditar_first_order51.py",
+      "sha256": "87656b6270af2273768e64f6c8650ad8a10c2e779d5bf404e3e4f4448c914455"
+    },
+    {
+      "archivo": "validacion/auditar_historicos_mejorado.py",
+      "sha256": "a902ec6bc4a5720103beef589d764a6edc45ad9b7ef8f58be192311d2c701593"
+    },
+    {
+      "archivo": "validacion/auditar_swet51.py",
+      "sha256": "042bae68ec04d0e31f212de4b4f0a669b2341fc83784758d28c71aaff3de7860"
+    },
+    {
+      "archivo": "validacion/benchmark_datos51.py",
+      "sha256": "86756d9c30a2d5dee155abcf59283ed29f1ba3d10f9809c54e5f34eea95de8b9"
+    },
+    {
+      "archivo": "validacion/campo_bench51.py",
+      "sha256": "1544c143ea7313157b0f04d9a19c02e1889131de08c1759e1e93e34ec77596cd"
+    },
+    {
+      "archivo": "validacion/carga_cli_mejorado.py",
+      "sha256": "d38b1bfd64cbc41fe447a0e3796e3d66f6e53de3425aa0ab86dbba8a85e50bf9"
+    },
+    {
+      "archivo": "validacion/comparar_747_raymer.py",
+      "sha256": "ef880d55ea0f5f48cbec232e062d707b005b19dea1908dc9dc5038f5cd454abe"
+    },
+    {
+      "archivo": "validacion/convergencia_revision51.py",
+      "sha256": "c9c52fdfb5a6fc0f8b620eeb6a0546e2edda81b3f424cc916a9b425b219cb451"
+    },
+    {
+      "archivo": "validacion/ejecutar_pruebas5.py",
+      "sha256": "67c76bd5feccdc95fa21cf28c1c1cddb927652174eb59788fe54e070d5096185"
+    },
+    {
+      "archivo": "validacion/ensayo_revision51.py",
+      "sha256": "84fa1517d0f482a2406dfd9501114fd4ec338eae161bd6e53135dde6349d6d70"
+    },
+    {
+      "archivo": "validacion/graficas_revision51.py",
+      "sha256": "20e2e7ad3bdd3354c2d0a1ad998f5f70493f7a3b23b7ed47f5427f3a6c2aac0e"
+    },
+    {
+      "archivo": "validacion/grafica_energia51.py",
+      "sha256": "5a17f4374688977bcf910d6fabc2dfc92b67a69d8d4c8beb7ed360e3369dfa00"
+    },
+    {
+      "archivo": "validacion/preparar_casos51.py",
+      "sha256": "ab989c3096baba066bdee62bd614130f5ee91f3088dc51317cf6df69e7376668"
+    },
+    {
+      "archivo": "validacion/preparar_vvip51.py",
+      "sha256": "c5d0d3d7bef015de23c8af9ff4d8e93028c894602bb32febd205b039c2063583"
+    },
+    {
+      "archivo": "validacion/pruebas_mejorado.py",
+      "sha256": "58d5a41191dbdff0ea56672b9d9a4e6b78251a66666e9ec014e805e39d35e098"
+    },
+    {
+      "archivo": "validacion/README.md",
+      "sha256": "7c5ef9e192fceb513a81ac4ac3f8062ea5aafe1fb193b92c066560e834fb3c25"
+    },
+    {
+      "archivo": "validacion/recomprobar_cierres5.py",
+      "sha256": "af92b566cba46e774021de838f794da2f795ae5ef8f7c6ec45b24de770661e45"
+    },
+    {
+      "archivo": "validacion/resumir_entrega5.py",
+      "sha256": "cfc56169cb173a06af983b72b0e7140d783a99171ad49ada6df30b4717dbcf53"
+    },
+    {
+      "archivo": "validacion/resumir_revision51.py",
+      "sha256": "e425e8ee50b093acc2766a8a5a51c580901cae5099bf34be39ede0813ab2a88b"
+    },
+    {
+      "archivo": "validacion/sensibilidad_first_order51.py",
+      "sha256": "9f118e59f7fcbc79a26453a8d11a5217bb84872dad481b1bdcc91f02b2af627c"
+    },
+    {
+      "archivo": "validacion/validar_raymer.py",
+      "sha256": "33fc7dad4c2d8a936a3762d340a1bc5a517268393c614d858259c589479f0e40"
+    },
+    {
+      "archivo": "validacion/validar_regresion.py",
+      "sha256": "d69892d5acc23d87e1befdae00625fe182ff873dd5188c51ec1d3304e03eca3d"
+    },
+    {
+      "archivo": "validacion/validar_revision51.py",
+      "sha256": "e3595c547cb9b97a0e8ceb3365716714ea40b313a7c317cd20602e70cd5a953f"
+    },
+    {
+      "archivo": "validacion/variantes51.py",
+      "sha256": "f7f191aed353f2e1918ffcb4e1a636ca88ceddc166b983dac31ee9e9d866e005"
+    },
+    {
+      "archivo": "validacion/verificar_entrega51.py",
+      "sha256": "5d2062e5a57545fba828e67a119846dfe2feb53628c357d55fee4468391880ca"
+    },
+    {
+      "archivo": "validacion/__init__.py",
+      "sha256": "b10cac7df4a1cff796906c53216044a885239820a8a9081e628903aa1c74368e"
+    },
+    {
+      "archivo": "datos/benchmarks51/benchmarks51.json",
+      "sha256": "682a509e3e9690bf892581587ef664fcd4ccb30828fcf9dd39084b3f0758adb5"
+    },
+    {
+      "archivo": "datos/benchmarks51/Boeing_737NG_ACAP_Rev_C_2025_texto.txt",
+      "sha256": "5bca076e53734a2438e5a35212cf24f0782b425b399359760ff67309b8059a4c"
+    },
+    {
+      "archivo": "datos/benchmarks51/Boeing_777_200LR_300ER_F_ACAP_Rev_G_2024_texto.txt",
+      "sha256": "d3fc65e954cea27fb4ffab2458716cda141b2594523dcd9e546851697398c566"
+    },
+    {
+      "archivo": "datos/benchmarks51/Boeing_787_ACAP_Rev_Q_2025_texto.txt",
+      "sha256": "02c3960591b89669b2c96c3ef099531f0a33e7df81b0935b53b4897fda5fdc7e"
+    },
+    {
+      "archivo": "datos/benchmarks51/criterios_aceptacion_propuestos51.json",
+      "sha256": "761a8e11e92452a7a9800eb6959704825b23ab60fda6862255de35ef984ff362"
+    },
+    {
+      "archivo": "datos/benchmarks51/README.md",
+      "sha256": "d357da034baac7a33752d1e08ddd84acae6289820cb34fbdf50222745d4b9cf8"
+    },
+    {
+      "archivo": "datos/benchmarks51/tsfc_motor_nasa2020.csv",
+      "sha256": "855336117db3b522842166647978d602a0aaf772acd3c3df955e186bb7540054"
+    },
+    {
+      "archivo": "datos/benchmarks51/tsfc_motor_nasa2020.json",
+      "sha256": "c4574fe2623bac222aab9d48883a23ca5b2e81d13b5bbbed7728e1e5b7d03bb8"
+    },
+    {
+      "archivo": "datos/casos_zara/historico_6.json",
+      "sha256": "08ca6134bf1dc273e077c25b47bb4fd9ddf37b095d72d219d0d67f524313ba13"
+    },
+    {
+      "archivo": "datos/casos_zara/initial_calibrado.json",
+      "sha256": "11176ca9eace0283d97e80351ff4ae28cb4fefa078549b3c0ce69c688c1c0f49"
+    },
+    {
+      "archivo": "datos/casos_zara/initial_polar_analitica.json",
+      "sha256": "82f860875c47be17270192dbf85d34de1d8471c0a45bd8f00faf4cab2b484d7e"
+    },
+    {
+      "archivo": "datos/casos_zara/initial_sin_calibrar.json",
+      "sha256": "c6901aed9b6473d8909f12a545e016a85f86eba02cde3f35878cf8af91749b00"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_historico_6.json",
+      "sha256": "7774c70add254b1f867b59bad2a92fcd4502f8f5f1588b1f5d65aa8ffca782fd"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_initial_calibrado.json",
+      "sha256": "7e24463901666138c16f58a138422b5fed6ddb0d440b2968b92ccb964ff65432"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_initial_polar_analitica.json",
+      "sha256": "7e24463901666138c16f58a138422b5fed6ddb0d440b2968b92ccb964ff65432"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_initial_sin_calibrar.json",
+      "sha256": "7e24463901666138c16f58a138422b5fed6ddb0d440b2968b92ccb964ff65432"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_primer_orden.json",
+      "sha256": "0f269e29a5773257987ede62625a8e2d39b71907f9b223a0796ebe04dce5c0cf"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_primer_orden_calibrado.json",
+      "sha256": "f4ca73688be79c63ab0f169b24f72e3d9d442ce1403ef0926038813830bb5192"
+    },
+    {
+      "archivo": "datos/casos_zara/opciones_primer_orden_sin_6pct.json",
+      "sha256": "0f269e29a5773257987ede62625a8e2d39b71907f9b223a0796ebe04dce5c0cf"
+    },
+    {
+      "archivo": "datos/casos_zara/primer_orden.json",
+      "sha256": "ac16fd373cc46ed679f50c62bd9b225bbfe2cee2f5d19920333553da2e99f866"
+    },
+    {
+      "archivo": "datos/casos_zara/primer_orden_calibrado.json",
+      "sha256": "ba3429bd29a7782ed9b4d9d75cd7964b0093130d07b2993ebb87b72ac73dd9b6"
+    },
+    {
+      "archivo": "datos/casos_zara/primer_orden_sin_6pct.json",
+      "sha256": "5528738f3c4f6933f1e2d692081e58a2fc038d03956b74a928af07dc41b2ce39"
+    },
+    {
+      "archivo": "datos/casos_zara/requisitos_documento.json",
+      "sha256": "6cf7ab221e02e3700c1e31989979d2eaf22c3e25d047221d4007634ba63e9fb8"
+    },
+    {
+      "archivo": "datos/ejemplos/caso_integrado_Zara.json",
+      "sha256": "8a86b27817ec85056d9847141e05bc7089ad36dab9a54bbee568b615fa443859"
+    },
+    {
+      "archivo": "datos/ejemplos/LEEME.txt",
+      "sha256": "50fd02b3cd121f0d52acf1fe61d39a948651aa6b915d8529494c1c4413e73b23"
+    },
+    {
+      "archivo": "datos/ejemplos/md2_contacto_finito.json",
+      "sha256": "2905beef458cbd788dd525b90a42e5e3a642259a04b374467477c1391591361d"
+    },
+    {
+      "archivo": "datos/ejemplos/md2_hipotesis_caudal.json",
+      "sha256": "6f4e5c3f27faaec2c5d434555f84e9c1de494bc99baa955f64d0055d020edaac"
+    },
+    {
+      "archivo": "datos/ejemplos/mision_integrada_MD1.csv",
+      "sha256": "250f2fa91a59961b1342ac54a4af6ef6029f52f71fe8bb0dd182b502fea86f23"
+    },
+    {
+      "archivo": "datos/ejemplos/opciones_integrado_Zara.json",
+      "sha256": "0f4d00c859150a7a88bf92a58be32e562a4b89f7f0d0aedec13adb313b48d029"
+    },
+    {
+      "archivo": "datos/ejemplos/parametros_edicion7_completada.json",
+      "sha256": "3a081ad6a85f1993178d780769c180eb9eb541549847e41b3ea40515d18cfeae"
+    },
+    {
+      "archivo": "datos/ejemplos/parametros_mixtos.json",
+      "sha256": "d0330052eb063adbef2dc8a9ca48d8d18daa04a41044d234b5cda71c211a6f62"
+    },
+    {
+      "archivo": "datos/ejemplos/parametros_vacio_manual.json",
+      "sha256": "6f28650c45744f7eb39e934aa5efe14c5edaa68164cbda7cdac4105232d0c457"
+    },
+    {
+      "archivo": "datos/ejemplos/requisitos_mision.json",
+      "sha256": "d757f2a24c5469e5835e61da44cf9df07581e98ed97793353e787f8be5e4d091"
+    },
+    {
+      "archivo": "datos/ejemplos/requisitos_raymer_6.json",
+      "sha256": "770a47bb7cdda1cbf5fe813631c0d5b4a98d6fd4d91fd81220779274e1c8cb57"
+    },
+    {
+      "archivo": "datos/ejemplos/requisitos_raymer_6_aero.json",
+      "sha256": "7c6900739145916535ba846829dbddc9419af8739391e26ba42d59ec43417e1b"
+    },
+    {
+      "archivo": "datos/ejemplos/requisitos_raymer_7.json",
+      "sha256": "1a6d6fc2c6847466094c24553fbb772916a1597e015f0c75f258124702c24e35"
+    },
+    {
+      "archivo": "datos/ejemplos/requisitos_raymer_7_diagnostico_ws8400.json",
+      "sha256": "046c563b5eab2927338fecf37ee758cb302a1b4b99059f8c4c5ad246ff8a6315"
+    },
+    {
+      "archivo": "datos/raymer/catalogo.json",
+      "sha256": "185e21b2b07d96166f33549c8723f6ba9a668e1b48d099246c8b786dd34996c1"
+    },
+    {
+      "archivo": "datos/raymer/README.md",
+      "sha256": "d49d7c92ba522a737298996a9d7c10c88a39848bb4d9c65fdcfd959d1bcca981"
+    },
+    {
+      "archivo": "datos/referencia/A-C_Preliminary_Sizing.xlsx",
+      "sha256": "c6184259286ef50a30e717c675f26af17957e0e3f38dc7fb5a6ce7b65cc046ab"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/aeronaves51.csv",
+      "sha256": "3f26a71ea4c6cfa6a9a05c7603c13c3209b9994fa5fe191a808d22a7681b7173"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/auditoria_datos51.json",
+      "sha256": "04cebfce1b3083b3c3907ed75392f39c5b611a4320c64da82872663ded7df251"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/comprobaciones_datos51.csv",
+      "sha256": "8d8831bc961a600bfc464869897c3b599b9b1be90158259ab0d1b5eb88201a5c"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/payload_range51.csv",
+      "sha256": "2f0d3b914aab4f2823229ac741d60103f00cf08ed46e6ec14275b1a4da862295"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/pistas51.csv",
+      "sha256": "b6c072791d1d9826cf5de29bf88487133f5ec43b23529004eba9e2f1b6bd6806"
+    },
+    {
+      "archivo": "datos/benchmarks51/auditoria/trazabilidad51.csv",
+      "sha256": "aa6d6f341a2f18b7b78361a60f1a5c35f62cc94a26711b9f27374fd15af0b120"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/mision_747_7000nmi.csv",
+      "sha256": "95af4bf69059544347ea86e89f79e3dc6354bde5338115ba556960c8f09357f3"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/opciones_747_manual.json",
+      "sha256": "48d2a2240b361f6b1ddfd5ccb159b40039c6cd271a356245110837aea346d194"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/opciones_747_raymer6.json",
+      "sha256": "2a4827dc6585c57767a59098d5709a547093a539aa0dd9dcc65cd61bd260b6a4"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/referencias_747.json",
+      "sha256": "955cd9afafc56543a1a7b999d56b7b5bd659caaa4c7ee3f7477d805826ea9f34"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/requisitos_747_manual.json",
+      "sha256": "eb4cb0b71b01658b1fd87ccbef59c334f063efb285e1305c370e24a5717799c0"
+    },
+    {
+      "archivo": "datos/casos/boeing_747_main/requisitos_747_raymer6.json",
+      "sha256": "463aab417b6f3e8b11922c1508d4a7cc4587231c6800e60110da8a83300b7749"
+    },
+    {
+      "archivo": "datos/casos/codigo5/747_dimensionamiento.json",
+      "sha256": "51130c536d760079dd11716672ee3baa183d514e580c1174f02d0f1b33dcf41b"
+    },
+    {
+      "archivo": "datos/casos/codigo5/747_raymer6.json",
+      "sha256": "6082526d0a9dedfda4b9ab1843718628fa101212ab20d5160c86577fada4cec7"
+    },
+    {
+      "archivo": "datos/casos/codigo5/747_verificacion.json",
+      "sha256": "56c14960b5a9b3d9941ddce0c62f1b7108a0dc9f4b3c71cad18ed468f8f7a447"
+    },
+    {
+      "archivo": "datos/casos/codigo5/opciones_747_manual.json",
+      "sha256": "35fba69c071bd81c1acae3365baba2a817a2e664b6a171e448d0a3a86dbc804f"
+    },
+    {
+      "archivo": "datos/casos/codigo5/opciones_747_raymer6.json",
+      "sha256": "1314bbdc8a55db22d42fc5a655374611997d3b8fd837a0bf0c4ff8ff71c1c02d"
+    },
+    {
+      "archivo": "datos/casos/codigo5/validacion_747_dimensionamiento.json",
+      "sha256": "711ec45fa983b46339773dec199e4702e5eb7e2215d8b7c42501b5955995e1d0"
+    },
+    {
+      "archivo": "datos/casos/codigo5/validacion_747_raymer6.json",
+      "sha256": "d4228a1a6988cf4054d74539363aa95ae308dd639184a0a87fea1a4ce33e8198"
+    },
+    {
+      "archivo": "datos/casos/codigo5/validacion_vvip.json",
+      "sha256": "672973c23401e724367f1438e8fa86821f340cfa2974549b9d6fb49dda25d1fb"
+    },
+    {
+      "archivo": "datos/casos/codigo5/validacion_vvip_semilla400.json",
+      "sha256": "ab976f2774f967719ee55d3d6bfcf700c33d1df55185d7a46a8afb6ad5b3d9a0"
+    },
+    {
+      "archivo": "datos/casos/codigo5/vvip.json",
+      "sha256": "829b4cafc8cd962be4cdd19f6f77e023025d83f7faaa26b0abbeeb661719dbb8"
+    },
+    {
+      "archivo": "datos/casos/codigo5/zonas_747.csv",
+      "sha256": "50c181ec61c17ac41b565342d5ae17f6413ad55bdb470e2ccd521e989778b709"
+    },
+    {
+      "archivo": "datos/casos/revision51/b737_800.json",
+      "sha256": "f573c45b0425728f628cee8fccf08a3c27e5fc5f6b6cfc572eafe330950daa22"
+    },
+    {
+      "archivo": "datos/casos/revision51/b737_800_mision.csv",
+      "sha256": "6e20db7db78f8634ecd17ea2286c30e821843d2c3f06c0942c3af29991e80fc4"
+    },
+    {
+      "archivo": "datos/casos/revision51/b737_800_motor_publicado.json",
+      "sha256": "9aa75e00c7e67538b6750836c6af1bb5d3eafbdccf3be07f69ef41ad023607db"
+    },
+    {
+      "archivo": "datos/casos/revision51/b737_800_vacio_conocido.json",
+      "sha256": "50f757ce2c28a49993c57ca48737d31490ad23ef2e05fae70d03d512ee112c1e"
+    },
+    {
+      "archivo": "datos/casos/revision51/b737_800_zonas.csv",
+      "sha256": "4538a9cd4d320fec021a183510bbbb0b0648d7a0d8fbf238c7f80908a1bccc90"
+    },
+    {
+      "archivo": "datos/casos/revision51/b747_8i.json",
+      "sha256": "ae2d727a3aabc81598d1f9107280ff3229f73c553389ed24ab748f8bbaf4afeb"
+    },
+    {
+      "archivo": "datos/casos/revision51/b747_8i_mision.csv",
+      "sha256": "81b9ff929415aa5e4a5df63ba7d68c9855a4654710c8194c9504fa1f2dd2bc49"
+    },
+    {
+      "archivo": "datos/casos/revision51/b747_8i_vacio_conocido.json",
+      "sha256": "6ac238511f280065fc7bb3360e988a239c0925bf5e3d820deefe24ebf4767ab3"
+    },
+    {
+      "archivo": "datos/casos/revision51/b747_8i_zonas.csv",
+      "sha256": "53da221770a0a879455c64426ca3cdf373eb684ed620cb6d7bf40ddeb86bedc6"
+    },
+    {
+      "archivo": "datos/casos/revision51/b777_300er.json",
+      "sha256": "1d598e09e2a35fb57446904fa8987cc62ff1507c122775a5925a19b5ab1b759a"
+    },
+    {
+      "archivo": "datos/casos/revision51/b777_300er_mision.csv",
+      "sha256": "7aa29fa91d10e29cc4c8b95b69a3a61e159c13400d037f5c3650ca3ece0f0ce1"
+    },
+    {
+      "archivo": "datos/casos/revision51/b777_300er_motor_publicado.json",
+      "sha256": "96c238636a2e79fa729a0a3e15f7b125955d710acbc2d7ba1522a0bdaa6612a1"
+    },
+    {
+      "archivo": "datos/casos/revision51/b777_300er_vacio_conocido.json",
+      "sha256": "7b1ef48d34a3f23687954cb2e821607a8292aaf670792ae9dc76ebd50b4bd6a1"
+    },
+    {
+      "archivo": "datos/casos/revision51/b777_300er_zonas.csv",
+      "sha256": "fea0b7770895a73fcd1a0603d1a6fdf36366dc868c12d64c5116a9093b8449f2"
+    },
+    {
+      "archivo": "datos/casos/revision51/b787_8.json",
+      "sha256": "c0358d144287cc4a939c3376bd10d94f54e9cc1ee5f831251e5fa840e362adf2"
+    },
+    {
+      "archivo": "datos/casos/revision51/b787_8_mision.csv",
+      "sha256": "81b9ff929415aa5e4a5df63ba7d68c9855a4654710c8194c9504fa1f2dd2bc49"
+    },
+    {
+      "archivo": "datos/casos/revision51/b787_8_vacio_conocido.json",
+      "sha256": "07209f67361f1c2b3d3fd8dc0bb48cae9fb15c769e3fa714a6f9b2a6e72e7262"
+    },
+    {
+      "archivo": "datos/casos/revision51/b787_8_zonas.csv",
+      "sha256": "931b435582808c3d821169e4ad36d72ed138ec2541782eb4d83abc3bf7b0971d"
+    },
+    {
+      "archivo": "datos/casos/revision51/opciones_inicial6.json",
+      "sha256": "17fe56003133222b2b320414e7f13b048c8819f878bc4e24dd9aabf6f999e260"
+    },
+    {
+      "archivo": "datos/casos/revision51/vvip_raymer_inicial.json",
+      "sha256": "b10452216380645ac2078c5901bf2a5b25e80cbea7d851e065a9f624834faa1e"
+    },
+    {
+      "archivo": "datos/raymer/auditoria_5_1/inferencia_y_convenciones.json",
+      "sha256": "01fe2a19597a17b61bae10a9780fdaca415d434511641bfeed140e8c450e7b93"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/aspect_ratio.csv",
+      "sha256": "0ef650f827cccc8d27e868f9a64248942cd96572ce70a422e35a9ab2f63fe246"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/clmax_clean.csv",
+      "sha256": "843d2671bdbf3ba1ca37bb144a1f6b2f876a69607eccb66b1507908d6e971c66"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/clmax_sweep_graph.csv",
+      "sha256": "3ee553c37d23889af3de55a2b143af286fda5e0a197b91cc7057569ff3f54114"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/clmax_typical.csv",
+      "sha256": "472231573af99f71efdc57f31d1541ab7d8de870f838663cd657263af1174a57"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/component_weights_approximate.csv",
+      "sha256": "59bd8749048422a4b4823271713ea75aba0e89239d193171df20408f943b78b3"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/component_weights_transport.csv",
+      "sha256": "341b467657ff2364c45c6a4d260719c50b028109e2e2e8839c600e433a7fd858"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/component_weight_factors.csv",
+      "sha256": "96ad15f33a0f9fc766de936891dc1027394f9b65a9de6418546563ef61c2aa55"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/component_weight_inputs.csv",
+      "sha256": "5700a291f27c284f9fe31f9e26e5255789cdab5c933590619b74d2469830a8ea"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/dihedral.csv",
+      "sha256": "6ec485d0793f87c3f7aef63fd8f9b7120c81d5822dc05c84ed792a32da36db81"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/empty_fraction.csv",
+      "sha256": "75eee8147216f393c986c0459ce15db5b79291b2c8d70da9ae2d348f82e59fdc"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/empty_fraction_refined.csv",
+      "sha256": "8de0fd59243d9267a32574cd3d60e041480ec25a95690ccd4d97abe0a7a97b7f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/equivalent_skin_friction.csv",
+      "sha256": "d39d6c46c490074cb0a33253719343e67a0383b1c6cf821639f741770566d1c9"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/form_factors.csv",
+      "sha256": "2a57bfbba8ae8ef5b99258b2ea8e0915a054e0e8b9f12917b51157150b92d131"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/fuselage_length.csv",
+      "sha256": "e9b82aca28b3aa2741fee674d8fabb03c00ce34c8eecb0dc3345055c3526072d"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/high_lift_angle.csv",
+      "sha256": "1a5695eaaf5917ec0d05a1539cd551573d77fea0cd2f2073b48d02544e503590"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/high_lift_increments.csv",
+      "sha256": "cd87baef98a49b34c1ec7d90dda113ec3a0c19799ef4a0f8ee4cc80e27e7b142"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/lavatory_weights.csv",
+      "sha256": "b463f9621c298ef9e9fef2eed5771c45c93594ac4fc5a1205c2ff3aa094251f5"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/ld_wetted.csv",
+      "sha256": "8b73495fda9017689518df909a53d57c5bd05aa2005a854b4fcc454b7f216482"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/mission_fractions.csv",
+      "sha256": "93448fef7c403c4c734f5df6cdf1c04db65ff5e26e752db17e1368f377d14b4f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/oswald.csv",
+      "sha256": "ee3efb0accebc6e9b30da95b46778f52c30b35032d69b4277cd2f7530da4da42"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/registry.json",
+      "sha256": "1d3d4cde9819bf62aa9a42ec0b2129f1c3463d7f959dde86bc2650e48d18e4ca"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/roughness_cutoff.csv",
+      "sha256": "43bdaad54dfbfd4f9711d228ece56ce4ad111e1206fcd3768f25a442ffef064a"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/seats_miscellaneous.csv",
+      "sha256": "c9975a495f1e4d672d2dde57d040eaf9580f6cb84b123c272a722f40b46c1765"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/skin_friction_laminar.csv",
+      "sha256": "a17fd7a011907281ed24b20a8259547dba97c33211af90e77130bc3c142adf4e"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/skin_roughness.csv",
+      "sha256": "97303a489a4cb38c056d19c598dafc603c62c150aa0dd4e3614d08df2ef8f140"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/tail_geometry.csv",
+      "sha256": "776a96d155210b140b6f3275b0207b79c8963d09fb3b1d728f91fe937bb8a267"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/tail_volume.csv",
+      "sha256": "434a0d9b15687756b7a004b6a0924be9fad34e402eddd074e18e1c1df1424510"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/taper_sweep_graph.csv",
+      "sha256": "7f116f118baa16565c854797ae15f2cbe15f6d9aacac194b6cdbfe7266c95188"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/thickness_mach_graph.csv",
+      "sha256": "623b5c40c6ae8e1f2c40b6ea4633555821b5d71ad9e0e2a74a269dc23e08e938"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/thrust_loading_mach.csv",
+      "sha256": "1c69ffbdf3003fb058891f17aca17e505a5af0e627585fe4d5674f936e0e0e71"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/thrust_loading_typical.csv",
+      "sha256": "00c6ed5fa19eb68fc78a498f6982139d6dbe121106963f7aff244ea818d588db"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/tsfc_typical.csv",
+      "sha256": "eb17244811eb2e3a1ddc1c8eccb098725254b476761bdfd7636c2a6d6e04484f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/wetted_ratio_graph.csv",
+      "sha256": "946a2790748623f109c303ab970ef9d830f5e653097ad338c181acd3d08cf3f0"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/wing_geometry_guidelines.csv",
+      "sha256": "342856f5f88b6509a4a7578b3b68dad43ae7ffdb170821416f0112b20d1c8438"
+    },
+    {
+      "archivo": "datos/raymer/edicion_6/wing_loading_typical.csv",
+      "sha256": "d0238f277242446dc31ffc4dca9ef25c82f0a7fe2d71c7f96efa74c40e2567ad"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/disponibilidad.csv",
+      "sha256": "efdcf673e4962c9a69c88b26569383e7c434659d4c54f428db37b45a4433f22f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/formulas.json",
+      "sha256": "a05a926ee49ff4dd63a71b61fa1ecd57efbd5652ac32a683d18c29f28a5ed5c8"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/formulas_catalogo.csv",
+      "sha256": "29b70cfa82ebd85f19a4ad7ffbf86ff2a6e0bbce8ed4ca4aa215a0358fb7e3e1"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/hipotesis_apunte.csv",
+      "sha256": "95cd1e61db10709b05301d2f33ada89ce40148499fcd5fc07ebc19df0d938cfe"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/observaciones_apunte.csv",
+      "sha256": "1351c011cec75d8638badbe30c66d3dd5ba1cf94cd8c11e90a799ef26b6b4a33"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/registro.json",
+      "sha256": "c6464d2c1f75b3f5af89bc47818a4ba441ea1549fc1dc03670b75429ee382899"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/tabla_3_1.csv",
+      "sha256": "7eff5a07e183478622d8ac77d49c445d7a7089226786f26f93eb07dafb59b167"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/tabla_5_3.csv",
+      "sha256": "115bfab58adb266cc8be0722ba536d02631c9be1c5b11046a3f8702e7ca96d4f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/tabla_6_1.csv",
+      "sha256": "16840869ae8d5e1f4eb7c925b2fd9e11a5790d04bd8f98dd766365a7c09c9215"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/tabla_6_2.csv",
+      "sha256": "d722cf23a6953d3be149150f32be775bb5efdd9f0b31c320e70a030dbcc60b9f"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/tabla_6_3.csv",
+      "sha256": "1670785b7df27dd35f7432ddc095fd12a60e947933456d264dcff683a1162075"
+    },
+    {
+      "archivo": "datos/raymer/edicion_7/valores_citados_no_tabla_completa.csv",
+      "sha256": "e65f51235d79e2ecad8d05a3d0c862c7b4808c1dade9a44d9e944c1065c6ed4b"
+    },
+    {
+      "archivo": "datos/raymer/graficas/01_fraccion_vacio.png",
+      "sha256": "4f412f8c5962f54c58afb9eba13565659e3667fff3efdc5f2e4abf7276350298"
+    },
+    {
+      "archivo": "datos/raymer/graficas/01_fraccion_vacio.svg",
+      "sha256": "edd3d74beb6b5ff85ee1fa11dcf7879249400e717b473f488dcb59b88fecf5b2"
+    },
+    {
+      "archivo": "datos/raymer/graficas/02_vacio_refinado.png",
+      "sha256": "87feb9b3b444d556b8d28ac6a0b2c15fd5c5123f9f4e8b909c2a5c6883e0bc65"
+    },
+    {
+      "archivo": "datos/raymer/graficas/02_vacio_refinado.svg",
+      "sha256": "adeccc8c3680e1754e96e6a550091b37ea9bd157de78fe878cd58438d831e8bb"
+    },
+    {
+      "archivo": "datos/raymer/graficas/03_empuje_peso_mach.png",
+      "sha256": "dd77344d0705b666588d91c855cb8cfab248987f7e283a01e20d7b9d3c4bdc31"
+    },
+    {
+      "archivo": "datos/raymer/graficas/03_empuje_peso_mach.svg",
+      "sha256": "54719f2cac8704690cbbe3748db084d248a44377e7a32406a9dee09e287ba16f"
+    },
+    {
+      "archivo": "datos/raymer/graficas/04_longitud_fuselaje.png",
+      "sha256": "4b4dd32be46db9d032d5ea94c91be88cb43c69bcc3b79be7ffc001a9d51a3e6f"
+    },
+    {
+      "archivo": "datos/raymer/graficas/04_longitud_fuselaje.svg",
+      "sha256": "d61361ff9c2c23461bd2f43fa2804f3baa1dec950e0765208962898161a2db63"
+    },
+    {
+      "archivo": "datos/raymer/graficas/05_alargamiento_tabla.png",
+      "sha256": "fa2e20b0aea8e4890cae108cc6b1ca5f4b24371828511d402f5bca86ea871188"
+    },
+    {
+      "archivo": "datos/raymer/graficas/05_alargamiento_tabla.svg",
+      "sha256": "6565572b4f953411619bb6250d2001222b7d4dfd287dc777a441901c6c586848"
+    },
+    {
+      "archivo": "datos/raymer/graficas/06_superficie_mojada.png",
+      "sha256": "f0b1ac40c0d55cddfb6eeb02f4556a5130fe41756b325df0b498ab5e36aeb2dc"
+    },
+    {
+      "archivo": "datos/raymer/graficas/06_superficie_mojada.svg",
+      "sha256": "88d7e8a4894668eb25b5c009322a19c4f1443703cb19f048aa3db323e2d4fa45"
+    },
+    {
+      "archivo": "datos/raymer/graficas/07_oswald_flecha.png",
+      "sha256": "7e1e150b67cab98b7ab65ffbf00d66535cf7a8d87d0f7beabe8fd59f17915cc4"
+    },
+    {
+      "archivo": "datos/raymer/graficas/07_oswald_flecha.svg",
+      "sha256": "b75b6c4ce062c6d8a4fc38015552ba0b15070e35636073c5b6cf99b374c9339e"
+    },
+    {
+      "archivo": "datos/raymer/graficas/08_friccion_equivalente.png",
+      "sha256": "04aee017db4498d8fe5178c85de4f5bf98828b3071a53da7960caa287c83245d"
+    },
+    {
+      "archivo": "datos/raymer/graficas/08_friccion_equivalente.svg",
+      "sha256": "f4b0527c651fcc943587e871420fc07a0fe4b4abb696d1dc7df145b06930d686"
+    },
+    {
+      "archivo": "datos/raymer/graficas/09_espesor_mach.png",
+      "sha256": "b085e1d9204bb175e9f51ed64a7391f44017905280eec923beeaa68188efc542"
+    },
+    {
+      "archivo": "datos/raymer/graficas/09_espesor_mach.svg",
+      "sha256": "16d734c71527303c68c49dcd6e873deba562ec8d5add3e567782baa5dd34fc34"
+    },
+    {
+      "archivo": "datos/raymer/graficas/10_taper_flecha.png",
+      "sha256": "9657fe1c19f2976b51d9ca936b1fbbf107f2e0b57ccf6b83bda8391043704d91"
+    },
+    {
+      "archivo": "datos/raymer/graficas/10_taper_flecha.svg",
+      "sha256": "9c4b25b101bc492d3788a7924597e32b43c996985cf22ab2fdd3c51de6ea1dbf"
+    },
+    {
+      "archivo": "datos/raymer/graficas/11_clmax_flecha.png",
+      "sha256": "df0b42b308d442dc3c60a390a36fc04f36b9b0f340af2f3f5c42e3b851a3e457"
+    },
+    {
+      "archivo": "datos/raymer/graficas/11_clmax_flecha.svg",
+      "sha256": "4385b3810a45a8e0faafd403aaf578b4b958026dfe61d8427e97c10ffded0b46"
+    },
+    {
+      "archivo": "datos/raymer/graficas/ajustes.csv",
+      "sha256": "ae3ae6bce2d643966606a1204a0546deb53fb55c24850baa7391edb6f7893c1f"
+    },
+    {
+      "archivo": "datos/raymer/graficas/ajustes.json",
+      "sha256": "e6b07f0275544a068a5c3cab2955ab016b4bfebf51820cc39ccfd5a78b7da143"
+    },
+    {
+      "archivo": "datos/raymer/graficas/curvas.csv",
+      "sha256": "b2ad67d2efc272472eaa7206d817eb632d8415d5af056034f25b6b29da719e06"
+    },
+    {
+      "archivo": "datos/raymer/graficas/galeria.html",
+      "sha256": "caa1ee062e048fc34466a3416265e4cd48e9f0233174905b6235994fac3bfad9"
+    },
+    {
+      "archivo": "datos/raymer/graficas/manifest_graficas.json",
+      "sha256": "2d078b734d3488ec0e249ae89d0ad007aa6e4a5aa99aa0b7e53ed290d85b32a6"
+    },
+    {
+      "archivo": "datos/raymer/graficas/qa_galeria.json",
+      "sha256": "766d2eac343f1cdbb699be4924913de0a1c07c0d102ebae69277108f4eb420a6"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed6_p040_pdf070_swet.png",
+      "sha256": "b546a44dbc790a679f0470ebe6be294e8354d1379ac71a0c046c5d36b99e6394"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed6_p071_pdf101_espesor.png",
+      "sha256": "e2d8fdd2d5040ab79014a52e778b5b20ba4b99ecfd7b12294c8125f3b1e027f1"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed6_p084_pdf114_taper.png",
+      "sha256": "a2f07be67f6166b9c73bf05e9f7e1d1c67e9e2ed05f6a7dd98209ff8050d8135"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed6_p127_pdf157_clmax.png",
+      "sha256": "c1b841df6589e99c7e92adc2c4cc3b43591f54c4aeccdf8022e0a133129f49a8"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed7_cambios_pdf1_tabla3_1.png",
+      "sha256": "d570ce47e79ad0fd71d55a3d67e27614ec596e37a62b705e368c10562237b143"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed7_cambios_pdf3_tablas6_1_6_2.png",
+      "sha256": "5d418d45e0997278db47119096f467a0f6190edf82c4a208286582afca749372"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/ed7_cambios_pdf4_tabla6_3.png",
+      "sha256": "0338fdf88ff3f8de4ad5826879ab798115548bbd532447b41a10ccb01b437983"
+    },
+    {
+      "archivo": "datos/raymer/graficas_originales/manifest.json",
+      "sha256": "ddca34a50ab66192f3adecc41c04ea10d7e155092e35b7c27ae10619cff067dc"
+    },
+    {
+      "archivo": "documentacion/legado/CAMBIOS_CODIGO_5.md",
+      "sha256": "4df589c08075a4a36984f6ee87a4f1286168d9494cea14f1553a652be71bc7f2"
+    },
+    {
+      "archivo": "documentacion/legado/CAMBIOS_CODIGO_5_1.md",
+      "sha256": "4c2f8d90e3953d3be26af5273670cb9e89310c65a7b976ca848cec265bcbe86d"
+    },
+    {
+      "archivo": "documentacion/legado/COMO_USAR_CODIGO_4.txt",
+      "sha256": "259f839c626df22f480612a66ccadb1a0ec2aa80c4bd8bde86f80a1825cd2f2e"
+    },
+    {
+      "archivo": "documentacion/legado/COMO_USAR_CODIGO_5.txt",
+      "sha256": "58bf2d58e39d3b070347681a3afbcc0b09a15960fd340e7fb52755211515fa28"
+    },
+    {
+      "archivo": "documentacion/legado/COMO_USAR_CODIGO_5_1.txt",
+      "sha256": "e3be341b4871381758f0721876f90011bf563692b0135bcd56658339bcee80f7"
+    },
+    {
+      "archivo": "documentacion/legado/COMPROBACION_INSTALACION_CODIGO_5.json",
+      "sha256": "afadd92949dddf7ed9b7f4ddfab53829a9ac38d216315f6bb4a65122ae49610b"
+    },
+    {
+      "archivo": "documentacion/legado/COMPROBACION_INSTALACION_CODIGO_5_1.json",
+      "sha256": "afadd92949dddf7ed9b7f4ddfab53829a9ac38d216315f6bb4a65122ae49610b"
+    },
+    {
+      "archivo": "documentacion/legado/CORRECCION_SELECTOR_ONDA.json",
+      "sha256": "4e3161b7ada020323da97cf55b1538ce4891c0d9279e2690f1d917a1adc1f506"
+    },
+    {
+      "archivo": "documentacion/legado/GUIA_TECNICA_CODIGO_5.md",
+      "sha256": "dc6f90ec935dbf781f921f21be05df78bf4189f1615a32d5894d88a51f7a968f"
+    },
+    {
+      "archivo": "documentacion/legado/MANIFEST_ENTREGA_CODIGO_5.json",
+      "sha256": "2d6b6e9990e824e74349c1b7a2913ad0b0cb7093939c7c4ecfc82aa1fb540b57"
+    },
+    {
+      "archivo": "documentacion/legado/MANIFEST_ENTREGA_CODIGO_5_1.json",
+      "sha256": "2d6b6e9990e824e74349c1b7a2913ad0b0cb7093939c7c4ecfc82aa1fb540b57"
+    },
+    {
+      "archivo": "documentacion/legado/PRESERVACION_CODIGO_4.json",
+      "sha256": "1c01e888c0da5a690233c64ae5cb496ac2e8656f086328010fb7a356d618b3f7"
+    },
+    {
+      "archivo": "documentacion/legado/README.md",
+      "sha256": "30b9724fe8cd4761a586b42acf6597b3a1345227a91ef41c2c71cd12978440fb"
+    },
+    {
+      "archivo": "documentacion/legado/RESUMEN_REVISION_5_1.html",
+      "sha256": "376c5f5bdb7d4b1a264033434f767fa1b1f275a3cf71a0b44e8e58fe64a0a1e7"
+    },
+    {
+      "archivo": "documentacion/legado/RESUMEN_REVISION_5_1.json",
+      "sha256": "c782f19707564a66893283ad10b3ddab5f1cf0935a9c82739f23152b6b5fd686"
+    },
+    {
+      "archivo": "documentacion/legado/RESUMEN_VALIDACION_CODIGO_5.html",
+      "sha256": "376c5f5bdb7d4b1a264033434f767fa1b1f275a3cf71a0b44e8e58fe64a0a1e7"
+    },
+    {
+      "archivo": "documentacion/legado/RESUMEN_VALIDACION_CODIGO_5.json",
+      "sha256": "c782f19707564a66893283ad10b3ddab5f1cf0935a9c82739f23152b6b5fd686"
+    },
+    {
+      "archivo": "documentacion/revision_visual/raymer6_swet.png",
+      "sha256": "ba18b2594468ba53020457cd1aa45c847615bf4312493550a55ece9f02444367"
+    },
+    {
+      "archivo": "documentacion/revision_visual/raymer6_tab31.png",
+      "sha256": "5f4b142630e341200004936cea9809123c83d21a180975221752497c31a2b25f"
+    },
+    {
+      "archivo": "documentacion/revision_visual/raymer6_tab61.png",
+      "sha256": "e8bef6ffba9003995a48e6923c9f46cb00dd32c2d58c0a3a42c32f37682af9d7"
+    },
+    {
+      "archivo": "documentacion/revision_visual/tema2_datcom.png",
+      "sha256": "9ad802b3b93167def10e80129da85e84f825e4355db7781b42a7963258e7be16"
+    },
+    {
+      "archivo": "documentacion/revision_visual/zara_initial.png",
+      "sha256": "eaad9997b42dbd64f811dcf2105fbd264fcef34fdaf23505e398a5ba0ce79d54"
+    },
+    {
+      "archivo": "validacion/baseline51/NOTA_PRIMER_LOTE_5_1.txt",
+      "sha256": "a187c861250bd58146104ff23ee404d7ebe97452d6ab2e698f0b35580c3b45ec"
+    },
+    {
+      "archivo": "validacion/baseline51/primer_lote_antes_congelar_actuaciones.json",
+      "sha256": "523adb0507960d31bec400d38a8dc2eaf630e1313d6b812aad1e5e024b7f3261"
+    },
+    {
+      "archivo": "validacion/baseline51/RESUMEN_VALIDACION_CODIGO_5_0.html",
+      "sha256": "32119585e0ed96e0a19ba4b98b8e5f734bc172aa1392392dd24e72c468c0f253"
+    },
+    {
+      "archivo": "validacion/baseline51/RESUMEN_VALIDACION_CODIGO_5_0.json",
+      "sha256": "c75b2147a5102620c2b876d0a95b5ccd2fa6e0f92ee2bc03874aae7bbc1f65ef"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/manifest_correccion_onda.json",
+      "sha256": "097e54d628bfe375b2d63a6ac5419e9f68aa108a8823a371540ae376a8f9c44a"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/raymer.py",
+      "sha256": "8a06e0d898308d2c37fde63471ce2c83015711af4139e9ee64f4bc99fc6ed8df"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/raymer_original.py",
+      "sha256": "5636872410dded7af8520a1c5b4354a3fa2b92bee1fcb2975dcccce491500d92"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/REGRESION_END_TO_END.json",
+      "sha256": "f82c3db35f5635d34f52af4048c412a93848f48666085e179c65c1786a189edf"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/RESULTADO_TEST_OPCIONES_ONDA.json",
+      "sha256": "c1fe815105f44a55f48cbd6b35a7eae833e452a5933174d642fb8092a1c3bf6f"
+    },
+    {
+      "archivo": "validacion/correccion_opcion_onda/test_opciones_onda.py",
+      "sha256": "d15a6992a180b368376af08a4c797109236b7343d7a718d0092886a9ccb6858e"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/comprobar_ensayo.py",
+      "sha256": "0f9f6d15f5d4138b9d277d2691e86f3fd92c766ca557b62798af2f34df53420e"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/config_747.json",
+      "sha256": "03c4b4058b385a01f142927b0698c595fca13840c84995f3f7179af129f95fc5"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/crear_informe.py",
+      "sha256": "5b25d50cb691c2c0903a583f76cd236dedb132f8e9da7355e76cd81326d1709f"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/Ejecutar_reproduccion_747.bat",
+      "sha256": "fb38a6a17b729f122facdcd12975570dfabe203c8c1f96fa27fa2f6ef6b9462e"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/ensayo_747.py",
+      "sha256": "b93025cd4c4d1aa8f2087c547f158164d4f535767d50bcc8108958e065006f01"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/ensayo_campo_747.py",
+      "sha256": "465e4db9e7e01557f04ea3b7ce2de140a1eecebf8a7c76de661a5af78d3007d4"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/geometria_747.json",
+      "sha256": "d7beeca8fda76ca784e2dade176f7497e0cc42fb5ca0626af31dd4f7d3a47f58"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/informe_reproduccion_747.html",
+      "sha256": "ebf9c447067dba400972cd018180bf63478f7db3649b838e3005edcf4a2df05f"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/manifest_entrega.json",
+      "sha256": "a15c1e206cd5fa71424416ea93148da624737ac40b27556bf051b824f0bda431"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/README.md",
+      "sha256": "2a60eda3a914b8d8eee1509bc04e6dfd83f25e9978b79f35b2fd2528c09a526b"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/resumen_reproduccion_747.md",
+      "sha256": "4b76432193a5110d95c1b8c8a2f87ae46e9c82462344275027b4638466025d9b"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/graficos/01_tanques_y_campo.svg",
+      "sha256": "ad858068fcb06beb21faf3365b88ba817b0f334e9877a28d2bf6aacac2837ba6"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/graficos/02_margenes_mision.svg",
+      "sha256": "d8c8227257e46a0a24e72c762bb7316d69aa8e4f166384dea9a77d963a1794bd"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/graficos/03_sensibilidades.svg",
+      "sha256": "7a3d4220733b38aa1178ed5d680334f58098b9b17b1e30b620b22759322e4a3d"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/Boeing_747_8_ACAP_Rev_E_2026.pdf",
+      "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/descargar_referencias.py",
+      "sha256": "2ea66eb30d00b7df10b05d57a4e772aa098e35d3d13424bc053278d99851ce59"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/EASA_GEnx_IM_E102_Issue12_2026.pdf",
+      "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/GE_GEnx_Datasheet.pdf",
+      "sha256": "4ed08c4b836e9b3fa3dc3f4e26929d16821eb4698b716d6c67f2b33e6b509422"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/manifest_referencias.json",
+      "sha256": "091ea51ef9aa84c569fa4e0c4630bca334bea1aa2ea11acf8cb09b2f58399018"
+    },
+    {
+      "archivo": "validacion/reproduccion_747/referencias/verificacion_descargas.json",
+      "sha256": "1cb3f9d4b773f163d87f770207922990ed86a0086c7837d73443b30553961b38"
+    }
+  ]
+}

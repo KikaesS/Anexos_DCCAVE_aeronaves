@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 524" role="img" aria-label="Polos · longitudinal">
+<rect width="940" height="524" rx="13" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#183147">
+<text x="104" y="30" font-size="23" font-weight="700">Polos · longitudinal</text>
+<path d="M104.00,63 V379 M104,379.00 H900" stroke="#dce6eb" fill="none"/>
+<text x="104.00" y="397" text-anchor="middle" font-size="12">-0.9383</text>
+<text x="92" y="383.00" text-anchor="end" font-size="12">-2.48</text>
+<path d="M263.20,63 V379 M104,315.80 H900" stroke="#dce6eb" fill="none"/>
+<text x="263.20" y="397" text-anchor="middle" font-size="12">-0.7389</text>
+<text x="92" y="319.80" text-anchor="end" font-size="12">-1.488</text>
+<path d="M422.40,63 V379 M104,252.60 H900" stroke="#dce6eb" fill="none"/>
+<text x="422.40" y="397" text-anchor="middle" font-size="12">-0.5394</text>
+<text x="92" y="256.60" text-anchor="end" font-size="12">-0.4959</text>
+<path d="M581.60,63 V379 M104,189.40 H900" stroke="#dce6eb" fill="none"/>
+<text x="581.60" y="397" text-anchor="middle" font-size="12">-0.34</text>
+<text x="92" y="193.40" text-anchor="end" font-size="12">0.4959</text>
+<path d="M740.80,63 V379 M104,126.20 H900" stroke="#dce6eb" fill="none"/>
+<text x="740.80" y="397" text-anchor="middle" font-size="12">-0.1405</text>
+<text x="92" y="130.20" text-anchor="end" font-size="12">1.488</text>
+<path d="M900.00,63 V379 M104,63.00 H900" stroke="#dce6eb" fill="none"/>
+<text x="900.00" y="397" text-anchor="middle" font-size="12">0.05893</text>
+<text x="92" y="67.00" text-anchor="end" font-size="12">2.48</text>
+<path d="M852.97,63 V379" stroke="#8ca1af" stroke-dasharray="4 5"/>
+<path d="M104,221.00 H900" stroke="#8ca1af" stroke-dasharray="4 5"/>
+<path d="M104,63 V379 H900" stroke="#183147" fill="none"/>
+<text x="502.0" y="422" text-anchor="middle" font-size="15">Re λ [1/s]</text>
+<text x="25" y="221.0" transform="rotate(-90 25 221.0)" text-anchor="middle" font-size="15">Im λ [rad/s]</text>
+<circle cx="851.088" cy="224.635" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>crucero_diseno: -0.0023519, -0.057052</title></circle>
+<circle cx="851.088" cy="217.365" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>crucero_diseno: -0.0023519, 0.057052</title></circle>
+<circle cx="249.110" cy="341.492" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>crucero_diseno: -0.75652, -1.8911</title></circle>
+<circle cx="249.110" cy="100.508" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>crucero_diseno: -0.75652, 1.8911</title></circle>
+<path d="M104,436 h19" stroke="#087f85" stroke-width="3" stroke-dasharray=""/><text x="129" y="440" font-size="12"><title>crucero_diseno</title>crucero_diseno</text>
+<circle cx="851.094" cy="224.635" r="4.4" fill="#d87034" stroke="white" stroke-width=".9"><title>estela_baja: -0.0023442, -0.057053</title></circle>
+<circle cx="851.094" cy="217.365" r="4.4" fill="#d87034" stroke="white" stroke-width=".9"><title>estela_baja: -0.0023442, 0.057053</title></circle>
+<circle cx="271.013" cy="342.258" r="4.4" fill="#d87034" stroke="white" stroke-width=".9"><title>estela_baja: -0.72908, -1.9031</title></circle>
+<circle cx="271.013" cy="99.742" r="4.4" fill="#d87034" stroke="white" stroke-width=".9"><title>estela_baja: -0.72908, 1.9031</title></circle>
+<path d="M372,436 h19" stroke="#d87034" stroke-width="3" stroke-dasharray=""/><text x="397" y="440" font-size="12"><title>estela_baja</title>estela_baja</text>
+<circle cx="851.079" cy="224.635" r="4.4" fill="#414b8f" stroke="white" stroke-width=".9"><title>estela_alta: -0.0023634, -0.057051</title></circle>
+<circle cx="851.079" cy="217.365" r="4.4" fill="#414b8f" stroke="white" stroke-width=".9"><title>estela_alta: -0.0023634, 0.057051</title></circle>
+<circle cx="216.352" cy="340.289" r="4.4" fill="#414b8f" stroke="white" stroke-width=".9"><title>estela_alta: -0.79756, -1.8722</title></circle>
+<circle cx="216.352" cy="101.711" r="4.4" fill="#414b8f" stroke="white" stroke-width=".9"><title>estela_alta: -0.79756, 1.8722</title></circle>
+<path d="M640,436 h19" stroke="#414b8f" stroke-width="3" stroke-dasharray=""/><text x="665" y="440" font-size="12"><title>estela_alta</title>estela_alta</text>
+<circle cx="851.054" cy="224.635" r="4.4" fill="#a03668" stroke="white" stroke-width=".9"><title>inercia_menos20: -0.002395, -0.057051</title></circle>
+<circle cx="851.054" cy="217.365" r="4.4" fill="#a03668" stroke="white" stroke-width=".9"><title>inercia_menos20: -0.002395, 0.057051</title></circle>
+<circle cx="152.877" cy="354.898" r="4.4" fill="#a03668" stroke="white" stroke-width=".9"><title>inercia_menos20: -0.87708, -2.1015</title></circle>
+<circle cx="152.877" cy="87.102" r="4.4" fill="#a03668" stroke="white" stroke-width=".9"><title>inercia_menos20: -0.87708, 2.1015</title></circle>
+<path d="M104,457 h19" stroke="#a03668" stroke-width="3" stroke-dasharray=""/><text x="129" y="461" font-size="12"><title>inercia_menos20</title>inercia_menos20</text>
+<circle cx="851.123" cy="224.635" r="4.4" fill="#46793e" stroke="white" stroke-width=".9"><title>inercia_mas20: -0.0023087, -0.057053</title></circle>
+<circle cx="851.123" cy="217.365" r="4.4" fill="#46793e" stroke="white" stroke-width=".9"><title>inercia_mas20: -0.0023087, 0.057053</title></circle>
+<circle cx="313.253" cy="331.359" r="4.4" fill="#46793e" stroke="white" stroke-width=".9"><title>inercia_mas20: -0.67616, -1.732</title></circle>
+<circle cx="313.253" cy="110.641" r="4.4" fill="#46793e" stroke="white" stroke-width=".9"><title>inercia_mas20: -0.67616, 1.732</title></circle>
+<path d="M372,457 h19" stroke="#46793e" stroke-width="3" stroke-dasharray=""/><text x="397" y="461" font-size="12"><title>inercia_mas20</title>inercia_mas20</text>
+<circle cx="851.104" cy="224.642" r="4.4" fill="#275f99" stroke="white" stroke-width=".9"><title>crucero_grueso: -0.0023322, -0.057155</title></circle>
+<circle cx="851.104" cy="217.358" r="4.4" fill="#275f99" stroke="white" stroke-width=".9"><title>crucero_grueso: -0.0023322, 0.057155</title></circle>
+<circle cx="247.314" cy="341.793" r="4.4" fill="#275f99" stroke="white" stroke-width=".9"><title>crucero_grueso: -0.75877, -1.8958</title></circle>
+<circle cx="247.314" cy="100.207" r="4.4" fill="#275f99" stroke="white" stroke-width=".9"><title>crucero_grueso: -0.75877, 1.8958</title></circle>
+<path d="M640,457 h19" stroke="#275f99" stroke-width="3" stroke-dasharray=""/><text x="665" y="461" font-size="12"><title>crucero_grueso</title>crucero_grueso</text>
+<circle cx="851.078" cy="224.634" r="4.4" fill="#805438" stroke="white" stroke-width=".9"><title>crucero_fino: -0.0023651, -0.057041</title></circle>
+<circle cx="851.078" cy="217.366" r="4.4" fill="#805438" stroke="white" stroke-width=".9"><title>crucero_fino: -0.0023651, 0.057041</title></circle>
+<circle cx="250.425" cy="341.348" r="4.4" fill="#805438" stroke="white" stroke-width=".9"><title>crucero_fino: -0.75487, -1.8888</title></circle>
+<circle cx="250.425" cy="100.652" r="4.4" fill="#805438" stroke="white" stroke-width=".9"><title>crucero_fino: -0.75487, 1.8888</title></circle>
+<path d="M104,478 h19" stroke="#805438" stroke-width="3" stroke-dasharray=""/><text x="129" y="482" font-size="12"><title>crucero_fino</title>crucero_fino</text>
+<circle cx="851.113" cy="224.774" r="4.4" fill="#6e6100" stroke="white" stroke-width=".9"><title>crucero_MTOW: -0.0023211, -0.059235</title></circle>
+<circle cx="851.113" cy="217.226" r="4.4" fill="#6e6100" stroke="white" stroke-width=".9"><title>crucero_MTOW: -0.0023211, 0.059235</title></circle>
+<circle cx="312.965" cy="340.643" r="4.4" fill="#6e6100" stroke="white" stroke-width=".9"><title>crucero_MTOW: -0.67652, -1.8777</title></circle>
+<circle cx="312.965" cy="101.357" r="4.4" fill="#6e6100" stroke="white" stroke-width=".9"><title>crucero_MTOW: -0.67652, 1.8777</title></circle>
+<path d="M372,478 h19" stroke="#6e6100" stroke-width="3" stroke-dasharray=""/><text x="397" y="482" font-size="12"><title>crucero_MTOW</title>crucero_MTOW</text>
+<circle cx="850.894" cy="224.547" r="4.4" fill="#7b59a3" stroke="white" stroke-width=".9"><title>crucero_llegada: -0.0025951, -0.055676</title></circle>
+<circle cx="850.894" cy="217.453" r="4.4" fill="#7b59a3" stroke="white" stroke-width=".9"><title>crucero_llegada: -0.0025951, 0.055676</title></circle>
+<circle cx="195.108" cy="344.207" r="4.4" fill="#7b59a3" stroke="white" stroke-width=".9"><title>crucero_llegada: -0.82417, -1.9337</title></circle>
+<circle cx="195.108" cy="97.793" r="4.4" fill="#7b59a3" stroke="white" stroke-width=".9"><title>crucero_llegada: -0.82417, 1.9337</title></circle>
+<path d="M640,478 h19" stroke="#7b59a3" stroke-width="3" stroke-dasharray=""/><text x="665" y="482" font-size="12"><title>crucero_llegada</title>crucero_llegada</text>
+<circle cx="850.294" cy="229.003" r="4.4" fill="#204e48" stroke="white" stroke-width=".9"><title>baja_limpia_TOW_ruta: -0.0033465, -0.12561</title></circle>
+<circle cx="850.294" cy="212.997" r="4.4" fill="#204e48" stroke="white" stroke-width=".9"><title>baja_limpia_TOW_ruta: -0.0033465, 0.12561</title></circle>
+<circle cx="280.819" cy="292.832" r="4.4" fill="#204e48" stroke="white" stroke-width=".9"><title>baja_limpia_TOW_ruta: -0.71679, -1.1274</title></circle>
+<circle cx="280.819" cy="149.168" r="4.4" fill="#204e48" stroke="white" stroke-width=".9"><title>baja_limpia_TOW_ruta: -0.71679, 1.1274</title></circle>
+<path d="M104,499 h19" stroke="#204e48" stroke-width="3" stroke-dasharray=""/><text x="129" y="503" font-size="12"><title>baja_limpia_TOW_ruta</title>baja_limpia_TOW_ruta</text>
+<circle cx="850.961" cy="228.744" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>baja_limpia_llegada: -0.0025115, -0.12153</title></circle>
+<circle cx="850.961" cy="213.256" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>baja_limpia_llegada: -0.0025115, 0.12153</title></circle>
+<circle cx="165.156" cy="295.739" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>baja_limpia_llegada: -0.8617, -1.173</title></circle>
+<circle cx="165.156" cy="146.261" r="4.4" fill="#087f85" stroke="white" stroke-width=".9"><title>baja_limpia_llegada: -0.8617, 1.173</title></circle>
+<path d="M372,499 h19" stroke="#087f85" stroke-width="3" stroke-dasharray=""/><text x="397" y="503" font-size="12"><title>baja_limpia_llegada</title>baja_limpia_llegada</text>
+</g></svg>

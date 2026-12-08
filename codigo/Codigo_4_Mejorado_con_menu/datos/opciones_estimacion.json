@@ -1,0 +1,283 @@
+{
+  "_ayuda": {
+    "ventana": "Abra Configurar_parametros.bat. Seleccione origen por fila; Previsualizar no guarda. Guardar opciones no cierra el diseño: después ejecute el programa.",
+    "modo": "modelo_actual = Actual, conserva método existente; manual = usa valor; historico = Raymer, evalúa correlacion. Tener activo=true no selecciona Raymer en las filas.",
+    "edicion": "Use edicion_6 o edicion_7. Sin mezcla ni extrapolación por defecto; no se completan datos ausentes de la 7 con los de la 6.",
+    "auxiliares": "entradas contiene hipótesis comunes; entradas dentro de una fila las particulariza. Escriba notas fuera de entradas. Mmax no equivale a Mach de crucero.",
+    "seguridad_formato": "No añada _ayuda como si fuera un parámetro ni un componente. Las notas sólo van en raíz o dentro de un selector reconocido."
+  },
+  "version": 1,
+  "activo": true,
+  "edicion": "edicion_6",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "permitir_fuera_dominio": false,
+  "nota": "Todos los selectores arrancan en modelo_actual. Los valores de campos manuales inactivos son propuestas editables, no requisitos ni datos observados. Cada elección histórica conserva fuente y edición.",
+  "entradas": {
+    "mach_max": 0.9,
+    "kvs": 1.0,
+    "clmax_perfil": 1.8,
+    "flapped_wing_fraction": 0.65,
+    "slatted_wing_fraction": 0.8,
+    "flap_chord_extension_ratio": 1.2,
+    "slat_chord_extension_ratio": 1.05,
+    "flap_device": "double_slotted",
+    "slat_device": "slat",
+    "sweep_hinge_deg": 37.5,
+    "factor_incremento_to": 0.7,
+    "x_c_espesor_maximo": 0.5,
+    "altitud_referencia_motor_m": 11000.0
+  },
+  "nota_entradas": "Hipótesis del usuario para estudiar métodos; sustituir por perfil y geometría de dispositivos reales. Mach máximo no es Mach de crucero. No son coeficientes de una tabla histórica.",
+  "parametros": {
+    "aerodinamica.ar": {
+      "nombre": "Alargamiento del ala (AR)",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 8.5,
+      "correlacion": "ar",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. AR=b²/S. Raymer ar consulta el método de la clase; en jet_transport de edición 6 usa un rango típico 7.5-10, sin dependencia de Mach. No optimiza el ala."
+    },
+    "aerodinamica.e": {
+      "nombre": "Eficiencia de Oswald",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.85,
+      "correlacion": "oswald",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Oswald afecta resistencia inducida. Respete el límite de flecha y dominio de la edición seleccionada."
+    },
+    "aerodinamica.swet_s": {
+      "nombre": "Relación superficie mojada / alar",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 6.3,
+      "correlacion": "swet_s",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Relación superficie mojada/alar. Debe usarse con una ruta CD0 o L/D compatible para tener efecto."
+    },
+    "aerodinamica.cfe": {
+      "nombre": "Coeficiente de fricción equivalente",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.0026,
+      "correlacion": "cf_equivalente",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Cfe requiere la ruta CD0=Cfe*(Swet/S), correlacion cd0; no se aplica por sí solo al buildup."
+    },
+    "aerodinamica.k_ld": {
+      "nombre": "Factor histórico K de L/D",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 15.5,
+      "correlacion": "k_ld",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Factor para L/D histórico. Requiere ld_maximo y después cd0_desde_ldmax para afectar la polar."
+    },
+    "aerodinamica.ld_max": {
+      "nombre": "L/D máximo de referencia",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 18.0,
+      "correlacion": "ld_maximo",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. L/D máximo se aplica a la polar mediante cd0_desde_ldmax; no es el L/D de toda la misión."
+    },
+    "aerodinamica.cd0": {
+      "nombre": "CD0 limpio",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.019,
+      "correlacion": "cd0",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Manual fija CD0 limpio. Raymer cd0 usa Cfe y Swet/S; cd0_desde_ldmax usa L/D máximo. No combinar CD0 global con factores de forma seleccionados."
+    },
+    "geometria.taper": {
+      "nombre": "Estrechamiento del ala",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.28,
+      "correlacion": "taper_tipico",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Relación cuerda de punta/raíz del elemento; valor adimensional, no porcentaje."
+    },
+    "geometria.espesor_relativo": {
+      "nombre": "Espesor relativo del ala",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.12,
+      "correlacion": "espesor_grafica",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Hipótesis adimensional de geometría. Revise clase, dominio y auxiliares antes de usar el método histórico."
+    },
+    "geometria.flecha_cuarto_cuerda_deg": {
+      "nombre": "Flecha a 1/4 de cuerda [°]",
+      "modo": "modelo_actual",
+      "unidad": "deg",
+      "valor": 37.5,
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Ángulo a cuarto de cuerda en grados; no confundir con flecha de borde de ataque."
+    },
+    "geometria.longitud_fuselaje_m": {
+      "nombre": "Longitud del fuselaje [m]",
+      "modo": "modelo_actual",
+      "unidad": "m",
+      "valor": 76.25,
+      "correlacion": "longitud_fuselaje",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Longitud en m. Se mantiene el mínimo de nariz + zonas de cabina + cono de cola."
+    },
+    "geometria.vh": {
+      "nombre": "Volumen de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.9,
+      "correlacion": "volumen_cola_h",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Volumen de cola inicial adimensional. El control puede aumentarlo si redimensionar_colas está activo."
+    },
+    "geometria.vv": {
+      "nombre": "Volumen de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.08,
+      "correlacion": "volumen_cola_v",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Volumen de cola inicial adimensional. El control puede aumentarlo si redimensionar_colas está activo."
+    },
+    "geometria.ar_horizontal": {
+      "nombre": "Alargamiento de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 4.0,
+      "correlacion": "ar_cola_horizontal",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Alargamiento del elemento. El valor típico depende de clase y disponibilidad en la edición."
+    },
+    "geometria.ar_vertical": {
+      "nombre": "Alargamiento de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 1.7,
+      "correlacion": "ar_cola_vertical",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Alargamiento del elemento. El valor típico depende de clase y disponibilidad en la edición."
+    },
+    "geometria.taper_horizontal": {
+      "nombre": "Estrechamiento de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.35,
+      "correlacion": "taper_cola_horizontal",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Relación cuerda de punta/raíz del elemento; valor adimensional, no porcentaje."
+    },
+    "geometria.taper_vertical": {
+      "nombre": "Estrechamiento de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.4,
+      "correlacion": "taper_cola_vertical",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Relación cuerda de punta/raíz del elemento; valor adimensional, no porcentaje."
+    },
+    "seleccion.tw_min": {
+      "nombre": "T/W mínimo de referencia",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.27,
+      "correlacion": "tw_referencia",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. T/W mínimo de referencia, adimensional. No sustituye las exigencias de pista y ascenso."
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "nombre": "W/S objetivo [N/m²]",
+      "modo": "modelo_actual",
+      "unidad": "N/m²",
+      "valor": 7000,
+      "correlacion": "ws_tipico",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. W/S en N/m2, no kg/m2. Debe quedar dentro de la malla de selección."
+    },
+    "masas.fraccion_vacio": {
+      "nombre": "Fracción vacía We/W0 (sin crew)",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.47,
+      "correlacion": "fraccion_vacio_basica",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. We/W0 sin tripulación. 0.47 significa 47%. Alternativa a We directa y a componentes históricos; fraccion_vacio_refinada requiere Mmax y Kvs coherentes."
+    },
+    "masas.vacio_sin_crew_kg": {
+      "nombre": "Masa vacía We manual [kg]",
+      "modo": "modelo_actual",
+      "unidad": "kg",
+      "valor": 220000.0,
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. We en kg sin tripulación, carga ni combustible. El cálculo añade crew e incrementos netos VVIP. Deje fracción vacía y componentes en Actual al fijarla."
+    },
+    "propulsion.tsfc_crucero_h_inv": {
+      "nombre": "TSFC de crucero [1/h]",
+      "modo": "modelo_actual",
+      "unidad": "1/h",
+      "valor": 0.5,
+      "correlacion": "tsfc_crucero",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. TSFC normalizado en 1/h. Escala el mapa al valor objetivo en altitud_referencia_motor_m y Mach de crucero. El mapa actual ya tiene 0.5 a 11000 m/Mach 0.85."
+    },
+    "aerodinamica.cd0_to": {
+      "nombre": "CD0 to",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.038,
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CD0 de esta fase. Manual fija su valor; Actual conserva el método existente. No hay correlación histórica directa en esta fila."
+    },
+    "aerodinamica.cd0_landing": {
+      "nombre": "CD0 landing",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.065,
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CD0 de esta fase. Manual fija su valor; Actual conserva el método existente. No hay correlación histórica directa en esta fila."
+    },
+    "aerodinamica.cd0_approach": {
+      "nombre": "CD0 approach",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.045,
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CD0 de esta fase. Manual fija su valor; Actual conserva el método existente. No hay correlación histórica directa en esta fila."
+    },
+    "aerodinamica.clmax_clean": {
+      "nombre": "CLmax clean",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 1.4,
+      "correlacion": "clmax_limpio",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CLmax de esta fase; no porcentaje. El histórico requiere perfil y dispositivos auxiliares compatibles con el dominio de sus gráficas."
+    },
+    "aerodinamica.clmax_to": {
+      "nombre": "CLmax to",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.1,
+      "correlacion": "clmax_dispositivos",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CLmax de esta fase; no porcentaje. El histórico requiere perfil y dispositivos auxiliares compatibles con el dominio de sus gráficas."
+    },
+    "aerodinamica.clmax_landing": {
+      "nombre": "CLmax landing",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.8,
+      "correlacion": "clmax_dispositivos",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CLmax de esta fase; no porcentaje. El histórico requiere perfil y dispositivos auxiliares compatibles con el dominio de sus gráficas."
+    },
+    "aerodinamica.clmax_approach": {
+      "nombre": "CLmax approach",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.6,
+      "correlacion": "clmax_dispositivos",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. CLmax de esta fase; no porcentaje. El histórico requiere perfil y dispositivos auxiliares compatibles con el dominio de sus gráficas."
+    },
+    "aerodinamica.factor_forma_ala": {
+      "nombre": "Factor de forma ala",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_ala",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Factor de forma del componente en la ruta buildup. Requiere geometría/auxiliares y es incompatible con seleccionar un CD0 global."
+    },
+    "aerodinamica.factor_forma_fuselaje": {
+      "nombre": "Factor de forma fuselaje",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_fuselaje",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Factor de forma del componente en la ruta buildup. Requiere geometría/auxiliares y es incompatible con seleccionar un CD0 global."
+    },
+    "aerodinamica.factor_forma_nacela": {
+      "nombre": "Factor de forma nacela",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_nacela",
+      "_ayuda": "Origen por modo: Actual conserva método; Manual usa valor; Raymer usa correlacion. Factor de forma del componente en la ruta buildup. Requiere geometría/auxiliares y es incompatible con seleccionar un CD0 global."
+    }
+  },
+  "componentes": {}
+}

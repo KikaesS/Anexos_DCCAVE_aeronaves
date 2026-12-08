@@ -1,0 +1,231 @@
+{
+  "_ayuda": "Plantillas docentes para probar las funciones. Sustituir por datos de avión y documentar condiciones. Costes en moneda docente y año no especificado; no utilizables como precios.",
+  "academicos": {
+    "ala_multitramo": [
+      {
+        "y0": 0.0,
+        "y1": 10.0,
+        "c0": 3.0,
+        "c1": 2.0,
+        "x_le0": 0.0,
+        "x_le1": 2.0
+      },
+      {
+        "y0": 10.0,
+        "y1": 15.0,
+        "c0": 2.0,
+        "c1": 1.0,
+        "x_le0": 2.0,
+        "x_le1": 4.0
+      }
+    ],
+    "pendiente_ala": {
+      "ar": 8.0,
+      "mach": 0.3,
+      "flecha_50_deg": 25.0,
+      "eta_perfil": 0.95,
+      "s_expuesta_s": 0.8,
+      "factor_fuselaje": 1.0
+    },
+    "perfil_naca4": {
+      "codigo": "2412",
+      "puntos": 101
+    },
+    "lifting_line": {
+      "s": 50.0,
+      "b": 20.0,
+      "taper": 0.5,
+      "alpha_deg": 5.0,
+      "alpha0_deg": 0.0,
+      "torsion_punta_deg": 0.0,
+      "mach": 0.3,
+      "n": 22,
+      "eliptica": false
+    },
+    "cargas_ala": {
+      "masa_kg": 100000.0,
+      "b_m": 40.0,
+      "factor_carga": 2.5,
+      "puntos": 101
+    },
+    "aleron": {
+      "cf_c": 0.25,
+      "s_afectada_s": 0.2,
+      "cl_alpha": 5.0,
+      "cl_delta_perfil": 9.0,
+      "kf": 1.0,
+      "flecha_bisagra_deg": 20.0,
+      "y_medio_sobre_b": 0.35,
+      "s_alerones_s": 0.05,
+      "cl_p": -0.5,
+      "delta_deg": 10.0,
+      "velocidad_m_s": 100.0,
+      "b_m": 30.0,
+      "huelgo": false
+    },
+    "aeroelasticidad": {
+      "q": 1000.0,
+      "s": 40.0,
+      "b": 20.0,
+      "kt_nm_rad": 10000000.0,
+      "cl_p": -0.5,
+      "cl_da": 0.2,
+      "cl_theta": -1.5,
+      "ratio_xp_yp": 0.1,
+      "ratio_xa_ya": 0.2,
+      "ratio_xt_yt": 0.1,
+      "delta_deg": 10.0
+    },
+    "scissors": {
+      "x_cg": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4
+      ],
+      "cl": 1.2,
+      "cm0": -0.05,
+      "xa": 0.25,
+      "aw": 5.5,
+      "ah": 4.0,
+      "eta_h": 0.9,
+      "downwash": 0.35,
+      "lh_mac": 3.5,
+      "clh_min": -1.0,
+      "clh_max": 1.0,
+      "margen_estatico": 0.05,
+      "ch_alpha": -0.08,
+      "ch_delta": -0.4,
+      "cl_delta_e": 1.0
+    },
+    "vtp": {
+      "sv_s": 0.12,
+      "lv_b": 0.4,
+      "zv_b": 0.1,
+      "a_v": 4.0,
+      "eta_v": 0.9,
+      "sidewash": 0.1,
+      "tau_r": 0.5
+    },
+    "trim_lateral": {
+      "derivadas": {
+        "cy_beta": -0.8,
+        "cy_delta_a": 0.0,
+        "cy_delta_r": 0.3,
+        "cl_beta": -0.1,
+        "cl_delta_a": 0.2,
+        "cl_delta_r": 0.02,
+        "cn_beta": 0.15,
+        "cn_delta_a": 0.0,
+        "cn_delta_r": -0.1
+      },
+      "masa_kg": 100000.0,
+      "q": 5000.0,
+      "s": 200.0,
+      "b": 40.0,
+      "momento_motor_nm": 0.0,
+      "phi_deg": 0.0,
+      "cy_externo": 0.0,
+      "cl_externo": 0.0
+    },
+    "viento_cruzado": {
+      "derivadas": {
+        "cy_beta": -0.8,
+        "cy_delta_a": 0.0,
+        "cy_delta_r": 0.3,
+        "cl_beta": -0.1,
+        "cl_delta_a": 0.2,
+        "cl_delta_r": 0.02,
+        "cn_beta": 0.15,
+        "cn_delta_a": 0.0,
+        "cn_delta_r": -0.1
+      },
+      "masa_kg": 100000.0,
+      "q": 5000.0,
+      "s": 200.0,
+      "b": 40.0,
+      "tas_m_s": 80.0,
+      "viento_desde_derecha_m_s": 5.0,
+      "momento_motor_nm": 0.0,
+      "limite_banco_deg": 5.0,
+      "limite_aleron_deg": 20.0,
+      "limite_timon_deg": 25.0
+    },
+    "cabina": {
+      "npax": 101,
+      "asientos_fila": 6,
+      "ancho_asiento_m": 0.5,
+      "paso_m": 0.9,
+      "pasillos": 2,
+      "ancho_pasillo_m": 0.5,
+      "longitud_servicios_m": 10.0,
+      "holgura_lateral_m": 0.1,
+      "cubiertas": 1
+    },
+    "tren": {
+      "masa_kg": 10000.0,
+      "x_cg": 15.0,
+      "z_cg": 2.0,
+      "x_nose": 3.0,
+      "x_main": 17.0,
+      "via_m": 5.0,
+      "x_cola": 24.0,
+      "h_cola": 3.0
+    },
+    "estructura_1d": {
+      "longitud_m": 20.0,
+      "ei_n_m2": 1000000000.0,
+      "carga_n_m": 1000.0,
+      "carga_punta_n": 10000.0,
+      "elementos": 12,
+      "masa_lineal_kg_m": 20.0
+    },
+    "dinamica": [
+      [
+        -0.1,
+        2.0
+      ],
+      [
+        -2.0,
+        -0.1
+      ]
+    ],
+    "sistemas": {
+      "cargas": [
+        {
+          "nombre": "Equipo docente",
+          "potencia_kw": 20.0,
+          "simultaneidad": 0.8,
+          "fraccion_calor": 0.9
+        }
+      ],
+      "capacidad_generador_kw": 30.0,
+      "numero_generadores": 2,
+      "horas": 12.0,
+      "masa_agua_persona_dia_kg": 3.0,
+      "personas": 101
+    },
+    "costes": {
+      "partidas": [
+        {
+          "nombre": "Partida recurrente docente",
+          "coste_unitario": 1000000.0,
+          "cantidad": 1.0,
+          "tipo": "recurrente"
+        },
+        {
+          "nombre": "Desarrollo docente",
+          "coste_unitario": 2000000.0,
+          "cantidad": 1.0,
+          "tipo": "desarrollo"
+        }
+      ],
+      "numero_aviones": 4
+    },
+    "polar_externa": {
+      "archivo": "datos/menu/polar_docente.csv",
+      "Sref_m2": 50.0
+    }
+  }
+}

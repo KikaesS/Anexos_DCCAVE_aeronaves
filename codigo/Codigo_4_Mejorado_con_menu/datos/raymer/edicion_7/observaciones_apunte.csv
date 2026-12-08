@@ -1,0 +1,13 @@
+﻿aeronave;parametro;minimo;maximo;unidad;fuente_id;pagina_pdf;pagina_impresa;evidencia;usar_como_dato_regresion_automatico;nota
+A320-200ceo;AR_geometrico;9.4;9.4;1;apunte_7_v4;21;18;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"S=122.4 m², b=33.9 m; AR con sharklets=10.5 es efectivo, no geométrico"
+B737-800;AR_geometrico;9.4;9.4;1;apunte_7_v4;21;18;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"S=124.6 m², b=34.3 m; AR con winglets=10.3 es efectivo"
+A320-200;Swet_S;6.3;6.3;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"~766 m² mojados; estimación del apunte"
+B737-800;Swet_S;6.3;6.3;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"~785 m² mojados; estimación del apunte"
+A318;Swet_S;5.6;5.6;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"~690 m² mojados; estimación del apunte"
+A320neo;Swet_S;6.4;6.4;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"~779 m² mojados; estimación del apunte"
+B737MAX8;Swet_S;6.4;6.4;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"~806 m² mojados; estimación del apunte"
+A320-200;CLmax_landing;2.67;2.67;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;"inferido de velocidades de pérdida; estudio ASU no identificado"
+A320neo;CLmax_landing;2.67;2.67;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;aproximación por misma ala/flaps según apunte
+A318;CLmax_landing;2.67;2.67;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;aproximación por misma ala/flaps según apunte
+B737-800;CLmax_landing;2.8;3.0;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;estimado con flaps 30/40 según apunte
+B737MAX8;CLmax_landing;2.8;3.0;1;apunte_7_v4;22;19;estimado_o_inferido_en_apunte_no_dato_primario_fabricante;False;estimado con flaps 30/40 según apunte

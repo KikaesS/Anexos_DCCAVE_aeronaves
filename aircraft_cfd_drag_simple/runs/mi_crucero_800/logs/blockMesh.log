@@ -1,0 +1,74 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 10-e450dce21ea5
+Exec   : blockMesh
+Date   : Nov 12 2026
+Time   : 09:47:10
+Host   : "ubuntu18"
+PID    : 11887
+I/O    : uncollated
+Case   : /home/alumno/aircraft_cfd_drag_simple/runs/mi_crucero_800
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 20
+        j : 20
+        k : 20
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-400 0 -500) (1200 500 500)
+  nPoints: 107406
+  nCells: 100000
+  nFaces: 307250
+  nInternalFaces: 292750
+----------------
+Patches
+----------------
+  patch 0 (start: 292750 size: 8000) name: farfield
+  patch 1 (start: 300750 size: 1250) name: inlet
+  patch 2 (start: 302000 size: 1250) name: outlet
+  patch 3 (start: 303250 size: 4000) name: midPlane
+
+End
+

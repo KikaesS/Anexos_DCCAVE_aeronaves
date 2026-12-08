@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "activo": true,
+  "edicion": "edicion_6",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "permitir_fuera_dominio": false,
+  "nota": "Caso 747 manual: We=218928 kg + crew supuesta1200 kg. Otros manuales son referencias/hipótesis explícitas; CD0/CLmax conservan buildup.",
+  "entradas": {
+    "mach_max": 0.9,
+    "kvs": 1.0,
+    "clmax_perfil": 1.8,
+    "flapped_wing_fraction": 0.65,
+    "slatted_wing_fraction": 0.8,
+    "flap_chord_extension_ratio": 1.2,
+    "slat_chord_extension_ratio": 1.05,
+    "flap_device": "double_slotted",
+    "slat_device": "slat",
+    "sweep_hinge_deg": 37.5,
+    "factor_incremento_to": 0.7,
+    "x_c_espesor_maximo": 0.5,
+    "altitud_referencia_motor_m": 11000.0
+  },
+  "nota_entradas": "Hipótesis del usuario para estudiar métodos; sustituir por perfil y geometría de dispositivos reales. Mach máximo no es Mach de crucero. No son coeficientes de una tabla histórica.",
+  "parametros": {
+    "aerodinamica.ar": {
+      "nombre": "Alargamiento del ala (AR)",
+      "modo": "manual",
+      "unidad": "adimensional",
+      "valor": 8.44505415162455,
+      "correlacion": "ar"
+    },
+    "aerodinamica.e": {
+      "nombre": "Eficiencia de Oswald",
+      "modo": "manual",
+      "unidad": "adimensional",
+      "valor": 0.85,
+      "correlacion": "oswald"
+    },
+    "aerodinamica.swet_s": {
+      "nombre": "Relación superficie mojada / alar",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 6.3,
+      "correlacion": "swet_s"
+    },
+    "aerodinamica.cfe": {
+      "nombre": "Coeficiente de fricción equivalente",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.0026,
+      "correlacion": "cf_equivalente"
+    },
+    "aerodinamica.k_ld": {
+      "nombre": "Factor histórico K de L/D",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 15.5,
+      "correlacion": "k_ld"
+    },
+    "aerodinamica.ld_max": {
+      "nombre": "L/D máximo de referencia",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 18.0,
+      "correlacion": "ld_maximo"
+    },
+    "aerodinamica.cd0": {
+      "nombre": "CD0 limpio",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.019,
+      "correlacion": "cd0"
+    },
+    "geometria.taper": {
+      "nombre": "Estrechamiento del ala",
+      "modo": "manual",
+      "unidad": "adimensional",
+      "valor": 0.28,
+      "correlacion": "taper_tipico"
+    },
+    "geometria.espesor_relativo": {
+      "nombre": "Espesor relativo del ala",
+      "modo": "manual",
+      "unidad": "adimensional",
+      "valor": 0.12,
+      "correlacion": "espesor_grafica"
+    },
+    "geometria.flecha_cuarto_cuerda_deg": {
+      "nombre": "Flecha a 1/4 de cuerda [°]",
+      "modo": "manual",
+      "unidad": "deg",
+      "valor": 37.5
+    },
+    "geometria.longitud_fuselaje_m": {
+      "nombre": "Longitud del fuselaje [m]",
+      "modo": "manual",
+      "unidad": "m",
+      "valor": 76.25,
+      "correlacion": "longitud_fuselaje"
+    },
+    "geometria.vh": {
+      "nombre": "Volumen de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.9,
+      "correlacion": "volumen_cola_h"
+    },
+    "geometria.vv": {
+      "nombre": "Volumen de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.08,
+      "correlacion": "volumen_cola_v"
+    },
+    "geometria.ar_horizontal": {
+      "nombre": "Alargamiento de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 4.0,
+      "correlacion": "ar_cola_horizontal"
+    },
+    "geometria.ar_vertical": {
+      "nombre": "Alargamiento de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 1.7,
+      "correlacion": "ar_cola_vertical"
+    },
+    "geometria.taper_horizontal": {
+      "nombre": "Estrechamiento de cola horizontal",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.35,
+      "correlacion": "taper_cola_horizontal"
+    },
+    "geometria.taper_vertical": {
+      "nombre": "Estrechamiento de cola vertical",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.4,
+      "correlacion": "taper_cola_vertical"
+    },
+    "seleccion.tw_min": {
+      "nombre": "T/W mínimo de referencia",
+      "modo": "manual",
+      "unidad": "adimensional",
+      "valor": 0.26494787123488933,
+      "correlacion": "tw_referencia"
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "nombre": "W/S objetivo [N/m²]",
+      "modo": "manual",
+      "unidad": "N/m²",
+      "valor": 7924.888396660649,
+      "correlacion": "ws_tipico"
+    },
+    "masas.fraccion_vacio": {
+      "nombre": "Fracción vacía We/W0 (sin crew)",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.47,
+      "correlacion": "fraccion_vacio_basica"
+    },
+    "masas.vacio_sin_crew_kg": {
+      "nombre": "Masa vacía We manual [kg]",
+      "modo": "manual",
+      "unidad": "kg",
+      "valor": 218928.0
+    },
+    "propulsion.tsfc_crucero_h_inv": {
+      "nombre": "TSFC de crucero [1/h]",
+      "modo": "manual",
+      "unidad": "1/h",
+      "valor": 0.5,
+      "correlacion": "tsfc_crucero"
+    },
+    "aerodinamica.cd0_to": {
+      "nombre": "CD0 to",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.038
+    },
+    "aerodinamica.cd0_landing": {
+      "nombre": "CD0 landing",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.065
+    },
+    "aerodinamica.cd0_approach": {
+      "nombre": "CD0 approach",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 0.045
+    },
+    "aerodinamica.clmax_clean": {
+      "nombre": "CLmax clean",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 1.4,
+      "correlacion": "clmax_limpio"
+    },
+    "aerodinamica.clmax_to": {
+      "nombre": "CLmax to",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.1,
+      "correlacion": "clmax_dispositivos"
+    },
+    "aerodinamica.clmax_landing": {
+      "nombre": "CLmax landing",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.8,
+      "correlacion": "clmax_dispositivos"
+    },
+    "aerodinamica.clmax_approach": {
+      "nombre": "CLmax approach",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "valor": 2.6,
+      "correlacion": "clmax_dispositivos"
+    },
+    "aerodinamica.factor_forma_ala": {
+      "nombre": "Factor de forma ala",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_ala"
+    },
+    "aerodinamica.factor_forma_fuselaje": {
+      "nombre": "Factor de forma fuselaje",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_fuselaje"
+    },
+    "aerodinamica.factor_forma_nacela": {
+      "nombre": "Factor de forma nacela",
+      "modo": "modelo_actual",
+      "unidad": "adimensional",
+      "correlacion": "factor_forma_nacela"
+    }
+  },
+  "componentes": {},
+  "_ayuda": {
+    "guardar": "Este archivo pertenece sólo al caso 747; los lanzadores --archivo/--config no modifican opciones VVIP.",
+    "pesos": "We conocida y fracción Raymer son alternativas. Para activar Raymer, desactive We manual primero."
+  }
+}

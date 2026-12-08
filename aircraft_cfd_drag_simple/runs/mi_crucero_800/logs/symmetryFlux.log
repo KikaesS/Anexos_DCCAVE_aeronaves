@@ -1,0 +1,42 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 10-e450dce21ea5
+Exec   : postProcess -dict system/symmetryFluxDict -fields (phi) -time 800
+Date   : Nov 12 2026
+Time   : 10:46:13
+Host   : "ubuntu18"
+PID    : 12193
+I/O    : uncollated
+Case   : /home/alumno/aircraft_cfd_drag_simple/runs/mi_crucero_800
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 800
+
+surfaceFieldValue symmetryFlux:
+    total faces  = 13649
+    total area   = 1599464.259
+
+
+Time = 800s
+
+Reading fields:
+    surfaceScalarFields: phi
+
+Executing functionObjects
+surfaceFieldValue symmetryFlux write:
+    sumMag(midPlane) of phi = 0
+
+
+End
+

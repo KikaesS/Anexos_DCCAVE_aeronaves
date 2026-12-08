@@ -1,0 +1,15 @@
+nombre;tipo;grupo;valor;altitud_m;mach;duracion_s;altitud_fin_m;mach_fin
+Despegue;fraccion;mision;0.997;;;;;
+Ascenso energético;ascenso;mision;;0;0.35;1500;9753.6;0.84
+Crucero1;crucero;mision;0.25;9753.6;0.84;;9753.6;0.84
+Escalón1;step_climb;mision;;9753.6;0.84;240;10363.2;0.84
+Crucero2;crucero;mision;0.25;10363.2;0.84;;10363.2;0.84
+Escalón2;step_climb;mision;;10363.199999999999;0.84;240;10972.8;0.84
+Crucero3;crucero;mision;0.25;10972.8;0.84;;10972.8;0.84
+Escalón3;step_climb;mision;;10972.8;0.84;240;11582.4;0.84
+Crucero4;crucero;mision;0.25;11582.4;0.84;;11582.4;0.84
+Descenso;descenso;mision;;11582.4;0.84;2100;0;0.25
+Ascenso alternativo;ascenso;reserva;;0;0.25;600;1500;0.4
+Alternativo;alternativo;reserva;;1500;0.4;;1500;0.4
+Espera;espera;reserva;;1500;0.4;;1500;0.4
+Descenso alternativo;descenso;reserva;;1500;0.4;600;0;0.25

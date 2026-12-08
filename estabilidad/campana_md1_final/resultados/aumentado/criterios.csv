@@ -1,0 +1,56 @@
+﻿caso,criterio,valor,limite,sentido,reserva,reserva_normalizada,cumple,nota
+crucero_diseno,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+crucero_diseno,margen_MAC,0.47580529169507874,0.05,min,0.42580529169507875,8.516105833901575,True,
+crucero_diseno,Cn_beta,0.148919,2e-08,min,0.14891898,1.4891898,True,
+crucero_diseno,menos_Cl_beta,0.216572,2e-08,min,0.21657198,2.1657197999999998,True,
+crucero_diseno,máxima parte real,-0.002351878565939192,-2e-08,max,0.0023518585659391923,0.04703717131878384,True,
+estela_baja,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+estela_baja,margen_MAC,0.47580529169507874,0.05,min,0.42580529169507875,8.516105833901575,True,
+estela_baja,Cn_beta,0.148919,2e-08,min,0.14891898,1.4891898,True,
+estela_baja,menos_Cl_beta,0.216572,2e-08,min,0.21657198,2.1657197999999998,True,
+estela_baja,máxima parte real,-0.0023442198863485517,-2e-08,max,0.0023441998863485518,0.046883997726971036,True,
+estela_alta,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+estela_alta,margen_MAC,0.47580529169507874,0.05,min,0.42580529169507875,8.516105833901575,True,
+estela_alta,Cn_beta,0.148919,2e-08,min,0.14891898,1.4891898,True,
+estela_alta,menos_Cl_beta,0.216572,2e-08,min,0.21657198,2.1657197999999998,True,
+estela_alta,máxima parte real,-0.0023633686060375017,-2e-08,max,0.002363348606037502,0.04726697212075003,True,
+inercia_menos20,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+inercia_menos20,margen_MAC,0.47580529169507874,0.05,min,0.42580529169507875,8.516105833901575,True,
+inercia_menos20,Cn_beta,0.148919,2e-08,min,0.14891898,1.4891898,True,
+inercia_menos20,menos_Cl_beta,0.216572,2e-08,min,0.21657198,2.1657197999999998,True,
+inercia_menos20,máxima parte real,-0.0023950292953129407,-2e-08,max,0.002395009295312941,0.047900185906258816,True,
+inercia_mas20,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+inercia_mas20,margen_MAC,0.47580529169507874,0.05,min,0.42580529169507875,8.516105833901575,True,
+inercia_mas20,Cn_beta,0.148919,2e-08,min,0.14891898,1.4891898,True,
+inercia_mas20,menos_Cl_beta,0.216572,2e-08,min,0.21657198,2.1657197999999998,True,
+inercia_mas20,máxima parte real,-0.0023087101348019277,-2e-08,max,0.002308690134801928,0.04617380269603855,True,
+crucero_grueso,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+crucero_grueso,margen_MAC,0.47749511615818524,0.05,min,0.42749511615818525,8.549902323163705,True,
+crucero_grueso,Cn_beta,0.151713,2e-08,min,0.15171298,1.5171298,True,
+crucero_grueso,menos_Cl_beta,0.217532,2e-08,min,0.21753198,2.1753198,True,
+crucero_grueso,máxima parte real,-0.002332242928171132,-2e-08,max,0.002332222928171132,0.04664445856342264,True,
+crucero_fino,desequilibrio_CL_rel,0.0,0.05,max,0.05,1.0,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+crucero_fino,margen_MAC,0.4749457613580369,0.05,min,0.4249457613580369,8.498915227160738,True,
+crucero_fino,Cn_beta,0.147313,2e-08,min,0.14731298,1.4731298,True,
+crucero_fino,menos_Cl_beta,0.216229,2e-08,min,0.21622898000000002,2.1622898,True,
+crucero_fino,máxima parte real,-0.0023650737771778287,-2e-08,max,0.002365053777177829,0.04730107554355657,True,
+crucero_MTOW,desequilibrio_CL_rel,1.1102230246251565e-16,0.05,max,0.04999999999999989,0.9999999999999978,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+crucero_MTOW,margen_MAC,0.5024435752963056,0.05,min,0.4524435752963056,9.048871505926112,True,
+crucero_MTOW,Cn_beta,0.148401,2e-08,min,0.14840098000000002,1.4840098000000002,True,
+crucero_MTOW,menos_Cl_beta,0.23206,2e-08,min,0.23205998,2.3205997999999997,True,
+crucero_MTOW,máxima parte real,-0.0023210923536042013,-2e-08,max,0.0023210723536042015,0.046421447072084024,True,
+crucero_llegada,desequilibrio_CL_rel,2.220446049250313e-16,0.05,max,0.04999999999999978,0.9999999999999956,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+crucero_llegada,margen_MAC,0.5064612360212798,0.05,min,0.4564612360212798,9.129224720425595,True,
+crucero_llegada,Cn_beta,0.151799,2e-08,min,0.15179898,1.5179897999999998,True,
+crucero_llegada,menos_Cl_beta,0.204861,2e-08,min,0.20486098,2.0486098,True,
+crucero_llegada,máxima parte real,-0.0025951017139598256,-2e-08,max,0.0025950817139598257,0.05190163427919651,True,
+baja_limpia_TOW_ruta,desequilibrio_CL_rel,2.220446049250313e-16,0.05,max,0.04999999999999978,0.9999999999999956,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+baja_limpia_TOW_ruta,margen_MAC,0.48989678186351693,0.05,min,0.43989678186351694,8.797935637270339,True,
+baja_limpia_TOW_ruta,Cn_beta,0.141874,2e-08,min,0.14187398,1.4187398,True,
+baja_limpia_TOW_ruta,menos_Cl_beta,0.259197,2e-08,min,0.25919698,2.5919698,True,
+baja_limpia_TOW_ruta,máxima parte real,-0.0015964860058260396,-2e-08,max,0.0015964660058260395,0.03192932011652079,True,
+baja_limpia_llegada,desequilibrio_CL_rel,2.220446049250313e-16,0.05,max,0.04999999999999978,0.9999999999999956,True,Consistencia vertical de un trim aportado; no se recalculan mandos.
+baja_limpia_llegada,margen_MAC,0.5114691378689604,0.05,min,0.46146913786896043,9.229382757379208,True,
+baja_limpia_llegada,Cn_beta,0.137942,2e-08,min,0.13794198000000002,1.3794198000000002,True,
+baja_limpia_llegada,menos_Cl_beta,0.218159,2e-08,min,0.21815898,2.1815898,True,
+baja_limpia_llegada,máxima parte real,-0.0025115404104997085,-2e-08,max,0.0025115204104997086,0.05023040820999417,True,

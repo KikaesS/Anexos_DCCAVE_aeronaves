@@ -1,0 +1,284 @@
+{
+  "version": "Codigo_4_Mejorado_con_menu_1.1",
+  "fecha": "2026-10-20",
+  "pruebas_python": {
+    "total": 356,
+    "segundos": 33.881,
+    "correctas": true
+  },
+  "pruebas_interfaz": {
+    "total": 25,
+    "correctas": true
+  },
+  "casos_programa_principal": [
+    {
+      "etapa": "first_order",
+      "m0_kg": 71953.06165217109,
+      "We_kg": 38658.60672863125,
+      "OEW_modelo_kg": 39228.60672863125,
+      "combustible_kg": 17724.454924974114,
+      "S_m2": 119.92176942028514,
+      "b_m": 33.7528785363961,
+      "tw": 0.3,
+      "empuje_motor_sin_instalar_n": 105842.77380768953,
+      "ld_crucero": 16.890237937439878,
+      "cd0_base_limpia": 0.016,
+      "comprobaciones_del_balance": {
+        "residuo_kg": 1.4342658687382936e-06,
+        "tolerancia_kg": 7.1953061652171096e-06,
+        "fracciones_admisibles": true,
+        "balance_cumple": true
+      },
+      "factible_comprobaciones_implementadas": null,
+      "caso": "pdf2_raymer_v4_first_order",
+      "informe": "pdf2_raymer_v4_first_order/informe_mejorado.html",
+      "puntos_matching": {},
+      "punto_diseno_aplicado": null,
+      "comprobaciones_preliminares": []
+    },
+    {
+      "etapa": "first_order",
+      "m0_kg": 78173.14238290445,
+      "We_kg": 43097.857083372066,
+      "OEW_modelo_kg": 43667.857083372066,
+      "combustible_kg": 19505.28530022135,
+      "S_m2": 130.28857063817406,
+      "b_m": 35.18154944090231,
+      "tw": 0.3,
+      "empuje_motor_sin_instalar_n": 114992.49701239647,
+      "ld_crucero": 16.890237937439878,
+      "cd0_base_limpia": 0.016,
+      "comprobaciones_del_balance": {
+        "residuo_kg": 6.889604264870286e-07,
+        "tolerancia_kg": 7.817314238290445e-06,
+        "fracciones_admisibles": true,
+        "balance_cumple": true
+      },
+      "factible_comprobaciones_implementadas": null,
+      "caso": "pdf2_raymer_v4_first_order_refinado",
+      "informe": "pdf2_raymer_v4_first_order_refinado/informe_mejorado.html",
+      "puntos_matching": {},
+      "punto_diseno_aplicado": null,
+      "comprobaciones_preliminares": []
+    },
+    {
+      "etapa": "initial_sizing",
+      "m0_kg": 72824.41847188519,
+      "We_kg": 40254.460655039176,
+      "OEW_modelo_kg": 40824.460655039176,
+      "combustible_kg": 16999.957762641516,
+      "S_m2": 121.37403078647532,
+      "b_m": 33.95663841536019,
+      "tw": 0.3,
+      "empuje_motor_sin_instalar_n": 107124.53751109692,
+      "ld_crucero": 18.792504170877503,
+      "cd0_base_limpia": 0.016,
+      "comprobaciones_del_balance": {
+        "residuo_kg": -5.420450179371983e-05,
+        "tolerancia_kg": 7.282441847188519e-05,
+        "balance_cumple": true,
+        "fracciones_admisibles": true
+      },
+      "factible_comprobaciones_implementadas": true,
+      "caso": "pdf2_raymer_v4_initial",
+      "informe": "pdf2_raymer_v4_initial/informe_mejorado.html",
+      "puntos_matching": {
+        "A": {
+          "ws_kg_m2": 545.6325834142535,
+          "tw": 0.24843949353777886,
+          "S_m2": 133.4678695619533,
+          "empuje_total_neto_n": 177426.4389648381
+        },
+        "B": {
+          "ws_kg_m2": 655.9319819808121,
+          "tw": 0.2986614332649245,
+          "S_m2": 111.0243447071552,
+          "empuje_total_neto_n": 213293.1194060425
+        },
+        "C": null
+      },
+      "punto_diseno_aplicado": {
+        "metodo": "raymer_v4",
+        "criterio": "manual",
+        "solicitado_aplicar": true,
+        "aplicado": true,
+        "ws_n_m2": 5883.99,
+        "tw": 0.3
+      },
+      "comprobaciones_preliminares": [
+        {
+          "nombre": "balance de masas",
+          "cumple": true
+        },
+        {
+          "nombre": "capacidad de combustible conceptual",
+          "cumple": true,
+          "valor_kg": 16999.957762641516,
+          "limite_kg": 17530.92441550279
+        },
+        {
+          "nombre": "aterrizaje pista y aproximación",
+          "cumple": true,
+          "valor_kg_m2": 600.0,
+          "limite_kg_m2": 655.9319819808121
+        },
+        {
+          "nombre": "empuje en restricciones evaluadas",
+          "cumple": true,
+          "valor_tw": 0.3,
+          "limite_tw": 0.2731942714819427
+        },
+        {
+          "nombre": "dominio de crucero requerido",
+          "cumple": true
+        },
+        {
+          "nombre": "punto automático disponible para la masa cerrada",
+          "cumple": true
+        },
+        {
+          "nombre": "envergadura máxima",
+          "cumple": true
+        },
+        {
+          "nombre": "envergadura mínima de la configuración",
+          "cumple": true
+        },
+        {
+          "nombre": "ancho geométrico de cabina",
+          "cumple": true
+        },
+        {
+          "nombre": "longitud geométrica LOPA",
+          "cumple": true
+        }
+      ]
+    },
+    {
+      "etapa": "initial_sizing",
+      "m0_kg": 72189.87354342567,
+      "We_kg": 40120.20798783698,
+      "OEW_modelo_kg": 40690.20798783698,
+      "combustible_kg": 16499.665500955387,
+      "S_m2": 115.09865042000267,
+      "b_m": 33.067161640969815,
+      "tw": 0.33901138636499323,
+      "empuje_motor_sin_instalar_n": 120000.00000000001,
+      "ld_crucero": 19.382965561116226,
+      "cd0_base_limpia": 0.016,
+      "comprobaciones_del_balance": {
+        "residuo_kg": -5.4633303079754114e-05,
+        "tolerancia_kg": 7.218987354342567e-05,
+        "balance_cumple": true,
+        "fracciones_admisibles": true
+      },
+      "factible_comprobaciones_implementadas": false,
+      "caso": "pdf1_v4b_motor_fijo",
+      "informe": "pdf1_v4b_motor_fijo/informe_mejorado.html",
+      "puntos_matching": {
+        "A": {
+          "ws_kg_m2": 545.6325834142535,
+          "tw": 0.24843949353777886,
+          "S_m2": 132.30491678430042,
+          "empuje_total_neto_n": 175880.45961639695
+        },
+        "B": {
+          "ws_kg_m2": 627.1999999999999,
+          "tw": 0.2855790784557907,
+          "S_m2": 115.09865042000267,
+          "empuje_total_neto_n": 202173.08794341784
+        },
+        "C": {
+          "ws_kg_m2": 627.1999999999999,
+          "tw": 0.33901138636499323,
+          "S_m2": 115.09865042000267,
+          "empuje_total_neto_n": 240000.00000000003
+        }
+      },
+      "punto_diseno_aplicado": {
+        "metodo": "loftin_pdf1",
+        "criterio": "motor_fijo",
+        "solicitado_aplicar": true,
+        "aplicado": true,
+        "ws_n_m2": 6150.730879999999,
+        "tw": 0.33901138636499323
+      },
+      "comprobaciones_preliminares": [
+        {
+          "nombre": "balance de masas",
+          "cumple": true
+        },
+        {
+          "nombre": "capacidad de combustible conceptual",
+          "cumple": false,
+          "valor_kg": 16499.665500955387,
+          "limite_kg": 16495.22706835372
+        },
+        {
+          "nombre": "aterrizaje pista y aproximación",
+          "cumple": true,
+          "valor_kg_m2": 627.1999999999999,
+          "limite_kg_m2": 627.1999999999999
+        },
+        {
+          "nombre": "empuje en restricciones evaluadas",
+          "cumple": true,
+          "valor_tw": 0.33901138636499323,
+          "limite_tw": 0.2855790784557907
+        },
+        {
+          "nombre": "dominio de crucero requerido",
+          "cumple": true
+        },
+        {
+          "nombre": "punto automático disponible para la masa cerrada",
+          "cumple": true
+        },
+        {
+          "nombre": "envergadura máxima",
+          "cumple": true
+        },
+        {
+          "nombre": "envergadura mínima de la configuración",
+          "cumple": true
+        },
+        {
+          "nombre": "ancho geométrico de cabina",
+          "cumple": true
+        },
+        {
+          "nombre": "longitud geométrica LOPA",
+          "cumple": true
+        }
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "Dimensionamiento_preliminar_aeronave_V4b",
+      "titulo": "Apunte V4b, revisión de matching Loftin",
+      "archivo": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_V4b.pdf",
+      "sha256": "8931ffbe6756d97201731654f5edad6ce02ed89195fe74de30213b1ad1427032",
+      "url": "",
+      "origen_local": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_V4b.pdf"
+    },
+    {
+      "id": "Dimensionamiento_preliminar_aeronave_Raymer_V4_entrega",
+      "titulo": "Apunte Raymer V4 entregado, adaptación a edición7",
+      "archivo": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_Raymer_V4_entrega.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+      "url": "",
+      "origen_local": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4 (1).pdf"
+    },
+    {
+      "id": "Scholz_PreliminarySizing",
+      "titulo": "Scholz Aircraft Design, capítulo5: Preliminary Sizing",
+      "archivo": "fuentes_pdf/Scholz_PreliminarySizing.pdf",
+      "sha256": "ea9af594ecacb528641de998a85cf72a8794cfd4788db8d2c3b4507d39e8ddfb",
+      "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/HOOU/AircraftDesign_5_PreliminarySizing.pdf",
+      "origen_local": "C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\revision_sizing_pdf_20261020\\Scholz_PreliminarySizing.pdf"
+    }
+  ],
+  "alcance": "Implementación y coherencia analítica; no validación experimental del avión. Los incumplimientos físicos se conservan.",
+  "proyectos_y_resultados_anteriores": "Excluidos de la instalación; archivos sustituidos con copia de respaldo."
+}

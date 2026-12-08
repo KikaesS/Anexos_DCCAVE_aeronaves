@@ -1,0 +1,4 @@
+﻿id;source_id;aircraft_class;cruise_h_inv;loiter_h_inv;cruise_mg_Ns;loiter_mg_Ns;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_tsfc_1;raymer_6_2018;pure_turbojet;0.9;0.8;25.5;22.7;"book normalized 1/h; physical mg/(N*s)";"Initial sizing only; no altitude/throttle/Mach deck. mg/Ns values are book-rounded, not exact conversions";36;66;Table 3.3;tabla_publicada;True
+raymer6_tsfc_2;raymer_6_2018;low_bypass_turbofan;0.8;0.7;22.7;19.8;"book normalized 1/h; physical mg/(N*s)";"Initial sizing only; no altitude/throttle/Mach deck. mg/Ns values are book-rounded, not exact conversions";36;66;Table 3.3;tabla_publicada;True
+raymer6_tsfc_3;raymer_6_2018;high_bypass_turbofan;0.5;0.4;14.1;11.3;"book normalized 1/h; physical mg/(N*s)";"Initial sizing only; no altitude/throttle/Mach deck. mg/Ns values are book-rounded, not exact conversions";36;66;Table 3.3;tabla_publicada;True

@@ -1,0 +1,21 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object symmetryFluxDict;
+}
+
+functions
+{
+    symmetryFlux
+    {
+        type surfaceFieldValue;
+        libs ("libfieldFunctionObjects.so");
+        writeFields false;
+        regionType patch;
+        name midPlane;
+        operation sumMag;
+        fields (phi);
+    }
+}

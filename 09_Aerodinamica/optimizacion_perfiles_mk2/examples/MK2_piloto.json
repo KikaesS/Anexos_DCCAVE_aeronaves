@@ -1,0 +1,32 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 11278,
+  "comparison_mode": "target",
+  "cl_targets": {
+    "root": 0.9,
+    "kink": 0.7,
+    "tip": 0.3
+  },
+  "weights": {
+    "cd_at_target": 100
+  },
+  "criteria_order": [
+    "cd_at_target"
+  ],
+  "scan_mode": "pilot",
+  "pilot_limit": 3,
+  "profile_names": "sc20610, sc20410, sc20714",
+  "alpha_halfwidth_deg": 3,
+  "alpha_points": 13,
+  "timeout_seconds": 900,
+  "workers": 1,
+  "unknown_policy": "provisional",
+  "ranking_constraints": {
+    "valid_fraction": {
+      "min": 0.8
+    }
+  },
+  "_note": "Punto de partida editable. Ajusta los Cl a la distribución de cargas de tu avión. Este archivo no inicia automáticamente ninguna simulación."
+}

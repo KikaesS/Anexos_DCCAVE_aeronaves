@@ -1,0 +1,46 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 11278,
+  "scan_mode": "pilot",
+  "pilot_limit": 2,
+  "profile_names": "sc20610, sc20410",
+  "comparison_mode": "target",
+  "cl_targets": {
+    "root": 0.9,
+    "kink": 0.7,
+    "tip": 0.3
+  },
+  "alpha_halfwidth_deg": 1,
+  "alpha_points": 3,
+  "n_crit": 9,
+  "timeout_seconds": 300,
+  "timeout_mset_s": 10,
+  "timeout_mses_s": 15,
+  "max_iterations": 100,
+  "workers": 1,
+  "unknown_policy": "provisional",
+  "weights": {
+    "cd_at_target": 70,
+    "valid_fraction": 30
+  },
+  "combination": {
+    "enabled": true,
+    "top_n": 2,
+    "max_evaluations": 4,
+    "cl_tolerance": 0.02
+  },
+  "winglet_optimization": {
+    "enabled": true,
+    "max_evaluations": 4,
+    "parameters": {
+      "cant_deg": [
+        0,
+        15
+      ]
+    },
+    "cl_tolerance": 0.02
+  },
+  "_note": "Validación corta de funcionamiento. Los Cl objetivo son demostrativos, no una distribución de cargas validada del A320. Tres puntos no demuestran extremos ni independencia de malla."
+}

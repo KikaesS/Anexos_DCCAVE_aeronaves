@@ -1,0 +1,50 @@
+﻿edicion;id;formula;tipo;unidad_salida;archivo_csv;pagina_impresa;pagina_pdf;referencia
+edicion_6;fraccion_vacio_basica;empty_basic;correlacion_publicada;adimensional;edicion_6/empty_fraction.csv;31;61;Table 3.1
+edicion_6;fraccion_vacio_refinada;empty_refined_v6;correlacion_publicada;adimensional;edicion_6/empty_fraction_refined.csv;148;178;Table 6.1
+edicion_6;ar;aspect_ratio_mach;tabla_o_regresion_segun_clase;adimensional;edicion_6/aspect_ratio.csv;78;108;Table 4.1
+edicion_6;tw_referencia;thrust_weight_mach;correlacion_publicada;adimensional;edicion_6/thrust_loading_mach.csv;119;149;Table 5.3
+edicion_6;tw_tipico;class_range;rango_recomendado;adimensional;edicion_6/thrust_loading_typical.csv;117;147;Table 5.1
+edicion_6;ws_tipico;class_constant;tabla_publicada;N/m²;edicion_6/wing_loading_typical.csv;124;154;Table 5.5
+edicion_6;longitud_fuselaje;length_power_mach;correlacion_publicada;m;edicion_6/fuselage_length.csv;157;187;Table 6.3
+edicion_6;volumen_cola_h;class_constant;tabla_publicada;adimensional;edicion_6/tail_volume.csv;160;190;Table 6.4
+edicion_6;volumen_cola_v;class_range;correlacion_publicada;adimensional;edicion_6/tail_volume.csv;160;190;Table 6.4
+edicion_6;k_ld;class_constant;constante_publicada_por_clase;adimensional;edicion_6/ld_wetted.csv;40;70;Equation 3.12
+edicion_6;ld_maximo;ld_wetted;correlacion_publicada;adimensional;edicion_6/ld_wetted.csv;40;70;Equation 3.12
+edicion_6;cf_equivalente;class_constant;tabla_publicada;adimensional;edicion_6/equivalent_skin_friction.csv;417;447;Table 12.3
+edicion_6;cd0;cd0_wetted;correlacion_publicada;adimensional;;;;ver catálogo
+edicion_6;cd0_desde_ldmax;cd0_from_ldmax;identidad_derivada;adimensional;;;;ver catálogo
+edicion_6;oswald;oswald;correlacion_publicada;adimensional;edicion_6/oswald.csv;444;474;Equations 12.48/12.49
+edicion_6;tsfc_crucero;class_constant;tabla_publicada;1/h;edicion_6/tsfc_typical.csv;36;66;Table 3.3
+edicion_6;tsfc_espera;class_constant;tabla_publicada;1/h;edicion_6/tsfc_typical.csv;36;66;Table 3.3
+edicion_6;fraccion_despegue;class_constant;tabla_publicada;adimensional;edicion_6/mission_fractions.csv;34;64;Table 3.2
+edicion_6;fraccion_ascenso;class_constant;tabla_publicada;adimensional;edicion_6/mission_fractions.csv;34;64;Table 3.2
+edicion_6;fraccion_aterrizaje;class_constant;tabla_publicada;adimensional;edicion_6/mission_fractions.csv;34;64;Table 3.2
+edicion_6;clmax_limpio;clmax_clean;correlacion_publicada;adimensional;edicion_6/clmax_clean.csv;126;156;Equation 5.7
+edicion_6;clmax_limpio_tipico;class_range;rango_texto_aproximado;adimensional;edicion_6/clmax_typical.csv;127;157;Text pp126-127
+edicion_6;clmax_aterrizaje_tipico;class_constant;valor_aproximado_texto;adimensional;edicion_6/clmax_typical.csv;127;157;Text pp126-127
+edicion_6;clmax_dispositivos;high_lift_complete;correlacion_publicada;adimensional;edicion_6/high_lift_increments.csv;415;445;Table 12.2 and Equation 12.21
+edicion_6;swet_s;class_constant;lectura_grafica_aproximada;adimensional;edicion_6/wetted_ratio_graph.csv;40;70;Figure 3.6
+edicion_6;ar_cola_horizontal;class_range;rango_recomendado;adimensional;edicion_6/tail_geometry.csv;111;141;Table 4.3
+edicion_6;taper_cola_horizontal;class_range;rango_recomendado;adimensional;edicion_6/tail_geometry.csv;111;141;Table 4.3
+edicion_6;ar_cola_vertical;class_range;rango_recomendado;adimensional;edicion_6/tail_geometry.csv;111;141;Table 4.3
+edicion_6;taper_cola_vertical;class_range;rango_recomendado;adimensional;edicion_6/tail_geometry.csv;111;141;Table 4.3
+edicion_6;factor_forma_ala;form_factor_ala;correlacion_publicada;adimensional;edicion_6/form_factors.csv;422;452;Equations 12.30/12.31 (p422),12.32/12.33 (p423)
+edicion_6;factor_forma_fuselaje;form_factor_fuselaje;correlacion_publicada;adimensional;edicion_6/form_factors.csv;422;452;Equations 12.30/12.31 (p422),12.32/12.33 (p423)
+edicion_6;factor_forma_nacela;form_factor_nacela;correlacion_publicada;adimensional;edicion_6/form_factors.csv;422;452;Equations 12.30/12.31 (p422),12.32/12.33 (p423)
+edicion_6;cf_laminar;cf_laminar;correlacion_publicada;adimensional;edicion_6/skin_friction_laminar.csv;420;450;Equation 12.26
+edicion_6;reynolds_rugosidad;reynolds_cutoff;correlacion_publicada;adimensional;edicion_6/roughness_cutoff.csv;421;451;Equations 12.28 (p421) and12.29 (p422)
+edicion_6;rugosidad;class_constant;tabla_publicada;m;edicion_6/skin_roughness.csv;421;451;Table 12.5
+edicion_6;taper_tipico;class_range;rango_recomendado;adimensional;edicion_6/wing_geometry_guidelines.csv;82;112;Text pp71,82,85,86,111
+edicion_6;espesor_grafica;ajuste_puntos;ajuste_propio_a_grafica;adimensional;edicion_6/thickness_mach_graph.csv;71;101;Figure4.14
+edicion_6;taper_grafica;ajuste_puntos;ajuste_propio_a_grafica;adimensional;edicion_6/taper_sweep_graph.csv;84;114;Figure4.24 (solid trend curve)
+edicion_6;clmax_grafica;ajuste_puntos;ajuste_propio_a_grafica;adimensional;edicion_6/clmax_sweep_graph.csv;127;157;Figure5.3
+edicion_6;fraccion_ascenso_refinada;climb_fraction_jet;correlacion_publicada;adimensional;;;;ver catálogo
+edicion_7;fraccion_vacio_basica;empty_basic;correlacion_publicada;adimensional;edicion_7/tabla_3_1.csv;;;ver catálogo
+edicion_7;fraccion_vacio_refinada;empty_refined_v7;correlacion_publicada;adimensional;edicion_7/tabla_6_1.csv;;;ver catálogo
+edicion_7;tw_referencia;thrust_weight_mach;correlacion_publicada;adimensional;edicion_7/tabla_5_3.csv;;;ver catálogo
+edicion_7;longitud_fuselaje;length_power_mach;correlacion_publicada;m;edicion_7/tabla_6_3.csv;;;ver catálogo
+edicion_7;oswald;oswald_low_sweep;formula_apunte_adaptado;adimensional;;;;ver catálogo
+edicion_7;ld_maximo;ld_wetted;formula_apunte_con_coeficiente_citado;adimensional;;;;ver catálogo
+edicion_7;cd0;cd0_wetted;formula_apunte;adimensional;;;;ver catálogo
+edicion_7;cd0_desde_ldmax;cd0_from_ldmax;identidad_derivada;adimensional;;;;ver catálogo
+edicion_7;fraccion_ascenso_refinada;climb_fraction_jet;formula_apunte;adimensional;;;;ver catálogo

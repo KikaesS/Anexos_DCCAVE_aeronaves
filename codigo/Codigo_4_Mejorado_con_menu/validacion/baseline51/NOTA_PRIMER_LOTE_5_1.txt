@@ -1,0 +1,3 @@
+El primer lote conserva cuatro corridas marcadas como no estables: una edición de actuaciones.py coincidió con su inicio.
+Esas cuatro corridas se repitieron completas con el código congelado. Los once resúmenes vigentes están en resultados_revision51/final/ejecuciones_finales_codigo_congelado.json.
+No se modificaron los indicadores de estabilidad de las corridas antiguas; se conservan en este directorio.

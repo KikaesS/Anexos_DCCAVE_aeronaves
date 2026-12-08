@@ -1,0 +1,69 @@
+{
+  "schema": "alas.plot-data/1",
+  "plot_id": "fuel_volume_check",
+  "title": "Fuel-Volume Check",
+  "generator": "ALAS 1.3.2",
+  "notes": [
+    "Series of kind 'bars' were recovered from the drawn rectangles by inverting the axes mapping; they agree with the plotted values to floating-point round-off but are not the builder's own numbers."
+  ],
+  "panels": [
+    {
+      "title": "Wing Fuel-Volume Check",
+      "x_label": "Fuel storage",
+      "y_label": "Fuel mass [t]",
+      "y_unit": "t",
+      "y_si": {
+        "unit": "kg",
+        "factor": 1000.0
+      },
+      "x_scale": "Linear",
+      "y_scale": "Linear",
+      "x_range": [
+        -0.5,
+        1.5
+      ],
+      "y_range": [
+        0.0,
+        205.56799999999998
+      ],
+      "series": [
+        {
+          "name": "Geometry-estimated usable capacity",
+          "kind": "Bars",
+          "color": "#27ae60",
+          "x": [
+            -0.16000000000000003,
+            0.8399999999999999
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "x2": [
+            0.16000000000000003,
+            1.16
+          ],
+          "y2": [
+            164.4544,
+            117.30042339240661
+          ],
+          "exact": false
+        },
+        {
+          "name": "Analyzed carried fuel",
+          "kind": "Segments",
+          "color": "#27ae60",
+          "x": [
+            -0.5,
+            1.5
+          ],
+          "y": [
+            164.4544,
+            164.4544
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

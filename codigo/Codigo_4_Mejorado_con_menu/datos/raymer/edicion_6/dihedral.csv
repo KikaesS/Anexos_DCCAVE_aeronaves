@@ -1,0 +1,10 @@
+﻿id;source_id;aircraft_class;wing_position;valor_min;valor_max;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_dihedral_1;raymer_6_2018;unswept_civil;low;5;7;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_2;raymer_6_2018;unswept_civil;mid;2;4;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_3;raymer_6_2018;unswept_civil;high;0;2;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_4;raymer_6_2018;subsonic_swept;low;3;7;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_5;raymer_6_2018;subsonic_swept;mid;-2;2;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_6;raymer_6_2018;subsonic_swept;high;-5;-2;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_7;raymer_6_2018;supersonic_swept;low;0;5;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_8;raymer_6_2018;supersonic_swept;mid;-5;0;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True
+raymer6_dihedral_9;raymer_6_2018;supersonic_swept;high;-5;0;deg;"Initial historical geometric dihedral guide; dynamic stability/Dutch-roll analysis needed";89;119;Table 4.2;tabla_publicada;True

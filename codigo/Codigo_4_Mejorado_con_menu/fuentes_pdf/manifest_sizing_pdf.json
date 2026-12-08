@@ -1,0 +1,29 @@
+{
+  "fuentes": [
+    {
+      "id": "Dimensionamiento_preliminar_aeronave_V4b",
+      "titulo": "Apunte V4b, revisión de matching Loftin",
+      "archivo": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_V4b.pdf",
+      "sha256": "8931ffbe6756d97201731654f5edad6ce02ed89195fe74de30213b1ad1427032",
+      "url": "",
+      "origen_local": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_V4b.pdf"
+    },
+    {
+      "id": "Dimensionamiento_preliminar_aeronave_Raymer_V4_entrega",
+      "titulo": "Apunte Raymer V4 entregado, adaptación a edición7",
+      "archivo": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_Raymer_V4_entrega.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+      "url": "",
+      "origen_local": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4 (1).pdf"
+    },
+    {
+      "id": "Scholz_PreliminarySizing",
+      "titulo": "Scholz Aircraft Design, capítulo5: Preliminary Sizing",
+      "archivo": "fuentes_pdf/Scholz_PreliminarySizing.pdf",
+      "sha256": "ea9af594ecacb528641de998a85cf72a8794cfd4788db8d2c3b4507d39e8ddfb",
+      "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/HOOU/AircraftDesign_5_PreliminarySizing.pdf",
+      "origen_local": "C:\\Users\\<usuario>\\.codex\\.chatgpt-projects\\g-p-6abfef4e49b881918eaf3dbcd9b2bb27\\outputs\\revision_sizing_pdf_20261020\\Scholz_PreliminarySizing.pdf"
+    }
+  ],
+  "nota": "Material de referencia; ecuaciones de Scholz separadas de las ediciones Raymer."
+}

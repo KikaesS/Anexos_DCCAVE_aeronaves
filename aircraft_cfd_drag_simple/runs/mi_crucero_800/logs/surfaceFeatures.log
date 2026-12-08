@@ -1,0 +1,73 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 10-e450dce21ea5
+Exec   : surfaceFeatures
+Date   : Nov 12 2026
+Time   : 09:47:11
+Host   : "ubuntu18"
+PID    : 11888
+I/O    : uncollated
+Case   : /home/alumno/aircraft_cfd_drag_simple/runs/mi_crucero_800
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "surfaceFeaturesDict"
+
+Surface            : "aircraft.stl"
+
+
+Feature line extraction is only valid on closed manifold surfaces.
+Statistics:
+Triangles    : 132664
+Vertices     : 66334
+Bounding Box : (0 -34.20412827 0.9599999785) (76.17642975 34.20412827 19.18083)
+
+
+Constructing feature set from included angle 150
+Selecting edges purely based on geometric tests: yes
+Removing all non-manifold edges (edges with > 2 connected faces) unless they cross multiple regions
+Removing all open edges (edges with 1 connected face)
+
+Initial feature set:
+    feature points : 165
+    feature edges  : 2642
+    of which
+        region edges   : 0
+        external edges : 1444
+        internal edges : 1198
+
+
+Final feature set:
+points      : 2839
+edges       : 2642
+boundingBox : (20.71974945 -34.20412827 2.606750011) (76.17642975 34.20412827 19.18083)
+point classification :
+    convex feature points          :       90
+    concave feature points         :       13
+    mixed feature points           :       62
+    other (non-feature) points     :     2674
+edge classification :
+    external (convex angle) edges  :     1444
+    internal (concave angle) edges :     1198
+    flat region edges              :        0
+    open edges                     :        0
+    multiply connected edges       :        0
+
+Writing extendedFeatureEdgeMesh to "constant/extendedFeatureEdgeMesh/aircraft.extendedFeatureEdgeMesh"
+
+Writing featureEdgeMesh to "constant/triSurface/aircraft.eMesh"
+
+ExecutionTime = 0.461809 s  ClockTime = 1 s
+
+End
+

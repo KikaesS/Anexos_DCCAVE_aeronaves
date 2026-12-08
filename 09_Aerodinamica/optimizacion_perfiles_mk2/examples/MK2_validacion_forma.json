@@ -1,0 +1,43 @@
+{
+  "aircraft_overlay": {},
+  "alpha_halfwidth_deg": 1,
+  "alpha_points": 3,
+  "altitude_m": 11278,
+  "mach": 0.78,
+  "max_camber": 0.08,
+  "max_iterations": 100,
+  "max_thickness": 0.2,
+  "min_thickness": 0.08,
+  "min_valid_fraction": 0.6,
+  "n_crit": 9.0,
+  "pilot_limit": 1,
+  "preset": "A320-200",
+  "profile_names": "sc20610",
+  "resume_case": "",
+  "reviewed_allowlist": [],
+  "scan_mode": "pilot",
+  "section": "all",
+  "timeout_mses_s": 15,
+  "timeout_mset_s": 10,
+  "timeout_seconds": 600,
+  "unknown_policy": "provisional",
+  "weights": {
+    "cd_at_target": 100
+  },
+  "workers": 1,
+  "comparison_mode": "target",
+  "cl_targets": {
+    "root": 0.9,
+    "kink": 0.7,
+    "tip": 0.3
+  },
+  "shape_optimization": {
+    "enabled": true,
+    "max_evaluations": 3,
+    "parameters": {
+      "airfoil_thickness_scale": [
+        1.01
+      ]
+    }
+  }
+}

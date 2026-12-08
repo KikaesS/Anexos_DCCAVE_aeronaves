@@ -1,0 +1,43 @@
+{
+  "cumple": true,
+  "casos": [
+    {
+      "id": "pdf1_v4b_motor_fijo",
+      "etapa": "initial_sizing",
+      "valido": true,
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ]
+    },
+    {
+      "id": "pdf2_raymer_v4_first_order",
+      "etapa": "first_order",
+      "valido": true,
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ]
+    },
+    {
+      "id": "pdf2_raymer_v4_first_order_refinado",
+      "etapa": "first_order",
+      "valido": true,
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ]
+    },
+    {
+      "id": "pdf2_raymer_v4_initial",
+      "etapa": "initial_sizing",
+      "valido": true,
+      "avisos": [
+        "La misión preliminar usa alcance, fracciones y reservas del JSON; el CSV sólo se emplea para validar compatibilidad, no integra esta trayectoria"
+      ]
+    }
+  ],
+  "checks": [
+    "Cuatro presets crean proyectos válidos y guardables",
+    "CSV preliminar marcado como compatibilidad, no misión integrada",
+    "Proyecto heredado sin punto_diseno conserva estructura",
+    "Enum y booleano inválidos se rechazan"
+  ]
+}

@@ -1,0 +1,1244 @@
+{
+  "version": 1,
+  "politica": "Cada método se resuelve exclusivamente dentro de su edición; fuentes/convenciones verificables en los registros adjuntos. Las tablas y rangos no son muestras independientes.",
+  "ediciones": {
+    "edicion_6": {
+      "fuente": {
+        "source_id": "raymer_6_2018",
+        "edicion": 6,
+        "anio": 2018,
+        "titulo": "Aircraft Design: A Conceptual Approach",
+        "autor": "Daniel P. Raymer",
+        "editorial": "American Institute of Aeronautics and Astronautics",
+        "isbn": "9781624104909",
+        "archivo_fuente": "C:\\Users\\<usuario>\\Downloads\\Aircraft Design. A Conceptual Approach (1).pdf",
+        "sha256_fuente": "5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877",
+        "paginas_pdf": 1097,
+        "offset_impresa_a_pdf": 30,
+        "frontmatter_pdf_pages": [
+          1,
+          3,
+          4,
+          18,
+          19
+        ],
+        "advertencias": [
+          "Sólo esta edición 6 (2018). No mezclar coeficientes con otras ediciones.",
+          "Datos para conceptual/prelayout; no validación del VVIP ni certificación.",
+          "We del capítulo 3 excluye crew, que el balance del libro añade separado. No confundir con OEW comercial incluido crew.",
+          "Rangos típicos no son puntos de una regresión. Su selección debe ser explícita.",
+          "W en tablas FPS está en lb y W/S en lb/ft2; convertir entradas, no usar kg/N/m2 con esos coeficientes.",
+          "Coeficientes métricos redondeados por el libro no son conversiones exactas de los FPS.",
+          "Datos de gráficos, cuando existan, son lecturas aproximadas del PDF con incertidumbre indicada.",
+          "The supplied scan omits Eq12.27 turbulent Cf. Only laminar Eq12.26 and printed graph/tabulated alternatives are transcribed.",
+          "Table12.5 smooth molded composite prints k=.7e-5ft and .052e-5m; inconsistent conversion is preserved and must be resolved before using that surface.",
+          "Transport weights15.25-15.45 are documentary until all inputs and units have an explicit executable implementation. No equation string evaluation.",
+          "Table15.2 approximate buildup, statistical component equations, basic empty fraction and refined empty fraction are alternative weight methods, not additive terms."
+        ]
+      },
+      "correlaciones": {
+        "fraccion_vacio_basica": {
+          "id": "fraccion_vacio_basica",
+          "formula_id": "empty_basic",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 31,
+              "pdf_page": 61,
+              "source_label": "Table 3.1",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": "Initial prelayout sizing; book encourages calibration to similar recent aircraft, not new coefficients invented here"
+            }
+          },
+          "archivo_csv": "edicion_6/empty_fraction.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "75eee8147216f393c986c0459ce15db5b79291b2c8d70da9ae2d348f82e59fdc",
+          "columnas": {
+            "a_mks": "A_kg"
+          }
+        },
+        "fraccion_vacio_refinada": {
+          "id": "fraccion_vacio_refinada",
+          "formula_id": "empty_refined_v6",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 148,
+              "pdf_page": 178,
+              "source_label": "Table 6.1",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/empty_fraction_refined.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "8de0fd59243d9267a32574cd3d60e041480ec25a95690ccd4d97abe0a7a97b7f"
+        },
+        "ar": {
+          "id": "ar",
+          "formula_id": "aspect_ratio_mach",
+          "unidad": "adimensional",
+          "tipo": "tabla_o_regresion_segun_clase",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 78,
+              "pdf_page": 108,
+              "source_label": "Table 4.1",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/aspect_ratio.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "0ef650f827cccc8d27e868f9a64248942cd96572ce70a422e35a9ab2f63fe246"
+        },
+        "tw_referencia": {
+          "id": "tw_referencia",
+          "formula_id": "thrust_weight_mach",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 119,
+              "pdf_page": 149,
+              "source_label": "Table 5.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/thrust_loading_mach.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "1c69ffbdf3003fb058891f17aca17e505a5af0e627585fe4d5674f936e0e0e71"
+        },
+        "tw_tipico": {
+          "id": "tw_tipico",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 117,
+              "pdf_page": 147,
+              "source_label": "Table 5.1",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/thrust_loading_typical.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "00c6ed5fa19eb68fc78a498f6982139d6dbe121106963f7aff244ea818d588db"
+        },
+        "ws_tipico": {
+          "id": "ws_tipico",
+          "formula_id": "class_constant",
+          "unidad": "N/m²",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 124,
+              "pdf_page": 154,
+              "source_label": "Table 5.5",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/wing_loading_typical.csv",
+          "columna_clase": "aircraft_class",
+            "alias_clases": {
+              "jet_transport": "jet_transport_bomber",
+              "military_cargo_bomber": "jet_transport_bomber"
+            },
+          "sha256_csv_original": "d0238f277242446dc31ffc4dca9ef25c82f0a7fe2d71c7f96efa74c40e2567ad",
+          "columnas": {
+            "valor": "valor_kg_m2"
+          },
+          "factor_conversion": 9.80665
+        },
+        "longitud_fuselaje": {
+          "id": "longitud_fuselaje",
+          "formula_id": "length_power_mach",
+          "unidad": "m",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 157,
+              "pdf_page": 187,
+              "source_label": "Table 6.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/fuselage_length.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "e9b82aca28b3aa2741fee674d8fabb03c00ce34c8eecb0dc3345055c3526072d",
+          "columnas": {
+            "a_mks": "a_m_kg",
+            "C1": "C"
+          }
+        },
+        "volumen_cola_h": {
+          "id": "volumen_cola_h",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 160,
+              "pdf_page": 190,
+              "source_label": "Table 6.4",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_volume.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "434a0d9b15687756b7a004b6a0924be9fad34e402eddd074e18e1c1df1424510",
+          "columnas": {
+            "valor": "c_ht"
+          }
+        },
+        "volumen_cola_v": {
+          "id": "volumen_cola_v",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 160,
+              "pdf_page": 190,
+              "source_label": "Table 6.4",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_volume.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "434a0d9b15687756b7a004b6a0924be9fad34e402eddd074e18e1c1df1424510",
+          "columnas": {
+            "valor_min": "c_vt_min",
+            "valor_max": "c_vt_max"
+          }
+        },
+        "k_ld": {
+          "id": "k_ld",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "constante_publicada_por_clase",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 40,
+              "pdf_page": 70,
+              "source_label": "Equation 3.12",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/ld_wetted.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "8b73495fda9017689518df909a53d57c5bd05aa2005a854b4fcc454b7f216482",
+          "columnas": {
+            "valor": "k_ld"
+          },
+          "alias_clases": {
+            "jet_transport": "civil_jet",
+            "business_jet": "civil_jet",
+            "military_cargo_bomber": "military_jet"
+          }
+        },
+        "ld_maximo": {
+          "id": "ld_maximo",
+          "formula_id": "ld_wetted",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 40,
+              "pdf_page": 70,
+              "source_label": "Equation 3.12",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/ld_wetted.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "8b73495fda9017689518df909a53d57c5bd05aa2005a854b4fcc454b7f216482",
+          "alias_clases": {
+            "jet_transport": "civil_jet",
+            "business_jet": "civil_jet",
+            "military_cargo_bomber": "military_jet"
+          }
+        },
+        "cf_equivalente": {
+          "id": "cf_equivalente",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 417,
+              "pdf_page": 447,
+              "source_label": "Table 12.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/equivalent_skin_friction.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "d39d6c46c490074cb0a33253719343e67a0383b1c6cf821639f741770566d1c9",
+          "alias_clases": {
+            "jet_transport": "civil_transport",
+            "business_jet": "civil_transport"
+          }
+        },
+        "cd0": {
+          "id": "cd0",
+          "formula_id": "cd0_wetted",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "pagina_libro": 416,
+            "pagina_pdf": 446,
+            "ecuacion": "12.23",
+            "nota": "Cfe y Swet/S son entradas explícitas; alternativa al buildup, sin sumar otro CD0"
+          }
+        },
+        "cd0_desde_ldmax": {
+          "id": "cd0_desde_ldmax",
+          "formula_id": "cd0_from_ldmax",
+          "unidad": "adimensional",
+          "tipo": "identidad_derivada",
+          "fuente": {
+            "edicion": 6,
+            "nota": "Identidad derivada de la polar parabólica; no es otra regresión"
+          }
+        },
+        "oswald": {
+          "id": "oswald",
+          "formula_id": "oswald",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 444,
+              "pdf_page": 474,
+              "source_label": "Equations 12.48/12.49",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/oswald.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "ee3efb0accebc6e9b30da95b46778f52c30b35032d69b4277cd2f7530da4da42",
+          "alias_clases": {
+            "jet_transport": "normal_straight_wing",
+            "business_jet": "normal_straight_wing",
+            "military_cargo_bomber": "normal_straight_wing"
+          },
+          "restricciones": {
+            "velocidad": "subsonica; el método simple no resuelve variación con Mach/CL",
+            "geometria": "AR y flechas normales; sin límites numéricos de AR publicados; no planeadores",
+            "flecha": "LE; recta a0, interpolación0..30, barridaLE>30",
+            "configuracion": "No proporciona e de flaps/tren; no extrapolar esa dependencia como dato publicado",
+            "banda_tipica_e": [
+              0.7,
+              0.85
+            ],
+            "tratamiento_banda": "aviso, no recorte ni umbral de validez garantizado",
+            "referencia": "Edición6 libro444/PDF474, Eqs12.47–12.49"
+          }
+        },
+        "tsfc_crucero": {
+          "id": "tsfc_crucero",
+          "formula_id": "class_constant",
+          "unidad": "1/h",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 36,
+              "pdf_page": 66,
+              "source_label": "Table 3.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tsfc_typical.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "eb17244811eb2e3a1ddc1c8eccb098725254b476761bdfd7636c2a6d6e04484f",
+          "columnas": {
+            "valor": "cruise_h_inv"
+          },
+          "alias_clases": {
+            "jet_transport": "high_bypass_turbofan",
+            "business_jet": "low_bypass_turbofan",
+            "military_cargo_bomber": "high_bypass_turbofan"
+          }
+        },
+        "tsfc_espera": {
+          "id": "tsfc_espera",
+          "formula_id": "class_constant",
+          "unidad": "1/h",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 36,
+              "pdf_page": 66,
+              "source_label": "Table 3.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tsfc_typical.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "eb17244811eb2e3a1ddc1c8eccb098725254b476761bdfd7636c2a6d6e04484f",
+          "columnas": {
+            "valor": "loiter_h_inv"
+          },
+          "alias_clases": {
+            "jet_transport": "high_bypass_turbofan",
+            "business_jet": "low_bypass_turbofan",
+            "military_cargo_bomber": "high_bypass_turbofan"
+          }
+        },
+        "fraccion_despegue": {
+          "id": "fraccion_despegue",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 34,
+              "pdf_page": 64,
+              "source_label": "Table 3.2",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/mission_fractions.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "93448fef7c403c4c734f5df6cdf1c04db65ff5e26e752db17e1368f377d14b4f",
+          "alias_clases": {
+            "jet_transport": "initial_sizing"
+          },
+          "filtro": {
+            "mission_segment": "warmup_and_takeoff"
+          }
+        },
+        "fraccion_ascenso": {
+          "id": "fraccion_ascenso",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 34,
+              "pdf_page": 64,
+              "source_label": "Table 3.2",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/mission_fractions.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "93448fef7c403c4c734f5df6cdf1c04db65ff5e26e752db17e1368f377d14b4f",
+          "alias_clases": {
+            "jet_transport": "initial_sizing"
+          },
+          "filtro": {
+            "mission_segment": "climb"
+          }
+        },
+        "fraccion_aterrizaje": {
+          "id": "fraccion_aterrizaje",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 34,
+              "pdf_page": 64,
+              "source_label": "Table 3.2",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/mission_fractions.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "93448fef7c403c4c734f5df6cdf1c04db65ff5e26e752db17e1368f377d14b4f",
+          "alias_clases": {
+            "jet_transport": "initial_sizing"
+          },
+          "filtro": {
+            "mission_segment": "landing"
+          }
+        },
+        "clmax_limpio": {
+          "id": "clmax_limpio",
+          "formula_id": "clmax_clean",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 126,
+              "pdf_page": 156,
+              "source_label": "Equation 5.7",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/clmax_clean.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "843d2671bdbf3ba1ca37bb144a1f6b2f876a69607eccb66b1507908d6e971c66",
+          "columnas": {
+            "eta_3d": "coefficient"
+          },
+          "alias_clases": {
+            "jet_transport": "high_aspect_ratio_wing"
+          }
+        },
+        "clmax_limpio_tipico": {
+          "id": "clmax_limpio_tipico",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_texto_aproximado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 127,
+              "pdf_page": 157,
+              "source_label": "Text pp126-127",
+              "source_type": "texto_rango_publicado",
+              "visual_checked": true,
+              "applicability": "First estimate before layout. Numerical class selection is not a regression."
+            }
+          },
+          "archivo_csv": "edicion_6/clmax_typical.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "472231573af99f71efdc57f31d1541ab7d8de870f838663cd657263af1174a57",
+          "alias_clases": {
+            "jet_transport": "plain_wing_no_flaps"
+          }
+        },
+        "clmax_aterrizaje_tipico": {
+          "id": "clmax_aterrizaje_tipico",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "valor_aproximado_texto",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 127,
+              "pdf_page": 157,
+              "source_label": "Text pp126-127",
+              "source_type": "texto_rango_publicado",
+              "visual_checked": true,
+              "applicability": "First estimate before layout. Numerical class selection is not a regression."
+            }
+          },
+          "archivo_csv": "edicion_6/clmax_typical.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "472231573af99f71efdc57f31d1541ab7d8de870f838663cd657263af1174a57",
+          "alias_clases": {
+            "jet_transport": "commercial_transport_flaps_slats"
+          }
+        },
+        "clmax_dispositivos": {
+          "id": "clmax_dispositivos",
+          "formula_id": "high_lift_complete",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 415,
+              "pdf_page": 445,
+              "source_label": "Table 12.2 and Equation 12.21",
+              "source_type": "tabla_y_formula_publicadas",
+              "visual_checked": true,
+              "applicability": "Reasonable first-order method; calibrate against airplane with similar flap geometry. Sum leading/trailing increments with their own areas/hinge sweep."
+            }
+          },
+          "archivo_csv": "edicion_6/high_lift_increments.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "cd87baef98a49b34c1ec7d90dda113ec3a0c19799ef4a0f8ee4cc80e27e7b142"
+        },
+        "swet_s": {
+          "id": "swet_s",
+          "formula_id": "class_constant",
+          "unidad": "adimensional",
+          "tipo": "lectura_grafica_aproximada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 40,
+              "pdf_page": 70,
+              "source_label": "Figure 3.6",
+              "source_type": "grafico_digitizado_aproximado",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/wetted_ratio_graph.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "946a2790748623f109c303ab970ef9d830f5e653097ad338c181acd3d08cf3f0",
+          "columnas": {
+            "valor": "y"
+          }
+        },
+        "ar_cola_horizontal": {
+          "id": "ar_cola_horizontal",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 111,
+              "pdf_page": 141,
+              "source_label": "Table 4.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_geometry.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "776a96d155210b140b6f3275b0207b79c8963d09fb3b1d728f91fe937bb8a267",
+          "columnas": {
+            "valor_min": "ar_min",
+            "valor_max": "ar_max"
+          },
+          "alias_clases": {
+            "jet_transport": "others",
+            "business_jet": "others"
+          },
+          "filtro": {
+            "surface": "horizontal"
+          }
+        },
+        "taper_cola_horizontal": {
+          "id": "taper_cola_horizontal",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 111,
+              "pdf_page": 141,
+              "source_label": "Table 4.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_geometry.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "776a96d155210b140b6f3275b0207b79c8963d09fb3b1d728f91fe937bb8a267",
+          "columnas": {
+            "valor_min": "taper_min",
+            "valor_max": "taper_max"
+          },
+          "alias_clases": {
+            "jet_transport": "others",
+            "business_jet": "others"
+          },
+          "filtro": {
+            "surface": "horizontal"
+          }
+        },
+        "ar_cola_vertical": {
+          "id": "ar_cola_vertical",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 111,
+              "pdf_page": 141,
+              "source_label": "Table 4.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_geometry.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "776a96d155210b140b6f3275b0207b79c8963d09fb3b1d728f91fe937bb8a267",
+          "columnas": {
+            "valor_min": "ar_min",
+            "valor_max": "ar_max"
+          },
+          "alias_clases": {
+            "jet_transport": "others",
+            "business_jet": "others"
+          },
+          "filtro": {
+            "surface": "vertical"
+          }
+        },
+        "taper_cola_vertical": {
+          "id": "taper_cola_vertical",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 111,
+              "pdf_page": 141,
+              "source_label": "Table 4.3",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/tail_geometry.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "776a96d155210b140b6f3275b0207b79c8963d09fb3b1d728f91fe937bb8a267",
+          "columnas": {
+            "valor_min": "taper_min",
+            "valor_max": "taper_max"
+          },
+          "alias_clases": {
+            "jet_transport": "others",
+            "business_jet": "others"
+          },
+          "filtro": {
+            "surface": "vertical"
+          }
+        },
+        "factor_forma_ala": {
+          "id": "factor_forma_ala",
+          "formula_id": "form_factor_ala",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 422,
+              "pdf_page": 452,
+              "source_label": "Equations 12.30/12.31 (p422),12.32/12.33 (p423)",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": "Subsonic component buildup: sum Cf*FF*Q*Swet/Sref plus separate miscellaneous/leakage terms. Alternative to equivalent Cfe method. FF pressure increment=FF-1; hinges add10% of increment, square fuselage adds30–40% of increment per p423, not whole factor."
+            }
+          },
+          "archivo_csv": "edicion_6/form_factors.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "2a57bfbba8ae8ef5b99258b2ea8e0915a054e0e8b9f12917b51157150b92d131",
+          "alias_clases": {
+            "jet_transport": "wing_tail_pylon",
+            "business_jet": "wing_tail_pylon"
+          }
+        },
+        "factor_forma_fuselaje": {
+          "id": "factor_forma_fuselaje",
+          "formula_id": "form_factor_fuselaje",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 422,
+              "pdf_page": 452,
+              "source_label": "Equations 12.30/12.31 (p422),12.32/12.33 (p423)",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": "Subsonic component buildup: sum Cf*FF*Q*Swet/Sref plus separate miscellaneous/leakage terms. Alternative to equivalent Cfe method. FF pressure increment=FF-1; hinges add10% of increment, square fuselage adds30–40% of increment per p423, not whole factor."
+            }
+          },
+          "archivo_csv": "edicion_6/form_factors.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "2a57bfbba8ae8ef5b99258b2ea8e0915a054e0e8b9f12917b51157150b92d131",
+          "alias_clases": {
+            "jet_transport": "fuselage_smooth_canopy",
+            "business_jet": "fuselage_smooth_canopy"
+          }
+        },
+        "factor_forma_nacela": {
+          "id": "factor_forma_nacela",
+          "formula_id": "form_factor_nacela",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 422,
+              "pdf_page": 452,
+              "source_label": "Equations 12.30/12.31 (p422),12.32/12.33 (p423)",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": "Subsonic component buildup: sum Cf*FF*Q*Swet/Sref plus separate miscellaneous/leakage terms. Alternative to equivalent Cfe method. FF pressure increment=FF-1; hinges add10% of increment, square fuselage adds30–40% of increment per p423, not whole factor."
+            }
+          },
+          "archivo_csv": "edicion_6/form_factors.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "2a57bfbba8ae8ef5b99258b2ea8e0915a054e0e8b9f12917b51157150b92d131",
+          "alias_clases": {
+            "jet_transport": "nacelle_smooth_external_store",
+            "business_jet": "nacelle_smooth_external_store"
+          }
+        },
+        "cf_laminar": {
+          "id": "cf_laminar",
+          "formula_id": "cf_laminar",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 420,
+              "pdf_page": 450,
+              "source_label": "Equation 12.26",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/skin_friction_laminar.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "a17fd7a011907281ed24b20a8259547dba97c33211af90e77130bc3c142adf4e",
+          "alias_clases": {
+            "jet_transport": "flat_plate_laminar"
+          }
+        },
+        "reynolds_rugosidad": {
+          "id": "reynolds_rugosidad",
+          "formula_id": "reynolds_cutoff",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 421,
+              "pdf_page": 451,
+              "source_label": "Equations 12.28 (p421) and12.29 (p422)",
+              "source_type": "formula_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/roughness_cutoff.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "43bdaad54dfbfd4f9711d228ece56ce4ad111e1206fcd3768f25a442ffef064a",
+          "alias_clases": {
+            "jet_transport": "subsonic"
+          }
+        },
+        "rugosidad": {
+          "id": "rugosidad",
+          "formula_id": "class_constant",
+          "unidad": "m",
+          "tipo": "tabla_publicada",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 421,
+              "pdf_page": 451,
+              "source_label": "Table 12.5",
+              "source_type": "tabla_publicada",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/skin_roughness.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "97303a489a4cb38c056d19c598dafc603c62c150aa0dd4e3614d08df2ef8f140",
+          "columnas": {
+            "valor": "k_m"
+          },
+          "alias_clases": {
+            "jet_transport": "smooth_paint"
+          }
+        },
+        "taper_tipico": {
+          "id": "taper_tipico",
+          "formula_id": "class_range",
+          "unidad": "adimensional",
+          "tipo": "rango_recomendado",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 82,
+              "pdf_page": 112,
+              "source_label": "Text pp71,82,85,86,111",
+              "source_type": "texto_valores_aproximados",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/wing_geometry_guidelines.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "342856f5f88b6509a4a7578b3b68dad43ae7ffdb170821416f0112b20d1c8438",
+          "alias_clases": {
+            "jet_transport": "swept_wing"
+          },
+          "filtro": {
+            "parameter": "taper"
+          }
+        },
+        "espesor_grafica": {
+          "id": "espesor_grafica",
+          "formula_id": "ajuste_puntos",
+          "unidad": "adimensional",
+          "tipo": "ajuste_propio_a_grafica",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 71,
+              "pdf_page": 101,
+              "source_label": "Figure4.14",
+              "source_type": "grafico_digitizado_aproximado",
+              "visual_checked": true,
+              "applicability": "Only coarse initial trend. Modern supercritical allowance1.1 per text is optional explicit assumption, not built into points."
+            }
+          },
+          "archivo_csv": "edicion_6/thickness_mach_graph.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "623b5c40c6ae8e1f2c40b6ea4633555821b5d71ad9e0e2a74a269dc23e08e938",
+          "alias_clases": {
+            "jet_transport": "subsonic_conventional"
+          },
+          "entrada_x": "mach_max",
+          "metodo_ajuste": "lineal"
+        },
+        "taper_grafica": {
+          "id": "taper_grafica",
+          "formula_id": "ajuste_puntos",
+          "unidad": "adimensional",
+          "tipo": "ajuste_propio_a_grafica",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 84,
+              "pdf_page": 114,
+              "source_label": "Figure4.24 (solid trend curve)",
+              "source_type": "grafico_digitizado_aproximado",
+              "visual_checked": true,
+              "applicability": "Untwisted wing theoretical/historical loading guide. Washout changes required taper; no project regression supplied."
+            }
+          },
+          "archivo_csv": "edicion_6/taper_sweep_graph.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "7f116f118baa16565c854797ae15f2cbe15f6d9aacac194b6cdbfe7266c95188",
+          "alias_clases": {
+            "jet_transport": "untwisted_approximately_elliptic_loading"
+          },
+          "entrada_x": "sweep_deg",
+          "metodo_ajuste": "exponencial"
+        },
+        "clmax_grafica": {
+          "id": "clmax_grafica",
+          "formula_id": "ajuste_puntos",
+          "unidad": "adimensional",
+          "tipo": "ajuste_propio_a_grafica",
+          "fuente": {
+            "edicion": 6,
+            "metadatos": {
+              "book_page": 127,
+              "pdf_page": 157,
+              "source_label": "Figure5.3",
+              "source_type": "grafico_digitizado_aproximado",
+              "visual_checked": true,
+              "applicability": null
+            }
+          },
+          "archivo_csv": "edicion_6/clmax_sweep_graph.csv",
+          "columna_clase": "aircraft_class",
+          "sha256_csv_original": "3ee553c37d23889af3de55a2b143af286fda5e0a197b91cc7057569ff3f54114",
+          "alias_clases": {
+            "jet_transport": "double_slotted_flap_and_slat"
+          },
+          "entrada_x": "sweep_deg",
+          "metodo_ajuste": "coseno"
+        },
+        "fraccion_ascenso_refinada": {
+          "id": "fraccion_ascenso_refinada",
+          "formula_id": "climb_fraction_jet",
+          "entrada_mach": "mach_crucero",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "coeficientes": {
+            "a": 1.0065,
+            "b": -0.0325
+          },
+          "fuente": {
+            "edicion": 6,
+            "pagina_libro": 150,
+            "pagina_pdf": 180,
+            "ecuacion": "6.9",
+            "nota": "Desde Mach0.1 hasta altitud y MachM de crucero; no Mmax de tabla6.1. Fuente visual inspeccionada."
+          },
+          "restricciones": {
+            "velocidad": "subsonica",
+            "fase": "climb+acceleration; inicial/prelayout"
+          }
+        }
+      }
+    },
+    "edicion_7": {
+      "fuente": {
+        "id": "raymer_edicion_7",
+        "edicion_libro": 7,
+        "ano_libro": 2024,
+        "identificacion": {
+          "apunte_revision": "V4 es la revisión del documento docente; no es edición 4 del libro",
+          "apunte_declaracion": "Portada PDF 1 declara adaptación a versión 7 y sustitución de tablas respecto de 6",
+          "capturas": "PDF de 4 páginas sin portada editorial; atribución a 7 apoyada por nombre, apunte y coeficientes de capturas",
+          "verificacion_editorial": "Séptima edición 2024, ISBN 9781624107153 confirmada en página del autor; no autentica por sí sola todas las capturas",
+          "fuente_editorial_url": "https://aircraftdesign.com/aircraft-design-a-conceptual-approach/",
+          "duplicados": "Cambios PDF 2 y PDF 3 son el mismo pliego 154–155; contar una sola transcripción"
+        },
+        "fuentes": [
+          {
+            "id": "apunte_7_v4",
+            "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+            "nombre": "Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+            "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+            "paginas": 23,
+            "rol": "Apunte docente adaptado; fórmulas/tablas/hipótesis separadas"
+          },
+          {
+            "id": "capturas_7",
+            "archivo_original": "C:\\Users\\<usuario>\\Downloads\\20260923_Cambios_Raymer_v7(1) (2).pdf",
+            "nombre": "20260923_Cambios_Raymer_v7(1) (2).pdf",
+            "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031",
+            "paginas": 4,
+            "rol": "Capturas del libro; tablas 3.1, 6.1, 6.2 y 6.3"
+          }
+        ],
+        "formulas_archivo": "formulas.json",
+        "hipotesis_archivo": "hipotesis_apunte.csv",
+        "citas_incompletas_archivo": "valores_citados_no_tabla_completa.csv",
+        "observaciones_secundarias_archivo": "observaciones_apunte.csv",
+        "disponibilidad_archivo": "disponibilidad.csv",
+        "politica": {
+          "ediciones_separadas": true,
+          "fallback_edicion6_permitido": false,
+          "activar_por_defecto": false,
+          "datos_ausentes": "avisar y exigir selección manual explícita; no copiar edición6",
+          "csv_tablas": "Coeficientes publicados, no observaciones: no ajustar OLS sobre muestras sintéticas generadas de la ley",
+          "curvas": "Figura 3.1 ya tiene coeficientes exactos; no fabricar puntos de regresión"
+        },
+        "convenciones": {
+          "We": "Vacío del balance Raymer; Wcrew se añade aparte. No igualar directamente a OEW comercial con tripulación.",
+          "FPS": "W0 en lb, WS en psf, L en ft; hp/W0 en hp/lb; Vmax en kt",
+          "MKS": "W0 en kg, L en m para columnas publicadas a_mks",
+          "Mach": "Mmax en 6.1/5.3; captura 6.3 denomina M sin subíndice"
+        },
+        "advertencias": [
+          "Los modelos globales 3.1/6.1/6.2 preceden al layout; capturas recomiendan suma por componentes tras Dash One.",
+          "Apuntes usan M=.78 en ejemplo 6.1 aunque tabla exige Mmax y el propio ejercicio fija Mmax=.82; usar Mmax explícito.",
+          "Apunte aplica 0.866 a L/D obtenido con polar al W/S real; no implementar automáticamente ese doble ajuste.",
+          "AR efectivo con winglets no equivale al AR geométrico de planta.",
+          "Kvs=1.04 sólo para flecha variable, no simplemente para ala con flecha.",
+          "Factor de fuel 1.06 no debe duplicar reservas/inutilizable ya contabilizados.",
+          "Rangos numéricos de aplicabilidad por masa no publicados en capturas; extrapolar a familia VVIP requiere calibración.",
+          "Tabla 6.3 Homebuilt-Composite: C1=0.130 publicado genera longitud físicamente sospechosa (~2.43 ft a 1000 lb). Se conserva exacto y se solicita verificar errata, sin corrección inferida."
+        ]
+      },
+      "correlaciones": {
+        "fraccion_vacio_basica": {
+          "id": "fraccion_vacio_basica",
+          "formula_id": "empty_basic",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 7,
+            "metadatos": {
+              "id": "3.1",
+              "archivo_csv": "tabla_3_1.csv",
+              "formula_id": "empty_simple",
+              "filas": 19,
+              "calidad": "coeficientes exactos de tabla capturada"
+            }
+          },
+          "archivo_csv": "edicion_7/tabla_3_1.csv",
+          "columna_clase": "familia",
+          "sha256_csv_original": "7eff5a07e183478622d8ac77d49c445d7a7089226786f26f93eb07dafb59b167"
+        },
+        "fraccion_vacio_refinada": {
+          "id": "fraccion_vacio_refinada",
+          "formula_id": "empty_refined_v7",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 7,
+            "metadatos": {
+              "id": "6.1",
+              "archivo_csv": "tabla_6_1.csv",
+              "formula_id": "empty_refined_jet",
+              "filas": 6,
+              "calidad": "coeficientes exactos de tabla capturada"
+            }
+          },
+          "archivo_csv": "edicion_7/tabla_6_1.csv",
+          "columna_clase": "familia",
+          "sha256_csv_original": "16840869ae8d5e1f4eb7c925b2fd9e11a5790d04bd8f98dd766365a7c09c9215"
+        },
+        "tw_referencia": {
+          "id": "tw_referencia",
+          "formula_id": "thrust_weight_mach",
+          "unidad": "adimensional",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 7,
+            "metadatos": {
+              "id": "5.3",
+              "archivo_csv": "tabla_5_3.csv",
+              "formula_id": "thrust_weight_mach",
+              "filas": 6,
+              "calidad": "captura incluida en apunte"
+            }
+          },
+          "archivo_csv": "edicion_7/tabla_5_3.csv",
+          "columna_clase": "familia",
+          "sha256_csv_original": "115bfab58adb266cc8be0722ba536d02631c9be1c5b11046a3f8702e7ca96d4f"
+        },
+        "longitud_fuselaje": {
+          "id": "longitud_fuselaje",
+          "formula_id": "length_power_mach",
+          "unidad": "m",
+          "tipo": "correlacion_publicada",
+          "fuente": {
+            "edicion": 7,
+            "metadatos": {
+              "id": "6.3",
+              "archivo_csv": "tabla_6_3.csv",
+              "formula_id": "length_power_mach",
+              "filas": 15,
+              "calidad": "sólo filas visibles; sin completar recorte"
+            }
+          },
+          "archivo_csv": "edicion_7/tabla_6_3.csv",
+          "columna_clase": "familia",
+          "sha256_csv_original": "1670785b7df27dd35f7432ddc095fd12a60e947933456d264dcff683a1162075"
+        },
+        "oswald": {
+          "id": "oswald",
+          "formula_id": "oswald_low_sweep",
+          "unidad": "adimensional",
+          "tipo": "formula_apunte_adaptado",
+          "fuente": {
+            "edicion": 7,
+            "documento": "apunte_7_v4",
+            "pagina_pdf": 11,
+            "ecuacion": "21",
+            "nivel_evidencia": "fórmula del apunte adaptado; no libro completo7"
+          },
+          "coeficientes": {
+            "coefficient": 1.78,
+            "ar_coefficient": 0.045,
+            "ar_exponent": 0.68,
+            "offset": -0.64,
+            "cos_exponent": 0.0
+          },
+          "restricciones": {
+            "flecha_le_grados_maxima_documentada": 30,
+            "formula_barrida": "no disponible en los PDF aportados",
+            "regla_moderada": "el apunte aplica la fórmula recta hasta30; no se importa la interpolación de6",
+            "nivel_evidencia": "apunte secundario; no capítulo12 completo de7"
+          }
+        },
+        "ld_maximo": {
+          "id": "ld_maximo",
+          "formula_id": "ld_wetted",
+          "unidad": "adimensional",
+          "tipo": "formula_apunte_con_coeficiente_citado",
+          "fuente": {
+            "edicion": 7,
+            "documento": "apunte_7_v4",
+            "pagina_pdf": 8,
+            "ecuacion": "12",
+            "nota": "KLD debe introducirse como dato manual; no se importa tabla de6"
+          },
+          "coeficientes": {
+            "k_ld": 15.5
+          }
+        },
+        "cd0": {
+          "id": "cd0",
+          "formula_id": "cd0_wetted",
+          "unidad": "adimensional",
+          "tipo": "formula_apunte",
+          "fuente": {
+            "edicion": 7,
+            "documento": "apunte_7_v4",
+            "pagina_pdf": 8,
+            "nota": "Cfe y Swet/S deben introducirse como datos manuales; no se importa tabla12.3 de6"
+          }
+        },
+        "cd0_desde_ldmax": {
+          "id": "cd0_desde_ldmax",
+          "formula_id": "cd0_from_ldmax",
+          "unidad": "adimensional",
+          "tipo": "identidad_derivada",
+          "fuente": {
+            "edicion": 7,
+            "documento": "apunte_7_v4",
+            "nota": "Identidad de polar parabólica; no regresión ni coeficientes de6"
+          }
+        },
+        "fraccion_ascenso_refinada": {
+          "id": "fraccion_ascenso_refinada",
+          "formula_id": "climb_fraction_jet",
+          "unidad": "adimensional",
+          "tipo": "formula_apunte",
+          "fuente": {
+            "edicion": 7,
+            "documento": "apunte_7_v4",
+            "pagina_pdf": 14,
+            "ecuacion": "31"
+          },
+          "coeficientes": {
+            "a": 1.0065,
+            "b": -0.0325
+          }
+        }
+      },
+      "alcance_disponibilidad": "Sólo capturas y apunte adaptado aportados; la ausencia del catálogo no demuestra ausencia en el libro completo."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+﻿id;source_id;aircraft_class;mission_segment;valor;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_mission_fractions_1;raymer_6_2018;initial_sizing;warmup_and_takeoff;0.97;Wi/Wi-1;"Historical simplified mission only; do not double-count integrated fuel burn/taxi";34;64;Table 3.2;tabla_publicada;True
+raymer6_mission_fractions_2;raymer_6_2018;initial_sizing;climb;0.985;Wi/Wi-1;"Historical simplified mission only; do not double-count integrated fuel burn/taxi";34;64;Table 3.2;tabla_publicada;True
+raymer6_mission_fractions_3;raymer_6_2018;initial_sizing;landing;0.995;Wi/Wi-1;"Historical simplified mission only; do not double-count integrated fuel burn/taxi";34;64;Table 3.2;tabla_publicada;True

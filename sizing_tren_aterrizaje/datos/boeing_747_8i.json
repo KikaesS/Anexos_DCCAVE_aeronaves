@@ -1,0 +1,284 @@
+{
+  "nombre": "Boeing 747-8I · contraste público",
+  "procedencia": "ACAP Rev. E §§2.1.2, 2.2.2, 2.3.2, 7.2–7.4 y 7.11. x medido desde la proa. CG longitudinal de rampa reconstruido del gráfico 7.4.3. Altura CG, rigideces, geometría de las patas y polar son estimaciones. Los puntos de cola y ala se aproximan con el alzado y holguras exteriores ACAP. Frenos y oleos son cálculos propios.",
+  "masas_kg": {
+    "rampa": 449056,
+    "despegue": 447695,
+    "aterrizaje": 312071
+  },
+  "centrado": {
+    "rampa": [
+      35.3,
+      35.82
+    ],
+    "despegue": [
+      34.9,
+      36.1
+    ],
+    "aterrizaje": [
+      34.4,
+      36.5
+    ],
+    "y_extremos_m": [
+      0,
+      0
+    ]
+  },
+  "casos_adicionales": [],
+  "geometria": {
+    "grupos": [
+      {
+        "id": "Morro",
+        "clase": "morro",
+        "x_m": 7.74,
+        "y_m": 0,
+        "ejes_x_m": [
+          0
+        ],
+        "ruedas_y_m": [
+          -0.455,
+          0.455
+        ],
+        "rigidez_rel": 0.7,
+        "frenada": false,
+        "longitud_pata_m": 3.1
+      },
+      {
+        "id": "Ala",
+        "clase": "principal",
+        "x_m": 35.86,
+        "y_m": 5.5,
+        "ejes_x_m": [
+          -0.72,
+          0.72
+        ],
+        "ruedas_y_m": [
+          -0.595,
+          0.595
+        ],
+        "rigidez_rel": 1,
+        "frenada": true,
+        "longitud_pata_m": 3.5
+      },
+      {
+        "id": "Fuselaje",
+        "clase": "principal",
+        "x_m": 38.93,
+        "y_m": 1.92,
+        "ejes_x_m": [
+          -0.72,
+          0.72
+        ],
+        "ruedas_y_m": [
+          -0.595,
+          0.595
+        ],
+        "rigidez_rel": 1,
+        "frenada": true,
+        "longitud_pata_m": 3.25
+      }
+    ],
+    "longitud_fuselaje_m": 76.25,
+    "envergadura_m": 68.4,
+    "altura_cg_m": 4.8,
+    "inclinacion_pata_deg": 7,
+    "fraccion_compresion_estatica": 0.75,
+    "compresion_extra_neumatico_m": 0.03,
+    "aceleracion_giro_g": 0.5,
+    "fraccion_morro_min": 0.05,
+    "fraccion_morro_max": 0.2,
+    "fraccion_morro_objetivo": [
+      0.08,
+      0.15
+    ],
+    "tipback_min_deg": 15,
+    "overturn_max_deg": 63,
+    "holguras_min_m": {
+      "cola": 0.15,
+      "ala": 0.1524,
+      "motor": 0.25
+    },
+    "puntos": [
+      {
+        "id": "Vientre de cola",
+        "tipo": "cola",
+        "xyz_m": [
+          65.4,
+          0,
+          4.95
+        ]
+      },
+      {
+        "id": "Extremo trasero",
+        "tipo": "cola",
+        "xyz_m": [
+          74.2,
+          0,
+          8.58
+        ]
+      },
+      {
+        "id": "Punta derecha",
+        "tipo": "ala",
+        "xyz_m": [
+          52,
+          34.2,
+          6.51
+        ]
+      },
+      {
+        "id": "Punta izquierda",
+        "tipo": "ala",
+        "xyz_m": [
+          52,
+          -34.2,
+          6.51
+        ]
+      },
+      {
+        "id": "Góndola interior D",
+        "tipo": "motor",
+        "xyz_m": [
+          29,
+          11.93,
+          0.79
+        ]
+      },
+      {
+        "id": "Góndola interior I",
+        "tipo": "motor",
+        "xyz_m": [
+          29,
+          -11.93,
+          0.79
+        ]
+      },
+      {
+        "id": "Góndola exterior D",
+        "tipo": "motor",
+        "xyz_m": [
+          37.1,
+          21.18,
+          1.95
+        ]
+      },
+      {
+        "id": "Góndola exterior I",
+        "tipo": "motor",
+        "xyz_m": [
+          37.1,
+          -21.18,
+          1.95
+        ]
+      }
+    ]
+  },
+  "aerodinamica": {
+    "densidad_kg_m3": 1.225,
+    "superficie_m2": 554,
+    "clmax_landing": 2.8,
+    "clmax_to": 2.1,
+    "pendiente_cl_deg": 0.112,
+    "alpha_cero_deg": -11.5,
+    "gamma_contacto_deg": -0.8,
+    "cabeceo_rotacion_deg": 9.5,
+    "momento_rotacion_disponible_nm": null,
+    "lift_fraccion_rotacion": 0.85,
+    "factor_v_toma": 1.15,
+    "factor_v_rto": 1.04,
+    "factor_v_despegue": 1.12,
+    "v_toma_tas_m_s": null,
+    "v_rto_tas_m_s": 84.5,
+    "v_despegue_tas_m_s": null,
+    "viento_cola_m_s": 0
+  },
+  "ruedas": {
+    "factor_crecimiento": 1,
+    "factor_superficie": 1,
+    "morro": {
+      "candidatos": [
+        "APR07630"
+      ],
+      "llanta_min_in": 22,
+      "presion_operativa_psi": 167
+    },
+    "principal": {
+      "candidatos": [
+        "APR07700"
+      ],
+      "llanta_min_in": 22,
+      "presion_operativa_psi": 221
+    }
+  },
+  "frenos": {
+    "credito_aterrizaje": 0.1,
+    "credito_aterrizaje_pesado": 0,
+    "credito_rto": 0,
+    "toma_pesada_m_s": 81,
+    "fraccion_aterrizaje_pesado": 0.85,
+    "frenos_inoperativos": 0,
+    "factor_desigualdad": 1.08,
+    "factor_rotacion_ruedas": 0.02,
+    "cp_j_kg_k": 1350,
+    "delta_t_k": 1400,
+    "utilizacion_termica": 0.82,
+    "densidad_material_kg_m3": 1800,
+    "margen_radial_llanta_m": 0.022,
+    "fraccion_radio_interior": 0.48,
+    "largo_stack_m": 0.34,
+    "fraccion_volumen_stack": 0.82,
+    "energia_freno_catalogo_mj": null
+  },
+  "amortiguadores": {
+    "eficiencia_oleo": 0.8,
+    "eficiencia_rueda": 0.47,
+    "factor_reaccion_limite": 2.5,
+    "factor_reaccion_reserva": 3,
+    "lift_limite": 0.8,
+    "lift_reserva": 0.66,
+    "carrera_min_m": 0.25,
+    "margen_carrera_m": 0.03,
+    "relacion_carrera_morro": 1.12,
+    "deflexion_respaldo_m": {
+      "principal": 0.085,
+      "morro": 0.078
+    },
+    "presion_tema7_psi": 1800,
+    "presion_pico_psi": 4500,
+    "factor_asimetria_local": 1.18,
+    "exponente_gas": 1.25,
+    "relacion_gas_comp_est": 2.55
+  },
+  "estructura": {
+    "factor_ultimo": 1.5,
+    "modulo_young_pa": 205000000000,
+    "admisible_ultimo_pa": 1100000000,
+    "fraccion_brazo_libre": 0.24,
+    "factor_longitud_pandeo": 2,
+    "excentricidad_m": 0.022,
+    "fraccion_arrastre_toma": 0.25,
+    "lateral_rel_principal": 0.8,
+    "lateral_rel_morro": 0.8,
+    "paso_pared_m": 0.0015,
+    "incrementos_pared": 38
+  },
+  "retraccion": {
+    "pasos": 90,
+    "extra_fuselaje_m": 0.05,
+    "grupos": {},
+    "obstaculos": []
+  },
+  "pavimento": {
+    "descripcion": "Pavimento flexible B, ACR Boeing a masa máxima de rodaje (ACAP §7.11). Introducir PCR real para comparar.",
+    "acr_aplicable": 620,
+    "pcr": null,
+    "presion_limite_mpa": null
+  },
+  "contraste_acap_kg": {
+    "morro_estatico": 31802,
+    "morro_frenando": 54252,
+    "principal_estatico_por_pata": 106299,
+    "arrastre_sostenido_por_pata": 34870,
+    "arrastre_instantaneo_por_pata": 85039
+  }
+}

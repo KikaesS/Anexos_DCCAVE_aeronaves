@@ -1,0 +1,24 @@
+{
+  "geometry": "geometries/B-747-8i_cfd_simple.stl",
+  "bounds_m": [
+    [
+      0,
+      -34.2041283,
+      0.95999998
+    ],
+    [
+      76.17642975,
+      34.2041283,
+      19.18083
+    ]
+  ],
+  "area_m2": 573.2,
+  "chord_m": 10.31,
+  "span_m": 68.41,
+  "moment_center_m": [
+    35.41,
+    0,
+    4.66
+  ],
+  "half_model": true
+}

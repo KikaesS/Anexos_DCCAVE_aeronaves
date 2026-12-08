@@ -1,0 +1,110 @@
+{
+  "id": "raymer_edicion_7",
+  "edicion_libro": 7,
+  "ano_libro": 2024,
+  "identificacion": {
+    "apunte_revision": "V4 es la revisión del documento docente; no es edición 4 del libro",
+    "apunte_declaracion": "Portada PDF 1 declara adaptación a versión 7 y sustitución de tablas respecto de 6",
+    "capturas": "PDF de 4 páginas sin portada editorial; atribución a 7 apoyada por nombre, apunte y coeficientes de capturas",
+    "verificacion_editorial": "Séptima edición 2024, ISBN 9781624107153 confirmada en página del autor; no autentica por sí sola todas las capturas",
+    "fuente_editorial_url": "https://aircraftdesign.com/aircraft-design-a-conceptual-approach/",
+    "duplicados": "Cambios PDF 2 y PDF 3 son el mismo pliego 154–155; contar una sola transcripción"
+  },
+  "fuentes": [
+    {
+      "id": "apunte_7_v4",
+      "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+      "nombre": "Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+      "paginas": 23,
+      "rol": "Apunte docente adaptado; fórmulas/tablas/hipótesis separadas"
+    },
+    {
+      "id": "capturas_7",
+      "archivo_original": "C:\\Users\\<usuario>\\Downloads\\20260923_Cambios_Raymer_v7(1) (2).pdf",
+      "nombre": "20260923_Cambios_Raymer_v7(1) (2).pdf",
+      "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031",
+      "paginas": 4,
+      "rol": "Capturas del libro; tablas 3.1, 6.1, 6.2 y 6.3"
+    }
+  ],
+  "tablas": [
+    {
+      "id": "3.1",
+      "archivo_csv": "tabla_3_1.csv",
+      "formula_id": "empty_simple",
+      "filas": 19,
+      "calidad": "coeficientes exactos de tabla capturada"
+    },
+    {
+      "id": "5.3",
+      "archivo_csv": "tabla_5_3.csv",
+      "formula_id": "thrust_weight_mach",
+      "filas": 6,
+      "calidad": "captura incluida en apunte"
+    },
+    {
+      "id": "6.1",
+      "archivo_csv": "tabla_6_1.csv",
+      "formula_id": "empty_refined_jet",
+      "filas": 6,
+      "calidad": "coeficientes exactos de tabla capturada"
+    },
+    {
+      "id": "6.2",
+      "archivo_csv": "tabla_6_2.csv",
+      "formula_id": "empty_refined_prop",
+      "filas": 13,
+      "calidad": "coeficientes exactos de tabla capturada"
+    },
+    {
+      "id": "6.3",
+      "archivo_csv": "tabla_6_3.csv",
+      "formula_id": "length_power_mach",
+      "filas": 15,
+      "calidad": "sólo filas visibles; sin completar recorte"
+    }
+  ],
+  "formulas_archivo": "formulas.json",
+  "hipotesis_archivo": "hipotesis_apunte.csv",
+  "citas_incompletas_archivo": "valores_citados_no_tabla_completa.csv",
+  "observaciones_secundarias_archivo": "observaciones_apunte.csv",
+  "disponibilidad_archivo": "disponibilidad.csv",
+  "politica": {
+    "ediciones_separadas": true,
+    "fallback_edicion6_permitido": false,
+    "activar_por_defecto": false,
+    "datos_ausentes": "avisar y exigir selección manual explícita; no copiar edición6",
+    "csv_tablas": "Coeficientes publicados, no observaciones: no ajustar OLS sobre muestras sintéticas generadas de la ley",
+    "curvas": "Figura 3.1 ya tiene coeficientes exactos; no fabricar puntos de regresión"
+  },
+  "convenciones": {
+    "We": "Vacío del balance Raymer; Wcrew se añade aparte. No igualar directamente a OEW comercial con tripulación.",
+    "FPS": "W0 en lb, WS en psf, L en ft; hp/W0 en hp/lb; Vmax en kt",
+    "MKS": "W0 en kg, L en m para columnas publicadas a_mks",
+    "Mach": "Mmax en 6.1/5.3; captura 6.3 denomina M sin subíndice"
+  },
+  "advertencias": [
+    "Los modelos globales 3.1/6.1/6.2 preceden al layout; capturas recomiendan suma por componentes tras Dash One.",
+    "Apuntes usan M=.78 en ejemplo 6.1 aunque tabla exige Mmax y el propio ejercicio fija Mmax=.82; usar Mmax explícito.",
+    "Apunte aplica 0.866 a L/D obtenido con polar al W/S real; no implementar automáticamente ese doble ajuste.",
+    "AR efectivo con winglets no equivale al AR geométrico de planta.",
+    "Kvs=1.04 sólo para flecha variable, no simplemente para ala con flecha.",
+    "Factor de fuel 1.06 no debe duplicar reservas/inutilizable ya contabilizados.",
+    "Rangos numéricos de aplicabilidad por masa no publicados en capturas; extrapolar a familia VVIP requiere calibración.",
+    "Tabla 6.3 Homebuilt-Composite: C1=0.130 publicado genera longitud físicamente sospechosa (~2.43 ft a 1000 lb). Se conserva exacto y se solicita verificar errata, sin corrección inferida."
+  ],
+  "sha256_datos": {
+    "disponibilidad.csv": "efdcf673e4962c9a69c88b26569383e7c434659d4c54f428db37b45a4433f22f",
+    "formulas.json": "a05a926ee49ff4dd63a71b61fa1ecd57efbd5652ac32a683d18c29f28a5ed5c8",
+    "formulas_catalogo.csv": "29b70cfa82ebd85f19a4ad7ffbf86ff2a6e0bbce8ed4ca4aa215a0358fb7e3e1",
+    "hipotesis_apunte.csv": "95cd1e61db10709b05301d2f33ada89ce40148499fcd5fc07ebc19df0d938cfe",
+    "observaciones_apunte.csv": "1351c011cec75d8638badbe30c66d3dd5ba1cf94cd8c11e90a799ef26b6b4a33",
+    "tabla_3_1.csv": "7eff5a07e183478622d8ac77d49c445d7a7089226786f26f93eb07dafb59b167",
+    "tabla_5_3.csv": "115bfab58adb266cc8be0722ba536d02631c9be1c5b11046a3f8702e7ca96d4f",
+    "tabla_6_1.csv": "16840869ae8d5e1f4eb7c925b2fd9e11a5790d04bd8f98dd766365a7c09c9215",
+    "tabla_6_2.csv": "d722cf23a6953d3be149150f32be775bb5efdd9f0b31c320e70a030dbcc60b9f",
+    "tabla_6_3.csv": "1670785b7df27dd35f7432ddc095fd12a60e947933456d264dcff683a1162075",
+    "valores_citados_no_tabla_completa.csv": "e65f51235d79e2ecad8d05a3d0c862c7b4808c1dade9a44d9e944c1065c6ed4b"
+  }
+}

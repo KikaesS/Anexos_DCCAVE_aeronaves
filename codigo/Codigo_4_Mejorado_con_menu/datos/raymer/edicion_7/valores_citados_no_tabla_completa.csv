@@ -1,0 +1,20 @@
+﻿parametro;minimo;maximo;unidad;fuente_id;pagina_pdf;pagina_impresa;clasificacion;activar_automaticamente;nota
+KLD;15.5;15.5;1;apunte_7_v4;8;5;cita_secundaria_o_guia_del_apunte;False;cita Raymer 3.4.4, sin tabla/gráfico completos
+Cfe;0.0026;0.0026;1;apunte_7_v4;8;5;cita_secundaria_o_guia_del_apunte;False;cita tabla 12.3 sin captura ni edición independiente
+VH_transport;1.0;1.0;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;"valor citado de tabla 6.4; tabla completa ausente"
+VV_transport;0.09;0.09;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;"valor citado de tabla 6.4; tabla completa ausente"
+e_typical_transport;0.7;0.85;1;apunte_7_v4;11;8;cita_secundaria_o_guia_del_apunte;False;banda típica declarada en apunte
+fraction_start_taxi_takeoff;0.97;0.97;1;apunte_7_v4;6;3;cita_secundaria_o_guia_del_apunte;False;"cita tabla 3.2; tabla original no adjunta"
+fraction_climb_first_order;0.985;0.985;1;apunte_7_v4;6;3;cita_secundaria_o_guia_del_apunte;False;"cita tabla 3.2; tabla sin verificar"
+fraction_descent_landing;0.995;0.995;1;apunte_7_v4;6;3;cita_secundaria_o_guia_del_apunte;False;"cita tabla 3.2; tabla sin verificar"
+fraction_start_taxi_takeoff_range;0.97;0.99;1;apunte_7_v4;14;11;cita_secundaria_o_guia_del_apunte;False;rango citado sin tabla original
+fraction_descent_landing_range;0.99;0.995;1;apunte_7_v4;14;11;cita_secundaria_o_guia_del_apunte;False;rango citado sin tabla original
+aileron_area_over_wing;0.05;0.05;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;guía aproximada elegida por autor
+aileron_chord_fraction;0.15;0.25;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;guía aproximada citada por autor
+elevator_area_over_horizontal;0.25;0.25;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;"guía elegida por autor; no confundir fracciones de cuerda y envergadura"
+rudder_area_over_vertical;0.32;0.32;1;apunte_7_v4;18;15;cita_secundaria_o_guia_del_apunte;False;guía elegida por autor
+elevator_chord_fraction_range;0.25;0.35;1;apunte_7_v4;22;19;cita_secundaria_o_guia_del_apunte;False;cita tabla 6.5 sin captura
+elevator_span_fraction_range;0.8;1.0;1;apunte_7_v4;22;19;cita_secundaria_o_guia_del_apunte;False;supuesto/guía del apunte
+fuselage_fineness_guidance;7.0;9.0;1;apunte_7_v4;16;13;cita_secundaria_o_guia_del_apunte;False;banda óptima citada por autor, no regresión
+TSFC_cruise_example;0.5;0.5;1/h;apunte_7_v4;7;4;cita_secundaria_o_guia_del_apunte;False;"valor típico citado de tabla 3.3; no mapa de motor"
+TSFC_loiter_example;0.4;0.4;1/h;apunte_7_v4;8;5;cita_secundaria_o_guia_del_apunte;False;"valor elegido del ejercicio; no mapa de motor"

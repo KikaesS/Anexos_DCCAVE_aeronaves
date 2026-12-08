@@ -1,0 +1,222 @@
+{
+  "estado": "Exploración académica de equilibrio lateral limpio. No VMC ni ascenso OEI.",
+  "hipotesis": [
+    "Derivadas AVL de superficies sustentadoras: fuselaje y góndolas no incluidos.",
+    "M 0.85: modelo potencial lineal; no ondas de choque ni separación.",
+    "Retardo de estela epsilon_alpha=0.37; sensibilidad 0.25-0.55.",
+    "Inercias intermedias interpoladas; sensibilidad +/-20%.",
+    "Topes supuestos: elevador +/-25 grados, alerón +/-20, timón +/-30, beta +/-5.",
+    "Baja velocidad limpia; no valida configuración hipersustentada ni VMC certificada.",
+    "Sin modelo propulsivo de derivadas en velocidad: CT_u=Cm_u=0."
+  ],
+  "casos": [
+    {
+      "TAS_m_s": 90.0,
+      "eficacia_timon": 1.0,
+      "CL": 1.2247946813877046,
+      "alpha_deg": 14.25451,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.190898609591519,
+      "beta_deg": -4.361156035983107,
+      "da_deg": -14.145138990641103,
+      "dr_deg": 22.333872431797232,
+      "Cn_externo": 0.036005739607256934,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        -1.919653491664908e-19,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 0.6388439640168926,
+        "beta_max_deg": 9.361156035983107,
+        "da_min_deg": 5.854861009358897,
+        "da_max_deg": 34.1451389906411,
+        "dr_min_deg": 52.33387243179723,
+        "dr_max_deg": 7.666127568202768
+      }
+    },
+    {
+      "TAS_m_s": 90.0,
+      "eficacia_timon": 0.7,
+      "CL": 1.2247946813877046,
+      "alpha_deg": 14.25451,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.214654701267456,
+      "beta_deg": -4.993570225663086,
+      "da_deg": -16.240764102482498,
+      "dr_deg": 29.922842707956644,
+      "Cn_externo": 0.036005739607256934,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        3.395112909391655e-19,
+        6.938893903907228e-18
+      ],
+      "reservas": {
+        "beta_min_deg": 0.0064297743369143845,
+        "beta_max_deg": 9.993570225663085,
+        "da_min_deg": 3.7592358975175024,
+        "da_max_deg": 36.2407641024825,
+        "dr_min_deg": 59.92284270795665,
+        "dr_max_deg": 0.07715729204335631
+      }
+    },
+    {
+      "TAS_m_s": 100.0,
+      "eficacia_timon": 1.0,
+      "CL": 0.9920836919240407,
+      "alpha_deg": 10.69818,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.229232924436339,
+      "beta_deg": -3.613525902424151,
+      "da_deg": -10.97149532587477,
+      "dr_deg": 16.457242988812155,
+      "Cn_externo": 0.029164649081878116,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        2.8070900345712525e-19,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 1.386474097575849,
+        "beta_max_deg": 8.61352590242415,
+        "da_min_deg": 9.02850467412523,
+        "da_max_deg": 30.97149532587477,
+        "dr_min_deg": 46.457242988812155,
+        "dr_max_deg": 13.542757011187845
+      }
+    },
+    {
+      "TAS_m_s": 100.0,
+      "eficacia_timon": 0.7,
+      "CL": 0.9920836919240407,
+      "alpha_deg": 10.69818,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.262285061460197,
+      "beta_deg": -4.308304147840207,
+      "da_deg": -12.900337584862172,
+      "dr_deg": 21.69964977408283,
+      "Cn_externo": 0.029164649081878116,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        7.557147390111117e-20,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 0.6916958521597927,
+        "beta_max_deg": 9.308304147840207,
+        "da_min_deg": 7.0996624151378285,
+        "da_max_deg": 32.90033758486217,
+        "dr_min_deg": 51.69964977408283,
+        "dr_max_deg": 8.300350225917171
+      }
+    },
+    {
+      "TAS_m_s": 110.0,
+      "eficacia_timon": 1.0,
+      "CL": 0.8199038776231742,
+      "alpha_deg": 8.1272,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.241704573280378,
+      "beta_deg": -2.951300945872069,
+      "da_deg": -8.570046807251883,
+      "dr_deg": 12.855070210877876,
+      "Cn_externo": 0.0241030157701472,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        -5.568999994524002e-19,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 2.048699054127931,
+        "beta_max_deg": 7.9513009458720685,
+        "da_min_deg": 11.429953192748117,
+        "da_max_deg": 28.570046807251885,
+        "dr_min_deg": 42.85507021087788,
+        "dr_max_deg": 17.144929789122124
+      }
+    },
+    {
+      "TAS_m_s": 110.0,
+      "eficacia_timon": 0.7,
+      "CL": 0.8199038776231742,
+      "alpha_deg": 8.1272,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.294063240626162,
+      "beta_deg": -3.853302461048263,
+      "da_deg": -10.745292155534887,
+      "dr_deg": 16.239629532579126,
+      "Cn_externo": 0.0241030157701472,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        -6.3801205840547045e-18,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 1.146697538951737,
+        "beta_max_deg": 8.853302461048262,
+        "da_min_deg": 9.254707844465113,
+        "da_max_deg": 30.745292155534887,
+        "dr_min_deg": 46.23962953257913,
+        "dr_max_deg": 13.760370467420874
+      }
+    },
+    {
+      "TAS_m_s": 120.0,
+      "eficacia_timon": 1.0,
+      "CL": 0.6889470082805838,
+      "alpha_deg": 6.19714,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.2468355678725134,
+      "beta_deg": -2.4571374613384225,
+      "da_deg": -6.900586431803703,
+      "dr_deg": 10.350879647705595,
+      "Cn_externo": 0.02025322852908202,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        2.0189021801584395e-18,
+        3.469446951953614e-18
+      ],
+      "reservas": {
+        "beta_min_deg": 2.5428625386615775,
+        "beta_max_deg": 7.457137461338423,
+        "da_min_deg": 13.099413568196297,
+        "da_max_deg": 26.900586431803703,
+        "dr_min_deg": 40.3508796477056,
+        "dr_max_deg": 19.649120352294403
+      }
+    },
+    {
+      "TAS_m_s": 120.0,
+      "eficacia_timon": 0.7,
+      "CL": 0.6889470082805838,
+      "alpha_deg": 6.19714,
+      "soluble": true,
+      "cumple": true,
+      "bank_deg": -3.3033350704635387,
+      "beta_deg": -3.2724022646424293,
+      "da_deg": -8.650728638135071,
+      "dr_deg": 12.976092957202601,
+      "Cn_externo": 0.02025322852908202,
+      "residuo_CY_Cl_Cn": [
+        0.0,
+        1.5513916996264837e-18,
+        0.0
+      ],
+      "reservas": {
+        "beta_min_deg": 1.7275977353575707,
+        "beta_max_deg": 8.27240226464243,
+        "da_min_deg": 11.349271361864929,
+        "da_max_deg": 28.65072863813507,
+        "dr_min_deg": 42.9760929572026,
+        "dr_max_deg": 17.023907042797397
+      }
+    }
+  ]
+}

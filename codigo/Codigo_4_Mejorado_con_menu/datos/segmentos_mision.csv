@@ -1,0 +1,13 @@
+nombre;tipo;grupo;valor;altitud_m;mach;procedencia
+Despegue;fraccion;mision;0.997;0;;Hipótesis de combustible al soltar frenos
+Ascenso inicial;fraccion;mision;0.980;;;Hipótesis de misión no integrada
+Crucero 1;crucero;mision;0.40;11000;;Fracción del alcance requerido y altitud prescrita
+Ascenso al segundo nivel;fraccion;mision;0.998;;;Hipótesis de combustible del step climb
+Crucero 2;crucero;mision;0.35;12000;;Fracción del alcance requerido
+Ascenso al tercer nivel;fraccion;mision;0.998;;;Hipótesis de combustible del step climb
+Crucero 3;crucero;mision;0.25;12500;;Fracción del alcance requerido
+Descenso y aterrizaje destino;fraccion;mision;0.995;;;Hipótesis de misión no integrada
+Ascenso al alternativo;fraccion;reserva;0.994;;;Hipótesis de combustible del ascenso
+Alternativo;alternativo;reserva;1;6000;0.60;Alcance en requisitos.json
+Espera;espera;reserva;1;1500;0.42;Duración en requisitos.json
+Descenso y aterrizaje alternativo;fraccion;reserva;0.997;;;Hipótesis de combustible

@@ -1,0 +1,13 @@
+﻿nombre;tipo;grupo;valor;altitud_m;altitud_fin_m;mach;mach_fin;duracion_s;procedencia;configuracion;rating_motor
+Calentamiento y TO;fraccion;mision;0.97;0;;0.25;;;"Hipótesis documental start; sin trayectoria de pista";clean;max_continuo
+Ascenso inicial con flaps;ascenso;mision;;0;1500;0.25;0.4;;"Energía; configuración TO y rating TO declarados";to;takeoff
+Ascenso a FL350;ascenso;mision;;1500;10668;0.4;0.85;;"Energía disponible con motor sintético anclado; limpio/MCT";clean;max_continuo
+Ruta al destino;crucero;mision;1.0;10668;10668;0.85;0.85;;Alcance nominal5980nmi incluye transiciones;clean;max_continuo
+Descenso a destino;descenso;mision;;10668;0;0.85;0.25;1800;"Duración ilustrativa; drag de descenso se informa";clean;max_continuo
+Aterrizaje destino;fraccion;mision;0.995;0;;0.25;;;"Fracción de aterrizaje; rama de reservas conservadora a continuación";clean;max_continuo
+Ascenso de reserva;ascenso;reserva;;0;6000;0.25;0.6;;Perfil propuesto para reservas;clean;max_continuo
+Reserva temporal10pct;reserva_tiempo;reserva;0.1;6000;6000;0.6;0.6;;"10% de duración REAL al destino; consumo integrado";clean;max_continuo
+Vuelo alternativo;alternativo;reserva;;6000;6000;0.6;0.6;;320nmi;clean;max_continuo
+Descenso espera;descenso;reserva;;6000;457.2;0.6;0.25;1200;Duración ilustrativa;clean;max_continuo
+Espera1500ft;espera;reserva;;457.2;457.2;0.25;0.25;1800;30min;clean;max_continuo
+Aterrizaje reserva;fraccion;reserva;0.995;457.2;;0.25;;;Fracción documental;clean;max_continuo

@@ -1,0 +1,86 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 11278,
+  "scan_mode": "pilot",
+  "pilot_limit": 3,
+  "profile_names": "sc20610, sc20410, sc20714",
+  "comparison_mode": "target",
+  "cl_targets": {
+    "root": 0.9,
+    "kink": 0.7,
+    "tip": 0.3
+  },
+  "alpha_halfwidth_deg": 3,
+  "alpha_points": 13,
+  "timeout_seconds": 1200,
+  "conditions": [
+    {
+      "id": "crucero",
+      "label": "Crucero nominal",
+      "kind": "cruise",
+      "mach": 0.78,
+      "altitude_m": 11278,
+      "weight": 0.7,
+      "required": true
+    },
+    {
+      "id": "crucero_lento",
+      "label": "Crucero alternativo",
+      "kind": "cruise",
+      "mach": 0.75,
+      "altitude_m": 10668,
+      "weight": 0.3,
+      "required": true
+    },
+    {
+      "id": "baja_velocidad",
+      "label": "Perfil limpio a baja velocidad",
+      "kind": "low_speed",
+      "mach": 0.2,
+      "altitude_m": 0,
+      "alpha_halfwidth_deg": 6,
+      "alpha_points": 25,
+      "required": true
+    }
+  ],
+  "weights": {
+    "mission_cd": 70,
+    "low_speed_cl_max": 20,
+    "robustness": 10
+  },
+  "adaptive_sweep": {
+    "enabled": true,
+    "max_rounds": 2,
+    "expand_factor": 1.5,
+    "max_halfwidth_deg": 12,
+    "step_deg": 0.5,
+    "seek_peak": false
+  },
+  "section_constraints": {
+    "root": {
+      "min_thickness": 0.09
+    },
+    "tip": {
+      "min_thickness": 0.08
+    }
+  },
+  "ranking_constraints": {
+    "valid_fraction": {
+      "min": 0.8
+    }
+  },
+  "refinement": {
+    "enabled": true,
+    "top_n": 2,
+    "alpha_step_deg": 0.25,
+    "mset_n": 200,
+    "n_crit_values": [
+      9,
+      7
+    ],
+    "relative_tolerance": 0.05
+  },
+  "_note": "Configuración ilustrativa. El caso de baja velocidad es del perfil limpio; no incluye automáticamente flaps de aterrizaje. Si falta un pico numérico encerrado en una condición requerida, low_speed_cl_max queda sin dato y no se clasifica con ese criterio."
+}

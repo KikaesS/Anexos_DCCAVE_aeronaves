@@ -1,0 +1,1004 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proyecto DMCVA_MENU v1",
+  "description": "Contrato estructural del menú. El programa comprueba además rutas existentes, dependencias históricas, misión y dominio físico. Este archivo no se usa para ejecutar código.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "formato": {
+      "const": "DMCVA_MENU"
+    },
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "descripcion": {
+      "type": "string"
+    },
+    "plantilla": {
+      "type": "string"
+    },
+    "creado": {
+      "type": "string"
+    },
+    "actualizado": {
+      "type": "string"
+    },
+    "configuracion": {
+      "type": "object",
+      "properties": {
+        "masas": {
+          "type": "object",
+          "properties": {
+            "archivo_payload": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            },
+            "archivo_inventario_vvip": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            },
+            "archivo_reparto_vacio": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            }
+          }
+        },
+        "mision": {
+          "type": "object",
+          "properties": {
+            "archivo_segmentos": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            }
+          }
+        },
+        "aerodinamica": {
+          "type": "object"
+        },
+        "propulsion": {
+          "type": "object",
+          "properties": {
+            "archivo_mapa_motor": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            }
+          }
+        },
+        "aeropuerto": {
+          "type": "object"
+        },
+        "ascenso": {
+          "type": "object"
+        },
+        "geometria": {
+          "type": "object",
+          "properties": {
+            "archivo_zonas_cabina": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            }
+          }
+        },
+        "combustible": {
+          "type": "object"
+        },
+        "estabilidad": {
+          "type": "object"
+        },
+        "seleccion": {
+          "type": "object"
+        },
+        "solver": {
+          "type": "object"
+        },
+        "sensibilidad": {
+          "type": "object"
+        },
+        "control": {
+          "type": "object"
+        },
+        "reabastecimiento": {
+          "type": "object"
+        },
+        "maniobras": {
+          "type": "object"
+        },
+        "analisis": {
+          "type": "object"
+        },
+        "calidad_datos": {
+          "type": "object"
+        },
+        "oei_ruta": {
+          "type": "object"
+        },
+        "analisis_adicionales": {
+          "type": "object"
+        },
+        "primer_orden": {
+          "type": "object"
+        },
+        "initial_sizing": {
+          "type": "object"
+        },
+        "zara": {
+          "type": "object"
+        },
+        "estimaciones": {
+          "type": "object",
+          "properties": {
+            "archivo": {
+              "type": "string",
+              "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+              "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+            }
+          }
+        },
+        "archivo_modelo_componentes": {
+          "type": "string",
+          "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+          "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+        },
+        "academicos": {
+          "type": "object",
+          "properties": {
+            "ala_multitramo": {
+              "type": "array",
+              "description": "Geometría de ala por paneles. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "pendiente_ala": {
+              "type": "object",
+              "description": "Pendiente de sustentación DATCOM. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "perfil_naca4": {
+              "type": "object",
+              "description": "Coordenadas de perfil NACA 4. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "lifting_line": {
+              "type": "object",
+              "description": "Línea sustentadora de Prandtl. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "cargas_ala": {
+              "type": "object",
+              "description": "Cargas elípticas del ala. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "aleron": {
+              "type": "object",
+              "description": "Alerón DATCOM y velocidad de alabeo. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "aeroelasticidad": {
+              "type": "object",
+              "description": "Modelo aeroelástico del alerón. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "scissors": {
+              "type": "object",
+              "description": "Diagrama scissors longitudinal. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "vtp": {
+              "type": "object",
+              "description": "Contribución de la cola vertical. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "trim_lateral": {
+              "type": "object",
+              "description": "Equilibrio lateral con banco prescrito. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "viento_cruzado": {
+              "type": "object",
+              "description": "Equilibrio con viento cruzado. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "cabina": {
+              "type": "object",
+              "description": "Geometría LOPA de cabina. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "tren": {
+              "type": "object",
+              "description": "Reacciones y estabilidad del tren. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "estructura_1d": {
+              "type": "object",
+              "description": "Viga FEM 1D empotrada libre. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "dinamica": {
+              "type": "array",
+              "description": "Modos de una matriz de estado. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "sistemas": {
+              "type": "object",
+              "description": "Balance eléctrico, calor y agua. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "costes": {
+              "type": "object",
+              "description": "Costes por partidas y programa. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            },
+            "polar_externa": {
+              "type": "object",
+              "description": "Importar polar de ensayo o CFD externo. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave."
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "masas",
+        "mision",
+        "aerodinamica",
+        "propulsion",
+        "solver"
+      ],
+      "not": {
+        "required": [
+          "carpeta_base_datos"
+        ]
+      },
+      "additionalProperties": true
+    },
+    "estimaciones": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "integer"
+        },
+        "activo": {
+          "type": "boolean"
+        },
+        "edicion": {
+          "enum": [
+            "edicion_6",
+            "edicion_7"
+          ]
+        },
+        "clase": {
+          "type": "string"
+        },
+        "permitir_mezcla_ediciones": {
+          "type": "boolean"
+        },
+        "permitir_fuera_dominio": {
+          "type": "boolean"
+        },
+        "estrategia_aerodinamica": {
+          "enum": [
+            "por_parametro",
+            "actual",
+            "raymer_cfe",
+            "raymer_ld",
+            "raymer_first_order"
+          ]
+        },
+        "origen_swet_s": {
+          "enum": [
+            "seleccion",
+            "geometria_actual"
+          ]
+        },
+        "entradas": {
+          "type": "object"
+        },
+        "parametros": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "aerodinamica.ar",
+              "aerodinamica.e",
+              "aerodinamica.swet_s",
+              "aerodinamica.cfe",
+              "aerodinamica.k_ld",
+              "aerodinamica.ld_max",
+              "aerodinamica.cd0",
+              "geometria.taper",
+              "geometria.espesor_relativo",
+              "geometria.flecha_cuarto_cuerda_deg",
+              "geometria.longitud_fuselaje_m",
+              "geometria.vh",
+              "geometria.vv",
+              "geometria.ar_horizontal",
+              "geometria.ar_vertical",
+              "geometria.taper_horizontal",
+              "geometria.taper_vertical",
+              "seleccion.tw_min",
+              "seleccion.ws_objetivo_n_m2",
+              "masas.fraccion_vacio",
+              "masas.vacio_sin_crew_kg",
+              "propulsion.tsfc_crucero_h_inv",
+              "aerodinamica.cd0_to",
+              "aerodinamica.cd0_landing",
+              "aerodinamica.cd0_approach",
+              "aerodinamica.clmax_clean",
+              "aerodinamica.clmax_to",
+              "aerodinamica.clmax_landing",
+              "aerodinamica.clmax_approach",
+              "aerodinamica.factor_forma_ala",
+              "aerodinamica.factor_forma_fuselaje",
+              "aerodinamica.factor_forma_nacela"
+            ]
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "modo": {
+                "enum": [
+                  "modelo_actual",
+                  "manual",
+                  "historico"
+                ]
+              },
+              "valor": {
+                "type": "number"
+              },
+              "correlacion": {
+                "type": "string"
+              },
+              "edicion": {
+                "enum": [
+                  "edicion_6",
+                  "edicion_7"
+                ]
+              },
+              "clase": {
+                "type": "string"
+              },
+              "posicion_rango": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "entradas": {
+                "type": "object"
+              },
+              "_ayuda": {
+                "type": [
+                  "string",
+                  "object"
+                ]
+              }
+            },
+            "additionalProperties": true,
+            "allOf": [
+              {
+                "if": {
+                  "type": "object",
+                  "properties": {
+                    "modo": {
+                      "const": "manual"
+                    }
+                  },
+                  "required": [
+                    "modo"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "valor"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "type": "object",
+                  "properties": {
+                    "modo": {
+                      "const": "historico"
+                    }
+                  },
+                  "required": [
+                    "modo"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "correlacion"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "componentes": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "ala",
+              "fuselaje",
+              "cola_horizontal",
+              "cola_vertical",
+              "tren_principal",
+              "tren_morro"
+            ]
+          },
+          "additionalProperties": {
+            "type": "object"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "mision_tramos": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "valor": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "altitud_m": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "altitud_fin_m": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "mach": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "mach_fin": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "duracion_s": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "motores_operativos": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "fraccion_empuje": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "tasa_transferencia_kg_s": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "eficiencia_transferencia": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "combustible_objetivo_bruto_kg": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "reserva_min_precontacto_kg": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Número SI o celda CSV vacía. El dominio se valida en el programa."
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tipo": {
+            "enum": [
+              "fraccion",
+              "ascenso",
+              "crucero",
+              "step_climb",
+              "descenso",
+              "trayectoria",
+              "alternativo",
+              "espera",
+              "reserva_tiempo",
+              "reabastecimiento"
+            ]
+          },
+          "grupo": {
+            "enum": [
+              "mision",
+              "reserva"
+            ]
+          },
+          "procedencia": {
+            "type": "string"
+          },
+          "configuracion": {
+            "type": "string"
+          },
+          "rating_motor": {
+            "type": "string"
+          },
+          "contacto_exitoso": {
+            "type": [
+              "string",
+              "boolean",
+              "number"
+            ]
+          }
+        },
+        "required": [
+          "nombre",
+          "tipo",
+          "grupo"
+        ],
+        "additionalProperties": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "ejecucion": {
+      "type": "object",
+      "properties": {
+        "etapa": {
+          "enum": [
+            "first_order",
+            "initial_sizing",
+            "integrado"
+          ]
+        },
+        "modo": {
+          "enum": [
+            "dimensionar",
+            "verificar_aeronave"
+          ]
+        },
+        "perfil_estimacion": {
+          "enum": [
+            "conservar",
+            "manual",
+            "historico_6",
+            "historico_7",
+            "componentes"
+          ]
+        },
+        "md2": {
+          "enum": [
+            "no",
+            "documento",
+            "polar",
+            "ambos"
+          ]
+        },
+        "omitir_contacto": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "graficos": {
+          "type": "boolean"
+        },
+        "sensibilidad": {
+          "type": "boolean"
+        },
+        "analisis_adicionales": {
+          "type": "boolean"
+        },
+        "auditar_historicos": {
+          "type": "boolean"
+        },
+        "validacion_estricta": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "etapa",
+        "modo",
+        "perfil_estimacion",
+        "md2",
+        "omitir_contacto",
+        "graficos",
+        "sensibilidad",
+        "analisis_adicionales",
+        "auditar_historicos",
+        "validacion_estricta"
+      ],
+      "additionalProperties": false
+    },
+    "comparacion": {
+      "type": "object",
+      "properties": {
+        "excel": {
+          "type": "string",
+          "pattern": "^(?:$|datos/(?!\\.\\.(?:/|$))(?!.*\\/\\.\\.(?:/|$))[^:\\\\]+|asset:[^/\\\\:]+)$",
+          "description": "Ruta relativa de datos/ o asset:nombre. El menú verifica existencia y permanencia dentro de la carpeta."
+        },
+        "referencia_real": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "archivos": {
+      "type": "object",
+      "maxProperties": 50,
+      "propertyNames": {
+        "pattern": "^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ][a-zA-Z0-9áéíóúÁÉÍÓÚñÑ _.-]{0,119}$"
+      },
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "tipo": {
+                "const": "csv"
+              },
+              "contenido": {
+                "type": "string",
+                "maxLength": 4194304
+              }
+            },
+            "required": [
+              "tipo",
+              "contenido"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tipo": {
+                "const": "json"
+              },
+              "contenido": {
+                "type": [
+                  "string",
+                  "object",
+                  "array"
+                ],
+                "maxLength": 4194304
+              }
+            },
+            "required": [
+              "tipo",
+              "contenido"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tipo": {
+                "const": "xlsx"
+              },
+              "base64": {
+                "type": "string",
+                "contentEncoding": "base64"
+              }
+            },
+            "required": [
+              "tipo",
+              "base64"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "referencias_reales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "nombre": {
+            "type": "string"
+          },
+          "fuente": {
+            "type": [
+              "string",
+              "array",
+              "object"
+            ]
+          },
+          "condiciones": {
+            "type": [
+              "string",
+              "object"
+            ]
+          },
+          "datos": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "roles": {
+            "type": "object"
+          },
+          "nota": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "datos"
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "formato",
+    "version",
+    "id",
+    "nombre",
+    "configuracion",
+    "estimaciones",
+    "mision_tramos",
+    "ejecucion",
+    "comparacion",
+    "archivos",
+    "referencias_reales"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "md2": {
+                "enum": [
+                  "documento",
+                  "polar",
+                  "ambos"
+                ]
+              }
+            },
+            "required": [
+              "md2"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "etapa": {
+                "const": "initial_sizing"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "modo": {
+                "const": "verificar_aeronave"
+              }
+            },
+            "required": [
+              "modo"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "etapa": {
+                "const": "integrado"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "etapa": {
+                "const": "first_order"
+              }
+            },
+            "required": [
+              "etapa"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "perfil_estimacion": {
+                "not": {
+                  "const": "componentes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "etapa": {
+                "enum": [
+                  "first_order",
+                  "initial_sizing"
+                ]
+              }
+            },
+            "required": [
+              "etapa"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "sensibilidad": {
+                "const": false
+              },
+              "analisis_adicionales": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "md2": {
+                "const": "no"
+              }
+            },
+            "required": [
+              "md2"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "omitir_contacto": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "ejecucion": {
+            "type": "object",
+            "properties": {
+              "etapa": {
+                "enum": [
+                  "first_order",
+                  "initial_sizing"
+                ]
+              }
+            },
+            "required": [
+              "etapa"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "mision_tramos": {
+            "not": {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "tipo": {
+                    "const": "reabastecimiento"
+                  }
+                },
+                "required": [
+                  "tipo"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

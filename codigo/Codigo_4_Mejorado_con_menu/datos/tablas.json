@@ -1,0 +1,50 @@
+{
+  "agrupar_por_subfamilia": true,
+  "regresiones": {
+    "oew": {
+      "modo": "ajustar_csv",
+      "columna_y": "oew_kg",
+      "x_ref": 400000,
+      "a": 192000,
+      "b": 0.94,
+      "fuente_coeficientes": "Alternativa ilustrativa: 0.48 a 400 t y exponente de masa 0.94. Hipótesis; no tabla publicada de Raymer."
+    },
+    "longitud": {
+      "modo": "ajustar_csv",
+      "columna_y": "longitud_m",
+      "x_ref": 400000,
+      "a": 74,
+      "b": 0.3,
+      "fuente_coeficientes": "Alternativa ilustrativa editable; no se usa para imponer longitud de cabina."
+    }
+  },
+  "gradientes_oei": {
+    "2": {
+      "segundo": 0.024,
+      "final": 0.012,
+      "aproximacion": 0.021
+    },
+    "3": {
+      "segundo": 0.027,
+      "final": 0.015,
+      "aproximacion": 0.024
+    },
+    "4": {
+      "segundo": 0.03,
+      "final": 0.017,
+      "aproximacion": 0.027
+    }
+  },
+  "fuente_gradientes": "14 CFR 25.121(b)(c)(d), eCFR consultado 2026-10-12, texto actualizado a 2026-10-08. Se incluye PDF oficial edición anual 2025; los gradientes coinciden.",
+  "benchmark_747_8": {
+    "mtow_kg": 447695,
+    "oew_kg": 220128,
+    "mlw_kg": 312071,
+    "longitud_m": 76.25,
+    "envergadura_m": 68.4,
+    "combustible_util_kg": 191603,
+    "combustible_util_m3": 238.609,
+    "fuente": "Boeing D6-58326-3 Rev E enero 2026, páginas PDF 14 (masas/fuel) y 16 (dimensiones). OEW estimado y dependiente de configuración."
+  },
+  "nota": "Los coeficientes ajustados se guardan en resultados; no sobrescriben estas entradas. El benchmark contiene datos presentes en la base de entrenamiento y no es validación independiente."
+}

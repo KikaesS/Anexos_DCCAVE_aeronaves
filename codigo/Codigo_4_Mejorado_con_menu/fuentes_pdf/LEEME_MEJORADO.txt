@@ -1,0 +1,4 @@
+Copias de consulta de las fuentes aportadas y documentos empleados por el núcleo heredado.
+No se ha modificado el original de ninguna fuente. Los manifiestos anteriores describen
+su procedencia. REFERENCIAS_DE_ENTREGA.json identifica las copias aportadas para esta ampliación.
+La presencia de un documento no implica implementación de todas sus fórmulas.

@@ -1,0 +1,14 @@
+﻿parametro;valor;unidad;fuente_id;pagina_pdf;pagina_impresa;clasificacion;activar_automaticamente;nota
+AR;9.5;1;apunte_7_v4;8;5;hipotesis_ejercicio;False;"supuesto explícito; no nube histórica de Raymer"
+Swet_S;6.0;1;apunte_7_v4;8;5;hipotesis_ejercicio;False;"supuesto del ejercicio; no curva digitalizada"
+taper;0.24;1;apunte_7_v4;12;9;hipotesis_ejercicio;False;elección geométrica del ejercicio
+sweep_quarter_chord_deg;25;deg;apunte_7_v4;11;8;hipotesis_ejercicio;False;supuesto del ejemplo, no ley estadística
+CLmax_landing;2.8;1;apunte_7_v4;10;7;hipotesis_ejercicio;False;"supuesto; fuente del ejemplo no valida dispositivo"
+WS_design_mass;600;kg/m²;apunte_7_v4;11;8;hipotesis_ejercicio;False;decisión de proyecto, no ajuste Raymer
+TW_design;0.3;1;apunte_7_v4;12;9;hipotesis_ejercicio;False;selección del proyecto tras OEI, distinta de tabla 5.3
+tail_arm_over_length;0.5;1;apunte_7_v4;18;15;hipotesis_ejercicio;False;supuesto de posición cola
+fuselage_diameter;3.95;m;apunte_7_v4;16;13;hipotesis_ejercicio;False;decisión cabina/bodega
+Mcruise_example;0.78;1;apunte_7_v4;7;4;hipotesis_ejercicio;False;requisito del ejercicio
+Mmax_example;0.82;1;apunte_7_v4;12;9;hipotesis_ejercicio;False;"máximo del ejercicio; no sustituir por Mcruise en 6.1"
+crew_per_person;95;kg;apunte_7_v4;6;3;hipotesis_ejercicio;False;masa elegida por autor
+passenger_plus_baggage;100;kg;apunte_7_v4;6;3;hipotesis_ejercicio;False;masa de diseño

@@ -1,0 +1,161 @@
+INSTRUCCIONES PARA LOS DATOS DE CÓDIGO 4 MEJORADO
+======================================
+
+Guía general: ../COMO_USAR_CODIGO_4_MEJORADO.txt
+
+NUEVO: main.py usa por defecto casos_zara/initial_calibrado.json. Los archivos
+de casos_zara guardan las reproducciones del informe; ejemplos/ contiene
+requisitos parciales, selectores, edición7 completada y un perfil integrado.
+requisitos.json conserva la base heredada para compatibilidad con las API.
+La ventana Cargar_requisitos_y_calcular.bat permite seleccionar cualquiera.
+No presuponga que cambiar esta base heredada cambia el caso Zara seleccionado.
+
+Para definir un caso no hace falta editar las ecuaciones Python. Mantenga las
+unidades de cada columna y cambie una hipótesis importante cada vez.
+
+1. ARCHIVOS QUE SE UTILIZAN
+
+requisitos.json
+  Misión, masas resumidas, geometría, aeropuertos, restricciones y opciones del
+  solucionador. Las notas _ayuda explican cada bloque; no son datos calculados.
+  Los campos numéricos originales siguen siendo necesarios aunque se use Raymer.
+
+opciones_estimacion.json
+  Selección por parámetro: modo=modelo_actual, manual o historico.
+  Preferiblemente editar con Configurar_parametros.bat desde la carpeta raíz.
+  Las unidades y las ayudas aparecen en cada selector. Un valor manual inactivo
+  no se aplica. Cambiar sólo edicion no activa todos los métodos históricos.
+  No añada _ayuda como nueva entrada de parametros ni componentes; sólo dentro
+  de un selector existente o en la raíz. No introduzca notas dentro de entradas.
+
+carga_pago.csv
+  grupo; cantidad; masa_unitaria_kg; x_fraccion_lf; procedencia
+  Masa por fila = cantidad * masa_unitaria_kg; posición en fracción de longitud
+  de fuselaje. Su suma sustituye masas.payload_kg si el JSON apunta a este CSV.
+  La tripulación se calcula aparte. El caso inicial tiene 88 pasajeros para
+  100 ocupantes totales y 12 tripulantes; el total no crea filas automáticamente.
+
+inventario_vvip.csv
+  grupo; partida; masa_kg; x_fraccion_lf; procedencia
+  partida debe coincidir con interior_vvip_adicional_kg,
+  sistemas_adicionales_kg o redundancia_adicional_kg. Las sumas sustituyen esos
+  tres valores del JSON cuando se indica este archivo.
+  Son incrementos netos sobre el avión de referencia. Si hay contactos, el
+  programa suma además masa_sistema_kg del receptor: no la duplique aquí.
+
+zonas_cabina.csv
+  zona; longitud_m; procedencia
+  La suma se combina con nariz y cono de cola como longitud mínima de fuselaje.
+  No demuestra por sí sola que quepan asientos, evacuación o instalaciones.
+
+modelo_componentes.json
+  Ancla de referencia, fracciones y exponentes de pesos, estaciones de CG,
+  geometría auxiliar, resistencia y dispositivos hipersustentadores.
+  Revise la procedencia de cada hipótesis antes de trasladarla a otro avión.
+  Las fracciones vacías de referencia deben mantener el reparto normalizado.
+  No introduzca notas dentro de exponentes ni de otras estructuras numéricas.
+
+mapa_motor.csv
+  altitud_m; mach; alpha; tsfc_h_inv
+  alpha es empuje relativo NETO instalado frente a la referencia estática al
+  nivel del mar. TSFC está normalizado en 1/h, no en kg/(N h).
+  Conserve una malla completa de altitud/Mach y sin filas duplicadas.
+  No se extrapola fuera de la malla. El mapa inicial es una hipótesis sintética.
+  Todas las columnas se convierten a números: no añada una columna de notas.
+
+segmentos_mision_refuelling.csv
+  Perfil activo inicial; el archivo real lo decide mision.archivo_segmentos.
+  Consulte el apartado 2 antes de añadir o cambiar tramos.
+
+analogos.csv y tablas.json
+  Datos y ajustes históricos del modelo previo: regresiones de masa vacía y
+  longitud frente a MTOW, además de otros parámetros de referencia.
+  Los demás campos de analogos.csv no son todos regresores del programa.
+  Respete familias, procedencia y filas activas al revisar las regresiones.
+  No añada una entrada de ayuda como si fuera un modelo en tablas.regresiones.
+
+reparto_vacio.csv
+  Reparto ilustrativo del modelo legado. Se lee al cargar; no sustituye los
+  componentes del método integrado ni define por sí solo un peso estructural.
+
+raymer/
+  Catálogo y tablas/gráficas digitalizadas, separados por edicion_6 y edicion_7.
+  Son fuentes de los métodos, no requisitos del avión. Conserve su procedencia
+  y no mezcle coeficientes de ediciones. Una tabla modificada es una variante
+  del usuario; los hashes originales ya no describirán esa modificación.
+
+ejemplos/
+  Casos alternativos. Editarlos no cambia el caso nominal del doble clic.
+  Para utilizarlos hay que seleccionar explícitamente --config en consola.
+
+fuentes.json y ../fuentes_pdf/
+  Bibliografía y trazabilidad. No son un mapa real de motor ni fijan por sí
+  mismos los requisitos físicos. ../datos_origen/ contiene el Excel de contraste;
+  editar el Excel no actualiza automáticamente los JSON ni los CSV de entrada.
+
+2. COLUMNAS DEL PERFIL DE MISIÓN
+
+Conserve exactamente los encabezados existentes y el separador punto y coma.
+Las reservas (grupo=reserva) deben ir después de los tramos de grupo=mision.
+El primer tramo debe ser tipo=fraccion: valor es la fracción de masa retenida,
+por ejemplo 0.997. Es un número, no una palabra como "alcance".
+
+nombre
+  Identificador del tramo; use nombres distintos para los contactos.
+tipo
+  Use los tipos ya implementados, como fraccion, ascenso, descenso, crucero,
+  alternativo, espera y reabastecimiento. Copie una fila existente compatible.
+grupo
+  mision o reserva.
+valor
+  En fraccion: razón de masa final/inicial. En crucero: fracción de alcance_nmi;
+  todas las filas de crucero del perfil deben sumar 1. En espera, alternativo y
+  contacto no sustituye las columnas de duración, alcance ni transferencia.
+altitud_m y mach
+  Condiciones del tramo. Las cifras explícitas prevalecen sobre valores por
+  defecto. Mantenga continuidad con el final del tramo anterior.
+duracion_s
+  Tiempo en segundos para trayectorias, espera o contacto. El crucero utiliza
+  distancia y no esta duración. La espera usa este tiempo o espera_min del JSON.
+altitud_fin_m y mach_fin
+  Estado final de la trayectoria. Un ascenso debe aumentar altitud; un descenso
+  debe reducirla. Para cambiar de nivel o Mach, prescriba una transición.
+tasa_transferencia_kg_s
+  Caudal bruto del cisterna durante un contacto; use kg/s, no kg/min.
+eficiencia_transferencia
+  Fracción neta recibida, mayor que 0 y menor o igual que 1.
+combustible_objetivo_bruto_kg
+  Objetivo bruto, como máximo caudal * duración. Si no se prescribe, el programa
+  utiliza ese producto como objetivo. Ejemplo: 30 kg/s * 900 s = 27000 kg brutos;
+  con eficiencia 0.98 llegan 26460 kg antes de descontar el consumo del avión.
+reserva_min_precontacto_kg
+  Mínimo de combustible antes del contacto; el valor explícito de la fila tiene
+  prioridad sobre el valor general si se define uno. No es combustible añadido.
+contacto_exitoso
+  1 indica transferencia. 0, false, no o fallo impiden transferir combustible;
+  el tiempo del contacto y su consumo siguen presentes.
+procedencia
+  Documente hipótesis o fuente sólo en las columnas de texto existentes.
+
+Puede incluir varios contactos separados por tramos de vuelo. Compruebe tiempo,
+estado de entrada/salida, masa máxima, volumen de depósitos y combustible antes
+de cada contacto. El modelo no calcula la disponibilidad real del cisterna.
+
+Cada fila alternativo consume el alcance alternativo_nmi completo; no lo reparta
+duplicando filas. reserva_final_kg queda después de consumir reservas explícitas.
+alcance_nmi es sólo crucero; alcance horizontal total suma también otros tramos
+y no equivale a distancia geográfica origen-destino.
+
+3. REGLAS DE EDICIÓN
+
+JSON: UTF-8, comillas dobles, punto decimal y sin coma final. No use comentarios
+#, // ni /* */. Conserve las ayudas sólo en los lugares previstos; no ponga
+texto en listas numéricas, exponentes, pares de curvas o entradas de fórmulas.
+
+CSV: use ; y punto decimal. No añada filas #, títulos adicionales ni columnas
+que no contemple el lector. Si usa Excel para editarlos, revise el texto guardado
+para comprobar separadores, números y codificación.
+
+Antes de cambiar datos, conserve una copia del caso. Para conservar resultados
+de alternativas use carpetas distintas con --salida. Los informes antiguos no
+se actualizan por editar entradas; hay que ejecutar el cálculo de nuevo.

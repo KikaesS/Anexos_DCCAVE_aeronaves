@@ -1,0 +1,12 @@
+{
+  "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\codigo\\codigo_5\\ecuaciones\\raymer.py",
+  "sha256_origen": "5636872410dded7af8520a1c5b4354a3fa2b92bee1fcb2975dcccce491500d92",
+  "archivo_propuesto": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\verificacion_bloques51\\correcciones\\raymer.py",
+  "sha256_propuesto": "8a06e0d898308d2c37fde63471ce2c83015711af4139e9ee64f4bc99fc6ed8df",
+  "cambio": "Conservar solo incluir_onda_modelo_actual si estaba presente; ausente sigue ausente. No cambia la polar ni la tabla de onda ni el default.",
+  "estrategias": [
+    "raymer_first_order",
+    "raymer_cfe",
+    "raymer_ld"
+  ]
+}

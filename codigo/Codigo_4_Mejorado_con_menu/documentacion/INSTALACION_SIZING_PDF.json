@@ -1,0 +1,623 @@
+{
+  "fecha": "2026-10-20T21:24:59.936057",
+  "respaldo": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\codigo\\Codigo_4_Mejorado_con_menu\\respaldos\\revision_sizing_20261020_212459",
+  "archivos": [
+    {
+      "ruta": "COMO_USAR_MENU.txt",
+      "sha256": "7f006d190db8ecdbeeaa0b5a9569a493d351505ec4348fafd913f78781a29d3c",
+      "sha256_previo_instalado": "57d1f1c8cc634c616e833e2a6c190e8a555af71fe99b41f5e21712840031dbc1"
+    },
+    {
+      "ruta": "INICIO.html",
+      "sha256": "9f4e4625434f400e8354fea558704e651f3733b17dc5e54a1282c8ecb1d83e5a",
+      "sha256_previo_instalado": "8dce3c57703e5837bca7963c9585ff5a4185ef8deaa6f6bf61c5114dd06b033f"
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/LEEME.md",
+      "sha256": "b1e60aade1b3cb46ab72555d6bd48951cf334776caef60682da3b411aa2dbb7f",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/opciones_pdf1_motor_fijo.json",
+      "sha256": "3bd5ddf15a49bd72534f07dcf4de09e397eb74001cc9b50699e446330db3f2df",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/opciones_pdf2_first_order.json",
+      "sha256": "e6336d0cd8f920e3c99f39d01dfa30482ae8330c76280aa479b7ab1a4370cb4a",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/opciones_pdf2_first_order_refinado.json",
+      "sha256": "56e96bd9650c7c33d57f561b5c955e89aa195d67789a5d3009b8dd6b3518cf58",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/opciones_pdf2_initial.json",
+      "sha256": "42e1edad821eaff912976ab0b35e14ca27aecc545a6a3e17aeed7bed2dd33537",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/pdf1_v4b_motor_fijo.json",
+      "sha256": "f6b76f2baa635c9bd344a2c5b66bbd7fcbfa5d763fe9411105b0329d4364f747",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/pdf2_raymer_v4_first_order.json",
+      "sha256": "3e7099915ecf5e8e9ecb4a55a84560405901a2e4bdd49c3e11c114141dfae347",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/pdf2_raymer_v4_first_order_refinado.json",
+      "sha256": "a946a9a7eef33b9eeadebe1d591185f00b2beabd11d0135197216ce6748981d0",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/pdf2_raymer_v4_initial.json",
+      "sha256": "ef8774631e1621c12d98dc3294a33d727da1c7217aebcdca1aeaa65492e09621",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/segmentos_compatibilidad.csv",
+      "sha256": "9b685115bcc5e74044c41e58d9356b5e60d7f0b1b5e93da4ccbcebdfb0700b54",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/casos_pdf_sizing/zonas_cabina_pdf2.csv",
+      "sha256": "7feb347eb53d51281e83dfa4045f08ff9b76c3a145dd50989b25c4b4fa7dd290",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/menu/ejemplo_pdf1_motor_fijo.json",
+      "sha256": "1d41bd37ee9d556553e9418ed825fc015ccb26b57e8cebd436471ed705df5752",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "datos/menu/ejemplo_pdf2_sizing.json",
+      "sha256": "c004c4bcfb290b5c9e39d1d925d9f167596ef30381bfaffc72b1ff68a2f37cc3",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/GUIA_ENTRADAS_FUNCIONES.md",
+      "sha256": "8f01abdfac1b19bed18a19c81adad858ffaf32ac839982e07f75be1b7780464b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/MATRIZ_ENTRADAS_FUNCIONES.json",
+      "sha256": "3977f572f072301b6f0808188e07937618b9bb8eba7fd30d1c18ff383af77a03",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/REVISION_SIZING_PDF.md",
+      "sha256": "2eff18b6076b7bcc129c4916a9eae43302c8843fdbdfe87cdaaa3dbb5749eccd",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/VALIDACION_MENU_ENTRADAS.json",
+      "sha256": "2feb0e120eb6acb87662c0b2f9461389364813b86e5f6d51acadc65138e99d60",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/VALIDACION_SIZING_PDF.json",
+      "sha256": "4cb150735b0812027888211d6b7fcf784c9d16574af3f4c0e923aa509ac6d43e",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/VALIDACION_SIZING_PRUEBAS.txt",
+      "sha256": "2107c41b30a4f4dfe226c7a8b65692de2c3286864e112b92212099764a0fda5a",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/VALIDACION_SIZING_UI.txt",
+      "sha256": "54b52568ab07108cd61a7df254d3fb40c1a4113be569997a901cf740dc4e350c",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "documentacion/VALIDACION_UI_ENTRADAS.json",
+      "sha256": "af22358a96d373bc156b96051db6fe3cca86d792a8441a599a96d3c9eaf0554f",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "ecuaciones/academicos_mejorado.py",
+      "sha256": "0286d85e5ec9d17fdb78d5494bf9f59aa16d224896d9f1fd11cb30077aabe0de",
+      "sha256_previo_instalado": "6ed3f4769138b2781cf43464ed583c034aa6f34805f7afb343fafc1e6cd96698"
+    },
+    {
+      "ruta": "ecuaciones/control.py",
+      "sha256": "e4bd05f4035204146b7ca526610b8e28a9f5154c400b578841b2e972aa3b2051",
+      "sha256_previo_instalado": "325feabb333023a8675b4d8a8df77596d55d597e964e56e6507de2088c311c82"
+    },
+    {
+      "ruta": "ecuaciones/dimensionamiento_pdf.py",
+      "sha256": "f2c7ccf4c0b5f54d2049b4e7b90f32428b74d798c5888212f1d45fd4d8d30d41",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "ecuaciones/estabilidad.py",
+      "sha256": "282478df28e584eb0a80e2b66aa9b35711fd46187ee9a0580f768a8c739d17a3",
+      "sha256_previo_instalado": "11441a54f9ea49097cfb222ef3c293a63e1b9f25c9c36fd1cfe11e8fb97d5e7e"
+    },
+    {
+      "ruta": "ecuaciones/geometria.py",
+      "sha256": "6a9875c9c3d697e6ee3a919d01f88840b9e854dc17d3c3a81710cca772b428e2",
+      "sha256_previo_instalado": "8a297da4941f2f126cc946e19bdd896727615e2cfbf42031051036961e673029"
+    },
+    {
+      "ruta": "ecuaciones/initial_sizing_mejorado.py",
+      "sha256": "03c3eff356c96687bda4b5fb0edeb66435f0dde889f4ae027dae72df31df917d",
+      "sha256_previo_instalado": "22e05a0f560df7324f3adeb3c2f954f4a887d0f31407076a9ddb3da70d4f237e"
+    },
+    {
+      "ruta": "ecuaciones/prelayout_pdf.py",
+      "sha256": "80f9c68e33925716da42349f36626056d8862b3a9444bb220bc2e16b8bcf9d5d",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_Raymer_V4_entrega.pdf",
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "fuentes_pdf/Dimensionamiento_preliminar_aeronave_V4b.pdf",
+      "sha256": "8931ffbe6756d97201731654f5edad6ce02ed89195fe74de30213b1ad1427032",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "fuentes_pdf/Scholz_PreliminarySizing.pdf",
+      "sha256": "ea9af594ecacb528641de998a85cf72a8794cfd4788db8d2c3b4507d39e8ddfb",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "fuentes_pdf/manifest_sizing_pdf.json",
+      "sha256": "748419a09a7018da4b446dda4f86f3a21dec9337d89676fc58e2525704c31172",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "herramientas/verificar_pdf_sizing.py",
+      "sha256": "6713895b6abb12d636532fdd14f0ef523ffe3eb90381cf004b2d648ea3088510",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "main.py",
+      "sha256": "106dc3751761d60d7befe7d9c5e88d440bfda3850ae9efc89986b3ae48e6f321",
+      "sha256_previo_instalado": "79f7ae7dbf23a7f7657a0aa328f474889277a0be7a6bc3dfb8cd15c40f113b88"
+    },
+    {
+      "ruta": "menu_app/catalogo.py",
+      "sha256": "d3c7edc09a50277d6fc9da71f00dab32851938639a699b18e00d4eed40c79d3a",
+      "sha256_previo_instalado": "986450a1055c829d4df4d7635b7e32d96c960c8bbc05579b042decaea5d065e1"
+    },
+    {
+      "ruta": "menu_app/proyectos.py",
+      "sha256": "db772aaede31b9cdc1ad18e14ca144707ea77369194e8b147ab78c4b1a87a375",
+      "sha256_previo_instalado": "7a81d0216672bc85f510fd031a8ea2ebb561e2614c12dd0ad9253f32ae94ab14"
+    },
+    {
+      "ruta": "menu_app/servidor.py",
+      "sha256": "056a65ff7382218b3537240cfe6a7d6b873e9538e42372cee9ee2c6725726cd5",
+      "sha256_previo_instalado": "11014b903024abb19ed73551dbf01a364d1a6f8c801331e0b339e29eaee7419f"
+    },
+    {
+      "ruta": "menu_app/web/app.js",
+      "sha256": "832dd51164e0550c5aec11b59d2bc009cada4f7a676455ebd177d3e20f0e990d",
+      "sha256_previo_instalado": "fdef9ef1ded93e14e6852dbfe891759ee3399973496bcace0106330db5787e57"
+    },
+    {
+      "ruta": "motor_calculo/informe_mejorado.py",
+      "sha256": "25f3e6852bc7dbcb3712b025bf7a5c4f36505bf71713bcdc66f936701e839e16",
+      "sha256_previo_instalado": "a49883f719ecfff243f2909f4a300ef9818bf54b954d82fcecf8824941ef9a3b"
+    },
+    {
+      "ruta": "tests/test_dimensionamiento_pdf.py",
+      "sha256": "8ed115c8804ae31e94fc10491682c0b9dd9a434bdce606d1dee43291d2d43bae",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "tests/test_preliminary_pdf_pipeline.py",
+      "sha256": "38600cb5cfba4ffb95c18cdc282f90cc805bb7c77eba1edaefeb5ea45634c282",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "tests/verificar_menu_punto.cjs",
+      "sha256": "d4eec712bc9b387b79e8f1186f412332d0039dd730fa78d502e601b05d79608d",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/RESUMEN.html",
+      "sha256": "072231ba879a7d6e3539835b239a0158e58deaa44326b455d14605c6766c552d",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/RESUMEN.json",
+      "sha256": "7d2f1e864530976191b7169c071cb66999a5d720dbe560994b93c95ccf38ae00",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/analisis_academicos.json",
+      "sha256": "1bbe9b2f847f97676558d99fe923234b8fa0c00045d63c7447a185d0ac32e9f8",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/entradas_cargadas.json",
+      "sha256": "775babb9812f7f15df39f593bfb68f050c02308d6a48f54d42f74685acfa4d0b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/estado_ejecucion.json",
+      "sha256": "987e1f209f4d9bb1f0d7e01d7e97cc35e6bb7d6fa9b515c7e813f1250ac6bc61",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/estimaciones_aplicadas.json",
+      "sha256": "145294b7353f8984f200f95e7878df464869a5948afdd55566b5db1585334dde",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/fuentes_consultadas.json",
+      "sha256": "932d62abec650a2ccab5a935cd6ef43f8da610ffda46781e821da0b561ddf4d9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/01_convergencia.png",
+      "sha256": "02b2cc581b83072df66c510fb333fe5519994564ee5fce155975d2e8f6a5f95d",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/01_convergencia.svg",
+      "sha256": "07f4728f1f3455037048d93fd7a0a68e54a920f37ff73bcb9a0fd4a61777aacb",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/02_matching.png",
+      "sha256": "502a2d2e1e5718ba0fd70158aa5dc07f8f3e44abe0929b965ac2f54d218414e5",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/02_matching.svg",
+      "sha256": "4943e7d1b8821c69a8fc05058be7ce415908fdf4605b3013e9e8554612253659",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/03_polar.png",
+      "sha256": "65df3fe024ec734b2f5cc494dcea0ee8d6ab6288d8d1647dbc3a17ad52ce2050",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/graficos_mejorado/03_polar.svg",
+      "sha256": "799dd9129c1173bd19751a106d4b239f57ea4cc8ee9208a7185c1e6342367df9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/informe.html",
+      "sha256": "f3d43cd4522edb0940e2ec232ec1433db641052f4a4abdac0657e05be042f448",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/informe_mejorado.html",
+      "sha256": "521d94503af8adbef19558dc6693daf429176a1211fb2da72157fc94dab986e9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/iteraciones.csv",
+      "sha256": "026102393f391b3f3d175300379736b9f44d86b269925f10180a0c92d1c3fe50",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/manifest_ejecucion.json",
+      "sha256": "3259d0bced90a4133fd1c0464b065d2050893bd525dad0fd9581fa4f86720a34",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/opciones_estimacion_aplicadas.json",
+      "sha256": "904ab7fee1297386ab4d118792cd2c2a392f384fee6ace50f106a2387abdc9d9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/registro_verificacion.txt",
+      "sha256": "9eddf7f1e1aab3354180bfe09e5dcb3f795bc0848bc198d4f3df7346a5865328",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/requisitos_entrada.json",
+      "sha256": "775babb9812f7f15df39f593bfb68f050c02308d6a48f54d42f74685acfa4d0b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/resultados.json",
+      "sha256": "fd5bc7558a2012492f023d3c48384395b6d0b6814ef356d3bb5f39a1627792b4",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf1_v4b_motor_fijo/resultados.txt",
+      "sha256": "248111b08658a65a8f4f9da3864d265c61e558a5ba0bc05138d1441259f3752f",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/analisis_academicos.json",
+      "sha256": "1bbe9b2f847f97676558d99fe923234b8fa0c00045d63c7447a185d0ac32e9f8",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/entradas_cargadas.json",
+      "sha256": "94775274d7e2cc53aa57bb082bd7398d29eae871bbe563638bb797b2ee0cf175",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/estado_ejecucion.json",
+      "sha256": "d64d4887fd3c7648e671506f54ff311031a85fee5d7d8583ea1125bb614aee65",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/estimaciones_aplicadas.json",
+      "sha256": "f9f2e1675d4d0340d85783de5d26b101f6aab04edc0c5ee807928314590ff0e9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/fuentes_consultadas.json",
+      "sha256": "932d62abec650a2ccab5a935cd6ef43f8da610ffda46781e821da0b561ddf4d9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/graficos_mejorado/01_convergencia.png",
+      "sha256": "e41512c3c5156954460b7bf2cea8a6479b13466e3bff2921964b0355b056dc16",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/graficos_mejorado/01_convergencia.svg",
+      "sha256": "a15aa12c95a61802efa8760f6e6212f13fe021acd8a5fdb9236390a5ea1774a0",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/graficos_mejorado/03_polar.png",
+      "sha256": "b5cada8bf4511cd25c969e802545720796d1a4cb48ae2a049be67b184a295d48",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/graficos_mejorado/03_polar.svg",
+      "sha256": "b0313d084d5a736492befd5e8b1240545967adcc7010124b061b03d0490526aa",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/informe.html",
+      "sha256": "eb916d7b76c6a7be6b94f029d6e439801623c89c579a990d1bb128581ffa2965",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/informe_mejorado.html",
+      "sha256": "16a0868b0377c5832251bf6bab7d32a06f8b1cf75b35744342d642eaa50d6265",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/iteraciones.csv",
+      "sha256": "fbaee71cb3197755e10ee5bb1cbfbaffab7475df043d7bfd1201f075a66b1ed4",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/manifest_ejecucion.json",
+      "sha256": "e0de2bc5720b4862497e89796c7781f0556eef02d5c06f4c0a61e66825852b2a",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/opciones_estimacion_aplicadas.json",
+      "sha256": "2083252693c1929ebe3bb5dea167c3a1f2e59a0b6d0d41b6e9df31e36ba44448",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/registro_verificacion.txt",
+      "sha256": "d321be3441935d268977cec4ab771c4920fd3e9d0b9fbef23af18f549f60277c",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/requisitos_entrada.json",
+      "sha256": "94775274d7e2cc53aa57bb082bd7398d29eae871bbe563638bb797b2ee0cf175",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/resultados.json",
+      "sha256": "2f2f36c1578df31530327c197c1334b205c31a708b882027b4e4f8b85bc1504a",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order/resultados.txt",
+      "sha256": "614f3cd983eb80375e3cea81ad544d69e6ac0d41ac97f74cca3be85bd464c4fb",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/analisis_academicos.json",
+      "sha256": "1bbe9b2f847f97676558d99fe923234b8fa0c00045d63c7447a185d0ac32e9f8",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/entradas_cargadas.json",
+      "sha256": "f04282d9e7250d3053c724a56e54f5111bbdae80a17c424cd697f76b3e76fd19",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/estado_ejecucion.json",
+      "sha256": "d64d4887fd3c7648e671506f54ff311031a85fee5d7d8583ea1125bb614aee65",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/estimaciones_aplicadas.json",
+      "sha256": "ec84525f8f18c8014e4dc7857db5ec3a82449e4485e6175c348ef05625250c4b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/fuentes_consultadas.json",
+      "sha256": "932d62abec650a2ccab5a935cd6ef43f8da610ffda46781e821da0b561ddf4d9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/graficos_mejorado/01_convergencia.png",
+      "sha256": "6b372344d352d447b0bfc76aa145a8b81cafc408a3d948f09a202b4841636703",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/graficos_mejorado/01_convergencia.svg",
+      "sha256": "85c05a4f7b51951e4307332457459160ce7e4521581c1a48e712d0f28a87a09d",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/graficos_mejorado/03_polar.png",
+      "sha256": "b5cada8bf4511cd25c969e802545720796d1a4cb48ae2a049be67b184a295d48",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/graficos_mejorado/03_polar.svg",
+      "sha256": "05247a3eca8f54a2663a765b3682f0ddc2afc30135de4104e794818459621e37",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/informe.html",
+      "sha256": "9a3b295e8be1fee8d877d96ec1218afc3674993e7cf5fd43c63a238881dea836",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/informe_mejorado.html",
+      "sha256": "dc3d1cf1b680f065dabda34431a7975c31c22051f54e0863c91503a27c7ac934",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/iteraciones.csv",
+      "sha256": "84fc6baf89b2d7100caa4069711086d04b298d3b711cda28aea715e3de00b5d4",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/manifest_ejecucion.json",
+      "sha256": "27ab0aa2bf86c21d9d6208226a344194a4f5f56b54bfb30021cf3c34faa494f3",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/opciones_estimacion_aplicadas.json",
+      "sha256": "591d22201e3751a053ea054855e719c9fdc32ede17e3b9afa4068159e6bc5e5b",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/registro_verificacion.txt",
+      "sha256": "b6e2b397efe74cfe4c7915114d61312d483f44bbb1072ff8141bdb0e406d00c3",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/requisitos_entrada.json",
+      "sha256": "f04282d9e7250d3053c724a56e54f5111bbdae80a17c424cd697f76b3e76fd19",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/resultados.json",
+      "sha256": "f96c735d702fd735cb9d43d4377cb600df085d397829a947fbd7bd70aa0d9d65",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_first_order_refinado/resultados.txt",
+      "sha256": "900ea8a99d767906d529e70d1be990fd8be47100ec3b7d6bd5cdaf8530bef091",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/analisis_academicos.json",
+      "sha256": "1bbe9b2f847f97676558d99fe923234b8fa0c00045d63c7447a185d0ac32e9f8",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/entradas_cargadas.json",
+      "sha256": "ddf720435ff0c8bb5be589000e9a1dff2f347fb0c06f5987cafe49b104654d95",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/estado_ejecucion.json",
+      "sha256": "e1513abe24b101af6e0bed773621abb7ff6abc5a8b4471078b45a4b0f201a1c0",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/estimaciones_aplicadas.json",
+      "sha256": "f22f45020aa50f910bd45daceb9dff4167326e084a069c796423413bc97d3d1c",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/fuentes_consultadas.json",
+      "sha256": "932d62abec650a2ccab5a935cd6ef43f8da610ffda46781e821da0b561ddf4d9",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/01_convergencia.png",
+      "sha256": "62f8123a80a6360ea03349bf23011aa8396fc06475f62842599c125aac37d852",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/01_convergencia.svg",
+      "sha256": "a1034a1fd6d653d1a3fc9ae11f0d76473627e627c6669608f3d7c3add560d8c6",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/02_matching.png",
+      "sha256": "f301d1bd1ffd268177d539eb1e33546d2a0fe88c00f0fe3272ce16bfe943119a",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/02_matching.svg",
+      "sha256": "0665bd88289016f87c5854289be187a1d10389ba445e0f9008b03c19f9a14834",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/03_polar.png",
+      "sha256": "70534ea5cce46cdd98bc82940293b769d2742c3bace2ea12eb90bba684a41156",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/graficos_mejorado/03_polar.svg",
+      "sha256": "a48b3aac437486fe2316ffc41b4a32e02312684047e5d518c2fc78a18b4f30fa",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/informe.html",
+      "sha256": "ca4028c0d245307ff3e592401f3bc9afc6926025ccec6a81d3a4ff2c60f48c5f",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/informe_mejorado.html",
+      "sha256": "df770796719fc6b1a5fefbbd9ab0b7e309c6a940c19e6324540fc2f44467f553",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/iteraciones.csv",
+      "sha256": "99ccb7d98c58560006dd69d0060be2b64dabbc7ac2ae169061570c7815e678f8",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/manifest_ejecucion.json",
+      "sha256": "c9271367d39cf475984b842990c69143cedab1e5fa1d5ff733ca98d729bcce32",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/opciones_estimacion_aplicadas.json",
+      "sha256": "3f0929f4da6082e8ede32078e2f547aaa7ca8ebc5bedb11cbf9208db5e56d256",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/registro_verificacion.txt",
+      "sha256": "58a54e447e0cb0a109a8ddc2eac76e7d2c3a72c67b5a4cc3b9530658ee70ed7c",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/requisitos_entrada.json",
+      "sha256": "ddf720435ff0c8bb5be589000e9a1dff2f347fb0c06f5987cafe49b104654d95",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/resultados.json",
+      "sha256": "1b023876090fa4d02e6cf86e12897dd8e7f3bff11f324ed6a27393d8866a3d30",
+      "sha256_previo_instalado": null
+    },
+    {
+      "ruta": "validacion_sizing_pdf_20261020/pdf2_raymer_v4_initial/resultados.txt",
+      "sha256": "0e7a475328db498429d945e34cbf6ba5ce2b0da0ca3b7a2e30136c39485867a2",
+      "sha256_previo_instalado": null
+    }
+  ],
+  "cantidad": 122,
+  "preservado": [
+    "proyectos/",
+    "ejecuciones_menu/",
+    "resultados/",
+    "carpeta original codigo_4_MEJORADO"
+  ]
+}

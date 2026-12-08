@@ -1,0 +1,108 @@
+{
+  "aircraft": {
+    "geometry": "geometries/B-747-8i_cfd_simple.stl",
+    "bounds_m": [
+      [
+        0,
+        -34.2041283,
+        0.95999998
+      ],
+      [
+        76.17642975,
+        34.2041283,
+        19.18083
+      ]
+    ],
+    "area_m2": 573.2,
+    "chord_m": 10.31,
+    "span_m": 68.41,
+    "moment_center_m": [
+      35.41,
+      0,
+      4.66
+    ],
+    "half_model": true
+  },
+  "flight": {
+    "mach": 0.85,
+    "altitude_ft": 35000,
+    "mass_kg": 350000,
+    "alpha_deg": 2.0,
+    "turbulence_intensity": 0.003,
+    "turbulence_length_m": 1,
+    "split_farfield": true,
+    "pressure_floor_factor": 0.1,
+    "pressure_mode": "compressible"
+  },
+  "mesh": {
+    "domain_bounds_m": [
+      [
+        -400,
+        0,
+        -500
+      ],
+      [
+        1200,
+        500,
+        500
+      ]
+    ],
+    "base_cell_m": 20,
+    "wake_bounds_m": [
+      [
+        -10,
+        0,
+        -5
+      ],
+      [
+        160,
+        40,
+        25
+      ]
+    ],
+    "location_in_mesh": [
+      -50,
+      5,
+      5
+    ],
+    "layers": 5,
+    "layer_fields": true,
+    "relative_layers": true,
+    "final_layer_fraction": 0.4,
+    "min_layer_fraction": 0.1,
+    "layer_expansion": 1.2,
+    "layer_feature_angle": 130,
+    "max_boundary_skew": 4,
+    "resolve_feature_angle": 30,
+    "smooth_patch": 3,
+    "snap_tolerance": 2,
+    "snap_solve_iterations": 100,
+    "feature_snap_iterations": 10,
+    "body_levels": [
+      6,
+      7
+    ],
+    "feature_level": 8,
+    "wake_level": 4,
+    "max_cells": 1100000,
+    "layer_n_grow": 0
+  },
+  "isa": {
+    "T": 218.808,
+    "p": 23842.27292089148,
+    "rho": 0.3795968196295939,
+    "a": 296.53541125899955,
+    "U": 252.0550995701496,
+    "mu": 1.4334479847233068e-05,
+    "q": 12058.229529740864,
+    "reynolds_reference_chord": 68816848.57682945,
+    "CL_required": 0.49659116857266367
+  },
+  "processes": 3,
+  "iterations": 800,
+  "load_multiplier": 2,
+  "transonic": false,
+  "force_coeffs_area_m2": 286.6,
+  "pressure_floor_factor": 0.1,
+  "geometry_sha256": "41e45939e40ecb303c9a086817806a1d3b68cad11b8f6b0e057df7347890b264"
+}

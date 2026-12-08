@@ -1,0 +1,1217 @@
+preset: ''
+requirements:
+  cruise_mach: 0.855
+  cruise_altitude_m: 10668.0
+  mtow_kg: 447695.0
+  aircraft_type: passenger
+  cabin_preset: Custom
+  num_passengers: 467
+  cargo_payload_kg: 0.0
+  cargo_objective_kg: 0.0
+  max_structural_payload_kg: 76067.0
+  min_passenger_capacity: 0
+  ultimate_load_factor: 3.75
+  dive_speed_m_s: 210.0
+  limit_load_factor_neg: -1.0
+  max_wing_area_m2: 620.0
+  min_wing_loading_kg_m2: 650.0
+  max_cruise_cl: 0.95
+  target_static_margin: 0.1
+  cg_range_pct_mac: 30.0
+  min_physical_static_margin: 0.05
+  passenger_mass_kg: 100.0
+  gravity_m_s2: 9.80665
+geometry:
+  wing:
+    root_datum_x_m: 21.4289
+    root_z_m: -2.122
+    root_twist_deg: 1.865
+    break_span_fraction: 0.368421
+    kink_span_fraction: 0.368421
+    break_z_m: -1.0396
+    break_twist_deg: 1.074
+    tip_z_m: 1.0405
+    side_of_body_span_fraction: null
+    side_of_body_chord_ratio: null
+    outboard_sweep_decrement_deg: 0.0
+    inboard_le_sweep_deg: 43.0714
+    outboard_le_sweep_deg: 41.5921
+    tip_rake_start_span_fraction: 0.940643
+    tip_rake_tip_chord_m: 0.8736
+    te_break_span_fraction: 0.906433
+    te_break_chord_offset_m: -0.2101
+    te_break_2_span_fraction: null
+    te_break_2_chord_offset_m: null
+    dihedral_stations:
+    - span_fraction: 0.116959
+      z_m: -1.7853
+    - span_fraction: 0.175439
+      z_m: -1.6168
+    - span_fraction: 0.233918
+      z_m: -1.4505
+    - span_fraction: 0.292398
+      z_m: -1.28
+    - span_fraction: 0.411696
+      z_m: -0.9014
+    - span_fraction: 0.497076
+      z_m: -0.6183
+    - span_fraction: 0.584795
+      z_m: -0.314
+    - span_fraction: 0.672515
+      z_m: -0.0212
+    - span_fraction: 0.760234
+      z_m: 0.2674
+    - span_fraction: 0.847953
+      z_m: 0.5649
+    - span_fraction: 0.906433
+      z_m: 0.7552
+    - span_fraction: 0.935673
+      z_m: 0.8479
+    - span_fraction: 0.959064
+      z_m: 0.9213
+    - span_fraction: 0.979532
+      z_m: 0.978
+    - span_fraction: 0.994152
+      z_m: 1.0262
+    thickness_stations:
+    - span_fraction: 0.0
+      thickness_scale: 1.00629
+    - span_fraction: 0.116959
+      thickness_scale: 0.98544
+    - span_fraction: 0.175439
+      thickness_scale: 0.9545
+    - span_fraction: 0.233918
+      thickness_scale: 0.92369
+    - span_fraction: 0.292398
+      thickness_scale: 0.89271
+    - span_fraction: 0.368421
+      thickness_scale: 0.85254
+    - span_fraction: 0.411696
+      thickness_scale: 0.83942
+    - span_fraction: 0.497076
+      thickness_scale: 0.83411
+    - span_fraction: 0.584795
+      thickness_scale: 0.82849
+    - span_fraction: 0.672515
+      thickness_scale: 0.82264
+    - span_fraction: 0.760234
+      thickness_scale: 0.8164
+    - span_fraction: 0.847953
+      thickness_scale: 0.80988
+    - span_fraction: 0.906433
+      thickness_scale: 0.80503
+    - span_fraction: 0.935673
+      thickness_scale: 0.80146
+    - span_fraction: 0.959064
+      thickness_scale: 0.79841
+    - span_fraction: 0.979532
+      thickness_scale: 0.79601
+    - span_fraction: 0.994152
+      thickness_scale: 0.79517
+    wing_profile_interpolation: linear
+    root_airfoil: sc20712
+    tip_airfoil: sc20610
+    airfoil_class: supercritical
+    n_subdivisions: 24
+  empennage:
+    tail_airfoil: naca0010
+    n_subdivisions: 6
+    hstab_offset_from_tail_m: 10.189
+    hstab_root_le_x_m: 63.9817
+    hstab_root_station_y_m: 2.0
+    hstab_z_m: 1.7464
+    hstab_root_chord_m: 8.9057
+    hstab_tip_chord_m: 2.4419
+    hstab_root_twist_deg: -2.0
+    hstab_tip_twist_deg: -2.0
+    hstab_tip_le_m:
+    - 8.8662
+    - 10.9915
+    - 1.2221
+    vstab_offset_from_tail_m: 10.8764
+    vstab_root_le_x_m: 63.2943
+    vstab_z_m: 5.9459
+    vstab_root_chord_m: 9.832
+    vstab_tip_chord_m: 3.968
+    vstab_tip_le_m:
+    - 8.9141
+    - 0.0
+    - 7.4767
+    vstab_dorsal_x_start_m: 58.2814
+    vstab_dorsal_height_m: 2.6767
+    vstab_dorsal_in_aero: false
+  fuselage:
+    diameter_m: 6.5
+    height_m: 6.7571
+    nose_z_m: 0.1773
+    cabin_start_x_m: 6.0
+    cabin_z_m: 0.0
+    tailcone_length_m: 17.0
+    tail_z_m: 2.4742
+    belly_upsweep_length_m: 17.0
+    hump_height_m: 1.027
+    hump_start_x_m: 6.0
+    hump_crown_start_x_m: 12.0
+    hump_crown_end_x_m: 22.5
+    hump_end_x_m: 34.0
+    hump_fairing_exponent: 2.0
+    upper_deck_floor_height_m: 2.74
+    upper_deck_start_x_m: 7.3
+    upper_deck_end_x_m: 30.4
+    custom_sections:
+    - x_fraction: 0.0020224
+      width_m: 0.7508
+      height_m: 0.7613
+      z_m: 0.0591
+      shape: 2.01
+    - x_fraction: 0.005393
+      width_m: 1.2744
+      height_m: 1.3017
+      z_m: 0.0556
+      shape: 2.017
+    - x_fraction: 0.0107859
+      width_m: 1.8435
+      height_m: 1.9021
+      z_m: 0.0553
+      shape: 2.015
+    - x_fraction: 0.0175271
+      width_m: 2.3808
+      height_m: 2.5025
+      z_m: 0.0658
+      shape: 2.006
+    - x_fraction: 0.0269648
+      width_m: 2.9653
+      height_m: 3.228
+      z_m: 0.106
+      shape: 1.985
+    - x_fraction: 0.0377507
+      width_m: 3.4866
+      height_m: 3.975
+      z_m: 0.1923
+      shape: 1.96
+    - x_fraction: 0.0498849
+      width_m: 3.9631
+      height_m: 4.7539
+      z_m: 0.331
+      shape: 1.932
+    - x_fraction: 0.0620191
+      width_m: 4.3768
+      height_m: 5.4643
+      z_m: 0.4873
+      shape: 2.205
+    - x_fraction: 0.0741532
+      width_m: 4.7474
+      height_m: 6.0728
+      z_m: 0.6213
+      shape: 2.269
+    - x_fraction: 0.0808944
+      width_m: 4.9232
+      height_m: 6.3422
+      z_m: 0.665
+      shape: 2.286
+    - x_fraction: 0.0876356
+      width_m: 5.0988
+      height_m: 6.6111
+      z_m: 0.7086
+      shape: 2.296
+    - x_fraction: 0.0943768
+      width_m: 5.2471
+      height_m: 6.8095
+      z_m: 0.7205
+      shape: 2.293
+    - x_fraction: 0.101118
+      width_m: 5.3953
+      height_m: 7.0076
+      z_m: 0.7324
+      shape: 2.281
+    - x_fraction: 0.1078592
+      width_m: 5.5152
+      height_m: 7.135
+      z_m: 0.7215
+      shape: 2.26
+    - x_fraction: 0.1213416
+      width_m: 5.7542
+      height_m: 7.388
+      z_m: 0.6991
+      shape: 2.222
+    - x_fraction: 0.134824
+      width_m: 5.9412
+      height_m: 7.5088
+      z_m: 0.6478
+      shape: 2.197
+    - x_fraction: 0.1415652
+      width_m: 6.034
+      height_m: 7.5687
+      z_m: 0.6224
+      shape: 2.178
+    - x_fraction: 0.1483064
+      width_m: 6.1083
+      height_m: 7.6094
+      z_m: 0.6022
+      shape: 2.175
+    - x_fraction: 0.1617888
+      width_m: 6.2583
+      height_m: 7.6897
+      z_m: 0.5619
+      shape: 2.16
+    - x_fraction: 0.1820124
+      width_m: 6.45
+      height_m: 7.7796
+      z_m: 0.5169
+      shape: 1.919
+    - x_fraction: 0.202236
+      width_m: 6.4983
+      height_m: 7.7847
+      z_m: 0.5139
+      shape: 1.947
+    - x_fraction: 0.2224596
+      width_m: 6.5009
+      height_m: 7.7848
+      z_m: 0.5139
+      shape: 2.152
+    - x_fraction: 0.2426832
+      width_m: 6.4619
+      height_m: 7.7848
+      z_m: 0.5139
+      shape: 2.169
+    - x_fraction: 0.2629069
+      width_m: 6.5114
+      height_m: 7.7848
+      z_m: 0.5139
+      shape: 2.132
+    - x_fraction: 0.2831305
+      width_m: 6.4908
+      height_m: 7.7848
+      z_m: 0.5139
+      shape: 2.121
+    - x_fraction: 0.3033541
+      width_m: 6.5249
+      height_m: 7.7847
+      z_m: 0.5138
+      shape: 1.903
+    - x_fraction: 0.322735
+      width_m: 6.4747
+      height_m: 7.7404
+      z_m: 0.4917
+      shape: 2.128
+    - x_fraction: 0.3235777
+      width_m: 6.4749
+      height_m: 7.7383
+      z_m: 0.4906
+      shape: 2.121
+    - x_fraction: 0.342116
+      width_m: 6.5314
+      height_m: 7.645
+      z_m: 0.444
+      shape: 2.119
+    - x_fraction: 0.3438013
+      width_m: 6.5358
+      height_m: 7.6365
+      z_m: 0.4397
+      shape: 2.123
+    - x_fraction: 0.3614969
+      width_m: 6.5194
+      height_m: 7.5473
+      z_m: 0.3951
+      shape: 2.118
+    - x_fraction: 0.3640249
+      width_m: 6.5202
+      height_m: 7.5346
+      z_m: 0.3887
+      shape: 2.118
+    - x_fraction: 0.3808779
+      width_m: 6.5043
+      height_m: 7.4192
+      z_m: 0.331
+      shape: 2.086
+    - x_fraction: 0.3842485
+      width_m: 6.5018
+      height_m: 7.3961
+      z_m: 0.3195
+      shape: 2.079
+    - x_fraction: 0.4002588
+      width_m: 6.492
+      height_m: 7.2829
+      z_m: 0.2629
+      shape: 2.074
+    - x_fraction: 0.4044721
+      width_m: 6.4894
+      height_m: 7.2528
+      z_m: 0.2479
+      shape: 2.073
+    - x_fraction: 0.4196398
+      width_m: 6.4811
+      height_m: 7.1199
+      z_m: 0.1814
+      shape: 2.05
+    - x_fraction: 0.4246957
+      width_m: 6.4787
+      height_m: 7.0755
+      z_m: 0.1591
+      shape: 2.04
+    - x_fraction: 0.4390207
+      width_m: 6.4947
+      height_m: 6.945
+      z_m: 0.094
+      shape: 2.017
+    - x_fraction: 0.4449193
+      width_m: 6.5014
+      height_m: 6.8914
+      z_m: 0.0671
+      shape: 1.959
+    - x_fraction: 0.4584017
+      width_m: 6.5005
+      height_m: 6.8018
+      z_m: 0.0224
+      shape: 1.987
+    - x_fraction: 0.4651429
+      width_m: 6.5
+      height_m: 6.7575
+      z_m: 0.0002
+      shape: 2.006
+    - x_fraction: 0.4853665
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.006
+    - x_fraction: 0.5055901
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.001
+    - x_fraction: 0.5258137
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 1.995
+    - x_fraction: 0.5460373
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 1.996
+    - x_fraction: 0.5662609
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.009
+    - x_fraction: 0.5864845
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.008
+    - x_fraction: 0.6067081
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.006
+    - x_fraction: 0.6269317
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: -0.0
+      shape: 2.008
+    - x_fraction: 0.6471553
+      width_m: 6.5
+      height_m: 6.7571
+      z_m: 0.0
+      shape: 2.009
+    - x_fraction: 0.6673789
+      width_m: 6.4542
+      height_m: 6.6677
+      z_m: 0.0367
+      shape: 2.006
+    - x_fraction: 0.6876025
+      width_m: 6.3875
+      height_m: 6.5372
+      z_m: 0.0904
+      shape: 2.004
+    - x_fraction: 0.7078261
+      width_m: 6.3353
+      height_m: 6.39
+      z_m: 0.1574
+      shape: 2.001
+    - x_fraction: 0.7280497
+      width_m: 6.3354
+      height_m: 6.1831
+      z_m: 0.2732
+      shape: 1.986
+    - x_fraction: 0.7482734
+      width_m: 6.3354
+      height_m: 5.9756
+      z_m: 0.3893
+      shape: 2.002
+    - x_fraction: 0.768497
+      width_m: 6.2088
+      height_m: 5.7089
+      z_m: 0.5394
+      shape: 1.995
+    - x_fraction: 0.7887206
+      width_m: 6.0375
+      height_m: 5.4216
+      z_m: 0.7014
+      shape: 2.018
+    - x_fraction: 0.8089442
+      width_m: 5.7056
+      height_m: 5.1361
+      z_m: 0.8622
+      shape: 2.018
+    - x_fraction: 0.8291678
+      width_m: 5.2393
+      height_m: 4.8204
+      z_m: 1.0169
+      shape: 2.007
+    - x_fraction: 0.8493914
+      width_m: 4.7081
+      height_m: 4.4416
+      z_m: 1.1571
+      shape: 2.002
+    - x_fraction: 0.869615
+      width_m: 4.175
+      height_m: 4.1174
+      z_m: 1.3099
+      shape: 1.999
+    - x_fraction: 0.8898386
+      width_m: 3.645
+      height_m: 3.803
+      z_m: 1.4651
+      shape: 2.003
+    - x_fraction: 0.9100622
+      width_m: 3.1143
+      height_m: 3.4895
+      z_m: 1.6208
+      shape: 1.99
+    - x_fraction: 0.9302858
+      width_m: 2.4935
+      height_m: 3.3348
+      z_m: 1.8943
+      shape: 1.96
+    - x_fraction: 0.9505094
+      width_m: 1.9898
+      height_m: 3.0278
+      z_m: 2.0533
+      shape: 2.076
+    - x_fraction: 0.970733
+      width_m: 1.4912
+      height_m: 2.7196
+      z_m: 2.2114
+      shape: 2.084
+    - x_fraction: 0.9882601
+      width_m: 1.0524
+      height_m: 2.323
+      z_m: 2.3238
+      shape: 2.02
+    - x_fraction: 0.9963496
+      width_m: 0.6765
+      height_m: 1.4708
+      z_m: 2.3475
+      shape: 2.006
+    generated_sections:
+    - x_fraction: 0.0
+      width_m: 0.02
+      height_m: 0.02
+      z_m: 0.1773
+      shape: 2.0
+    - x_fraction: 0.001229
+      width_m: 0.4516
+      height_m: 0.458
+      z_m: 0.1054
+      shape: 2.011
+    - x_fraction: 0.0048785
+      width_m: 1.1944
+      height_m: 1.2191
+      z_m: 0.0561
+      shape: 2.017
+    - x_fraction: 0.0108378
+      width_m: 1.847
+      height_m: 1.9061
+      z_m: 0.0555
+      shape: 2.015
+    - x_fraction: 0.0189257
+      width_m: 2.4674
+      height_m: 2.61
+      z_m: 0.0717
+      shape: 2.003
+    - x_fraction: 0.0288965
+      width_m: 3.0587
+      height_m: 3.3617
+      z_m: 0.1214
+      shape: 1.984
+    - x_fraction: 0.0404472
+      width_m: 3.5926
+      height_m: 4.1482
+      z_m: 0.223
+      shape: 1.949
+    - x_fraction: 0.0532269
+      width_m: 4.0773
+      height_m: 4.95
+      z_m: 0.374
+      shape: 1.926
+    - x_fraction: 0.0668472
+      width_m: 4.5242
+      height_m: 5.7066
+      z_m: 0.5407
+      shape: 2.234
+    - x_fraction: 0.0808944
+      width_m: 4.9232
+      height_m: 6.3421
+      z_m: 0.6651
+      shape: 2.286
+    - x_fraction: 0.7707992
+      width_m: 6.1898
+      height_m: 5.6763
+      z_m: 0.5578
+      shape: 1.999
+    - x_fraction: 0.7962659
+      width_m: 5.9144
+      height_m: 5.315
+      z_m: 0.7614
+      shape: 2.018
+    - x_fraction: 0.8217327
+      width_m: 5.411
+      height_m: 4.9367
+      z_m: 0.96
+      shape: 2.012
+    - x_fraction: 0.8471994
+      width_m: 4.7658
+      height_m: 4.4821
+      z_m: 1.1418
+      shape: 2.002
+    - x_fraction: 0.8726662
+      width_m: 4.095
+      height_m: 4.0698
+      z_m: 1.3333
+      shape: 1.999
+    - x_fraction: 0.898133
+      width_m: 3.4275
+      height_m: 3.6741
+      z_m: 1.5286
+      shape: 1.995
+    - x_fraction: 0.9235997
+      width_m: 2.6981
+      height_m: 3.3864
+      z_m: 1.8043
+      shape: 1.964
+    - x_fraction: 0.9490665
+      width_m: 2.0256
+      height_m: 3.0498
+      z_m: 2.042
+      shape: 2.07
+    - x_fraction: 0.9745332
+      width_m: 1.396
+      height_m: 2.6336
+      z_m: 2.2358
+      shape: 2.065
+    - x_fraction: 1.0
+      width_m: 0.02
+      height_m: 0.02
+      z_m: 2.4742
+      shape: 2.0
+    n_subdivisions: 12
+  engine:
+    engine_name: GEnx-1B
+    turbofan:
+      rated_thrust_kn: 299.8
+      bypass_ratio: 8.0
+      takeoff_bypass_ratio: 7.4
+      overall_pressure_ratio: 43.0
+      fan_pressure_ratio: 1.5
+      turbine_inlet_temp_k: 1650.0
+      cruise_tsfc_kg_kgf_hr: 0.5
+      part_power_fuel_flow_ratios:
+      - 0.0825787
+      - 0.25328704
+      - 0.815
+      - 1.0
+      takeoff_fuel_flow_kg_s: 2.39
+      part_power_source: 'ESTIMATE family proxy: ICAO EEDB 03/2026 07P27GE235 GEnx-1B74/75/P2
+        ratios; no GEnx-2B67 EEDB row retrieved'
+      off_design:
+        cruise_reference_thrust_n: 60850.0
+        cruise_reference_altitude_m: 10668.0
+        cruise_reference_mach: 0.855
+        evidence: openap-static-fallback
+        source: 'OpenAP thrust.py Svoboda fallback: 0.2 * rated thrust + 890 N per
+          engine; maximum climb follows Howe 2000 from the static rating and bypass
+          ratio'
+    nacelle_profile:
+    - - 0.0
+      - 0.7603
+    - - 0.012
+      - 0.8081
+    - - 0.025
+      - 0.8257
+    - - 0.062
+      - 0.8501
+    - - 0.162
+      - 0.885
+    - - 0.287
+      - 0.9165
+    - - 0.649
+      - 0.9642
+    - - 1.261
+      - 0.9984
+    - - 2.36
+      - 0.9993
+    - - 3.096
+      - 0.9705
+    - - 3.833
+      - 0.9687
+    - - 5.293
+      - 0.8991
+    - - 5.343
+      - 0.8326
+    - - 5.356
+      - 0.5367
+    - - 5.618
+      - 0.5042
+    - - 6.043
+      - 0.4332
+    - - 6.08
+      - 0.4207
+    - - 6.305
+      - 0.2794
+    - - 7.216
+      - 0.0951
+    - - 7.478
+      - 0.0
+    radius_scale_m: 1.7331
+    spanwise_positions_m:
+    - 12.0291
+    - -12.0291
+    - 21.1548
+    - -21.1548
+    z_m: -1.9498
+    z_per_engine_m:
+    - -1.9743
+    - -1.9743
+    - -1.9254
+    - -1.9254
+    inlet_x_offset_m: 5.2514
+    thrust_kn: 299.8
+    bypass_ratio: 8.0
+    overall_pressure_ratio: 43.0
+    fan_pressure_ratio: 1.5
+    turbine_inlet_temp_k: 1650.0
+    cruise_tsfc_kg_kgf_hr: 0.5
+    fan_diameter_m: 2.659
+    part_power_fuel_flow_ratios:
+    - 0.0825787
+    - 0.25328704
+    - 0.815
+    - 1.0
+    part_power_source: 'ESTIMATE family proxy: ICAO EEDB 03/2026 07P27GE235 GEnx-1B74/75/P2
+      ratios; no GEnx-2B67 EEDB row retrieved'
+  wing_wetted_area_factor: 2.05
+  fuselage_wetted_factor: 0.9
+optimizer:
+  weights:
+    transport_planform_constraints_enabled: true
+    transport_shape_priors_enabled: false
+    geometric_body_alpha_min_deg: 2.0
+    geometric_body_alpha_max_deg: 4.0
+    geometric_body_alpha_penalty_scale: 200.0
+    min_root_wingbox_depth_m: 1.2
+    min_break_wingbox_depth_m: 0.65
+    min_break_wingbox_width_m: 2.5
+    wingbox_packaging_penalty_scale: 250.0
+    min_flap_area_fraction: 0.11
+    flap_area_penalty_scale: 250.0
+    max_root_bending_box_slenderness: 700.0
+    bending_slenderness_penalty_scale: 150.0
+    tankable_span_start_fraction: 0.1
+    tankable_span_end_fraction: 0.75
+    max_break_root_chord_ratio: 0.65
+    min_break_root_chord_ratio: 0.4
+    min_tip_root_chord_ratio: 0.16
+    taper_realism_penalty_scale: 250.0
+    te_root_angle_penalty_scale: 100.0
+    min_inboard_te_sweep_deg: 0.0
+    max_inboard_te_sweep_deg: 22.0
+    failure_cost: 1000.0
+  solver:
+    method: differential_evolution
+    screening:
+      max_evaluations: 20000
+      time_limit_s: 30.0
+      max_pregate_rejects: null
+    refinement:
+      max_evaluations: 20000
+      time_limit_s: 120.0
+      max_pregate_rejects: null
+    tolerance: 0.02
+    seed: null
+    workers: 0
+  objective:
+    kind: block_fuel
+    design_range_nmi: 5900.0
+    mtow_sizing: fixed_requirement
+    mtow_target_kg: 0.0
+    mtow_band_fraction: 0.05
+    sizing_max_iterations: 30
+    sizing_tolerance_kg: 1.0
+    retrim_cg_tolerance_pct_mac: 0.1
+    aerodrome_reference_code: F
+    max_approach_speed_kt: 0.0
+    preference_weight: 10.0
+  design_space:
+    mode: clean_sheet
+    fuselage_sized_by_cabin: false
+    engine_scale_enabled: false
+    engine_scale_lower: 0.7
+    engine_scale_upper: 1.4
+    clean_sheet_brief: false
+    initial_design:
+      span_m: 68.4
+      root_chord_m: 16.5951
+      break_chord_m: 9.2151
+      tip_chord_m: 2.7367
+      sweep_deg: 41.5921
+      tip_twist_deg: 0.895
+      wing_x_shift_m: 0.0
+      tail_scale: 1.0
+      fuselage_length_m: 74.1708
+      tail_x_shift_m: 0.0
+      airfoil_thickness_scale: 1.0
+      airfoil_camber_scale: 1.0
+analysis:
+  avl_timeout_s: 600.0
+  sweep_alpha_min_deg: -4.0
+  sweep_alpha_max_deg: 10.0
+  sweep_n_points: 15
+  spanwise_resolution: 1
+  chordwise_resolution: 8
+  fine_spanwise_resolution: 1
+  fine_chordwise_resolution: 16
+  probe_alpha_low_deg: 2.0
+  probe_alpha_high_deg: 3.0
+  trim_incidence_probe_delta_deg: 1.0
+  autobalance_velocity_m_s: 250.0
+  autobalance_alpha_low_deg: 0.0
+  autobalance_alpha_high_deg: 2.0
+  tail_efficiency: 0.9
+  include_fuselage_stability: true
+  polar_fit_cl_min: 0.3
+  polar_fit_cl_max: 0.6
+  polar_fit_cl_min_fallback: 0.1
+  polar_fit_cl_max_fallback: 0.8
+drag_model:
+  exclude_buried_main_wing_area: true
+  max_thickness_chordwise_loc: 0.35
+  interference_factor_wing: 1.0
+  interference_factor_fuselage: 1.25
+  viscous_margin: 1.1
+  interference_factor_nacelle: 1.3
+  wave_drag_onset_mach: 0.6
+  wave_drag_coefficient: 20.0
+performance:
+  cl_max_to: 2.23
+  cl_max_to_source: 'CALIBRATED: reproduces the ACAP D6-58326-3 Rev E Fig. 3.3.5 takeoff
+    field length at 987,000 lb, sea level, standard day (about 3094 m)'
+  cl_max_land: 2.13
+  cl_max_land_source: 'ESTIMATE: B747-400 ALAS preset value recovered from the 747-400
+    approach speed; not a 747-8 measurement'
+  legacy_field_correlations: false
+  propeller_takeoff_rolling_friction: 0.02
+  propeller_takeoff_stop_deceleration_g: 0.37
+  propeller_takeoff_inertia_distance_m: 200.0
+  propeller_landing_mean_drag_to_weight: 0.1
+  propeller_landing_deceleration_g: 0.4
+  propeller_dry_landing_distance_share: 0.7
+  cl_max_clean: 1.5
+  cl_min_clean: -1.0
+  thrust_lapse: 0.26
+  oei_gradient: 0.027
+  k_land: 0.63
+  oei_climb_cl: 1.35
+  oei_climb_delta_cd: 0.03
+  ws_min_pa: 2000.0
+  ws_max_pa: 10000.0
+  bfl_factor: 1.18
+  vmc_vstall_factor: 1.13
+  vr_vmc_factor: 1.05
+  vr_vstall_factor: 1.1
+  v2_vstall_factor: 1.2
+  v1_vr_factor: 0.95
+  vapp_vstall_land_factor: 1.23
+  vtd_vstall_land_factor: 1.15
+  matching_chart_resolution: 150
+mass_model:
+  schema_version: 2
+  mass_architecture: pure_flops_transport_v1
+  flops_transport:
+    maximum_mach: 0.92
+    design_range_nmi: 5900.0
+    flight_crew_count: 2
+    flight_attendant_count: 10
+    galley_crew_count: 0
+    first_class_passenger_count: 19
+    business_class_passenger_count: 96
+    tourist_class_passenger_count: 352
+    hydraulic_pressure_pa: 20684271.879504
+    variable_sweep_penalty: 0.0
+    wing_mounted_engine_count: 4
+    fuselage_mounted_engine_count: 0
+    fuel_tank_count: 8
+    maximum_fuel_capacity_kg: 191603.0
+    apu_installed: true
+    containerized_cargo_kg: 0.0
+    cargo_loading: containerized
+    containerized_baggage_fraction: null
+    cabin_equipment_method: lth_civil_transport_v1
+    haul_class: long_haul
+    provenance:
+      mission:
+        document: Boeing 747-8 Airplane Characteristics for Airport Planning
+        revision: D6-58326-3 Rev E, January 2026
+        location: section 3.2.2 payload/range, MZFW corner at about 5,900 nmi (+-100
+          nmi read)
+        applicability: 747-8 Intercontinental / GEnx-2B67 at 987,000 lb brake-release
+          weight; maximum Mach 0.92 is an estimate
+        evidence: user_declared
+        uncertainty: MMO unverified; reserves not fully specified by the ACAP
+      cabin:
+        document: Boeing 747-8 Airplane Characteristics for Airport Planning
+        revision: D6-58326-3 Rev E, January 2026
+        location: section 2.1.2 typical seating capacity
+        applicability: 747-8; 19 first, 96 business and 352 economy, 467 seats including
+          the upper deck
+        evidence: source_backed
+        uncertainty: typical Boeing layout; the ALAS cabin model has a single deck
+      architecture:
+        document: Boeing 747-8 Airplane Characteristics for Airport Planning
+        revision: D6-58326-3 Rev E, January 2026
+        location: sections 1.3, 2.1.2 and 2.2.2
+        applicability: four wing-mounted GEnx-2B67; 3,000 psi hydraulics and eight
+          tanks are estimates
+        evidence: user_declared
+        uncertainty: hydraulic pressure and tank count unverified
+  flops_structure:
+    wing_bending_method: simplified
+    composite_utilization: 0.0
+    aeroelastic_tailoring: 0.0
+    strut_bracing: 0.0
+    wing_load_fraction: 1.0
+    military_cargo_floor: 0.0
+    design_gross_mass_kg: null
+    design_landing_mass_kg: null
+    main_gear_oleo_length_m: null
+    nose_gear_oleo_length_m: null
+    maximum_operating_altitude_m: null
+    design_zero_fuel_mass_kg: null
+    paint_area_density_kg_m2: 0.18064982254617284
+    pylon_mass_method: lth_box_beam_v1
+    baseline_engine_mass_kg: 5613.2
+    baseline_engine_thrust_kn: 299.8
+    engine_mass_scaling_exponent: 1.15
+    starter_scope: separate_equation89
+    baseline_inlet_mass_kg: null
+    inlet_mass_scaling_exponent: 1.0
+    baseline_nozzle_mass_kg: null
+    nozzle_scope: included_in_baseline
+    nozzle_mass_scaling_exponent: 1.0
+    thrust_reversers_installed: true
+    misc_propulsion_mass_kg: 0.0
+    empty_mass_margin_fraction: 0.0
+  suspended_mass_fraction: 0.75
+  max_airspeed_for_flaps_ms: 90.0
+  flap_deflection_angle_deg: 40.0
+  landing_gear_mass_fraction: 0.04
+  propulsion_twr_factor: 6.0
+  propulsion_installation_factor: 1.3
+  propulsion_mass_fallback_fraction: 0.07
+  systems_mass_fraction: 0.11
+  furnishings_mass_fraction: 0.1
+  cabin_payload_density_kg_m: 800.0
+  nlg_x_fraction: 0.104
+  mlg_x_fraction_mac: 0.5
+  pct_load_nlg_max: 0.1
+  pct_load_mlg_max: 0.93
+  pct_load_nlg_min: 0.06
+  pct_load_nlg_max_handling: 0.2
+  mlw_fraction_mtow: 0.697062
+  fuel_density_kg_m3: 803.0
+  fuel_tank_usable_fraction: 0.85
+landing_gear:
+  tire_safety_factor: 1.07
+  n_nlg_wheels: 2
+  nlg_dual_wheel_mtow_kg: 15000.0
+  n_mlg_struts: 4
+  mlg_body_gear_mtow_kg: 300000.0
+  wheels_per_mlg_strut: 0
+  mlg_strut_bogie_wheels:
+  - 4
+  - 4
+  - 4
+  - 4
+  track_diameter_factor: 1.6908
+  reference_wheelbase_m: 29.66
+  reference_station_frame: nose_tip_drawing_reference
+  reference_station_fuselage_length_m: 74.22
+  reference_nlg_x_fraction: 0.10429
+  reference_mlg_x_fractions:
+  - 0.50391
+  - 0.50391
+  - 0.54527
+  - 0.54527
+  reference_body_wheelbase_m: 32.73
+  reference_track_m: 10.99
+  tire_class: auto
+  strut_material: auto
+  turnover_angle_limit_deg: 63.0
+  nlg_dynamic_braking_decel_g: 0.31
+  tire_dynamic_rating_factor: 1.5
+  min_tip_back_deg: 0.0
+  required_rotation_angle_deg: 10.0
+  fuselage_ground_clearance_m: 2.78
+  rotation_pitch_acceleration_deg_s2: null
+  pitch_radius_of_gyration_frac_mac: null
+  takeoff_stabilizer_nose_up_deg: 4.3
+  elevator_up_travel_deg: null
+  cl_ground_attitude_frac_of_cl_max_to: 0.4
+  rotation_rolling_friction_coefficient: 0.02
+cabin:
+  passenger:
+    class_mix_mode: count
+    first:
+      share_pct: 0.0
+      count: 0
+      abreast: 0
+      pitch_m: 1.93
+      width_m: 0.95
+      mass_per_pax_kg: 96.0
+    business:
+      share_pct: 0.0
+      count: 115
+      abreast: 0
+      pitch_m: 1.55
+      width_m: 0.7
+      mass_per_pax_kg: 90.0
+    premium:
+      share_pct: 0.0
+      count: 0
+      abreast: 0
+      pitch_m: 0.97
+      width_m: 0.52
+      mass_per_pax_kg: 86.0
+    economy:
+      share_pct: 0.0
+      count: 352
+      abreast: 0
+      pitch_m: 0.79
+      width_m: 0.46
+      mass_per_pax_kg: 84.0
+    aisle_width_m: 0.0
+    galley_count: 0
+    lavatory_count: 0
+    checked_bag_mass_kg: 16.0
+    belly_cargo_kg: 26979.0
+    wall_thickness_m: 0.15
+    min_exit_pair_spacing_m: 11.0
+    exit_capacity_realism_factor: 0.478
+  cargo:
+    use_main_deck: false
+    main_deck_uld: PMC
+    lower_deck_uld: LD3
+    loading_strategy: target_cg
+    target_cg_pct_mac: 25.0
+    main_door_x_m: 0.0
+    fwd_door_x_m: 0.0
+    aft_door_x_m: 0.0
+    cg_trim_step_kg: 50.0
+    cg_trim_max_iterations: 2000
+mission:
+  enabled: true
+  timeout_s: 900.0
+  navdata_dir: alas/data/navdata
+  texture_path: alas/data/textures/earth_blue_marble.jpg
+  routes_dir: alas/data/routes
+  great_circle_points: 50
+  max_airway_stretch: 1.2
+  use_airway_endpoint_coordinates: true
+  simbrief_username: ''
+  simbrief_timeout_s: 15.0
+  simbrief_overrides_airports: true
+  profile:
+    takeoff_altitude_gain_m: 457.20000000000005
+    takeoff_air_speed_m_s: 128.6
+    takeoff_climb_rate_m_s: 10.0
+    initial_climb_air_speed_m_s: 170.0
+    initial_climb_rate_m_s: 12.0
+    initial_climb_altitude_fraction: 0.795
+    step_climb_1_air_speed_m_s: 250.0
+    step_climb_1_rate_m_s: 3.0
+    step_climb_1_altitude_fraction: 0.897
+    step_climb_2_air_speed_m_s: 248.0
+    step_climb_2_rate_m_s: 2.5
+    cruise_1_air_speed_m_s: 253.5
+    cruise_1_distance_fraction: 0.28169
+    cruise_2_air_speed_m_s: 249.4
+    cruise_2_distance_fraction: 0.33803
+    cruise_3_air_speed_m_s: 247.8
+    cruise_3_distance_fraction: 0.38028
+    descent_1_altitude_ft: 30000.0
+    descent_1_air_speed_m_s: 220.0
+    descent_1_rate_m_s: 4.5
+    descent_2_altitude_ft: 17000.0
+    descent_2_air_speed_m_s: 195.0
+    descent_2_rate_m_s: 5.0
+    descent_3_altitude_ft: 10000.0
+    descent_3_air_speed_m_s: 170.0
+    descent_3_rate_m_s: 5.0
+    descent_4_altitude_ft: 3000.0
+    descent_4_air_speed_m_s: 150.0
+    descent_4_rate_m_s: 5.0
+    landing_air_speed_m_s: 83.6
+    landing_descent_rate_m_s: 3.0
+mses:
+  enabled: false
+  mses_dir: <RAIZ_PROYECTO>\06_Herramientas\mses
+  timeout_mset_s: 30.0
+  timeout_mses_s: 60.0
+  max_iterations: 100
+  n_crit: 9.0
+  xtr_upper: 1.0
+  xtr_lower: 1.0
+  alpha_sweep_halfwidth_deg: 3.0
+  alpha_sweep_n_points: 7
+  mset_n: 141
+  mset_e: 0.4
+control_surfaces:
+  slat_chord_fraction: 0.15
+  slat_span_start_frac: 0.08
+  slat_span_end_frac: 0.95
+  flap_chord_fraction: 0.25
+  flap_span_start_frac: 0.1
+  flap_span_end_frac: 0.62
+  aileron_chord_fraction: 0.2
+  aileron_span_start_frac: 0.66
+  aileron_span_end_frac: 0.95
+  spoiler_chord_fraction: 0.1
+  spoiler_span_start_frac: 0.1
+  spoiler_span_end_frac: 0.64
+  elevator_chord_fraction: 0.35
+  elevator_span_start_frac: 0.05
+  elevator_span_end_frac: 0.95
+  rudder_chord_fraction: 0.35
+  rudder_span_start_frac: 0.1
+  rudder_span_end_frac: 0.9
+propulsion_cycle:
+  turboprop_overall_pressure_ratio: 15.0
+  turboprop_turbine_inlet_temperature_k: 1400.0
+  inlet_pressure_recovery: 0.98
+  lpc_pressure_ratio_split: 1.2
+  lpc_polytropic_efficiency: 0.91
+  hpc_polytropic_efficiency: 0.93
+  fan_polytropic_efficiency: 0.93
+  combustor_pressure_ratio: 0.95
+  combustor_efficiency: 0.99
+  hpt_polytropic_efficiency: 0.95
+  lpt_polytropic_efficiency: 0.95
+  turbine_mechanical_efficiency: 0.99
+  core_nozzle_pressure_ratio: 0.99
+  fan_nozzle_pressure_ratio: 0.99
+  core_nozzle_efficiency: 0.95
+  fan_nozzle_efficiency: 0.95
+  fuel_heating_value_kj_kg: 42800.0
+  cp_cold_j_kgk: 1004.5
+  gamma_cold: 1.4
+  cp_hot_j_kgk: 1156.9
+  gamma_hot: 1.33
+  fan_face_mach: 0.55
+structures:
+  enabled: false
+  spar_chord_fractions:
+  - 0.25
+  - 0.7
+  te_rib_mode: all
+  center_spar_enabled: false
+  center_spar_chord_fraction: 0.5
+  skin_material: Al 7075-T6
+  spar_web_material: Al 7075-T6
+  spar_cap_material: CFRP UD
+  rib_material: Al 7075-T6
+  additional_safety_factor: 1.0
+  t_skin_min_m: 0.006
+  t_web_min_m: 0.002
+  t_rib_m: 0.004
+  t_te_strip_m: 0.002
+  cap_taper_eta_lock: 0.4
+  cap_taper_tip_fraction: 0.2
+  rib_buckling_coeff: 1.5
+  rib_radius_of_gyration_m: 0.03
+  num_ribs_override: null
+  spanwise_stations: 200
+  mesh_chordwise_points: 50
+  nastran_exe_path: ''
+  run_nastran: true
+  run_sol_static: true
+  run_sol_modes: true
+  run_sol_vibration_sine: true
+  run_sol_vibration_random: true
+  timeout_s: 3600.0
+  nastran_memory_mb: 2048
+  n_modes: 16
+  freq_sweep_max_hz: 60.0
+  freq_step_hz: 1.0
+  modal_damping_ratio: 0.02
+  random_force_psd_n2_per_hz: 1.0
+  psd_base_g2_per_hz: 0.01
+  patran_exe_path: ''
+  run_patran_export: true
+downstream:
+  openvsp: true
+  vspaero: true
+  avl: true
+  flowunsteady: true
+fuel_tanks:
+  inner_wing:
+    enabled: true
+    span_start_fraction: 0.1
+    span_end_fraction: 0.6
+    usable_fraction: 0.92
+    burn_priority: 3
+    published_usable_volume_l: 116655.0
+  outer_wing:
+    enabled: true
+    span_start_fraction: 0.6
+    span_end_fraction: 0.85
+    usable_fraction: 0.92
+    burn_priority: 4
+    published_usable_volume_l: 40580.0
+  center:
+    enabled: true
+    usable_fraction: 0.8
+    burn_priority: 2
+    published_usable_volume_l: 68882.0
+  trim:
+    enabled: true
+    burn_priority: 1
+    published_usable_volume_l: 12492.0
+  calibrate_to_published_capacity: true
+fuel_policy:
+  scheme: faa_flag_supplemental
+  alternate_distance_nmi: 200.0
+  final_reserve_hold_min: 30.0
+  flag_flight_time_fraction: 0.1
+  holding_altitude_ft: 1500.0
+departure_airport: KADW
+arrival_airport: Tokyo Haneda (RJTT)
+alas_workspace:
+  version: 1
+  mode: sandbox
+  design_vector:
+    span_m: 68.4
+    root_chord_m: 16.5951
+    break_chord_m: 9.2151
+    tip_chord_m: 2.7367
+    sweep_deg: 41.5921
+    tip_twist_deg: 0.895
+    wing_x_shift_m: 0.0
+    tail_scale: 1.0
+    fuselage_length_m: 74.1708
+    tail_x_shift_m: 0.0
+    airfoil_thickness_scale: 1.0
+    airfoil_camber_scale: 1.0
+    bump_upper_front: 0.0
+    bump_upper_rear: 0.0
+    bump_lower_mid: 0.0
+    bump_lower_rear: 0.0

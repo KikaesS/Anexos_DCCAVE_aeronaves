@@ -1,0 +1,582 @@
+[
+  {
+    "id": "optimization_history",
+    "title": "Optimization History",
+    "required_stage": "Optimization",
+    "status": "unavailable",
+    "path": null,
+    "data_csv": null,
+    "data_json": null,
+    "reason": "the pipeline result does not expose the required report stage"
+  },
+  {
+    "id": "design_evolution",
+    "title": "Design Evolution",
+    "required_stage": "Optimization",
+    "status": "unavailable",
+    "path": null,
+    "data_csv": null,
+    "data_json": null,
+    "reason": "the pipeline result does not expose the required report stage"
+  },
+  {
+    "id": "airfoil_comparison",
+    "title": "Airfoil Comparison",
+    "required_stage": "Optimization",
+    "status": "unavailable",
+    "path": null,
+    "data_csv": null,
+    "data_json": null,
+    "reason": "the pipeline result does not expose the required report stage"
+  },
+  {
+    "id": "airfoil_evolution",
+    "title": "Airfoil Spanwise Evolution",
+    "required_stage": "Optimization",
+    "status": "written",
+    "path": "airfoil_evolution.svg",
+    "data_csv": "airfoil_evolution.csv",
+    "data_json": "airfoil_evolution.json",
+    "reason": null
+  },
+  {
+    "id": "polar_comparison",
+    "title": "Drag Polar (Baseline vs Optimized)",
+    "required_stage": "Optimization",
+    "status": "unavailable",
+    "path": null,
+    "data_csv": null,
+    "data_json": null,
+    "reason": "the pipeline result does not expose the required report stage"
+  },
+  {
+    "id": "planform_comparison",
+    "title": "Planform Comparison",
+    "required_stage": "Optimization",
+    "status": "unavailable",
+    "path": null,
+    "data_csv": null,
+    "data_json": null,
+    "reason": "the pipeline result does not expose the required report stage"
+  },
+  {
+    "id": "wireframe_wing",
+    "title": "Wing Wireframe",
+    "required_stage": "Optimization",
+    "status": "written",
+    "path": "wireframe_wing.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "wireframe_fuselage",
+    "title": "Fuselage Wireframe",
+    "required_stage": "Optimization",
+    "status": "written",
+    "path": "wireframe_fuselage.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "wireframe_empennage",
+    "title": "Empennage Wireframe",
+    "required_stage": "Optimization",
+    "status": "written",
+    "path": "wireframe_empennage.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "threeview",
+    "title": "Three-View",
+    "required_stage": "Optimization",
+    "status": "written",
+    "path": "threeview.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "openvsp_cad_preview",
+    "title": "OpenVSP CAD Preview",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "openvsp_cad_preview.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "aero_panel",
+    "title": "Lift / Drag / Moment",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "aero_panel.svg",
+    "data_csv": "aero_panel.csv",
+    "data_json": "aero_panel.json",
+    "reason": null
+  },
+  {
+    "id": "drag_breakdown",
+    "title": "Drag Component Breakdown",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "drag_breakdown.svg",
+    "data_csv": "drag_breakdown.csv",
+    "data_json": "drag_breakdown.json",
+    "reason": null
+  },
+  {
+    "id": "span_loading",
+    "title": "Spanwise Lift Distribution",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "span_loading.svg",
+    "data_csv": "span_loading.csv",
+    "data_json": "span_loading.json",
+    "reason": null
+  },
+  {
+    "id": "vn_diagram",
+    "title": "V-n Flight Envelope",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "vn_diagram.svg",
+    "data_csv": "vn_diagram.csv",
+    "data_json": "vn_diagram.json",
+    "reason": null
+  },
+  {
+    "id": "vlm_flow",
+    "title": "VLM Flow Streamlines",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "vlm_flow.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "dynamic_modes",
+    "title": "Dynamic Stability Modes",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "dynamic_modes.svg",
+    "data_csv": "dynamic_modes.csv",
+    "data_json": "dynamic_modes.json",
+    "reason": null
+  },
+  {
+    "id": "control_surfaces",
+    "title": "Control Surfaces and Tail Sizing",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "control_surfaces.svg",
+    "data_csv": "control_surfaces.csv",
+    "data_json": "control_surfaces.json",
+    "reason": null
+  },
+  {
+    "id": "airfoil_reynolds",
+    "title": "Airfoil vs Reynolds",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "airfoil_reynolds.svg",
+    "data_csv": "airfoil_reynolds.csv",
+    "data_json": "airfoil_reynolds.json",
+    "reason": null
+  },
+  {
+    "id": "mses_pressure",
+    "title": "MSES Pressure Distribution",
+    "required_stage": "Mses",
+    "status": "written",
+    "path": "mses_pressure.svg",
+    "data_csv": "mses_pressure.csv",
+    "data_json": "mses_pressure.json",
+    "reason": null
+  },
+  {
+    "id": "mses_mach_contours",
+    "title": "MSES Mach Contours",
+    "required_stage": "Mses",
+    "status": "written",
+    "path": "mses_mach_contours.svg",
+    "data_csv": "mses_mach_contours.csv",
+    "data_json": "mses_mach_contours.json",
+    "reason": null
+  },
+  {
+    "id": "mses_cp_contours",
+    "title": "MSES Cp Contours",
+    "required_stage": "Mses",
+    "status": "written",
+    "path": "mses_cp_contours.svg",
+    "data_csv": "mses_cp_contours.csv",
+    "data_json": "mses_cp_contours.json",
+    "reason": null
+  },
+  {
+    "id": "mses_convergence",
+    "title": "MSES Sweep Convergence",
+    "required_stage": "Mses",
+    "status": "written",
+    "path": "mses_convergence.svg",
+    "data_csv": "mses_convergence.csv",
+    "data_json": "mses_convergence.json",
+    "reason": null
+  },
+  {
+    "id": "vspaero_polar",
+    "title": "VSPAERO Native Polar",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "vspaero_polar.svg",
+    "data_csv": "vspaero_polar.csv",
+    "data_json": "vspaero_polar.json",
+    "reason": null
+  },
+  {
+    "id": "vspaero_wake_convergence",
+    "title": "VSPAERO Wake Convergence",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "vspaero_wake_convergence.svg",
+    "data_csv": "vspaero_wake_convergence.csv",
+    "data_json": "vspaero_wake_convergence.json",
+    "reason": null
+  },
+  {
+    "id": "vspaero_load_distribution",
+    "title": "VSPAERO Native Load Distribution",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "vspaero_load_distribution.svg",
+    "data_csv": "vspaero_load_distribution.csv",
+    "data_json": "vspaero_load_distribution.json",
+    "reason": null
+  },
+  {
+    "id": "mass_breakdown",
+    "title": "Mass Breakdown",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "mass_breakdown.svg",
+    "data_csv": "mass_breakdown.csv",
+    "data_json": "mass_breakdown.json",
+    "reason": null
+  },
+  {
+    "id": "fuel_volume_check",
+    "title": "Fuel-Volume Check",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "fuel_volume_check.svg",
+    "data_csv": "fuel_volume_check.csv",
+    "data_json": "fuel_volume_check.json",
+    "reason": null
+  },
+  {
+    "id": "mass_distribution",
+    "title": "Plan-View Mass Distribution",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "mass_distribution.svg",
+    "data_csv": "mass_distribution.csv",
+    "data_json": "mass_distribution.json",
+    "reason": null
+  },
+  {
+    "id": "cg_envelope",
+    "title": "Load & trim sheet",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "cg_envelope.svg",
+    "data_csv": "cg_envelope.csv",
+    "data_json": "cg_envelope.json",
+    "reason": null
+  },
+  {
+    "id": "landing_gear_planform",
+    "title": "Landing-Gear Planform",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "landing_gear_planform.svg",
+    "data_csv": "landing_gear_planform.csv",
+    "data_json": "landing_gear_planform.json",
+    "reason": null
+  },
+  {
+    "id": "stability_side_view",
+    "title": "Stability - Side View",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "stability_side_view.svg",
+    "data_csv": "stability_side_view.csv",
+    "data_json": "stability_side_view.json",
+    "reason": null
+  },
+  {
+    "id": "cabin_payload",
+    "title": "Cabin / Payload Layout",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "cabin_payload.svg",
+    "data_csv": "cabin_payload.csv",
+    "data_json": "cabin_payload.json",
+    "reason": null
+  },
+  {
+    "id": "cabin_section",
+    "title": "Cabin Cross-Section",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "cabin_section.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "propulsion_cycle_summary",
+    "title": "Propulsion Cycle Summary",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "propulsion_cycle_summary.svg",
+    "data_csv": "propulsion_cycle_summary.csv",
+    "data_json": "propulsion_cycle_summary.json",
+    "reason": null
+  },
+  {
+    "id": "propulsion_carpet_plot",
+    "title": "Propulsion Carpet Plot",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "propulsion_carpet_plot.svg",
+    "data_csv": "propulsion_carpet_plot.csv",
+    "data_json": "propulsion_carpet_plot.json",
+    "reason": null
+  },
+  {
+    "id": "propulsion_efficiency_decomposition",
+    "title": "Efficiency Decomposition",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "propulsion_efficiency_decomposition.svg",
+    "data_csv": "propulsion_efficiency_decomposition.csv",
+    "data_json": "propulsion_efficiency_decomposition.json",
+    "reason": null
+  },
+  {
+    "id": "propulsion_bpr_sensitivity",
+    "title": "BPR Sensitivity",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "propulsion_bpr_sensitivity.svg",
+    "data_csv": "propulsion_bpr_sensitivity.csv",
+    "data_json": "propulsion_bpr_sensitivity.json",
+    "reason": null
+  },
+  {
+    "id": "propulsion_altitude_sweep",
+    "title": "Altitude and Mach Sweep",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "propulsion_altitude_sweep.svg",
+    "data_csv": "propulsion_altitude_sweep.csv",
+    "data_json": "propulsion_altitude_sweep.json",
+    "reason": null
+  },
+  {
+    "id": "structures_sizing",
+    "title": "Wingbox Sizing",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_sizing.svg",
+    "data_csv": "structures_sizing.csv",
+    "data_json": "structures_sizing.json",
+    "reason": null
+  },
+  {
+    "id": "structures_loads",
+    "title": "Static Loads",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_loads.svg",
+    "data_csv": "structures_loads.csv",
+    "data_json": "structures_loads.json",
+    "reason": null
+  },
+  {
+    "id": "structures_stress",
+    "title": "Stress Margins",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_stress.svg",
+    "data_csv": "structures_stress.csv",
+    "data_json": "structures_stress.json",
+    "reason": null
+  },
+  {
+    "id": "structures_modes",
+    "title": "Normal Modes",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_modes.svg",
+    "data_csv": "structures_modes.csv",
+    "data_json": "structures_modes.json",
+    "reason": null
+  },
+  {
+    "id": "structures_vibration",
+    "title": "Vibration",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_vibration.svg",
+    "data_csv": "structures_vibration.csv",
+    "data_json": "structures_vibration.json",
+    "reason": null
+  },
+  {
+    "id": "structures_patran",
+    "title": "Patran Renders",
+    "required_stage": "Structures",
+    "status": "written",
+    "path": "structures_patran.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "mission_route_2d",
+    "title": "Route Map (2D)",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_route_2d.svg",
+    "data_csv": "mission_route_2d.csv",
+    "data_json": "mission_route_2d.json",
+    "reason": null
+  },
+  {
+    "id": "mission_route_3d",
+    "title": "Route Globe (3D)",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_route_3d.svg",
+    "data_csv": null,
+    "data_json": null,
+    "reason": null
+  },
+  {
+    "id": "payload_range",
+    "title": "Conceptual Payload-Range",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "payload_range.svg",
+    "data_csv": "payload_range.csv",
+    "data_json": "payload_range.json",
+    "reason": null
+  },
+  {
+    "id": "mission_profile",
+    "title": "Mission Profile",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_profile.svg",
+    "data_csv": "mission_profile.csv",
+    "data_json": "mission_profile.json",
+    "reason": null
+  },
+  {
+    "id": "mission_velocities",
+    "title": "Airspeeds",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_velocities.svg",
+    "data_csv": "mission_velocities.csv",
+    "data_json": "mission_velocities.json",
+    "reason": null
+  },
+  {
+    "id": "mission_flight_path",
+    "title": "Flight Path",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_flight_path.svg",
+    "data_csv": "mission_flight_path.csv",
+    "data_json": "mission_flight_path.json",
+    "reason": null
+  },
+  {
+    "id": "mission_aero_coefficients",
+    "title": "Aero Coefficients",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_aero_coefficients.svg",
+    "data_csv": "mission_aero_coefficients.csv",
+    "data_json": "mission_aero_coefficients.json",
+    "reason": null
+  },
+  {
+    "id": "mission_aero_forces",
+    "title": "Aero Forces",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_aero_forces.svg",
+    "data_csv": "mission_aero_forces.csv",
+    "data_json": "mission_aero_forces.json",
+    "reason": null
+  },
+  {
+    "id": "mission_drag_components",
+    "title": "Drag Components",
+    "required_stage": "Mission",
+    "status": "written",
+    "path": "mission_drag_components.svg",
+    "data_csv": "mission_drag_components.csv",
+    "data_json": "mission_drag_components.json",
+    "reason": null
+  },
+  {
+    "id": "matching_chart",
+    "title": "Matching Chart",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "matching_chart.svg",
+    "data_csv": "matching_chart.csv",
+    "data_json": "matching_chart.json",
+    "reason": null
+  },
+  {
+    "id": "lto_departure",
+    "title": "Landing & Take-Off - Departure",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "lto_departure.svg",
+    "data_csv": "lto_departure.csv",
+    "data_json": "lto_departure.json",
+    "reason": null
+  },
+  {
+    "id": "lto_arrival",
+    "title": "Landing & Take-Off - Arrival",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "lto_arrival.svg",
+    "data_csv": "lto_arrival.csv",
+    "data_json": "lto_arrival.json",
+    "reason": null
+  },
+  {
+    "id": "model_comparison",
+    "title": "Whole-Aircraft Model Comparison",
+    "required_stage": "FullAnalysis",
+    "status": "written",
+    "path": "model_comparison.svg",
+    "data_csv": "model_comparison.csv",
+    "data_json": "model_comparison.json",
+    "reason": null
+  }
+]

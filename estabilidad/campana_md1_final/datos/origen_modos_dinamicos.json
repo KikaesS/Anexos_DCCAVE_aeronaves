@@ -1,0 +1,53 @@
+{
+  "caso": "MD1_ih30",
+  "modos": [
+    {
+      "modo": "Fugoide",
+      "polo_real_1_s": -0.00048088275902089846,
+      "polo_imag_1_s": 0.0476679587110115,
+      "frecuencia_natural_rad_s": 0.047670384264264336,
+      "amortiguamiento": 0.010087662737415518,
+      "periodo_s": 131.8115035147948,
+      "tiempo_a_la_mitad_s": 1441.405763789968,
+      "estable": true
+    },
+    {
+      "modo": "Corto período",
+      "polo_real_1_s": -0.26907419014560946,
+      "polo_imag_1_s": 1.607146863103692,
+      "frecuencia_natural_rad_s": 1.6295158665648375,
+      "amortiguamiento": 0.16512523484219976,
+      "periodo_s": 3.909527779586749,
+      "tiempo_a_la_mitad_s": 2.576044845419209,
+      "estable": true
+    },
+    {
+      "modo": "Convergencia en balance",
+      "polo_real_1_s": -0.40475151465737397,
+      "polo_imag_1_s": 0.0,
+      "amortiguamiento": null,
+      "periodo_s": null,
+      "tiempo_a_la_mitad_s": 1.7125252295762279,
+      "estable": true
+    },
+    {
+      "modo": "Balanceo holandés",
+      "polo_real_1_s": -0.06119334585706269,
+      "polo_imag_1_s": 0.7697203019722161,
+      "frecuencia_natural_rad_s": 0.7721489291874862,
+      "amortiguamiento": 0.07925070351577768,
+      "periodo_s": 8.162946061160778,
+      "tiempo_a_la_mitad_s": 11.327165900995508,
+      "estable": true
+    },
+    {
+      "modo": "Espiral",
+      "polo_real_1_s": -0.036664921641451215,
+      "polo_imag_1_s": 0.0,
+      "amortiguamiento": null,
+      "periodo_s": null,
+      "tiempo_a_la_mitad_s": 18.904913730302745,
+      "estable": true
+    }
+  ]
+}

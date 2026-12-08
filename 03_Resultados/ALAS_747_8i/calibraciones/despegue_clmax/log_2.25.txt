@@ -1,0 +1,55 @@
+Wrote run manifest to C:\Users\<usuario>\AppData\Local\Temp\claude\d096a20115a2970c\2816157f-d6d6-4c76-9743-7f379f9c7c4e\scratchpad\cal_to\run_2.25\run_manifest.json.
+Saved 49 SVG plot(s) to C:\Users\<usuario>\AppData\Local\Temp\claude\d096a20115a2970c\2816157f-d6d6-4c76-9743-7f379f9c7c4e\scratchpad\cal_to\run_2.25\plots.
+
+=========== ALAS Design Summary ===========
+  Cruise alpha (reported):   0.13 deg
+  Cruise CL        :  0.517
+  Cruise CD        : 0.02915
+  L/D (cruise)     :  17.73
+  Aero static marg :  45.4 %
+  Trimmed body alpha:   1.43 deg  (reported =  1.43 deg, h-stab i_h = -3.31 deg, L/D = 16.98)
+  ------------------ Weights -------------------
+  MTOW (specified) :     447695 kg
+  MTOW (computed)  :     447695 kg
+  OEW              :     221205 kg
+  Systems mass     : Some(FlopsTransportV1) (FLOPS-based architecture; cabin and installation sources exported separately)
+  Payload          :      71085 kg
+  Fuel             :     155405 kg
+  Wing structure   :      51260 kg
+  Fuselage struct  :      40049 kg
+  Physical CG X    :  35.11 m
+  ----------------------------------------------
+  Polar fit status  : fitted
+  CD0 (clean fit)  : 0.02172
+  k factor         : 0.0473
+  Oswald e         :  0.829
+  Aspect ratio     :   8.13
+  ----------------------------------------------
+  Span             :  68.40 m
+  Wing area        :  575.5 m^2
+  Taper ratio      :  0.165
+  Root / break / tip chord : 16.60 /  9.22 /  2.74 m
+  Wing break       : 12.60 m semispan; sweep 43.1 -> 41.6 deg
+  Sweep            :   41.6 deg
+  Fuselage length  :  74.17 m
+================================================
+Physical status     : INFEASIBLE (4 finding(s))
+  - WARNING: native primary structure 36771.238 kg differs from the empirical FLOPS complete-wing estimate 51260.343 kg by -14489.105 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty. (actual 36771.238 kg, limit 51260.343 kg)
+  - WARNING: FE primary material 35002.771 kg differs from the empirical FLOPS complete-wing estimate 51260.343 kg by -16257.572 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty. (actual 35002.771 kg, limit 51260.343 kg)
+  - WARNING: ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review (actual 0.332 fraction, limit 0.050 fraction)
+  - WARNING: the reported polar is a linear Prandtl-Glauert solve at Mach 0.85, above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8); lift slope, induced drag and trim are not validated there (actual 0.855 Mach, limit 0.800 Mach)
+  - ERROR: the 5834 nmi route needs 158305.1 kg of takeoff fuel (trip plus reserves) under the faa_flag_supplemental scheme, 2899.8 kg more than the takeoff-mass limit admits (actual 158305.149 kg, limit 155405.326 kg)
+  - WARNING: at 155405 kg of fuel the item ledger places the takeoff centre of gravity at 25.4 percent MAC and the lumped model at 21.5, a 3.9 percent MAC disagreement; the tank fill order and the detailed payload sit differently from the lumped fuel and payload points. The hard model CG and gear gate now prefers this same ledger when one builds, so this no longer splits the feasibility verdict from the balance evidence below, but the lumped model (its fallback basis) still disagrees by more than the reporting band (actual 25.369 % MAC, limit 21.489 % MAC)
+  - ERROR: analyzed TOW loading state violates the model physical forward CG limit constraint (the forward limit of this state is governed by nose-wheel liftoff (rotation)) (actual 25.369 % MAC, limit 26.710 % MAC)
+  - WARNING: analyzed TOW loading state's usable CG range is 13.42 % MAC, below the configured requirement of 30.00 % MAC (cg_range_pct_mac; a configured assumption, not a physical limit -- the physical forward/aft boundaries themselves are unaffected); the forward limit of this state is governed by nose-wheel liftoff (rotation) and its aft limit by minimum nose-gear load (actual 13.415 % MAC, limit 30.000 % MAC)
+  - ERROR: Design loading: analyzed TOW loading state violates the model physical forward CG limit constraint (the forward limit of this state is governed by nose-wheel liftoff (rotation)) (actual 25.369 % MAC, limit 26.710 % MAC)
+  - WARNING: Design loading: analyzed TOW loading state's usable CG range is 13.42 % MAC, below the configured requirement of 30.00 % MAC (cg_range_pct_mac; a configured assumption, not a physical limit -- the physical forward/aft boundaries themselves are unaffected); the forward limit of this state is governed by nose-wheel liftoff (rotation) and its aft limit by minimum nose-gear load (actual 13.415 % MAC, limit 30.000 % MAC)
+  - WARNING: fuel-vector point at 300060 kg lies at 22.43 % MAC, outside the physical [24.59, 40.13] % MAC band of the fuel loading to takeoff phase (the forward limit is governed by nose-wheel liftoff (rotation)) (actual 22.427 % MAC, limit 24.585 % MAC)
+  - WARNING: the reported cruise body attitude (1.43 deg) lies below the design window [2.00, 4.00] deg this configuration declares. That window is a design preference for a transport's cruise attitude, not a flight limit. When a search runs it evaluates the window on the in-loop panel mesh while this analysis re-solves it on the finer reported mesh, so a candidate selected inside the window can be reported outside it by roughly the coarser mesh's own error; raise analysis.chordwise_resolution toward analysis.fine_chordwise_resolution to close that gap. Without a search this is simply the analysed design's own reported attitude. (actual 1.431 deg, limit 2.000 deg)
+  - ERROR: weathercock stability Cn_beta of the fuselage and fin is -0.001 per rad at the approach speed, below the 0.00 per rad minimum: the aircraft is directionally unstable (CS 25.177; Sadraey p. 282; Torenbeek Eq. 9-62) (actual -0.001 1/rad, limit 0.000 1/rad)
+Model CG status     : HARD CONSTRAINTS FAIL (2) (2 diagnostic limit(s) not met); analyzed-TOW SM 41.5%, hard floor 5.0%, target preference 10.0% (at/above preference)
+Aft CG boundary     : NOT GOVERNING; aerodynamic 51.5% MAC against ground minimum-nose-load 40.1% MAC (11.4% MAC further forward), effective main gear 58.2% MAC; no analyzed loading state has left the two-point compression domain
+CG reference status : NO REGISTERED SOURCE
+Cruise force balance : SOLVER CONVERGED; 96 point(s), |T-D| max 168903.5 N, |L-W| max 48306.6 N, inertial |Fx|/|Fz| max 168903.7/0.4 N, |a| max 5.437e-1 m/s^2, altitude 3048-10668 m, TAS 150.0-261.6 m/s
+
+--- CPACS aircraft: C:\Users\<usuario>\AppData\Local\Temp\claude\d096a20115a2970c\2816157f-d6d6-4c76-9743-7f379f9c7c4e\scratchpad\cal_to\run_2.25\cpacs/optimized_aircraft.cpacs.xml (v3.5) ---

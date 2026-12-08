@@ -1,0 +1,9 @@
+surfaceCheck -checkSelfIntersection constant/triSurface/aircraft.stl
+blockMesh
+surfaceFeatures
+snappyHexMesh -overwrite
+checkMesh -allTopology -allGeometry
+checkMesh
+decomposePar -force
+mpirun -np 3 rhoSimpleFoam -parallel
+reconstructPar -latestTime

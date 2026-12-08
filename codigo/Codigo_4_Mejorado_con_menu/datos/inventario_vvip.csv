@@ -1,0 +1,6 @@
+grupo;partida;masa_kg;x_fraccion_lf;procedencia
+Cabina y compartimentos;interior_vvip_adicional_kg;10000;0.44;Incremento neto hipotético sobre interior convencional
+Mobiliario y descanso;interior_vvip_adicional_kg;8000;0.5;Hipótesis
+Cocina servicios y confort;interior_vvip_adicional_kg;7000;0.4;Hipótesis
+Comunicaciones y equipos;sistemas_adicionales_kg;5000;0.35;Hipótesis
+Redundancia adicional;redundancia_adicional_kg;2000;0.48;Hipótesis

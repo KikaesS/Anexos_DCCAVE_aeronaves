@@ -1,0 +1,107 @@
+name = "Optimizador de perfiles del ala"
+version = "0.3.5"
+author = "DCCAVE"
+description = """Busca el mejor perfil para la raíz, el quiebro y la punta del ala con MSES. Para empezar: dejar la acción en 0 y pulsar Run.
+0 · Abrir optimizador: ventana guiada en 4 pasos (avión, prioridades, perfiles y resultados).
+1 · Calificar aquí: calcula sin ventana y muestra la clasificación en este panel.
+2 · Ver última clasificación: la muestra en este panel sin calcular.
+3 · Elegir avión: el JSON guardado desde ALAS. Solo hace falta la primera vez y al cambiar de avión.
+Los Cl objetivo y los pesos son los de la MD-1 y deben ajustarse a cada avión. Un perfil requiere aproximadamente 4 min con 4 procesos."""
+kind = "process"
+entry = "main.py"
+timeout_s = 3600.0
+
+[[inputs]]
+name = "modo"
+unit = "acción"
+default = 0.0
+description = "Acción al pulsar Run:  0 abrir optimizador · 1 calificar aquí · 2 ver última clasificación · 3 elegir avión"
+
+[[inputs]]
+name = "limite_perfiles"
+unit = "perfiles"
+default = 3.0
+description = "Perfiles que se califican (acción 1, de 1 a 14)"
+
+[[inputs]]
+name = "cl_raiz"
+unit = "-"
+default = 0.6
+description = "Cl objetivo · raíz"
+
+[[inputs]]
+name = "cl_quiebro"
+unit = "-"
+default = 0.79
+description = "Cl objetivo · quiebro"
+
+[[inputs]]
+name = "cl_punta"
+unit = "-"
+default = 0.75
+description = "Cl objetivo · punta"
+
+[[inputs]]
+name = "trabajadores"
+unit = "procesos"
+default = 4.0
+description = "Procesos en paralelo (1 a 4)"
+
+[[inputs]]
+name = "peso_cd"
+unit = "%"
+default = 40.0
+description = "Peso · resistencia, Cd (%)"
+
+[[inputs]]
+name = "peso_onda"
+unit = "%"
+default = 20.0
+description = "Peso · resistencia de onda (%)"
+
+[[inputs]]
+name = "peso_cm"
+unit = "%"
+default = 20.0
+description = "Peso · momento de cabeceo, |Cm| (%)"
+
+[[inputs]]
+name = "peso_clmax"
+unit = "%"
+default = 20.0
+description = "Peso · Cl máximo (%)"
+
+[[outputs]]
+name = "perfiles_validos"
+unit = "perfiles"
+description = "Perfiles válidos en las tres secciones"
+
+[[outputs]]
+name = "nota_raiz"
+unit = "-"
+description = "Mejor nota (0 a 100) · raíz"
+
+[[outputs]]
+name = "nota_quiebro"
+unit = "-"
+description = "Mejor nota (0 a 100) · quiebro"
+
+[[outputs]]
+name = "nota_punta"
+unit = "-"
+description = "Mejor nota (0 a 100) · punta"
+
+[[outputs]]
+name = "cd_mejor_raiz"
+unit = "-"
+description = "Menor Cd · raíz"
+
+[[outputs]]
+name = "cd_mejor_quiebro"
+unit = "-"
+description = "Menor Cd · quiebro"
+
+[[outputs]]
+name = "cd_mejor_punta"
+unit = "-"
+description = "Menor Cd · punta"

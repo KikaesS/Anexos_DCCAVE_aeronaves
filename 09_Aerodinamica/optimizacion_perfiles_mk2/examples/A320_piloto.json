@@ -1,0 +1,22 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 10668,
+  "alpha_halfwidth_deg": 3,
+  "alpha_points": 7,
+  "scan_mode": "pilot",
+  "pilot_limit": 3,
+  "profile_names": "sc20610, sc20410, naca2410",
+  "unknown_policy": "provisional",
+  "min_thickness": 0.08,
+  "max_thickness": 0.2,
+  "max_camber": 0.08,
+  "workers": 1,
+  "timeout_seconds": 600,
+  "weights": {
+    "efficiency": 50,
+    "cd_min": 25,
+    "cl_max_sampled": 25
+  }
+}

@@ -1,0 +1,1123 @@
+{
+  "origen": "datos/benchmarks51/benchmarks51.json",
+  "sha256_origen": "682a509e3e9690bf892581587ef664fcd4ccb30828fcf9dd39084b3f0758adb5",
+  "naturaleza": "metadatos locales de contraste, sin ajuste nuevo",
+  "advertencias": [
+    "Superficie_alar_m2 null significa no verificada; superficie_auxiliar_m2 es hipótesis de entrada.",
+    "OEW 777 y 787 es histórico 2014, sin cabina actual asegurada. Crew no desglosada.",
+    "Ratings EASA de banco estático; faltan deck instalado en vuelo y TSFC de misión.",
+    "Payload-range da fuel al soltar frenos, no consumo de viaje; reservas/perfil insuficientemente especificados.",
+    "Pistas: igualar condiciones; landing sólo a MLW. Intervalos visuales no son tolerancias Boeing.",
+    "Partición heredada/propuesta: sin calibración nueva; 747 usado en desarrollo anterior, no prueba ciega completa.",
+    "FLOPS y FAST requieren instalación/datos externos; no están implementados ni se han ejecutado. CFD requiere solver/modelo externo; sólo importador de polar disponible."
+  ],
+  "convenciones": {
+    "masa_lb_a_kg": 0.45359237,
+    "empuje_lbf_a_n": 4.4482216152605,
+    "daN_a_N": 10,
+    "crew": "OEW incluye personal/servicios no cuantificados; no convertir aWe excluyendo crew sin hipótesis.",
+    "faltantes": "null es no publicado/verificado, no cero.",
+    "fuel": "Conservar kg/L publicados y conversiones separados; hay diferencias/redondeos en ACAP."
+  },
+  "particion": {
+    "entrenamiento": [
+      "b737_800",
+      "b777_300er"
+    ],
+    "holdout": [
+      "b747_8i"
+    ],
+    "holdout_exploratorio": [
+      "b787_8"
+    ],
+    "orden": "Definida antes de cualquier calibración5.1; 747 excluido del ajuste.",
+    "estado": "CONGELADA_ANTES_DE_AJUSTAR",
+    "familias_entrenamiento": [
+      "737NG",
+      "777"
+    ],
+    "familias_holdout": [
+      "747",
+      "787"
+    ],
+    "prohibiciones": [
+      "No mover familias después de ver errores.",
+      "No usar747 para calibración ni selección de modelo si se informa comoholdout.",
+      "Con2familiastrain no justificar regresión multiparamétrica libre; distinguir LOFO deinsample.",
+      "787 holdout exploratorio por OEW histórico y motor de curva no específico."
+    ],
+    "limite_independencia": "Partición previa a calibración nueva5.1. El747 ya fue usado en desarrollo y ensayos anteriores: no es validación ciega del proceso completo. La pertenencia a bases originales Raymer tampoco está demostrada. Holdout sólo respecto al nuevo ajuste declarado."
+  },
+  "aeronaves": [
+    {
+      "id": "b737_800",
+      "variante": "737-800 sin winglets, tercera columna ACAP 2-4",
+      "familia": "737NG",
+      "particion": "entrenamiento",
+      "mtow_kg": 79015,
+      "oew_kg": 41412,
+      "mlw_kg": 66360,
+      "mzfw_kg": 62731,
+      "combustible_util_kg": 20897,
+      "envergadura_m": 34.32,
+      "longitud_m": 39.47,
+      "diametro_m": 3.76,
+      "superficie_alar_m2": null,
+      "superficie_auxiliar_m2": 124.6,
+      "motor": "CFM56-7B26 (seleccionado para ensayo; curva payload sólo especifica serie -7B)",
+      "empuje_to_por_motor_n": 116990,
+      "empuje_mct_por_motor_n": 115210,
+      "mach_crucero": null,
+      "estado": "DOCUMENTADO_CON_LIMITACIONES",
+      "oew_nota": "ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado.",
+      "configuracion_cabina": "Baseline mixed class160 plazas sin winglets; fuente actual2025.",
+      "datos_no_disponibles": [
+        "Masa de crew incluida en OEW, desglose de OEW del operador",
+        "Superficie alar verificada en fuente primaria inspeccionada",
+        "Mapa motor específico en vuelo y TSFC absoluto a las condiciones de misión",
+        "Reservas/alternativo/espera de typical mission rules",
+        "Altitud inicial y programa exacto de ascenso/crucero/descenso"
+      ],
+      "roles_por_modo": {
+        "verificar_aeronave": "MTOW/geometría/OEW manual son entradas fijadas, no predicciones. Comparar OEW de modelo sin ancla por separado.",
+        "dimensionar": "MTOW/OEW/S/empuje/fuel calculados son contrastables sólo si no se fijaron ni ajustaron al avión evaluado.",
+        "requisitos": "Alcance/payload/pistas se pueden usar como requisitos rotulados; un requisito impuesto no es predicción independiente."
+      },
+      "pistas": {
+        "pista_to": {
+          "peso_kg": 79015,
+          "intervalo_m": [
+            2350,
+            2450
+          ],
+          "motor_curva": "CFM56-7B24/-7B26/-7B27 a26000lb SLST",
+          "pagina_pdf": 96,
+          "pagina_impresa": "3-36",
+          "fuente": "BOEING737NG_C2025",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "balanced_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "aire_acondicionado": "OFF",
+          "flaps": "óptimo o ramas publicadas; ver gráfica",
+          "cg": "no explicitado en caja inspeccionada",
+          "imagen_original": "datos/benchmarks51/paginas/737NG_ACAP_Rev_C_2025_p096.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        },
+        "pista_landing": {
+          "peso_kg": 66360,
+          "intervalo_m": [
+            1750,
+            1850
+          ],
+          "flaps_deg": 30,
+          "pagina_pdf": 111,
+          "pagina_impresa": "3-51",
+          "fuente": "BOEING737NG_C2025",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "landing_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "auto_spoilers": true,
+          "antiskid": true,
+          "a_mtow": "NO_APLICA: sólo curva hastaMLW. No extrapolar aterrizaje aMTOW.",
+          "imagen_original": "datos/benchmarks51/paginas/737NG_ACAP_Rev_C_2025_p111.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        }
+      },
+      "payload_range": {
+        "alcance_nmi": 2500,
+        "brake_release_lb": 174200,
+        "zfw_lb_aprox": 132500,
+        "incertidumbre_zfw_lb": 1000,
+        "incertidumbre_alcance_nmi": 50,
+        "mach": "LRC variable; no valor fijo publicado",
+        "motor_curva": "CFM56-7B Series",
+        "pagina_pdf": 65,
+        "pagina_impresa": "3-5",
+        "zfw_kg_aprox": 60100.989025,
+        "payload_kg_aprox": 18688.005644,
+        "combustible_al_soltar_frenos_kg_aprox": 18914.801829,
+        "reservas_cuantificadas": null,
+        "reglas": "typical mission rules",
+        "comparabilidad_mision": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo",
+        "fuente": "BOEING737NG_C2025",
+        "metodo": "Lectura visual manual, no tabla digital ni ajuste.",
+        "payload_depende_oew_historico": false,
+        "combustible_nota": "BRGW−ZFW es fuel cargado al soltar frenos, NO consumo de viaje; incluye reserva no publicada y excluye taxi previo.",
+        "incertidumbre_nota": "Incertidumbre visual orientativa; no estadística, no tolerancia Boeing; no cubre desconocimiento de cabina/reglas.",
+        "perfil_publicado": {
+          "isa": true,
+          "viento_kt": 0,
+          "mach": "LRC variable; no valor fijo publicado",
+          "step_climb_ft": null,
+          "potencia_sangrado": "Normal power extraction and air conditioning bleed",
+          "reglas": "typical mission rules",
+          "reservas_cuantificadas": null,
+          "alternativo_nmi": null,
+          "holding_min": null,
+          "altitud_crucero_inicial_ft": null
+        },
+        "imagen_original": "datos/benchmarks51/paginas/737NG_ACAP_Rev_C_2025_p065.png"
+      },
+      "trazabilidad": {
+        "mtow_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mtow_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "lb",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mlw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mzfw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_l": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "L",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "envergadura_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 34,
+          "pagina_impresa": "2-13",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "longitud_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 34,
+          "pagina_impresa": "2-13",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "diametro_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 34,
+          "pagina_impresa": "2-13",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "oew_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "kg",
+          "metodo": "kg/lb publicados",
+          "nota": "ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado."
+        },
+        "oew_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 25,
+          "pagina_impresa": "2-4",
+          "unidad": "lb",
+          "metodo": "kg/lb publicados",
+          "nota": "ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado."
+        },
+        "superficie_alar_m2": {
+          "rol": "no_disponible",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "No localizada en fuentes primarias inspeccionadas."
+        },
+        "superficie_auxiliar_m2": {
+          "rol": "hipotesis_entrada",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción."
+        },
+        "empuje_to_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_CFM7B2023",
+          "pagina_pdf": 15,
+          "pagina_impresa": "15",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "empuje_mct_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_CFM7B2023",
+          "pagina_pdf": 15,
+          "pagina_impresa": "15",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "mach_crucero": {
+          "rol": "no_disponible",
+          "fuente": "BOEING737NG_C2025",
+          "pagina_pdf": 65,
+          "pagina_impresa": "3-5",
+          "unidad": "1",
+          "nota": "LRC es variable, no un Mach fijo."
+        },
+        "mach_auxiliar_ensayo": {
+          "rol": "hipotesis_entrada",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "1",
+          "nota": "0.78 elegido para sensibilidad; no reproduce programa LRC."
+        }
+      },
+      "motor_convencion": {
+        "tipo": "rating_banco_SL_estatico",
+        "neto_o_bruto_explicitamente_rotulado": null,
+        "instalado_en_vuelo": false,
+        "condiciones": "Banco calibrado sin cargas/sangrados cliente; recuperación100%. CFM: esquina definida por Production Test Requirements. GE: SLestático15C, cowling/instrumentación producción.",
+        "duracion_to_min": 5,
+        "duracion_to_oei_min": 10,
+        "pagina_condiciones": 20,
+        "fuente": "EASA_CFM7B2023",
+        "tsfc_crucero_primario": null,
+        "mapa_vuelo_primario": null,
+        "factor_instalacion_publicado": null
+      }
+    },
+    {
+      "id": "b777_300er",
+      "variante": "777-300ER GE90-115BL,775000lbMTOW",
+      "familia": "777",
+      "particion": "entrenamiento",
+      "mtow_kg": 351534,
+      "oew_kg": 167829.17690000002,
+      "mlw_kg": 251290,
+      "mzfw_kg": 237682,
+      "combustible_util_kg": 145570,
+      "envergadura_m": 64.8,
+      "longitud_m": 73.86,
+      "diametro_m": 6.2,
+      "superficie_alar_m2": null,
+      "superficie_auxiliar_m2": 436.8,
+      "motor": "GE90-115B (ACAP nombra GE90-115BL)",
+      "empuje_to_por_motor_n": 513950,
+      "empuje_mct_por_motor_n": 489300,
+      "mach_crucero": 0.84,
+      "estado": "DOCUMENTADO_CON_LIMITACIONES",
+      "oew_nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo.",
+      "configuracion_cabina": "Cabina de referencia OEW2014 no cuantificada; no vincular automáticamente a339/370 plazas ACAP2024.",
+      "datos_no_disponibles": [
+        "Masa de crew incluida en OEW, desglose de OEW del operador",
+        "Superficie alar verificada en fuente primaria inspeccionada",
+        "Mapa motor específico en vuelo y TSFC absoluto a las condiciones de misión",
+        "Reservas/alternativo/espera de typical mission rules",
+        "Altitud inicial y programa exacto de ascenso/crucero/descenso"
+      ],
+      "roles_por_modo": {
+        "verificar_aeronave": "MTOW/geometría/OEW manual son entradas fijadas, no predicciones. Comparar OEW de modelo sin ancla por separado.",
+        "dimensionar": "MTOW/OEW/S/empuje/fuel calculados son contrastables sólo si no se fijaron ni ajustaron al avión evaluado.",
+        "requisitos": "Alcance/payload/pistas se pueden usar como requisitos rotulados; un requisito impuesto no es predicción independiente."
+      },
+      "pistas": {
+        "pista_to": {
+          "peso_kg": 351534,
+          "intervalo_m": [
+            3000,
+            3150
+          ],
+          "motor_curva": "GE90-115BL",
+          "pagina_pdf": 54,
+          "pagina_impresa": "3-13",
+          "fuente": "BOEING777_G2024",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "balanced_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "aire_acondicionado": "OFF",
+          "flaps": "óptimo o ramas publicadas; ver gráfica",
+          "cg": "no explicitado en caja inspeccionada",
+          "imagen_original": "datos/benchmarks51/paginas/777_200LR_300ER_F_ACAP_Rev_G_2024_p054.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        },
+        "pista_landing": {
+          "peso_kg": 251290,
+          "intervalo_m": [
+            1750,
+            1850
+          ],
+          "flaps_deg": 30,
+          "pagina_pdf": 71,
+          "pagina_impresa": "3-30",
+          "fuente": "BOEING777_G2024",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "landing_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "auto_spoilers": true,
+          "antiskid": true,
+          "a_mtow": "NO_APLICA: sólo curva hastaMLW. No extrapolar aterrizaje aMTOW.",
+          "imagen_original": "datos/benchmarks51/paginas/777_200LR_300ER_F_ACAP_Rev_G_2024_p071.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        }
+      },
+      "payload_range": {
+        "alcance_nmi": 6000,
+        "brake_release_lb": 775000,
+        "zfw_lb_aprox": 514000,
+        "incertidumbre_zfw_lb": 2000,
+        "incertidumbre_alcance_nmi": 75,
+        "mach": 0.84,
+        "motor_curva": "GE90-115BL",
+        "pagina_pdf": 44,
+        "pagina_impresa": "3-3",
+        "zfw_kg_aprox": 233146.47818,
+        "payload_kg_aprox": 65317.30128,
+        "combustible_al_soltar_frenos_kg_aprox": 118387.60857000001,
+        "reservas_cuantificadas": null,
+        "reglas": "typical mission rules",
+        "comparabilidad_mision": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo",
+        "fuente": "BOEING777_G2024",
+        "metodo": "Lectura visual manual, no tabla digital ni ajuste.",
+        "payload_depende_oew_historico": true,
+        "combustible_nota": "BRGW−ZFW es fuel cargado al soltar frenos, NO consumo de viaje; incluye reserva no publicada y excluye taxi previo.",
+        "incertidumbre_nota": "Incertidumbre visual orientativa; no estadística, no tolerancia Boeing; no cubre desconocimiento de cabina/reglas.",
+        "perfil_publicado": {
+          "isa": true,
+          "viento_kt": 0,
+          "mach": 0.84,
+          "step_climb_ft": 2000,
+          "potencia_sangrado": "Normal power extraction and air conditioning bleed",
+          "reglas": "typical mission rules",
+          "reservas_cuantificadas": null,
+          "alternativo_nmi": null,
+          "holding_min": null,
+          "altitud_crucero_inicial_ft": null
+        },
+        "imagen_original": "datos/benchmarks51/paginas/777_200LR_300ER_F_ACAP_Rev_G_2024_p044.png"
+      },
+      "trazabilidad": {
+        "mtow_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mtow_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "lb",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mlw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mzfw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_l": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-2",
+          "unidad": "L",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "envergadura_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-4",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "longitud_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-4",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "diametro_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-4",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "oew_kg": {
+          "rol": "referencia_historica_publicada",
+          "fuente": "BOEING_LCG2014",
+          "pagina_pdf": 3,
+          "pagina_impresa": "3",
+          "unidad": "kg",
+          "metodo": "lb publicados; kg convertidos por0.45359237",
+          "nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo."
+        },
+        "oew_lb": {
+          "rol": "referencia_historica_publicada",
+          "fuente": "BOEING_LCG2014",
+          "pagina_pdf": 3,
+          "pagina_impresa": "3",
+          "unidad": "lb",
+          "metodo": "lb publicados; kg convertidos por0.45359237",
+          "nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo."
+        },
+        "superficie_alar_m2": {
+          "rol": "no_disponible",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "No localizada en fuentes primarias inspeccionadas."
+        },
+        "superficie_auxiliar_m2": {
+          "rol": "hipotesis_entrada",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción."
+        },
+        "empuje_to_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GE902023",
+          "pagina_pdf": 9,
+          "pagina_impresa": "9",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "empuje_mct_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GE902023",
+          "pagina_pdf": 9,
+          "pagina_impresa": "9",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "mach_crucero": {
+          "rol": "condicion_publicada_curva",
+          "fuente": "BOEING777_G2024",
+          "pagina_pdf": 44,
+          "pagina_impresa": "3-3",
+          "unidad": "1",
+          "nota": "Condición de curva payload/range."
+        }
+      },
+      "motor_convencion": {
+        "tipo": "rating_banco_SL_estatico",
+        "neto_o_bruto_explicitamente_rotulado": null,
+        "instalado_en_vuelo": false,
+        "condiciones": "Banco calibrado sin cargas/sangrados cliente; recuperación100%. CFM: esquina definida por Production Test Requirements. GE: SLestático15C, cowling/instrumentación producción.",
+        "duracion_to_min": 5,
+        "duracion_to_oei_min": 10,
+        "pagina_condiciones": 14,
+        "fuente": "EASA_GE902023",
+        "tsfc_crucero_primario": null,
+        "mapa_vuelo_primario": null,
+        "factor_instalacion_publicado": null
+      }
+    },
+    {
+      "id": "b787_8",
+      "variante": "787-8 502500lbMTOW,Typical Engines",
+      "familia": "787",
+      "particion": "holdout_exploratorio",
+      "mtow_kg": 227930,
+      "oew_kg": 117752.57925200001,
+      "mlw_kg": 172365,
+      "mzfw_kg": 161025,
+      "combustible_util_kg": 101343,
+      "envergadura_m": 60.12,
+      "longitud_m": 56.72,
+      "diametro_m": 5.77,
+      "superficie_alar_m2": null,
+      "superficie_auxiliar_m2": 377.0,
+      "motor": "GEnx-1B67 (selección de ensayo, no identificado por curvas Typical Engines)",
+      "empuje_to_por_motor_n": 308700,
+      "empuje_mct_por_motor_n": 273600,
+      "mach_crucero": 0.85,
+      "estado": "DOCUMENTADO_CON_LIMITACIONES",
+      "oew_nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual.",
+      "configuracion_cabina": "Cabina de referencia OEW2014 no cuantificada; no vincular automáticamente a242 plazas ACAP2025.",
+      "datos_no_disponibles": [
+        "Masa de crew incluida en OEW, desglose de OEW del operador",
+        "Superficie alar verificada en fuente primaria inspeccionada",
+        "Mapa motor específico en vuelo y TSFC absoluto a las condiciones de misión",
+        "Reservas/alternativo/espera de typical mission rules",
+        "Altitud inicial y programa exacto de ascenso/crucero/descenso",
+        "Motor/rating exacto usado en las curvas Typical Engines"
+      ],
+      "roles_por_modo": {
+        "verificar_aeronave": "MTOW/geometría/OEW manual son entradas fijadas, no predicciones. Comparar OEW de modelo sin ancla por separado.",
+        "dimensionar": "MTOW/OEW/S/empuje/fuel calculados son contrastables sólo si no se fijaron ni ajustaron al avión evaluado.",
+        "requisitos": "Alcance/payload/pistas se pueden usar como requisitos rotulados; un requisito impuesto no es predicción independiente."
+      },
+      "pistas": {
+        "pista_to": {
+          "peso_kg": 227930,
+          "intervalo_m": [
+            3050,
+            3200
+          ],
+          "motor_curva": "Typical thrust rating; no modelo concreto",
+          "pagina_pdf": 40,
+          "pagina_impresa": "3-5",
+          "fuente": "BOEING787_Q2025",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "balanced_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "aire_acondicionado": "no se rotula en caja inspeccionada",
+          "flaps": "óptimo o ramas publicadas; ver gráfica",
+          "cg": "forward limit",
+          "imagen_original": "datos/benchmarks51/paginas/787_ACAP_Rev_Q_2025_p040.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        },
+        "pista_landing": {
+          "peso_kg": 172365,
+          "intervalo_m": [
+            1600,
+            1700
+          ],
+          "flaps_deg": 30,
+          "pagina_pdf": 64,
+          "pagina_impresa": "3-29",
+          "fuente": "BOEING787_Q2025",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "landing_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "auto_spoilers": true,
+          "antiskid": true,
+          "a_mtow": "NO_APLICA: sólo curva hastaMLW. No extrapolar aterrizaje aMTOW.",
+          "imagen_original": "datos/benchmarks51/paginas/787_ACAP_Rev_Q_2025_p064.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        }
+      },
+      "payload_range": {
+        "alcance_nmi": 6000,
+        "brake_release_lb": 502500,
+        "zfw_lb_aprox": 347000,
+        "incertidumbre_zfw_lb": 2000,
+        "incertidumbre_alcance_nmi": 75,
+        "mach": 0.85,
+        "motor_curva": "Typical Engines (GE/RR sin variante/rating)",
+        "pagina_pdf": 37,
+        "pagina_impresa": "3-2",
+        "zfw_kg_aprox": 157396.55239,
+        "payload_kg_aprox": 39643.973138,
+        "combustible_al_soltar_frenos_kg_aprox": 70533.613535,
+        "reservas_cuantificadas": null,
+        "reglas": "typical mission rules",
+        "comparabilidad_mision": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo",
+        "fuente": "BOEING787_Q2025",
+        "metodo": "Lectura visual manual, no tabla digital ni ajuste.",
+        "payload_depende_oew_historico": true,
+        "combustible_nota": "BRGW−ZFW es fuel cargado al soltar frenos, NO consumo de viaje; incluye reserva no publicada y excluye taxi previo.",
+        "incertidumbre_nota": "Incertidumbre visual orientativa; no estadística, no tolerancia Boeing; no cubre desconocimiento de cabina/reglas.",
+        "perfil_publicado": {
+          "isa": true,
+          "viento_kt": 0,
+          "mach": 0.85,
+          "step_climb_ft": 2000,
+          "potencia_sangrado": "Normal power extraction and air conditioning bleed",
+          "reglas": "typical mission rules",
+          "reservas_cuantificadas": null,
+          "alternativo_nmi": null,
+          "holding_min": null,
+          "altitud_crucero_inicial_ft": null
+        },
+        "imagen_original": "datos/benchmarks51/paginas/787_ACAP_Rev_Q_2025_p037.png"
+      },
+      "trazabilidad": {
+        "mtow_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mtow_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "lb",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mlw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mzfw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_l": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 18,
+          "pagina_impresa": "2-2",
+          "unidad": "L",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "envergadura_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 21,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "longitud_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 21,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "diametro_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 21,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "oew_kg": {
+          "rol": "referencia_historica_publicada",
+          "fuente": "BOEING_LCG2014",
+          "pagina_pdf": 3,
+          "pagina_impresa": "3",
+          "unidad": "kg",
+          "metodo": "lb publicados; kg convertidos por0.45359237",
+          "nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual."
+        },
+        "oew_lb": {
+          "rol": "referencia_historica_publicada",
+          "fuente": "BOEING_LCG2014",
+          "pagina_pdf": 3,
+          "pagina_impresa": "3",
+          "unidad": "lb",
+          "metodo": "lb publicados; kg convertidos por0.45359237",
+          "nota": "Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual."
+        },
+        "superficie_alar_m2": {
+          "rol": "no_disponible",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "No localizada en fuentes primarias inspeccionadas."
+        },
+        "superficie_auxiliar_m2": {
+          "rol": "hipotesis_entrada",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción."
+        },
+        "empuje_to_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GENX2026",
+          "pagina_pdf": 8,
+          "pagina_impresa": "8",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "empuje_mct_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GENX2026",
+          "pagina_pdf": 9,
+          "pagina_impresa": "9",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "mach_crucero": {
+          "rol": "condicion_publicada_curva",
+          "fuente": "BOEING787_Q2025",
+          "pagina_pdf": 37,
+          "pagina_impresa": "3-2",
+          "unidad": "1",
+          "nota": "Condición de curva payload/range."
+        }
+      },
+      "motor_convencion": {
+        "tipo": "rating_banco_SL_estatico",
+        "neto_o_bruto_explicitamente_rotulado": null,
+        "instalado_en_vuelo": false,
+        "condiciones": "Banco calibrado sin cargas/sangrados cliente; recuperación100%. CFM: esquina definida por Production Test Requirements. GE: SLestático15C, cowling/instrumentación producción.",
+        "duracion_to_min": 5,
+        "duracion_to_oei_min": 10,
+        "pagina_condiciones": 17,
+        "fuente": "EASA_GENX2026",
+        "tsfc_crucero_primario": null,
+        "mapa_vuelo_primario": null,
+        "factor_instalacion_publicado": null
+      }
+    },
+    {
+      "id": "b747_8i",
+      "variante": "747-8 Intercontinental GEnx-2B67",
+      "familia": "747",
+      "particion": "holdout",
+      "mtow_kg": 447695,
+      "oew_kg": 220128,
+      "mlw_kg": 312071,
+      "mzfw_kg": 295288,
+      "combustible_util_kg": 191603,
+      "envergadura_m": 68.4,
+      "longitud_m": 76.25,
+      "diametro_m": 6.5,
+      "superficie_alar_m2": null,
+      "superficie_auxiliar_m2": 554.0,
+      "motor": "GEnx-2B67",
+      "empuje_to_por_motor_n": 299800,
+      "empuje_mct_por_motor_n": 260200,
+      "mach_crucero": 0.855,
+      "estado": "DOCUMENTADO_CON_LIMITACIONES",
+      "oew_nota": "ACAP2026 PDF14/2-3 OEW estándar estimado, no peso de matrícula. Payloadtabla76067kg difiere deMZFW−OEW75160kg.",
+      "configuracion_cabina": "OEW estándar estimado2026; disposición mostrada515 plazas, sin detalle de crew en kg.",
+      "datos_no_disponibles": [
+        "Masa de crew incluida en OEW, desglose de OEW del operador",
+        "Superficie alar verificada en fuente primaria inspeccionada",
+        "Mapa motor específico en vuelo y TSFC absoluto a las condiciones de misión",
+        "Reservas/alternativo/espera de typical mission rules",
+        "Altitud inicial y programa exacto de ascenso/crucero/descenso"
+      ],
+      "roles_por_modo": {
+        "verificar_aeronave": "MTOW/geometría/OEW manual son entradas fijadas, no predicciones. Comparar OEW de modelo sin ancla por separado.",
+        "dimensionar": "MTOW/OEW/S/empuje/fuel calculados son contrastables sólo si no se fijaron ni ajustaron al avión evaluado.",
+        "requisitos": "Alcance/payload/pistas se pueden usar como requisitos rotulados; un requisito impuesto no es predicción independiente."
+      },
+      "pistas": {
+        "pista_to": {
+          "peso_kg": 447695,
+          "intervalo_m": [
+            3050,
+            3150
+          ],
+          "motor_curva": "GEnx-2B67",
+          "pagina_pdf": 40,
+          "pagina_impresa": "3-8",
+          "fuente": "BOEING747_E2026",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "balanced_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "aire_acondicionado": "OFF",
+          "flaps": "óptimo o ramas publicadas; ver gráfica",
+          "cg": "forward limit",
+          "nota": "Cuadro interior747-8; encabezado3.3.5 dice747-8F, inconsistencia editorial conservada.",
+          "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p040.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        },
+        "pista_landing": {
+          "peso_kg": 312071,
+          "intervalo_m": [
+            1930,
+            2030
+          ],
+          "flaps_deg": 30,
+          "pagina_pdf": 44,
+          "pagina_impresa": "3-12",
+          "fuente": "BOEING747_E2026",
+          "metodo": "Lectura visual manual; intervalo orientativo",
+          "tipo": "landing_field_length",
+          "isa": true,
+          "viento_kt": 0,
+          "altitud_presion_m": 0,
+          "pista": "seca",
+          "pendiente": 0,
+          "uso": "Planificación, no despacho",
+          "auto_spoilers": true,
+          "antiskid": true,
+          "a_mtow": "NO_APLICA: sólo curva hastaMLW. No extrapolar aterrizaje aMTOW.",
+          "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p044.png",
+          "incertidumbre_nota": "Intervalo visual orientativo, no estadístico ni tolerancia del fabricante; la curva contiene condiciones propias que deben igualarse."
+        }
+      },
+      "payload_range": {
+        "alcance_nmi": 7000,
+        "brake_release_lb": 987000,
+        "zfw_lb_aprox": 606000,
+        "incertidumbre_zfw_lb": 2000,
+        "incertidumbre_alcance_nmi": 75,
+        "mach": 0.855,
+        "motor_curva": "GEnx-2B67",
+        "pagina_pdf": 35,
+        "pagina_impresa": "3-3",
+        "zfw_kg_aprox": 274876.97622,
+        "payload_kg_aprox": 54748.599059,
+        "combustible_al_soltar_frenos_kg_aprox": 172818.69297,
+        "reservas_cuantificadas": null,
+        "reglas": "typical mission rules",
+        "comparabilidad_mision": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo",
+        "fuente": "BOEING747_E2026",
+        "metodo": "Lectura visual manual, no tabla digital ni ajuste.",
+        "payload_depende_oew_historico": false,
+        "combustible_nota": "BRGW−ZFW es fuel cargado al soltar frenos, NO consumo de viaje; incluye reserva no publicada y excluye taxi previo.",
+        "incertidumbre_nota": "Incertidumbre visual orientativa; no estadística, no tolerancia Boeing; no cubre desconocimiento de cabina/reglas.",
+        "perfil_publicado": {
+          "isa": true,
+          "viento_kt": 0,
+          "mach": 0.855,
+          "step_climb_ft": 2000,
+          "potencia_sangrado": "Normal power extraction and air conditioning bleed",
+          "reglas": "typical mission rules",
+          "reservas_cuantificadas": null,
+          "alternativo_nmi": null,
+          "holding_min": null,
+          "altitud_crucero_inicial_ft": null
+        },
+        "imagen_original": "datos/benchmarks51/paginas/747_8_ACAP_Rev_E_2026_p035.png"
+      },
+      "trazabilidad": {
+        "mtow_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mtow_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "lb",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mlw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "mzfw_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "kg",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "combustible_util_l": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "L",
+          "metodo": "transcripción tabla/columna seleccionada"
+        },
+        "envergadura_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "longitud_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "diametro_m": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 16,
+          "pagina_impresa": "2-5",
+          "unidad": "m",
+          "metodo": "cota rotulada, no medida del dibujo"
+        },
+        "oew_kg": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "kg",
+          "metodo": "kg/lb publicados",
+          "nota": "ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+        },
+        "oew_lb": {
+          "rol": "referencia_publicada",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 14,
+          "pagina_impresa": "2-3",
+          "unidad": "lb",
+          "metodo": "kg/lb publicados",
+          "nota": "ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+        },
+        "superficie_alar_m2": {
+          "rol": "no_disponible",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "No localizada en fuentes primarias inspeccionadas."
+        },
+        "superficie_auxiliar_m2": {
+          "rol": "hipotesis_entrada",
+          "fuente": null,
+          "pagina_pdf": null,
+          "pagina_impresa": null,
+          "unidad": "m2",
+          "nota": "Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción."
+        },
+        "empuje_to_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GENX2026",
+          "pagina_pdf": 9,
+          "pagina_impresa": "9",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "empuje_mct_por_motor_n": {
+          "rol": "referencia_rating_banco",
+          "fuente": "EASA_GENX2026",
+          "pagina_pdf": 9,
+          "pagina_impresa": "9",
+          "unidad": "N",
+          "metodo": "kN×1000 o daN×10; por motor; no deck instalado"
+        },
+        "mach_crucero": {
+          "rol": "condicion_publicada_curva",
+          "fuente": "BOEING747_E2026",
+          "pagina_pdf": 35,
+          "pagina_impresa": "3-3",
+          "unidad": "1",
+          "nota": "Condición de curva payload/range."
+        }
+      },
+      "motor_convencion": {
+        "tipo": "rating_banco_SL_estatico",
+        "neto_o_bruto_explicitamente_rotulado": null,
+        "instalado_en_vuelo": false,
+        "condiciones": "Banco calibrado sin cargas/sangrados cliente; recuperación100%. CFM: esquina definida por Production Test Requirements. GE: SLestático15C, cowling/instrumentación producción.",
+        "duracion_to_min": 5,
+        "duracion_to_oei_min": 10,
+        "pagina_condiciones": 17,
+        "fuente": "EASA_GENX2026",
+        "tsfc_crucero_primario": null,
+        "mapa_vuelo_primario": null,
+        "factor_instalacion_publicado": null
+      }
+    }
+  ]
+}

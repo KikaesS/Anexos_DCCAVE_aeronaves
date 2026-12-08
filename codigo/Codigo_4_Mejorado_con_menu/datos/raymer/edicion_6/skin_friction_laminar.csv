@@ -1,0 +1,2 @@
+﻿id;source_id;aircraft_class;coefficient;re_exponent;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_cf_laminar_1;raymer_6_2018;flat_plate_laminar;1.328;-0.5;1;"Flat plate laminar portion only; not a complete transport friction model. Turbulent Eq12.27 is missing from the supplied scan and is deliberately not transcribed from memory.";420;450;Equation 12.26;formula_publicada;True

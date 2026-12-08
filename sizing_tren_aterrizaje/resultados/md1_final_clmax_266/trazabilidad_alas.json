@@ -1,0 +1,40 @@
+{
+  "configuracion": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\sizing_tren_aterrizaje\\datos\\MD1_configuracion_final_ALAS.json",
+  "modelo_tanques": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\sizing_tren_aterrizaje\\integracion_alas\\md1_ih30\\design_database.json",
+  "datos_memoria": {
+    "oew_alas_kg": 188927,
+    "carga_con_tripulacion_kg": 15785,
+    "zfw_kg": 204712,
+    "x_zfw_m": 34.99,
+    "x_despegue_ruta_m": 35.96,
+    "despegue_ruta_kg": 322012,
+    "combustible_viaje_kg": 103514,
+    "capacidad_memoria_kg": 164454,
+    "tren_alas_kg": 16653,
+    "mlw_kg": 236100,
+    "taxi_hipotesis_kg": 1200,
+    "superficie_alas_m2": 519.7,
+    "espesor_relativo_ala": 0.121,
+    "cabeceo_toma_hipotesis_deg": 10.2,
+    "desviacion_isa_diseno_c": 15,
+    "fuentes": [
+      "Memoria DCCAVE, cap. 7, RP-03 y RP-04",
+      "Memoria DCCAVE, cap. 8, masa máxima de aterrizaje",
+      "Memoria DCCAVE, cap. 10, análisis ALAS y criterio de superficie",
+      "Memoria DCCAVE, cap. 13, avión con los perfiles elegidos, desglose de masas y combustible en ruta"
+    ]
+  },
+  "suelo_en_datum_alas_m": -6.35865,
+  "capacidad_util_modelo_kg": 164454.4,
+  "velocidades_por_factores_alas": {
+    "vs_to_m_s": 70.0185498393892,
+    "vmc_m_s": 79.12096131850979,
+    "vr_m_s": 83.07700938443527,
+    "v1_m_s": 79.12096131850979,
+    "vtd_m_s": 61.68386604709832,
+    "vtd_pesada_m_s": 67.9723098131975
+  },
+  "masa_tren_alas_memoria_kg": 16653,
+  "masa_tren_alas_nativa_kg": 16653.465081384984,
+  "masa_tren_raymer_longitud_efectiva_kg": 11808.535072246243
+}

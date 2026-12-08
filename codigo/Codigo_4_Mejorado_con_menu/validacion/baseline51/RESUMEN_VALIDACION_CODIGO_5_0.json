@@ -1,0 +1,156 @@
+{
+  "fecha_utc": "2026-10-17T16:11:22.433037+00:00",
+  "version": "5.0",
+  "casos": [
+    {
+      "caso": "747_verificacion",
+      "modo": "verificar_aeronave",
+      "mtow_t": 447.695,
+      "oew_t": 220.128,
+      "envergadura_m": 68.4,
+      "empuje_por_motor_kn": 299.8,
+      "fuel_inicial_t": 172.818,
+      "fuel_recibido_t": 0.0,
+      "factible": false,
+      "incumplimientos": [
+        "Balance y reservas de misión",
+        "Reserva final y contingencia",
+        "T/W cubre restricciones con margen",
+        "Empuje disponible en toda trayectoria",
+        "Resistencia adicional de descenso disponible",
+        "Cola vertical OEI simplificada"
+      ],
+      "alcance_destino_nmi": 7000.00000000014,
+      "conservacion_combustible_residuo_kg": 0.0
+    },
+    {
+      "caso": "747_dimensionamiento",
+      "modo": "dimensionar",
+      "mtow_t": 456.8175788227864,
+      "oew_t": 220.128,
+      "envergadura_m": 69.09337123905418,
+      "empuje_por_motor_kn": 456.9749167958809,
+      "fuel_inicial_t": 181.94001392147916,
+      "fuel_recibido_t": 0.0,
+      "factible": false,
+      "incumplimientos": [
+        "Envergadura",
+        "Resistencia adicional de descenso disponible",
+        "Cola vertical OEI simplificada"
+      ],
+      "alcance_destino_nmi": 7000.00000000014,
+      "conservacion_combustible_residuo_kg": 0.0
+    },
+    {
+      "caso": "747_raymer6",
+      "modo": "dimensionar",
+      "mtow_t": 561.0921535633341,
+      "oew_t": 247.159656592559,
+      "envergadura_m": 76.5741310877866,
+      "empuje_por_motor_kn": 645.46001189851,
+      "fuel_inicial_t": 259.18349696998814,
+      "fuel_recibido_t": 0.0,
+      "factible": false,
+      "incumplimientos": [
+        "Envergadura",
+        "Capacidad efectiva de combustible",
+        "Trim lineal",
+        "Cola vertical OEI simplificada"
+      ],
+      "alcance_destino_nmi": 7000.00000000014,
+      "conservacion_combustible_residuo_kg": -2.9103830456733704e-11
+    },
+    {
+      "caso": "vvip",
+      "modo": "dimensionar",
+      "mtow_t": 694.3927492120831,
+      "oew_t": 374.9256597240279,
+      "envergadura_m": 90.93338736170382,
+      "empuje_por_motor_kn": 777.6778850856217,
+      "fuel_inicial_t": 289.46499542997503,
+      "fuel_recibido_t": 52.92,
+      "factible": false,
+      "incumplimientos": [
+        "Envergadura",
+        "Resistencia adicional de descenso disponible"
+      ],
+      "alcance_destino_nmi": 8845.868926213449,
+      "conservacion_combustible_residuo_kg": -5.820766091346741e-11
+    }
+  ],
+  "software": {
+    "fecha_utc": "2026-10-17T16:11:00.930768+00:00",
+    "pruebas": 169,
+    "fallos": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "correctas": true,
+    "alcance": "Ecuaciones, selectores, conservación e integración; no validación de avión completo."
+  },
+  "excel": {
+    "formulas": 239,
+    "recalculadas": 239,
+    "sin_soporte_o_error": 0,
+    "contrastes_con_ecuaciones": 8,
+    "todos_contrastes_coinciden_1e_9": true,
+    "alcance": "Evaluador independiente del subconjunto de fórmulas; no recalculación nativa Microsoft Excel ni validación del VVIP."
+  },
+  "raymer": {
+    "ajustes_auditados": 10,
+    "e_747_auxiliar": 0.48026988716069985,
+    "error_aritmetico_e": 0.0,
+    "nota": "Oswald literal de6, sin recorte;7 no aporta la ley de alta flecha en el material disponible. Ajustes a lecturas no son precisión física."
+  },
+  "semillas_vvip": {
+    "semillas_kg": [
+      400000.0,
+      715133.8475747108
+    ],
+    "mtow_resultantes_kg": [
+      694383.4665543768,
+      694392.7492120832
+    ],
+    "diferencia_mtow_kg": 9.282657706411555,
+    "diferencia_mtow_pct": 0.0013368200934449348,
+    "tolerancia_comparacion_pct": 0.002,
+    "cumple": true
+  },
+  "snapshot_747_diferencias_kg": {
+    "combustible_inicial_kg": 0.0,
+    "combustible_consumido_kg": 0.0,
+    "combustible_final_kg": 0.0
+  },
+  "preservacion_codigo4": {
+    "ficheros_comparados": 198,
+    "cambios": [],
+    "original_preservado": true
+  },
+  "qa_graficos": [
+    {
+      "caso": "747_verificacion",
+      "png_svg_validos": 20,
+      "imagenes_html_incorporadas": 20,
+      "integridad": true
+    },
+    {
+      "caso": "747_dimensionamiento",
+      "png_svg_validos": 20,
+      "imagenes_html_incorporadas": 20,
+      "integridad": true
+    },
+    {
+      "caso": "747_raymer6",
+      "png_svg_validos": 20,
+      "imagenes_html_incorporadas": 20,
+      "integridad": true
+    },
+    {
+      "caso": "vvip",
+      "png_svg_validos": 20,
+      "imagenes_html_incorporadas": 20,
+      "integridad": true
+    }
+  ],
+  "validacion_fisica_completa": false,
+  "alcance": "Herramienta conceptual verificada aritmética y numéricamente; los cuatro casos conservan incumplimientos y datos independientes pendientes."
+}

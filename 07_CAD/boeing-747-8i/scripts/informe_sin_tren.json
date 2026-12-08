@@ -1,0 +1,169 @@
+{
+ "eliminados": [
+  "leftBogie1",
+  "leftBogie2",
+  "leftGear1",
+  "leftGear2",
+  "leftPiston1",
+  "leftPiston2",
+  "leftStrut1",
+  "leftStrut2",
+  "leftStrut3",
+  "leftStrut4",
+  "leftSuspension1",
+  "leftSuspension2",
+  "leftWheelB1",
+  "leftWheelB2",
+  "leftWheelF1",
+  "leftWheelF2",
+  "noseGear",
+  "noseStrut1",
+  "noseStrut2",
+  "noseSuspension",
+  "noseWheel",
+  "rightBogie1",
+  "rightBogie2",
+  "rightGear1",
+  "rightGear2",
+  "rightPiston1",
+  "rightPiston2",
+  "rightStrut1",
+  "rightStrut2",
+  "rightStrut3",
+  "rightStrut4",
+  "rightSuspension1",
+  "rightSuspension2",
+  "rightWheelB1",
+  "rightWheelB2",
+  "rightWheelF1",
+  "rightWheelF2"
+ ],
+ "compuertas": {
+  "leftDoor1": {
+   "giro_deg": -100.0,
+   "distancia_piel_m": [
+    0.0,
+    0.099
+   ]
+  },
+  "leftDoor2": {
+   "giro_deg": 90.2,
+   "distancia_piel_m": [
+    0.0,
+    0.569
+   ]
+  },
+  "leftDoor3": {
+   "giro_deg": -90.6,
+   "distancia_piel_m": [
+    0.0,
+    0.428
+   ]
+  },
+  "leftTrap1": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  },
+  "leftTrap2": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.907
+   ]
+  },
+  "leftTrap3": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  },
+  "leftTrap4": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  },
+  "noseDoorL1": {
+   "giro_deg": -90.0,
+   "distancia_piel_m": [
+    0.0,
+    0.498
+   ]
+  },
+  "noseDoorL2": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.81
+   ]
+  },
+  "noseDoorR1": {
+   "giro_deg": 90.0,
+   "distancia_piel_m": [
+    0.0,
+    0.498
+   ]
+  },
+  "noseDoorR2": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.81
+   ]
+  },
+  "rightDoor1": {
+   "giro_deg": 100.0,
+   "distancia_piel_m": [
+    0.0,
+    0.099
+   ]
+  },
+  "rightDoor2": {
+   "giro_deg": 269.8,
+   "distancia_piel_m": [
+    0.0,
+    0.569
+   ]
+  },
+  "rightDoor3": {
+   "giro_deg": 90.6,
+   "distancia_piel_m": [
+    0.0,
+    0.428
+   ]
+  },
+  "rightTrap1": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  },
+  "rightTrap2": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.906
+   ]
+  },
+  "rightTrap3": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  },
+  "rightTrap4": {
+   "giro_deg": 0.0,
+   "distancia_piel_m": [
+    0.0,
+    0.968
+   ]
+  }
+ }
+}

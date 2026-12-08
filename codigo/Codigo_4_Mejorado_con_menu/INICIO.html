@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inicio · Aeronaves con menú</title>
+<style>
+:root{color-scheme:light;--ink:#172e38;--muted:#5a6d74;--line:#dbe5e4;--green:#176b57}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:42px 28px 55px}.brand{font-size:12px;font-weight:750;letter-spacing:.16em;color:var(--green)}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:28px;border-bottom:1px solid var(--line)}.tag{font-size:12px;border:1px solid var(--line);padding:4px 10px;border-radius:20px;color:var(--muted)}
+.hero{padding:48px 0 34px;display:grid;grid-template-columns:1.35fr 1fr;gap:50px;align-items:center}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.14em;color:var(--green);text-transform:uppercase}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.035em;max-width:660px;margin:12px 0 20px}p{color:var(--muted);margin:0 0 15px}h2{font-size:20px;line-height:1.35;margin:0 0 12px}h3{font-size:16px;margin:0 0 7px}
+a{color:var(--green);text-underline-offset:3px}a:hover{color:#0a4337}.start{background:#fff;border:1px solid var(--line);border-radius:15px;padding:28px;box-shadow:0 8px 30px #173c2510}
+.button{display:block;text-align:center;background:var(--green);color:white;text-decoration:none;font-weight:650;border-radius:8px;padding:13px 18px;margin:18px 0 12px}.button:hover{background:#105643;color:white}
+.small{font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin:22px 0 30px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:23px}.number{display:block;color:var(--green);font-size:12px;letter-spacing:.1em;font-weight:700;margin-bottom:10px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:28px 0}.link{display:block;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}.link span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.scope{padding:25px 28px;background:#e8f0ec;border-radius:12px;margin-top:15px}.scope p:last-child{margin-bottom:0}.facts{display:flex;gap:25px;flex-wrap:wrap;margin:20px 0}.fact{flex:1;min-width:190px}.fact strong{display:block;font-size:22px;color:var(--ink)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}
+code{font:13px/1.4 ui-monospace,Consolas,monospace;background:#edf3f0;padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:20px;padding-top:32px}.grid,.links{grid-template-columns:1fr}.links{gap:15px}.wrap{padding:25px 18px}footer{flex-direction:column}.hero h1{font-size:34px}}
+</style>
+</head>
+<body><div class="wrap">
+<header><span class="brand">↗ AERONAVES · ESTUDIO CONCEPTUAL</span><span class="tag">Distribución local con menú</span></header>
+<section class="hero">
+<div><span class="eyebrow">Codigo_4_Mejorado_con_menu</span><h1>Prepara, calcula y revisa tu aeronave desde un mismo menú.</h1><p>Requisitos, estimaciones, misión por tramos, solver, resultados, gráficas y comparaciones. Guarda todos los datos del caso en un JSON editable.</p></div>
+<div class="start"><span class="eyebrow">Empieza aquí</span><h2 style="margin-top:10px">Abre INICIAR_MENU.bat</h2><p>Haz doble clic en ese archivo dentro de esta carpeta. El programa abre su dirección local en el navegador con el puerto disponible.</p><a class="button" href="INICIAR_MENU.bat">Archivo de inicio del menú ↗</a><p class="small">Si el navegador sólo muestra o descarga el archivo, ábrelo desde la carpeta del programa. Esta página es la guía de entrada; la aplicación se inicia con el lanzador.</p><a class="small" href="COMO_USAR_MENU.txt">Leer la guía rápida</a></div>
+</section>
+<div class="grid">
+<section class="card"><span class="number">01 / DEFINE</span><h3>Carga un caso y sus métodos</h3><p class="small">Edita requisitos, elige valores manuales o históricos por parámetro y construye la misión en el orden de sus tramos.</p></section>
+<section class="card"><span class="number">02 / EJECUTA</span><h3>Elige el análisis adecuado</h3><p class="small">Primer orden, dimensionamiento inicial, misión integrada, MD2, bloques académicos y herramientas de revisión.</p></section>
+<section class="card"><span class="number">03 / INTERPRETA</span><h3>Conserva el resultado y su contexto</h3><p class="small">Consulta comprobaciones, informes y gráficas; compara ejecuciones, Excel o referencias reales y descarga sus archivos.</p></section>
+</div>
+<section class="links" aria-label="Documentación y ejemplos">
+<div><h2>Guías y evidencia</h2>
+<a class="link" href="validacion_sizing_pdf_20261020/RESUMEN.html">Sizing revisado con los dos PDF<span>Cuatro casos calculados, puntos A/B/C y comprobaciones físicas</span></a>
+<a class="link" href="documentacion/GUIA_ENTRADAS_FUNCIONES.md">Qué introducir para cada función<span>Campos JSON, unidades, requisitos y ejemplos de los 18 bloques</span></a>
+<a class="link" href="documentacion/REVISION_SIZING_PDF.md">Cambios del dimensionamiento inicial<span>Fórmulas, métodos y límites de esta revisión</span></a>
+<a class="link" href="documentacion/GUIA_MENU.md">Guía completa del menú<span>Entradas, prioridades, métodos, misión, AAR y lectura de resultados</span></a>
+<a class="link" href="documentacion/COBERTURA_TEMAS.html">Cobertura de temas y memoria<span>Calculado con hipótesis, pendiente de datos o trabajo externo</span></a>
+<a class="link" href="documentacion/VALIDACION_MENU_FINAL.json">Validación de esta distribución<span>Comprobaciones y resultados de los ensayos del menú</span></a>
+<a class="link" href="datos/raymer/graficas/galeria.html">Tablas y gráficas históricas<span>Correlaciones, rangos y lecturas separados por edición</span></a>
+</div>
+<div><h2>Proyectos JSON editables</h2>
+<a class="link" href="datos/menu/ejemplo_pdf2_sizing.json">PDF2 · Raymer inicial<span>Punto manual 600 kg/m² y T/W=0,30 con polar al CL real</span></a>
+<a class="link" href="datos/menu/ejemplo_pdf1_motor_fijo.json">PDF1 · Loftin con motor fijo<span>Matching corregido y cierre de masas con 2×120 kN</span></a>
+<a class="link" href="datos/menu/ejemplo_zara_inicial.json">Zara · dimensionamiento inicial<span>Caso documental con hipótesis y calibración declaradas</span></a>
+<a class="link" href="datos/menu/ejemplo_zara_historico6.json">Zara · históricos Raymer 6<span>Estimaciones históricas reales, con sus propios supuestos</span></a>
+<a class="link" href="datos/menu/ejemplo_integrado_zara.json">Zara · verificación integrada<span>Avión fijo; conserva los incumplimientos detectados</span></a>
+<a class="link" href="datos/menu/ejemplo_academicos_docentes.json">18 bloques académicos docentes<span>Plantillas explícitas; no son datos confirmados del VVIP</span></a>
+<a class="link" href="datos/menu/esquema_proyecto.json">Esquema del proyecto para edición por IA<span>Formato, opciones y estructura revisables</span></a>
+</div>
+</section>
+<section class="scope"><span class="eyebrow">Cómo leer el resultado</span><h2 style="margin-top:9px">Terminar el cálculo y demostrar factibilidad son comprobaciones diferentes.</h2><p>La revisión 1.1 añade los métodos de sizing de los PDF al núcleo local. Cada ejecución conserva entradas y diagnósticos. Los datos históricos, mapas sintéticos y derivadas prescritas mantienen su carácter de hipótesis.</p>
+<div class="facts"><div class="fact"><strong>369 232,39 kg</strong><span class="small">Ejemplo inicial Zara bajo sus hipótesis documentales</span></div><div class="fact"><strong>Integrado: revisar</strong><span class="small">El caso de avión fijo conserva incumplimientos; no se declara factible</span></div><div class="fact"><strong>Excel con contexto</strong><span class="small">Adaptador de fórmulas; no ejecuta Microsoft Excel nativo</span></div></div>
+<p class="small">La carpeta original codigo_4_MEJORADO se conserva; las ampliaciones se hacen en esta distribución con menú. Las fuentes de referencia son material de lectura. El menú facilita el trabajo y su trazabilidad; no sustituye los datos reales del motor, la validación aerodinámica/estructural ni los estudios normativos.</p></section>
+<footer><span>Unidades SI salvo indicación · Alcance en nmi · W/S en N/m²</span><span><a href="README.md">Descripción de la distribución</a> · <a href="INICIO_BASE.html">Inicio de la versión base</a></span></footer>
+</div></body>
+</html>

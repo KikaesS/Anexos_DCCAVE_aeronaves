@@ -1,0 +1,6 @@
+﻿id;source_id;aircraft_class;parameter;valor_min;valor_max;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked;valor
+raymer6_wing_geometry_guides_1;raymer_6_2018;low_sweep_wing;taper;0.4;0.5;1;"Text p82 typical values; not a fitted power law";82;112;Text pp71,82,85,86,111;texto_valores_aproximados;True;
+raymer6_wing_geometry_guides_2;raymer_6_2018;swept_wing;taper;0.2;0.3;1;"Text p82 typical values; taper well below.2 discouraged for non-delta wings per p85";82;112;Text pp71,82,85,86,111;texto_valores_aproximados;True;
+raymer6_wing_geometry_guides_3;raymer_6_2018;initial_wing;twist_tip_relative_root;;;deg;"p86 typical washout; initial guide only, stall analysis required";86;116;Text pp71,82,85,86,111;texto_valores_aproximados;True;-3.0
+raymer6_wing_geometry_guides_4;raymer_6_2018;horizontal_tail;extra_LE_sweep_relative_wing;;;deg;p111 usual guideline. Applies to LE sweep, not an unlabelled angle;111;141;Text pp71,82,85,86,111;texto_valores_aproximados;True;5.0
+raymer6_wing_geometry_guides_5;raymer_6_2018;supercritical_airfoil;thickness_historical_multiplier;;;1;"p71 initial selection may be about10% thicker than conventional historical trend; not a universal drag-divergence correction";71;101;Text pp71,82,85,86,111;texto_valores_aproximados;True;1.1

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "Raymer6_2018_usuario",
+    "titulo": "Aircraft Design: A Conceptual Approach. Sixth edition (2018)",
+    "origen": "archivo aportado por el usuario",
+    "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Aircraft Design. A Conceptual Approach (1).pdf",
+    "copia_local": null,
+    "bytes": 163849193,
+    "sha256": "5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877",
+    "uso": "Libro completo aportado por el usuario. Tablas/formulas verificadas de esta edición; originales de páginas seleccionadas y transcripciones en datos/raymer. Se conserva la ruta y hash sin duplicar163MB.",
+    "verificado_utc": "2026-10-17T01:39:24.715153+00:00"
+  },
+  {
+    "id": "Raymer7_apunte_V4",
+    "titulo": "Dimensionamiento preliminar: apunte V4 adaptado a Raymer7",
+    "origen": "archivo aportado por el usuario",
+    "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+    "copia_local": "Raymer7_Apunte_V4_usuario.pdf",
+    "bytes": 1593101,
+    "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+    "uso": "Apunte secundario. No interpretar sus hipótesis de ejercicio como regresiones históricas; V4 no es edición4 del libro.",
+    "verificado_utc": "2026-10-17T01:39:24.736731+00:00"
+  },
+  {
+    "id": "Raymer7_capturas",
+    "titulo": "Cambios Raymerv7: capturas de tablas aportadas",
+    "origen": "archivo aportado por el usuario",
+    "archivo_original": "C:\\Users\\<usuario>\\Downloads\\20260923_Cambios_Raymer_v7(1) (2).pdf",
+    "copia_local": "Raymer7_Capturas_usuario.pdf",
+    "bytes": 11725612,
+    "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031",
+    "uso": "Capturas parciales atribuidas a edición7; hojas2/3 duplicadas. No equivale a tener el libro7 completo.",
+    "verificado_utc": "2026-10-17T01:39:24.791070+00:00"
+  }
+]

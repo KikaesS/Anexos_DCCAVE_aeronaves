@@ -1,0 +1,154 @@
+{
+  "nombre": "Regresión exacta Codigo3 en Codigo4",
+  "nota": "Hipótesis académicas editables del estudio. No describen una aeronave presidencial existente.",
+  "masas": {
+    "ocupantes_totales": 100,
+    "tripulantes": 12,
+    "masa_por_tripulante_kg": 100,
+    "crew_incluido_oew_referencia_kg": 1200,
+    "payload_kg": 30000,
+    "interior_vvip_adicional_kg": 25000,
+    "sistemas_adicionales_kg": 5000,
+    "redundancia_adicional_kg": 2000,
+    "factor_tecnologia_oew": 1.0
+  },
+  "mision": {
+    "alcance_nmi": 8000,
+    "mach_crucero": 0.85,
+    "alternativo_nmi": 250,
+    "espera_min": 30,
+    "contingencia_fraccion_trip": 0.03,
+    "taxi_previo_kg": 1200,
+    "paso_integracion_s": 60
+  },
+  "aerodinamica": {
+    "ar": 8.5,
+    "e": 0.85,
+    "cd0": 0.019,
+    "cd0_to": 0.038,
+    "cd0_landing": 0.065,
+    "cd0_approach": 0.045,
+    "clmax_clean": 1.4,
+    "clmax_to": 2.1,
+    "clmax_landing": 2.8,
+    "clmax_approach": 2.6
+  },
+  "propulsion": {
+    "numero_motores": 4,
+    "eta_instalacion_sl": 0.97,
+    "factor_max_continuo": 0.9,
+    "factor_tsfc": 1.0,
+    "nota_mapa": "Mapa sintético de hipótesis, relativo a empuje NETO instalado SL. No es un deck GEnx ni datos EASA."
+  },
+  "aeropuerto": {
+    "altitud_m": 0,
+    "delta_isa_k": 0,
+    "pista_to_m": 3000,
+    "pista_landing_m": 2500,
+    "altura_pantalla_m": 10.668,
+    "mu_rodaje": 0.02,
+    "cl_rodaje": 0.7,
+    "factor_vlof_vs": 1.12,
+    "factor_v2_vs": 1.2,
+    "tiempo_rotacion_s": 3,
+    "mu_frenada": 0.3,
+    "cl_frenada": 0.25,
+    "factor_vtd_vs": 1.15,
+    "factor_vga_vs": 1.3,
+    "distancia_aerea_landing_m": 300,
+    "factor_pista_landing": 1.67,
+    "beta_landing_diseno": 0.75,
+    "vs_limpio_max_m_s": 130,
+    "vs_to_max_m_s": 90,
+    "vs_landing_max_m_s": 65
+  },
+  "ascenso": {
+    "altitud_aeo_m": 1500,
+    "mach_aeo": 0.35,
+    "gradiente_aeo": 0.04,
+    "techo_m": 12500,
+    "roc_techo_m_s": 0.5,
+    "beta_techo": 0.7,
+    "beta_aeo": 0.97,
+    "beta_final_to": 0.97,
+    "factor_vfinal_vs_clean": 1.6
+  },
+  "geometria": {
+    "taper": 0.28,
+    "flecha_cuarto_cuerda_deg": 37.5,
+    "espesor_relativo": 0.12,
+    "envergadura_max_m": 80,
+    "vh": 0.9,
+    "vv": 0.08,
+    "brazo_horizontal_m": 29,
+    "brazo_vertical_m": 27,
+    "nariz_m": 8,
+    "cono_cola_m": 12,
+    "diametro_m": 6.5
+  },
+  "combustible": {
+    "densidad_kg_m3": 800,
+    "inicio_tanque_semiala": 0.12,
+    "fin_tanque_semiala": 0.9,
+    "factor_area_seccion": 0.55,
+    "utilizacion_volumen": 0.72,
+    "tanque_central_util_m3": 80
+  },
+  "estabilidad": {
+    "x_lemac_fraccion_lf": 0.42,
+    "x_vacio_fraccion_lf": 0.46,
+    "x_vvip_fraccion_lf": 0.45,
+    "x_sistemas_fraccion_lf": 0.35,
+    "x_redundancia_fraccion_lf": 0.48,
+    "x_crew_fraccion_lf": 0.12,
+    "x_payload_fraccion_lf": 0.45,
+    "x_payload_delantero_fraccion_lf": 0.4,
+    "x_payload_trasero_fraccion_lf": 0.5,
+    "x_fuel_fraccion_mac": 0.45,
+    "eta_h": 0.9,
+    "a_h_por_rad": 4.0,
+    "a_wf_por_rad": 5.5,
+    "downwash_derivada": 0.35,
+    "xac_wf_mac": 0.25,
+    "correccion_fuselaje_mac": -0.05,
+    "margen_estatico_min": 0.05,
+    "y_motor_fraccion_semienvergadura": 0.55,
+    "cy_delta_r_por_rad": 0.8,
+    "delta_r_max_deg": 30
+  },
+  "seleccion": {
+    "ws_min_n_m2": 4500,
+    "ws_max_n_m2": 10500,
+    "paso_ws_n_m2": 150,
+    "ws_objetivo_n_m2": 7000,
+    "tw_min": 0.27,
+    "tw_max": 0.65,
+    "margen_tw": 0.05,
+    "margen_ws": 0.03
+  },
+  "solver": {
+    "semilla_mtow_kg": 400000,
+    "relajacion": 0.6,
+    "tolerancia_relativa": 1e-06,
+    "max_iteraciones": 200
+  },
+  "sensibilidad": {
+    "alcances_nmi": [
+      6500,
+      8000,
+      9000
+    ],
+    "interiores_kg": [
+      15000,
+      25000,
+      35000
+    ],
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "nota": "Sensibilidad con W/S fijo en el baseline; no redimensiona el matching chart para cada caso."
+  },
+  "version_modelo": "3-compatibilidad"
+}

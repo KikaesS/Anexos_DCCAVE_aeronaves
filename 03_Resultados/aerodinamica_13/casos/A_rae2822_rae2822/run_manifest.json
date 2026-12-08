@@ -1,0 +1,119 @@
+{
+  "total_wall_time_s": 325.686,
+  "stages": [
+    {
+      "stage": "baseline",
+      "elapsed_ms": 277,
+      "duration_ms": 265
+    },
+    {
+      "stage": "optimization",
+      "elapsed_ms": 277,
+      "duration_ms": 0
+    },
+    {
+      "stage": "full_analysis",
+      "elapsed_ms": 10376,
+      "duration_ms": 10098
+    },
+    {
+      "stage": "geometry_export",
+      "elapsed_ms": 10408,
+      "duration_ms": 32
+    },
+    {
+      "stage": "downstream/baseline_analysis",
+      "elapsed_ms": 65526,
+      "duration_ms": 0
+    },
+    {
+      "stage": "downstream/flowunsteady",
+      "elapsed_ms": 65561,
+      "duration_ms": 36
+    },
+    {
+      "stage": "downstream/mission",
+      "elapsed_ms": 72346,
+      "duration_ms": 6813
+    },
+    {
+      "stage": "downstream/msc_nastran",
+      "elapsed_ms": 130097,
+      "duration_ms": 63480
+    },
+    {
+      "stage": "downstream/nastran95",
+      "elapsed_ms": 130098,
+      "duration_ms": 1
+    },
+    {
+      "stage": "downstream/patran",
+      "elapsed_ms": 151449,
+      "duration_ms": 21351
+    },
+    {
+      "stage": "downstream/structural",
+      "elapsed_ms": 151451,
+      "duration_ms": 85923
+    },
+    {
+      "stage": "downstream/avl",
+      "elapsed_ms": 171574,
+      "duration_ms": 106043
+    },
+    {
+      "stage": "downstream/mses",
+      "elapsed_ms": 174568,
+      "duration_ms": 109033
+    },
+    {
+      "stage": "downstream/vspaero",
+      "elapsed_ms": 321643,
+      "duration_ms": 256114
+    },
+    {
+      "stage": "downstream",
+      "elapsed_ms": 321643,
+      "duration_ms": 256126
+    },
+    {
+      "stage": "feasibility",
+      "elapsed_ms": 323544,
+      "duration_ms": 1899
+    },
+    {
+      "stage": "finalization",
+      "elapsed_ms": 325686,
+      "duration_ms": 7
+    }
+  ],
+  "stage_totals_ms": {
+    "baseline": 265,
+    "downstream": 256126,
+    "downstream/avl": 106043,
+    "downstream/baseline_analysis": 0,
+    "downstream/flowunsteady": 36,
+    "downstream/mission": 6813,
+    "downstream/msc_nastran": 63480,
+    "downstream/mses": 109033,
+    "downstream/nastran95": 1,
+    "downstream/patran": 21351,
+    "downstream/structural": 85923,
+    "downstream/vspaero": 256114,
+    "feasibility": 1899,
+    "finalization": 7,
+    "full_analysis": 10098,
+    "geometry_export": 32,
+    "optimization": 0
+  },
+  "search": null,
+  "tool_profile": {
+    "fidelity": "full",
+    "reduced": false,
+    "vspaero_threads": 16,
+    "cache_enabled": false,
+    "cache_hits_process_total": 0,
+    "cache_misses_process_total": 0,
+    "cache_stores_process_total": 0
+  }
+}

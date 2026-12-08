@@ -1,0 +1,19 @@
+{
+  "academicos": {
+    "aleron": {
+      "cf_c": 0.25,
+      "s_afectada_s": 0.2,
+      "cl_alpha": 5.0,
+      "cl_delta_perfil": 9.0,
+      "kf": 1.0,
+      "flecha_bisagra_deg": 20.0,
+      "y_medio_sobre_b": 0.35,
+      "s_alerones_s": 0.05,
+      "cl_p": -0.5,
+      "delta_deg": 10.0,
+      "velocidad_m_s": 100.0,
+      "b_m": 30.0,
+      "huelgo": false
+    }
+  }
+}

@@ -1,0 +1,17 @@
+﻿Clave;Requisito;Valor;Límite;Cumple;Nota
+25.807(g) principal;Plazas de pasaje frente a capacidad de las salidas por lado;"79 plazas; 5 salidas tipo A por lado";≤ 550;sí;
+25.807(g)(8);Con salidas tipo A, al menos dos de tipo C o mayor por lado;5 tipo A por lado;≥ 2;sí;
+25.807(f)(4);Separación entre salidas contiguas del mismo lado, entre bordes;máx. 13.4 m;≤ 18.29 m;sí;
+25.813(a) paso;Paso libre desde el pasillo hasta cada salida tipo A;1.20 m;≥ 0.914 m;sí;Sin descontar los espacios de asistencia ni los asientos de TCP, que no pueden reducirlo (25.813(b)(1)).
+25.813(a) transversal;Pasillo transversal entre los dos pasillos principales;1.20 m en cada puerta;≥ 0.508 m;sí;
+25.813(e);Ninguna puerta entre una plaza ocupada en despegue y aterrizaje y una salida;0 de 31 plazas tras puerta no enclavada;0 plazas;sí;11 puertas correderas de 5 salas quedan abiertas y enclavadas en despegue y aterrizaje, con la hoja alojada en el tabique (informe_montaje_af1.json).
+SC 25-446-SC 1(a);Ocupación de la cubierta superior frente a su par de salidas;"8 plazas de pasaje; 1 par de salidas a 15.18 m";"≤ 45 (tipo I); ≤ 110 (tipo A)";sí;Límite de la condición especial de la FAA para el 747-8: 110 con salidas tipo A, 55 si se clasifican como tipo C y 45 como tipo I. Se toma el caso más restrictivo.
+25.813 superior;Hueco de la salida superior libre de mobiliario;0 piezas en el hueco;0 piezas;sí;Hueco de 1.18 m centrado en 15.18 m (contorno de la textura de la piel del CAD), en la franja junto al revestimiento.
+25.815 Despacho presidencial;Anchura del pasillo lateral: bajo 25 in / de 25 in a 1.80 m;0.60 / 0.58 m;≥ 0.381 / 0.508 m;sí;Conserva 20 in hasta 2.00 m sobre el suelo.
+25.815 Sala de conferencias;Anchura del pasillo lateral: bajo 25 in / de 25 in a 1.80 m;0.60 / 0.58 m;≥ 0.381 / 0.508 m;sí;Conserva 20 in hasta 2.10 m sobre el suelo.
+25.815 Suite médica;Anchura del pasillo lateral: bajo 25 in / de 25 in a 1.80 m;0.60 / 0.58 m;≥ 0.381 / 0.508 m;sí;Conserva 20 in hasta 2.10 m sobre el suelo.
+25.815 Seguridad;Anchura del pasillo lateral: bajo 25 in / de 25 in a 1.80 m;0.60 / 0.58 m;≥ 0.381 / 0.508 m;sí;Conserva 20 in hasta 2.10 m sobre el suelo.
+25.1447(c)(1);Unidades de oxígeno en cabina;sin sistema definido;≥ 129 (más 2 por aseo);pendiente;97 plazas + 10 % y 16 literas. Además, máscaras de colocación rápida en los 4 puestos de vuelo (c)(2) y equipo portátil para los 10 TCP (c)(4).
+Inventario aseos;Aseos modelados en el interior;3;≥ 1;sí;Suite y dos centrales. Sin aseos en la cubierta superior ni a popa.
+Inventario literas;Literas: distribución frente a CAD;16 en CAD;16 en distribucion.py;sí;UD_Bunk_L y UD_Bunk_R son literas de dos niveles.
+25.831(a);Aire fresco mínimo para la ocupación total;25.2 kg/min;dimensiona el sistema de climatización;pendiente;101 ocupantes por 0.55 lb/min.

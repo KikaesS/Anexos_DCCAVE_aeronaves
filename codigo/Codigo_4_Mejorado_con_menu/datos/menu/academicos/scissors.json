@@ -1,0 +1,27 @@
+{
+  "academicos": {
+    "scissors": {
+      "x_cg": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4
+      ],
+      "cl": 1.2,
+      "cm0": -0.05,
+      "xa": 0.25,
+      "aw": 5.5,
+      "ah": 4.0,
+      "eta_h": 0.9,
+      "downwash": 0.35,
+      "lh_mac": 3.5,
+      "clh_min": -1.0,
+      "clh_max": 1.0,
+      "margen_estatico": 0.05,
+      "ch_alpha": -0.08,
+      "ch_delta": -0.4,
+      "cl_delta_e": 1.0
+    }
+  }
+}

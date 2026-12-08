@@ -1,0 +1,278 @@
+{
+  "name": "Boeing 747 clásico — cinco condiciones publicadas",
+  "model": "derivatives",
+  "targets": {"all_modes_stable": true},
+  "source": "Caughey (2011), §§5.2–5.4, tablas 5.3–5.4; Heffley y Jewell, NASA CR-2144, IX, tabla IX-3. Referencia aerodinámica en ejes de estabilidad.",
+  "aircraft": {
+    "S_m2": 510.96672,
+    "b_m": 59.64936,
+    "c_m": 8.32104
+  },
+  "cases": [
+    {
+      "id": "FC2 — aproximación con motor, flaps 20°",
+      "alt_m": 0,
+      "V_m_s": 85.06968,
+      "rho_kg_m3": 1.225055451,
+      "load": {
+        "m_kg": 255840.61163584,
+        "cg_mac": 0.25,
+        "Ix": 19388196.661119,
+        "Iy": 43792919.73105899,
+        "Iz": 61418553.05934899,
+        "Ixz": -3023474.0247759
+      },
+      "source": "FC 2: Caughey ecuaciones 5.48–5.50, 5.89–5.90 y tablas 5.3–5.4. CG de tabla IX-3 redondeado al 25 % MAC; C_Yp y C_Yr no disponibles en tabla, se toman nulos.",
+      "derivatives": {
+        "CL": 1.108,
+        "CD": 0.102,
+        "CL_a": 5.7,
+        "CD_a": 0.66,
+        "Cm_a": -1.26,
+        "CL_adot": 6.7,
+        "Cm_adot": -3.2,
+        "CL_q": 5.4,
+        "Cm_q": -20.8,
+        "CL_M": 0,
+        "CD_M": 0,
+        "Cm_M": 0,
+        "CL_de": 0.338,
+        "Cm_de": -1.34,
+        "CY_b": -0.96,
+        "Cl_b": -0.221,
+        "Cn_b": 0.15,
+        "Cl_p": -0.45,
+        "Cn_p": -0.121,
+        "Cl_r": 0.101,
+        "Cn_r": -0.3,
+        "Cl_da": 0.0461,
+        "Cn_da": 0.0064,
+        "CY_dr": 0.175,
+        "Cl_dr": 0.007,
+        "Cn_dr": -0.109
+      }
+    },
+    {
+      "id": "FC5 — limpio",
+      "alt_m": 6096,
+      "V_m_s": 157.934444444,
+      "load": {
+        "m_kg": 288773.23206732,
+        "cg_mac": 0.25,
+        "Ix": 24947050.249272,
+        "Iy": 44877574.089723,
+        "Iz": 67112988.442335,
+        "Ixz": -3742057.5373908
+      },
+      "source": "FC 5: Caughey tablas 5.3–5.4, V publicada por NASA (KTAS). CG de tabla IX-3 redondeado al 25 % MAC; C_Yp y C_Yr no disponibles en tabla, se toman nulos.",
+      "derivatives": {
+        "CL": 0.68,
+        "CD": 0.0393,
+        "CL_a": 4.67,
+        "CD_a": 0.366,
+        "Cm_a": -1.146,
+        "CL_adot": 6.53,
+        "Cm_adot": -3.35,
+        "CL_q": 5.13,
+        "Cm_q": -20.7,
+        "CL_M": -0.0875,
+        "CD_M": 0,
+        "Cm_M": 0.121,
+        "CL_de": 0.356,
+        "Cm_de": -1.43,
+        "CY_b": -0.9,
+        "Cl_b": -0.193,
+        "Cn_b": 0.147,
+        "Cl_p": -0.323,
+        "Cn_p": -0.0687,
+        "Cl_r": 0.212,
+        "Cn_r": -0.278,
+        "Cl_da": 0.0129,
+        "Cn_da": 0.0015,
+        "CY_dr": 0.1448,
+        "Cl_dr": 0.0039,
+        "Cn_dr": -0.1081
+      }
+    },
+    {
+      "id": "FC7 — limpio",
+      "alt_m": 6096,
+      "V_m_s": 253.106666667,
+      "load": {
+        "m_kg": 288773.23206732,
+        "cg_mac": 0.25,
+        "Ix": 24675886.659606,
+        "Iy": 44877574.089723,
+        "Iz": 67384152.03200099,
+        "Ixz": 1315143.4098801
+      },
+      "source": "FC 7: Caughey tablas 5.3–5.4, V publicada por NASA (KTAS). CG de tabla IX-3 redondeado al 25 % MAC; C_Yp y C_Yr no disponibles en tabla, se toman nulos.",
+      "derivatives": {
+        "CL": 0.266,
+        "CD": 0.0174,
+        "CL_a": 4.24,
+        "CD_a": 0.084,
+        "Cm_a": -0.629,
+        "CL_adot": 5.99,
+        "Cm_adot": -5.4,
+        "CL_q": 5.01,
+        "Cm_q": -20.5,
+        "CL_M": 0.105,
+        "CD_M": 0.008,
+        "Cm_M": -0.116,
+        "CL_de": 0.27,
+        "Cm_de": -1.06,
+        "CY_b": -0.81,
+        "Cl_b": -0.164,
+        "Cn_b": 0.179,
+        "Cl_p": -0.315,
+        "Cn_p": 0.0028,
+        "Cl_r": 0.0979,
+        "Cn_r": -0.265,
+        "Cl_da": 0.012,
+        "Cn_da": 0.0008,
+        "CY_dr": 0.0841,
+        "Cl_dr": 0.009,
+        "Cn_dr": -0.0988
+      }
+    },
+    {
+      "id": "FC9 — limpio",
+      "alt_m": 12192,
+      "V_m_s": 232.528888889,
+      "load": {
+        "m_kg": 288773.23206732,
+        "cg_mac": 0.25,
+        "Ix": 24675886.659606,
+        "Iy": 44877574.089723,
+        "Iz": 67384152.03200099,
+        "Ixz": -2115075.9993948
+      },
+      "source": "FC 9: Caughey tablas 5.3–5.4, V publicada por NASA (KTAS). CG de tabla IX-3 redondeado al 25 % MAC; C_Yp y C_Yr no disponibles en tabla, se toman nulos.",
+      "derivatives": {
+        "CL": 0.66,
+        "CD": 0.0415,
+        "CL_a": 4.92,
+        "CD_a": 0.425,
+        "Cm_a": -1.033,
+        "CL_adot": 5.91,
+        "Cm_adot": -6.41,
+        "CL_q": 6,
+        "Cm_q": -24,
+        "CL_M": 0.205,
+        "CD_M": 0.0275,
+        "Cm_M": 0.166,
+        "CL_de": 0.367,
+        "Cm_de": -1.45,
+        "CY_b": -0.88,
+        "Cl_b": -0.277,
+        "Cn_b": 0.195,
+        "Cl_p": -0.334,
+        "Cn_p": -0.0415,
+        "Cl_r": 0.3,
+        "Cn_r": -0.327,
+        "Cl_da": 0.0137,
+        "Cn_da": 0.0002,
+        "CY_dr": 0.1157,
+        "Cl_dr": 0.007,
+        "Cn_dr": -0.1256
+      }
+    },
+    {
+      "id": "FC10 — limpio",
+      "alt_m": 12192,
+      "V_m_s": 265.453333333,
+      "load": {
+        "m_kg": 288773.23206732,
+        "cg_mac": 0.25,
+        "Ix": 24675886.659606,
+        "Iy": 44877574.089723,
+        "Iz": 67384152.03200099,
+        "Ixz": -474536.2819155
+      },
+      "source": "FC 10: Caughey tablas 5.3–5.4, V publicada por NASA (KTAS). CG de tabla IX-3 redondeado al 25 % MAC; C_Yp y C_Yr no disponibles en tabla, se toman nulos.",
+      "derivatives": {
+        "CL": 0.521,
+        "CD": 0.0415,
+        "CL_a": 5.57,
+        "CD_a": 0.527,
+        "Cm_a": -1.613,
+        "CL_adot": 5.53,
+        "Cm_adot": -8.82,
+        "CL_q": 6.94,
+        "Cm_q": -25.1,
+        "CL_M": -0.278,
+        "CD_M": 0.242,
+        "Cm_M": -0.114,
+        "CL_de": 0.3,
+        "Cm_de": -1.2,
+        "CY_b": -0.92,
+        "Cl_b": -0.095,
+        "Cn_b": 0.207,
+        "Cl_p": -0.296,
+        "Cn_p": 0.023,
+        "Cl_r": 0.193,
+        "Cn_r": -0.333,
+        "Cl_da": 0.0139,
+        "Cn_da": -0.0027,
+        "CY_dr": 0.062,
+        "Cl_dr": 0.0052,
+        "Cn_dr": -0.0914
+      }
+    }
+  ],
+  "responses": [
+    {
+      "case": "FC2 — aproximación con motor, flaps 20°",
+      "axis": "longitudinal",
+      "duration_s": 90,
+      "dt_s": 0.25,
+      "initial": [
+        0.015,
+        0,
+        0,
+        0
+      ],
+      "pulses": [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "case": "FC2 — aproximación con motor, flaps 20°",
+      "axis": "lateral",
+      "duration_s": 35,
+      "dt_s": 0.1,
+      "initial": [
+        0.01,
+        0,
+        0,
+        0
+      ],
+      "pulses": [
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          1,
+          -2
+        ]
+      ]
+    }
+  ]
+}

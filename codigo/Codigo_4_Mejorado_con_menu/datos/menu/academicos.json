@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ala_multitramo",
+    "nombre": "Geometría de ala por paneles",
+    "grupo": "Geometría",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "mac_multitramo",
+    "firma": "mac_multitramo(paneles)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 19,
+    "tipo_argumentos": "lista",
+    "plantilla": [
+      {
+        "y0": 0.0,
+        "y1": 10.0,
+        "c0": 3.0,
+        "c1": 2.0,
+        "x_le0": 0.0,
+        "x_le1": 2.0
+      },
+      {
+        "y0": 10.0,
+        "y1": 15.0,
+        "c0": 2.0,
+        "c1": 1.0,
+        "x_le0": 2.0,
+        "x_le1": 4.0
+      }
+    ],
+    "unidades": {
+      "paneles": "lista de paneles de semiala; y0,y1,c0,c1,x_le0,x_le1 en m"
+    },
+    "limites": [
+      "Paneles consecutivos, y>=0, cuerdas positivas. Ala simétrica. Área bruta calculada; no reemplaza Sref del fabricante."
+    ],
+    "fuente": "Tema2 pp13–19; Zara p37",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/ala_multitramo.json",
+    "descripcion": "Geometría de ala por paneles. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "paneles",
+        "unidad": "lista de paneles de semiala; y0,y1,c0,c1,x_le0,x_le1 en m",
+        "obligatorio": true,
+        "descripcion": "Paneles de semiala consecutivos"
+      }
+    ]
+  },
+  {
+    "id": "pendiente_ala",
+    "nombre": "Pendiente de sustentación DATCOM",
+    "grupo": "Aerodinámica",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "pendiente_datcom",
+    "firma": "pendiente_datcom(ar, mach, flecha_50_deg, eta_perfil=1.0, s_expuesta_s=1.0, factor_fuselaje=1.0)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 40,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "ar": 8.0,
+      "mach": 0.3,
+      "flecha_50_deg": 25.0,
+      "eta_perfil": 0.95,
+      "s_expuesta_s": 0.8,
+      "factor_fuselaje": 1.0
+    },
+    "unidades": {
+      "ar": "1",
+      "mach": "1",
+      "flecha_50_deg": "deg",
+      "eta_perfil": "1",
+      "s_expuesta_s": "1",
+      "factor_fuselaje": "1"
+    },
+    "limites": [
+      "Subsónico M<1; eta_perfil (0,1.2], área expuesta (0,1]. Comprobar divergencia de resistencia aparte."
+    ],
+    "fuente": "Tema2 p37",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/pendiente_ala.json",
+    "descripcion": "Pendiente de sustentación DATCOM. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "ar",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "mach",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "flecha_50_deg",
+        "unidad": "deg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "eta_perfil",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s_expuesta_s",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "factor_fuselaje",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "perfil_naca4",
+    "nombre": "Coordenadas de perfil NACA 4",
+    "grupo": "Aerodinámica",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "perfil_naca4",
+    "firma": "perfil_naca4(codigo, puntos=101)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 65,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "codigo": "2412",
+      "puntos": 101
+    },
+    "unidades": {
+      "codigo": "cuatro dígitos NACA",
+      "puntos": "entero >=20"
+    },
+    "limites": [
+      "Espesor 0<t/c<0.4. Generación geométrica sin polar viscosa, pérdida ni CFD. No representa el perfil real del 747."
+    ],
+    "fuente": "Memoria: definición de perfil",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/perfil_naca4.json",
+    "descripcion": "Coordenadas de perfil NACA 4. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "codigo",
+        "unidad": "cuatro dígitos NACA",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "puntos",
+        "unidad": "entero >=20",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "lifting_line",
+    "nombre": "Línea sustentadora de Prandtl",
+    "grupo": "Aerodinámica",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "lifting_line",
+    "firma": "lifting_line(s, b, taper, alpha_deg, alpha0_deg=0.0, torsion_punta_deg=0.0, mach=0.0, n=20, eliptica=False)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 230,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "s": 50.0,
+      "b": 20.0,
+      "taper": 0.5,
+      "alpha_deg": 5.0,
+      "alpha0_deg": 0.0,
+      "torsion_punta_deg": 0.0,
+      "mach": 0.3,
+      "n": 22,
+      "eliptica": false
+    },
+    "unidades": {
+      "s": "m²",
+      "b": "m",
+      "taper": "1",
+      "alpha_deg": "deg",
+      "alpha0_deg": "deg",
+      "torsion_punta_deg": "deg",
+      "mach": "1",
+      "n": "entero 6–100",
+      "eliptica": "booleano"
+    },
+    "limites": [
+      "M<=0.7. Teoría potencial lineal, sin viscosidad ni onda; no polar transónica del 747."
+    ],
+    "fuente": "Memoria: aerodinámica 3D de bajo orden",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/lifting_line.json",
+    "descripcion": "Línea sustentadora de Prandtl. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "s",
+        "unidad": "m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "taper",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "alpha_deg",
+        "unidad": "deg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "alpha0_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "torsion_punta_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "mach",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "n",
+        "unidad": "entero 6–100",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "eliptica",
+        "unidad": "booleano",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "cargas_ala",
+    "nombre": "Cargas elípticas del ala",
+    "grupo": "Estructuras",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "cargas_elipticas",
+    "firma": "cargas_elipticas(masa_kg, b_m, factor_carga=1.0, puntos=101)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 50,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "masa_kg": 100000.0,
+      "b_m": 40.0,
+      "factor_carga": 2.5,
+      "puntos": 101
+    },
+    "unidades": {
+      "masa_kg": "kg",
+      "b_m": "m",
+      "factor_carga": "1",
+      "puntos": "entero >=10"
+    },
+    "limites": [
+      "Carga aerodinámica bruta ideal. Falta restar masa distribuida del ala, motores y combustible para obtener carga estructural neta."
+    ],
+    "fuente": "Tema2: cargas del ala",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/cargas_ala.json",
+    "descripcion": "Cargas elípticas del ala. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "masa_kg",
+        "unidad": "kg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "factor_carga",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "puntos",
+        "unidad": "entero >=10",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "aleron",
+    "nombre": "Alerón DATCOM y velocidad de alabeo",
+    "grupo": "Control",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "aleron_datcom",
+    "firma": "aleron_datcom(cf_c, s_afectada_s, cl_alpha, cl_delta_perfil, kf, flecha_bisagra_deg, y_medio_sobre_b, *, s_alerones_s=None, cl_p=None, delta_deg=10.0, velocidad_m_s=None, b_m=None, huelgo=False)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 84,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "cf_c": 0.25,
+      "s_afectada_s": 0.2,
+      "cl_alpha": 5.0,
+      "cl_delta_perfil": 9.0,
+      "kf": 1.0,
+      "flecha_bisagra_deg": 20.0,
+      "y_medio_sobre_b": 0.35,
+      "s_alerones_s": 0.05,
+      "cl_p": -0.5,
+      "delta_deg": 10.0,
+      "velocidad_m_s": 100.0,
+      "b_m": 30.0,
+      "huelgo": false
+    },
+    "unidades": {
+      "cf_c": "1",
+      "s_afectada_s": "suma superficies de ambas semialas / S",
+      "cl_alpha": "rad⁻¹",
+      "cl_delta_perfil": "rad⁻¹",
+      "kf": "1",
+      "flecha_bisagra_deg": "deg",
+      "y_medio_sobre_b": "1",
+      "s_alerones_s": "1",
+      "cl_p": "rad⁻¹ adimensional",
+      "delta_deg": "deg",
+      "velocidad_m_s": "m/s",
+      "b_m": "m",
+      "huelgo": "booleano"
+    },
+    "limites": [
+      "cf/c y áreas (0,1]; 0<y/b<0.5; Cl_p<0. Derivadas docentes; exige geometría real antes de dimensionar el mando."
+    ],
+    "fuente": "Tema3 pp4,13–16",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/aleron.json",
+    "descripcion": "Alerón DATCOM y velocidad de alabeo. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "cf_c",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s_afectada_s",
+        "unidad": "suma superficies de ambas semialas / S",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_alpha",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_delta_perfil",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "kf",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "flecha_bisagra_deg",
+        "unidad": "deg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "y_medio_sobre_b",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s_alerones_s",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_p",
+        "unidad": "rad⁻¹ adimensional",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "delta_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "velocidad_m_s",
+        "unidad": "m/s",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b_m",
+        "unidad": "m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "huelgo",
+        "unidad": "booleano",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "aeroelasticidad",
+    "nombre": "Modelo aeroelástico del alerón",
+    "grupo": "Control",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "aeroelasticidad_aleron",
+    "firma": "aeroelasticidad_aleron(q, s, b, kt_nm_rad, cl_p, cl_da, cl_theta, ratio_xp_yp, ratio_xa_ya, ratio_xt_yt, delta_deg)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 108,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "q": 1000.0,
+      "s": 40.0,
+      "b": 20.0,
+      "kt_nm_rad": 10000000.0,
+      "cl_p": -0.5,
+      "cl_da": 0.2,
+      "cl_theta": -1.5,
+      "ratio_xp_yp": 0.1,
+      "ratio_xa_ya": 0.2,
+      "ratio_xt_yt": 0.1,
+      "delta_deg": 10.0
+    },
+    "unidades": {
+      "q": "Pa",
+      "s": "m²",
+      "b": "m",
+      "kt_nm_rad": "N·m/rad",
+      "cl_p": "rad⁻¹",
+      "cl_da": "rad⁻¹",
+      "cl_theta": "rad⁻¹",
+      "ratio_xp_yp": "1",
+      "ratio_xa_ya": "1",
+      "ratio_xt_yt": "1",
+      "delta_deg": "deg"
+    },
+    "limites": [
+      "Modelo lineal de dos incógnitas; Cl_p<0 y Cl_theta<0. Rechaza singularidad; rigidez en N·m/rad, nunca kN·m/grado. No calcula flutter."
+    ],
+    "fuente": "Tema3 pp21–23",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/aeroelasticidad.json",
+    "descripcion": "Modelo aeroelástico del alerón. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "q",
+        "unidad": "Pa",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s",
+        "unidad": "m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "kt_nm_rad",
+        "unidad": "N·m/rad",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_p",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_da",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_theta",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ratio_xp_yp",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ratio_xa_ya",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ratio_xt_yt",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "delta_deg",
+        "unidad": "deg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "scissors",
+    "nombre": "Diagrama scissors longitudinal",
+    "grupo": "Estabilidad",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "scissors",
+    "firma": "scissors(x_cg, cl, cm0, xa, aw, ah, eta_h, downwash, lh_mac, clh_min, clh_max, margen_estatico=0.05, ch_alpha=None, ch_delta=None, cl_delta_e=None)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 128,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "x_cg": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4
+      ],
+      "cl": 1.2,
+      "cm0": -0.05,
+      "xa": 0.25,
+      "aw": 5.5,
+      "ah": 4.0,
+      "eta_h": 0.9,
+      "downwash": 0.35,
+      "lh_mac": 3.5,
+      "clh_min": -1.0,
+      "clh_max": 1.0,
+      "margen_estatico": 0.05,
+      "ch_alpha": -0.08,
+      "ch_delta": -0.4,
+      "cl_delta_e": 1.0
+    },
+    "unidades": {
+      "x_cg": "lista xCG/MAC",
+      "cl": "1",
+      "cm0": "1",
+      "xa": "xAC/MAC",
+      "aw": "rad⁻¹",
+      "ah": "rad⁻¹",
+      "eta_h": "1",
+      "downwash": "dε/dα",
+      "lh_mac": "lh/MAC",
+      "clh_min": "1",
+      "clh_max": "1",
+      "margen_estatico": "fracción MAC",
+      "ch_alpha": "rad⁻¹",
+      "ch_delta": "rad⁻¹",
+      "cl_delta_e": "rad⁻¹"
+    },
+    "limites": [
+      "Downwash [0,1), pendientes y brazo positivos, CLh_min<0<CLh_max. Requiere derivadas y CG del avión; no fuerzas reales de palanca."
+    ],
+    "fuente": "Tema4 pp39–54",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/scissors.json",
+    "descripcion": "Diagrama scissors longitudinal. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "x_cg",
+        "unidad": "lista xCG/MAC",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cm0",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "xa",
+        "unidad": "xAC/MAC",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "aw",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ah",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "eta_h",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "downwash",
+        "unidad": "dε/dα",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "lh_mac",
+        "unidad": "lh/MAC",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "clh_min",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "clh_max",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "margen_estatico",
+        "unidad": "fracción MAC",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ch_alpha",
+        "unidad": "rad⁻¹",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ch_delta",
+        "unidad": "rad⁻¹",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_delta_e",
+        "unidad": "rad⁻¹",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "vtp",
+    "nombre": "Contribución de la cola vertical",
+    "grupo": "Estabilidad",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "derivadas_vtp",
+    "firma": "derivadas_vtp(sv_s, lv_b, zv_b, a_v, eta_v, sidewash, tau_r)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 150,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "sv_s": 0.12,
+      "lv_b": 0.4,
+      "zv_b": 0.1,
+      "a_v": 4.0,
+      "eta_v": 0.9,
+      "sidewash": 0.1,
+      "tau_r": 0.5
+    },
+    "unidades": {
+      "sv_s": "Sv/S",
+      "lv_b": "lv/b",
+      "zv_b": "zv/b, positivo encima CG",
+      "a_v": "rad⁻¹",
+      "eta_v": "1",
+      "sidewash": "dσ/dβ",
+      "tau_r": "1"
+    },
+    "limites": [
+      "Contribución aislada de VTP; no incluye ala/fuselaje. Ejes X delante, Y derecha, Z abajo; delta_r positivo produce fuerza +Y."
+    ],
+    "fuente": "Tema5 pp24–31",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/vtp.json",
+    "descripcion": "Contribución de la cola vertical. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "sv_s",
+        "unidad": "Sv/S",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "lv_b",
+        "unidad": "lv/b",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "zv_b",
+        "unidad": "zv/b, positivo encima CG",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "a_v",
+        "unidad": "rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "eta_v",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "sidewash",
+        "unidad": "dσ/dβ",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "tau_r",
+        "unidad": "1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "trim_lateral",
+    "nombre": "Equilibrio lateral con banco prescrito",
+    "grupo": "Control",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "trim_lateral",
+    "firma": "trim_lateral(derivadas, masa_kg, q, s, b, momento_motor_nm=0.0, phi_deg=0.0, cy_externo=0.0, cl_externo=0.0)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 159,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "derivadas": {
+        "cy_beta": -0.8,
+        "cy_delta_a": 0.0,
+        "cy_delta_r": 0.3,
+        "cl_beta": -0.1,
+        "cl_delta_a": 0.2,
+        "cl_delta_r": 0.02,
+        "cn_beta": 0.15,
+        "cn_delta_a": 0.0,
+        "cn_delta_r": -0.1
+      },
+      "masa_kg": 100000.0,
+      "q": 5000.0,
+      "s": 200.0,
+      "b": 40.0,
+      "momento_motor_nm": 0.0,
+      "phi_deg": 0.0,
+      "cy_externo": 0.0,
+      "cl_externo": 0.0
+    },
+    "unidades": {
+      "derivadas": "nueve derivadas cy/cl/cn respecto beta, delta_a, delta_r, rad⁻¹",
+      "masa_kg": "kg",
+      "q": "Pa",
+      "s": "m²",
+      "b": "m",
+      "momento_motor_nm": "N·m",
+      "phi_deg": "deg",
+      "cy_externo": "1",
+      "cl_externo": "1"
+    },
+    "limites": [
+      "Tres ecuaciones lineales; rechaza matrices mal condicionadas. Exige derivadas de avión, no prueba VMC certificada."
+    ],
+    "fuente": "Tema5 pp33–41",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/trim_lateral.json",
+    "descripcion": "Equilibrio lateral con banco prescrito. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "derivadas",
+        "unidad": "nueve derivadas cy/cl/cn respecto beta, delta_a, delta_r, rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "masa_kg",
+        "unidad": "kg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "q",
+        "unidad": "Pa",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s",
+        "unidad": "m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "momento_motor_nm",
+        "unidad": "N·m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "phi_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cy_externo",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cl_externo",
+        "unidad": "1",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "viento_cruzado",
+    "nombre": "Equilibrio con viento cruzado",
+    "grupo": "Control",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "trim_viento_cruzado",
+    "firma": "trim_viento_cruzado(derivadas, masa_kg, q, s, b, tas_m_s, viento_desde_derecha_m_s, momento_motor_nm=0.0, limite_banco_deg=5.0, limite_aleron_deg=20.0, limite_timon_deg=25.0)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 173,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "derivadas": {
+        "cy_beta": -0.8,
+        "cy_delta_a": 0.0,
+        "cy_delta_r": 0.3,
+        "cl_beta": -0.1,
+        "cl_delta_a": 0.2,
+        "cl_delta_r": 0.02,
+        "cn_beta": 0.15,
+        "cn_delta_a": 0.0,
+        "cn_delta_r": -0.1
+      },
+      "masa_kg": 100000.0,
+      "q": 5000.0,
+      "s": 200.0,
+      "b": 40.0,
+      "tas_m_s": 80.0,
+      "viento_desde_derecha_m_s": 5.0,
+      "momento_motor_nm": 0.0,
+      "limite_banco_deg": 5.0,
+      "limite_aleron_deg": 20.0,
+      "limite_timon_deg": 25.0
+    },
+    "unidades": {
+      "derivadas": "nueve derivadas cy/cl/cn, rad⁻¹",
+      "masa_kg": "kg",
+      "q": "Pa",
+      "s": "m²",
+      "b": "m",
+      "tas_m_s": "m/s",
+      "viento_desde_derecha_m_s": "m/s",
+      "momento_motor_nm": "N·m",
+      "limite_banco_deg": "deg",
+      "limite_aleron_deg": "deg",
+      "limite_timon_deg": "deg"
+    },
+    "limites": [
+      "Eje alineado con pista y estado estacionario; |viento|<TAS. No simula transición de crab, toma ni viento cruzado demostrado."
+    ],
+    "fuente": "Tema5 p41",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/viento_cruzado.json",
+    "descripcion": "Equilibrio con viento cruzado. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "derivadas",
+        "unidad": "nueve derivadas cy/cl/cn, rad⁻¹",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "masa_kg",
+        "unidad": "kg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "q",
+        "unidad": "Pa",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "s",
+        "unidad": "m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "b",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "tas_m_s",
+        "unidad": "m/s",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "viento_desde_derecha_m_s",
+        "unidad": "m/s",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "momento_motor_nm",
+        "unidad": "N·m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "limite_banco_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "limite_aleron_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "limite_timon_deg",
+        "unidad": "deg",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "cabina",
+    "nombre": "Geometría LOPA de cabina",
+    "grupo": "Integración",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "cabina_lopa",
+    "firma": "cabina_lopa(npax, asientos_fila, ancho_asiento_m, paso_m, pasillos, ancho_pasillo_m, longitud_servicios_m, holgura_lateral_m=0.1, cubiertas=1)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 199,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "npax": 101,
+      "asientos_fila": 6,
+      "ancho_asiento_m": 0.5,
+      "paso_m": 0.9,
+      "pasillos": 2,
+      "ancho_pasillo_m": 0.5,
+      "longitud_servicios_m": 10.0,
+      "holgura_lateral_m": 0.1,
+      "cubiertas": 1
+    },
+    "unidades": {
+      "npax": "entero plazas",
+      "asientos_fila": "entero plazas/fila",
+      "ancho_asiento_m": "m",
+      "paso_m": "m",
+      "pasillos": "entero",
+      "ancho_pasillo_m": "m",
+      "longitud_servicios_m": "m",
+      "holgura_lateral_m": "m",
+      "cubiertas": "entero"
+    },
+    "limites": [
+      "Cubiertas idénticas simplificadas. Faltan áreas VVIP/descanso, accesibilidad, puertas, capacidad de salida y evacuación."
+    ],
+    "fuente": "Tema6",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/cabina.json",
+    "descripcion": "Geometría LOPA de cabina. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "npax",
+        "unidad": "entero plazas",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "asientos_fila",
+        "unidad": "entero plazas/fila",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ancho_asiento_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "paso_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "pasillos",
+        "unidad": "entero",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ancho_pasillo_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "longitud_servicios_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "holgura_lateral_m",
+        "unidad": "m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "cubiertas",
+        "unidad": "entero",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "tren",
+    "nombre": "Reacciones y estabilidad del tren",
+    "grupo": "Integración",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "tren_estatico",
+    "firma": "tren_estatico(masa_kg, x_cg, z_cg, x_nose, x_main, via_m, x_cola=None, h_cola=None)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 214,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "masa_kg": 10000.0,
+      "x_cg": 15.0,
+      "z_cg": 2.0,
+      "x_nose": 3.0,
+      "x_main": 17.0,
+      "via_m": 5.0,
+      "x_cola": 24.0,
+      "h_cola": 3.0
+    },
+    "unidades": {
+      "masa_kg": "kg",
+      "x_cg": "m",
+      "z_cg": "m sobre suelo",
+      "x_nose": "m",
+      "x_main": "m",
+      "via_m": "m",
+      "x_cola": "m",
+      "h_cola": "m"
+    },
+    "limites": [
+      "CG entre tren delantero y principal; altura/vía positivas. Polígono triangular; no dimensiona frenos ni amortiguadores."
+    ],
+    "fuente": "Memoria: tren",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/tren.json",
+    "descripcion": "Reacciones y estabilidad del tren. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "masa_kg",
+        "unidad": "kg",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "x_cg",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "z_cg",
+        "unidad": "m sobre suelo",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "x_nose",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "x_main",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "via_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "x_cola",
+        "unidad": "m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "h_cola",
+        "unidad": "m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "estructura_1d",
+    "nombre": "Viga FEM 1D empotrada libre",
+    "grupo": "Estructuras",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "viga_fem",
+    "firma": "viga_fem(longitud_m, ei_n_m2, carga_n_m=0.0, carga_punta_n=0.0, elementos=20, masa_lineal_kg_m=None)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 247,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "longitud_m": 20.0,
+      "ei_n_m2": 1000000000.0,
+      "carga_n_m": 1000.0,
+      "carga_punta_n": 10000.0,
+      "elementos": 12,
+      "masa_lineal_kg_m": 20.0
+    },
+    "unidades": {
+      "longitud_m": "m",
+      "ei_n_m2": "N·m²",
+      "carga_n_m": "N/m",
+      "carga_punta_n": "N",
+      "elementos": "entero 2–200",
+      "masa_lineal_kg_m": "kg/m"
+    },
+    "limites": [
+      "Euler–Bernoulli lineal, EI constante. Frecuencias sólo con masa lineal. No FEM de célula completa ni pandeo, fatiga o compuestos."
+    ],
+    "fuente": "Memoria: estructura 1D",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/estructura_1d.json",
+    "descripcion": "Viga FEM 1D empotrada libre. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "longitud_m",
+        "unidad": "m",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "ei_n_m2",
+        "unidad": "N·m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "carga_n_m",
+        "unidad": "N/m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "carga_punta_n",
+        "unidad": "N",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "elementos",
+        "unidad": "entero 2–200",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "masa_lineal_kg_m",
+        "unidad": "kg/m",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "dinamica",
+    "nombre": "Modos de una matriz de estado",
+    "grupo": "Estabilidad",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "modos_lineales",
+    "firma": "modos_lineales(matrix)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 268,
+    "tipo_argumentos": "lista",
+    "plantilla": [
+      [
+        -0.1,
+        2.0
+      ],
+      [
+        -2.0,
+        -0.1
+      ]
+    ],
+    "unidades": {
+      "matrix": "matriz A cuadrada, estados con unidades coherentes; autovalores s⁻¹"
+    },
+    "limites": [
+      "Matriz finita prescrita por el usuario. No deduce derivadas/inercia ni etiqueta modos sin conocer estados."
+    ],
+    "fuente": "Memoria: estabilidad dinámica",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/dinamica.json",
+    "descripcion": "Modos de una matriz de estado. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "matrix",
+        "unidad": "matriz A cuadrada, estados con unidades coherentes; autovalores s⁻¹",
+        "obligatorio": true,
+        "descripcion": "Matriz dinámica cuadrada"
+      }
+    ]
+  },
+  {
+    "id": "sistemas",
+    "nombre": "Balance eléctrico, calor y agua",
+    "grupo": "Integración",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "balance_sistemas",
+    "firma": "balance_sistemas(cargas, capacidad_generador_kw, numero_generadores, horas, masa_agua_persona_dia_kg=0.0, personas=0)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 281,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "cargas": [
+        {
+          "nombre": "Equipo docente",
+          "potencia_kw": 20.0,
+          "simultaneidad": 0.8,
+          "fraccion_calor": 0.9
+        }
+      ],
+      "capacidad_generador_kw": 30.0,
+      "numero_generadores": 2,
+      "horas": 12.0,
+      "masa_agua_persona_dia_kg": 3.0,
+      "personas": 101
+    },
+    "unidades": {
+      "cargas": "lista: potencia_kw, simultaneidad [0,1], fraccion_calor [0,1]",
+      "capacidad_generador_kw": "kW",
+      "numero_generadores": "entero >=1",
+      "horas": "h",
+      "masa_agua_persona_dia_kg": "kg/(persona·día)",
+      "personas": "personas"
+    },
+    "limites": [
+      "Balance estacionario con cargas y simultaneidades declaradas; no dimensiona refrigeración ni demuestra EMC o seguridad de sistemas."
+    ],
+    "fuente": "Zara: balances de misión",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/sistemas.json",
+    "descripcion": "Balance eléctrico, calor y agua. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "cargas",
+        "unidad": "lista: potencia_kw, simultaneidad [0,1], fraccion_calor [0,1]",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "capacidad_generador_kw",
+        "unidad": "kW",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "numero_generadores",
+        "unidad": "entero >=1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "horas",
+        "unidad": "h",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "masa_agua_persona_dia_kg",
+        "unidad": "kg/(persona·día)",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "personas",
+        "unidad": "personas",
+        "obligatorio": false,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "costes",
+    "nombre": "Costes por partidas y programa",
+    "grupo": "Integración",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "costes_partidas",
+    "firma": "costes_partidas(partidas, numero_aviones)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 293,
+    "tipo_argumentos": "objeto",
+    "plantilla": {
+      "partidas": [
+        {
+          "nombre": "Partida recurrente docente",
+          "coste_unitario": 1000000.0,
+          "cantidad": 1.0,
+          "tipo": "recurrente"
+        },
+        {
+          "nombre": "Desarrollo docente",
+          "coste_unitario": 2000000.0,
+          "cantidad": 1.0,
+          "tipo": "desarrollo"
+        }
+      ],
+      "numero_aviones": 4
+    },
+    "unidades": {
+      "partidas": "moneda y año base deben declararse; coste_unitario, cantidad, tipo recurrente/desarrollo",
+      "numero_aviones": "entero >=1"
+    },
+    "limites": [
+      "Ejemplo numérico sin precios actuales. Declarar moneda/año base en metadatos. No coeficientes DAPCA inventados ni estimación económica validada."
+    ],
+    "fuente": "Memoria: costes",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/costes.json",
+    "descripcion": "Costes por partidas y programa. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "partidas",
+        "unidad": "moneda y año base deben declararse; coste_unitario, cantidad, tipo recurrente/desarrollo",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "numero_aviones",
+        "unidad": "entero >=1",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  },
+  {
+    "id": "polar_externa",
+    "nombre": "Importar polar de ensayo o CFD externo",
+    "grupo": "Aerodinámica",
+    "modulo": "ecuaciones.academicos_mejorado",
+    "funcion": "importar_polar",
+    "firma": "importar_polar(path, referencia_area_m2)",
+    "archivo": "ecuaciones/academicos_mejorado.py",
+    "linea": 303,
+    "tipo_argumentos": "polar_externa",
+    "plantilla": {
+      "archivo": "datos/menu/polar_docente.csv",
+      "Sref_m2": 50.0
+    },
+    "unidades": {
+      "archivo": "CSV separado por ; con CL y CD",
+      "Sref_m2": "m²"
+    },
+    "limites": [
+      "Archivo externo, condiciones de Mach/Re/configuración y Sref declaradas. Al menos tres puntos finitos distintos; ajuste CD0+kCL² físico. Importa y ajusta, no ejecuta CFD."
+    ],
+    "fuente": "Fuente externa aportada por el usuario",
+    "estado": "implementado_requiere_datos",
+    "ejemplo_docente": true,
+    "nota_ejemplo": "Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "archivo_plantilla": "datos/menu/academicos/polar_externa.json",
+    "descripcion": "Importar polar de ensayo o CFD externo. Valores de demostración. No son datos confirmados del VVIP ni validación de la aeronave.",
+    "entradas": [
+      {
+        "nombre": "archivo",
+        "unidad": "CSV separado por ; con CL y CD",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      },
+      {
+        "nombre": "Sref_m2",
+        "unidad": "m²",
+        "obligatorio": true,
+        "descripcion": "Dato declarado por el usuario; sustituir el ejemplo docente"
+      }
+    ]
+  }
+]

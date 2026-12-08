@@ -1,0 +1,34 @@
+﻿prueba;valor;limite;margen;unidad;estado;categoria
+Carga de morro mínima;2.140091325201688;5.0;-2.859908674798312;% del peso;revisar;principal
+Carga de morro máxima;11.918586534536244;20.0;8.081413465463758;% del peso;cumple;principal
+Extremo inferior preferente morro;2.140091325201688;8.0;-5.859908674798311;%;revisar;orientativo
+Extremo superior preferente morro;11.918586534536244;15.0;3.081413465463756;%;cumple;orientativo
+Overturn lateral;56.662048483287116;63.0;6.337951516712884;°;cumple;principal
+Tipback longitudinal;25.730523672350657;15;10.730523672350657;°;cumple;principal
+Margen del apoyo en giro;1.8739016509218087;0;1.8739016509218087;m;cumple;principal
+Casos sin equilibrio vertical;0;0;0;casos;cumple;principal
+Holgura ala;2.0564959794541124;0.1524;1.9040959794541124;m;cumple;principal
+Holgura cola;1.022382503916277;0.15;0.872382503916277;m;cumple;principal
+Holgura motor;0.6792167876545072;0.25;0.4292167876545072;m;cumple;principal
+Momento de rotación disponible;;2.7425656422762237;;MN·m;pendiente;principal
+Neumático morro apto en catálogo;1;1;0;sí=1;cumple;principal
+Reserva de crecimiento preferente morro;38.55413826924439;25.0;13.554138269244387;%;cumple;orientativo
+Neumático principal apto en catálogo;1;1;0;sí=1;cumple;principal
+Reserva de crecimiento preferente principal;31.999729207017992;25.0;6.999729207017991;%;cumple;orientativo
+Presión gas comprimido principal;27.16963915490553;31.026407819256;3.856768664350472;MPa;cumple;principal
+Utilización resistente principal;0.34440434284207383;1;0.6555956571579262;adimensional;cumple;principal
+Presión gas comprimido morro;15.819688286933616;31.026407819256;15.206719532322385;MPa;cumple;principal
+Utilización resistente morro;0.21172381663929152;1;0.7882761833607085;adimensional;cumple;principal
+Límite MLW 10 ft/s;1.6972618982972092;1.2822620986182853;0.41499979967892386;MJ;cumple;principal
+Límite MTOW 6 ft/s;2.424659854710299;0.8290447454821217;1.5956151092281774;MJ;cumple;principal
+Reserva MLW 12 ft/s;2.0367142779566514;1.8946861895838847;0.1420280883727667;MJ;cumple;principal
+Capacidad declarada de cada freno;;77.53577359276512;;MJ;pendiente;principal
+Alojamiento Morro;;0;;m;pendiente;principal
+Alojamiento Ala D;;0;;m;pendiente;principal
+Alojamiento Ala I;;0;;m;pendiente;principal
+Alojamiento Fuselaje D;;0;;m;pendiente;principal
+Alojamiento Fuselaje I;;0;;m;pendiente;principal
+Separación entre trenes durante la retracción;;0;;m;pendiente;principal
+Separación respecto a obstáculos introducidos;;0;;m;pendiente;principal
+Pavimento ACR/PCR;;;;;pendiente;principal
+Presión publicada del pavimento;;;;MPa;pendiente;principal

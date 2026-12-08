@@ -1,0 +1,1301 @@
+{
+  "caso": "MD1_ih30",
+  "alcance": "AVL potencial y equilibrio preliminar de cabeceo.",
+  "referencias": {
+    "S_m2": 519.683321872,
+    "CMA_m": 9.814650989085004,
+    "rho_kg_m3": 1.1643864595827595,
+    "recorrido_elevador_supuesto_deg": 25.0,
+    "mando_borde_ataque_deg": 10.0
+  },
+  "correccion_momento_cg": [
+    {
+      "partida": "equipos de misión",
+      "masa_kg": 18000.0,
+      "x_alas_m": 27.934550723237873,
+      "x_cad_m": 24.29,
+      "delta_primer_momento_kg_m": -65601.91301828173
+    },
+    {
+      "partida": "carga de pago",
+      "masa_kg": 15785.035,
+      "x_alas_m": 37.384814325865506,
+      "x_cad_m": 38.07,
+      "delta_primer_momento_kg_m": 10815.679847711592
+    }
+  ],
+  "rotacion": {
+    "TAS_m_s": 83.07700938443527,
+    "ih_deg": -4.3,
+    "theta_inicial_deg": 0.0,
+    "aceleracion_deg_s2": 5.0,
+    "Iy_kg_m2": 49180612.97895627,
+    "z_suelo_m": -6.358650000000001,
+    "x_pivotes_m": {
+      "resultante de patas principales": 37.844778000000005,
+      "último eje del tren de fuselaje": 40.099647600000004
+    },
+    "mu": 0.02,
+    "empuje_estatico_total_n": 1199200.0,
+    "z_empuje_m": -2.0197,
+    "error_traslado_Cm": 6.239315382461363e-06,
+    "casos": [
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -10.554649672194682,
+        "margen_recorrido_supuesto_deg": 14.445350327805318,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.1529,
+            "reaccion_principal_n": 2340845.527874687,
+            "momento_aero_nm": 3133646.368624163,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 9628473.420810923,
+            "saldo_nm": -6494827.05218676
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.63508,
+            "reaccion_principal_n": 2626779.822320174,
+            "momento_aero_nm": 13015802.06530957,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 10280345.895547964,
+            "saldo_nm": 2735456.1697616056
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.96166,
+            "reaccion_principal_n": 2819184.5976813594,
+            "momento_aero_nm": 19708975.58437614,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 10718989.945955262,
+            "saldo_nm": 8989985.63842088
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -8.973677619854504,
+        "margen_recorrido_supuesto_deg": 16.026322380145494,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.1529,
+            "reaccion_principal_n": 2340845.527874687,
+            "momento_aero_nm": 3133646.368624163,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 9628473.420810923,
+            "saldo_nm": -5521972.398247771
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.63508,
+            "reaccion_principal_n": 2626779.822320174,
+            "momento_aero_nm": 13015802.06530957,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 10280345.895547964,
+            "saldo_nm": 3708310.823700594
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.96166,
+            "reaccion_principal_n": 2819184.5976813594,
+            "momento_aero_nm": 19708975.58437614,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 10718989.945955262,
+            "saldo_nm": 9962840.29235987
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -10.105817822730586,
+        "margen_recorrido_supuesto_deg": 14.894182177269414,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.11244,
+            "reaccion_principal_n": 1832102.577785197,
+            "momento_aero_nm": 2304429.0234669773,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 8468642.18572595,
+            "saldo_nm": -6164213.162258972
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.59033,
+            "reaccion_principal_n": 2114904.6043444043,
+            "momento_aero_nm": 12098662.268083073,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 9113373.721938888,
+            "saldo_nm": 2985288.5461441856
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.91404,
+            "reaccion_principal_n": 2305242.082900645,
+            "momento_aero_nm": 18733015.871662717,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 9547304.752920274,
+            "saldo_nm": 9185711.118742444
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -8.510887270864318,
+        "margen_recorrido_supuesto_deg": 16.489112729135684,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.11244,
+            "reaccion_principal_n": 1832102.577785197,
+            "momento_aero_nm": 2304429.0234669773,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 8468642.18572595,
+            "saldo_nm": -5191358.508319983
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.59033,
+            "reaccion_principal_n": 2114904.6043444043,
+            "momento_aero_nm": 12098662.268083073,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 9113373.721938888,
+            "saldo_nm": 3958143.200083174
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.91404,
+            "reaccion_principal_n": 2305242.082900645,
+            "momento_aero_nm": 18733015.871662717,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 9547304.752920274,
+            "saldo_nm": 10158565.772681434
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -20.993395718223727,
+        "margen_recorrido_supuesto_deg": 4.006604281776273,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.1529,
+            "reaccion_principal_n": 2407217.5645712423,
+            "momento_aero_nm": 3133646.368624163,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 15207749.974044468,
+            "saldo_nm": -12074103.605420306
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.63508,
+            "reaccion_principal_n": 2693151.859016729,
+            "momento_aero_nm": 13015802.06530957,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 16504366.996924087,
+            "saldo_nm": -3488564.931614518
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.96166,
+            "reaccion_principal_n": 2885556.6343779145,
+            "momento_aero_nm": 19708975.58437614,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 17376858.72618815,
+            "saldo_nm": 2332116.858187992
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -19.322019942892094,
+        "margen_recorrido_supuesto_deg": 5.677980057107906,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.1529,
+            "reaccion_principal_n": 2407217.5645712423,
+            "momento_aero_nm": 3133646.368624163,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 15207749.974044468,
+            "saldo_nm": -11101248.951481316
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.63508,
+            "reaccion_principal_n": 2693151.859016729,
+            "momento_aero_nm": 13015802.06530957,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 16504366.996924087,
+            "saldo_nm": -2515710.27767553
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.96166,
+            "reaccion_principal_n": 2885556.6343779145,
+            "momento_aero_nm": 19708975.58437614,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 17376858.72618815,
+            "saldo_nm": 3304971.512126982
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -18.611913549416638,
+        "margen_recorrido_supuesto_deg": 6.388086450583362,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.11244,
+            "reaccion_principal_n": 1898474.614481752,
+            "momento_aero_nm": 2304429.0234669773,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 12900769.726588387,
+            "saldo_nm": -10596340.703121409
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.59033,
+            "reaccion_principal_n": 2181276.6410409594,
+            "momento_aero_nm": 12098662.268083073,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 14183182.955308072,
+            "saldo_nm": -2084520.687224999
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.91404,
+            "reaccion_principal_n": 2371614.1195972003,
+            "momento_aero_nm": 18733015.871662717,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 15046300.180426579,
+            "saldo_nm": 3686715.6912361383
+          }
+        ]
+      },
+      {
+        "caso": "MTOW ALAS",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.672040178837136,
+        "delta_x_cg_m": 0.0,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -16.926218162601806,
+        "margen_recorrido_supuesto_deg": 8.073781837398194,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.11244,
+            "reaccion_principal_n": 1898474.614481752,
+            "momento_aero_nm": 2304429.0234669773,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 12900769.726588387,
+            "saldo_nm": -9623486.04918242
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.59033,
+            "reaccion_principal_n": 2181276.6410409594,
+            "momento_aero_nm": 12098662.268083073,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 14183182.955308072,
+            "saldo_nm": -1111666.0332860108
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.91404,
+            "reaccion_principal_n": 2371614.1195972003,
+            "momento_aero_nm": 18733015.871662717,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 15046300.180426579,
+            "saldo_nm": 4659570.345175128
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -11.463614547895846,
+        "margen_recorrido_supuesto_deg": 13.536385452104154,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.14472993008258306,
+            "reaccion_principal_n": 2345626.5286426465,
+            "momento_aero_nm": 2966202.8766155355,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 10020363.478237282,
+            "saldo_nm": -7054160.601621747
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.629176028919465,
+            "reaccion_principal_n": 2631560.8230881332,
+            "momento_aero_nm": 12894801.689004922,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 10718679.068678305,
+            "saldo_nm": 2176122.6203266177
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9572808835665862,
+            "reaccion_principal_n": 2823965.5984493187,
+            "momento_aero_nm": 19619226.713811398,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 11188574.624825502,
+            "saldo_nm": 8430652.088985896
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -9.882642495555668,
+        "margen_recorrido_supuesto_deg": 15.117357504444332,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.14472993008258306,
+            "reaccion_principal_n": 2345626.5286426465,
+            "momento_aero_nm": 2966202.8766155355,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 10020363.478237282,
+            "saldo_nm": -6081305.947682758
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.629176028919465,
+            "reaccion_principal_n": 2631560.8230881332,
+            "momento_aero_nm": 12894801.689004922,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 10718679.068678305,
+            "saldo_nm": 3148977.274265606
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9572808835665862,
+            "reaccion_principal_n": 2823965.5984493187,
+            "momento_aero_nm": 19619226.713811398,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 11188574.624825502,
+            "saldo_nm": 9403506.742924886
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -11.022808005247208,
+        "margen_recorrido_supuesto_deg": 13.977191994752792,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.10023801845160694,
+            "reaccion_principal_n": 1836883.5785531562,
+            "momento_aero_nm": 2054352.5344601695,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 8777899.246154126,
+            "saldo_nm": -6723546.7116939565
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5803692933035673,
+            "reaccion_principal_n": 2119685.6051123636,
+            "momento_aero_nm": 11894520.133562429,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 9468565.136853226,
+            "saldo_nm": 2425954.9967092033
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.9055877641206401,
+            "reaccion_principal_n": 2310023.0836686045,
+            "momento_aero_nm": 18559789.460478213,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 9933411.891170755,
+            "saldo_nm": 8626377.569307458
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -9.427877453380937,
+        "margen_recorrido_supuesto_deg": 15.572122546619063,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.10023801845160694,
+            "reaccion_principal_n": 1836883.5785531562,
+            "momento_aero_nm": 2054352.5344601695,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 8777899.246154126,
+            "saldo_nm": -5750692.057754967
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5803692933035673,
+            "reaccion_principal_n": 2119685.6051123636,
+            "momento_aero_nm": 11894520.133562429,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 9468565.136853226,
+            "saldo_nm": 3398809.6506481916
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.9055877641206401,
+            "reaccion_principal_n": 2310023.0836686045,
+            "momento_aero_nm": 18559789.460478213,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 9933411.891170755,
+            "saldo_nm": 9599232.223246448
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -21.991379523198553,
+        "margen_recorrido_supuesto_deg": 3.008620476801447,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.14472993008258306,
+            "reaccion_principal_n": 2411998.565339201,
+            "momento_aero_nm": 2966202.8766155355,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 15621201.09804932,
+            "saldo_nm": -12654998.221433785
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.629176028919465,
+            "reaccion_principal_n": 2697932.859784688,
+            "momento_aero_nm": 12894801.689004922,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 16964261.236632917,
+            "saldo_nm": -4069459.547627995
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9572808835665862,
+            "reaccion_principal_n": 2890337.6351458733,
+            "momento_aero_nm": 19619226.713811398,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 17868004.471636884,
+            "saldo_nm": 1751222.2421745136
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -20.320003747866917,
+        "margen_recorrido_supuesto_deg": 4.679996252133083,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.14472993008258306,
+            "reaccion_principal_n": 2411998.565339201,
+            "momento_aero_nm": 2966202.8766155355,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 15621201.09804932,
+            "saldo_nm": -11682143.567494795
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.629176028919465,
+            "reaccion_principal_n": 2697932.859784688,
+            "momento_aero_nm": 12894801.689004922,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 16964261.236632917,
+            "saldo_nm": -3096604.8936890066
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9572808835665862,
+            "reaccion_principal_n": 2890337.6351458733,
+            "momento_aero_nm": 19619226.713811398,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 17868004.471636884,
+            "saldo_nm": 2724076.8961135037
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -19.6184476400691,
+        "margen_recorrido_supuesto_deg": 5.3815523599309,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.10023801845160694,
+            "reaccion_principal_n": 1903255.6152497109,
+            "momento_aero_nm": 2054352.5344601695,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 13231587.853595056,
+            "saldo_nm": -11177235.319134885
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5803692933035673,
+            "reaccion_principal_n": 2186057.641808918,
+            "momento_aero_nm": 11894520.133562429,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 14559935.436800905,
+            "saldo_nm": -2665415.3032384757
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.9055877641206401,
+            "reaccion_principal_n": 2376395.1203651596,
+            "momento_aero_nm": 18559789.460478213,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 15453968.385255553,
+            "saldo_nm": 3105821.07522266
+          }
+        ]
+      },
+      {
+        "caso": "MTOW con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 35.50961434672753,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.0056336912744026,
+        "origen": "Estado directo de ALAS",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -17.932752253254264,
+        "margen_recorrido_supuesto_deg": 7.0672477467457355,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.10023801845160694,
+            "reaccion_principal_n": 1903255.6152497109,
+            "momento_aero_nm": 2054352.5344601695,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 13231587.853595056,
+            "saldo_nm": -10204380.665195897
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5803692933035673,
+            "reaccion_principal_n": 2186057.641808918,
+            "momento_aero_nm": 11894520.133562429,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 14559935.436800905,
+            "saldo_nm": -1692560.6492994875
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.9055877641206401,
+            "reaccion_principal_n": 2376395.1203651596,
+            "momento_aero_nm": 18559789.460478213,
+            "momento_empuje_nm": 972854.6539389889,
+            "momento_necesario_nm": 15453968.385255553,
+            "saldo_nm": 4078675.72916165
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -17.61895830768564,
+        "margen_recorrido_supuesto_deg": 7.3810416923143585,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.08953181081092867,
+            "reaccion_principal_n": 2378001.843809963,
+            "momento_aero_nm": 1834931.5488817017,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 12708258.448924087,
+            "saldo_nm": -10873326.900042385
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.5894704258294154,
+            "reaccion_principal_n": 2663936.13825545,
+            "momento_aero_nm": 12081045.515445955,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 13720263.10003673,
+            "saldo_nm": -1639217.584590774
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9280948392246481,
+            "reaccion_principal_n": 2856340.9136166354,
+            "momento_aero_nm": 19021066.2045464,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 14401239.573808137,
+            "saldo_nm": 4619826.630738262
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -16.281195183793077,
+        "margen_recorrido_supuesto_deg": 8.718804816206923,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.08953181081092867,
+            "reaccion_principal_n": 2378001.843809963,
+            "momento_aero_nm": 1834931.5488817017,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 12708258.448924087,
+            "saldo_nm": -10036015.045834359
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.5894704258294154,
+            "reaccion_principal_n": 2663936.13825545,
+            "momento_aero_nm": 12081045.515445955,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 13720263.10003673,
+            "saldo_nm": -801905.730382748
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9280948392246481,
+            "reaccion_principal_n": 2856340.9136166354,
+            "momento_aero_nm": 19021066.2045464,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 14401239.573808137,
+            "saldo_nm": 5457138.484946288
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": -17.236135568821197,
+        "margen_recorrido_supuesto_deg": 7.763864431178803,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.01790817738184057,
+            "reaccion_principal_n": 1869258.893720473,
+            "momento_aero_nm": 367023.5122386008,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 10907669.146721702,
+            "saldo_nm": -10540645.6344831
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5133562393153824,
+            "reaccion_principal_n": 2152060.9202796803,
+            "momento_aero_nm": 10521104.742584728,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 11908587.790555667,
+            "saldo_nm": -1387483.0479709394
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.84897814084274,
+            "reaccion_principal_n": 2342398.3988359217,
+            "momento_aero_nm": 17399589.71937963,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 12582247.499523152,
+            "saldo_nm": 4817342.219856478
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "resultante de patas principales",
+        "x_pivote_m": 37.844778000000005,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": -15.886682815413998,
+        "margen_recorrido_supuesto_deg": 9.113317184586002,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.01790817738184057,
+            "reaccion_principal_n": 1869258.893720473,
+            "momento_aero_nm": 367023.5122386008,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 10907669.146721702,
+            "saldo_nm": -9703333.780275077
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5133562393153824,
+            "reaccion_principal_n": 2152060.9202796803,
+            "momento_aero_nm": 10521104.742584728,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 11908587.790555667,
+            "saldo_nm": -550171.1937629133
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.84897814084274,
+            "reaccion_principal_n": 2342398.3988359217,
+            "momento_aero_nm": 17399589.71937963,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 12582247.499523152,
+            "saldo_nm": 5654654.074064504
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": null,
+        "margen_recorrido_supuesto_deg": null,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.08953181081092867,
+            "reaccion_principal_n": 2444373.8805065174,
+            "momento_aero_nm": 1834931.5488817017,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 18454912.749717277,
+            "saldo_nm": -16619981.200835574
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.5894704258294154,
+            "reaccion_principal_n": 2730308.174952004,
+            "momento_aero_nm": 12081045.515445955,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 20111661.948972497,
+            "saldo_nm": -8030616.433526542
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9280948392246481,
+            "reaccion_principal_n": 2922712.9503131895,
+            "momento_aero_nm": 19021066.2045464,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 21226486.10160067,
+            "saldo_nm": -2205419.89705427
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 10.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": null,
+        "margen_recorrido_supuesto_deg": null,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.49368,
+            "Cm_cg": 0.08953181081092867,
+            "reaccion_principal_n": 2444373.8805065174,
+            "momento_aero_nm": 1834931.5488817017,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 18454912.749717277,
+            "saldo_nm": -15782669.346627548
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.35675,
+            "Cm_cg": 0.5894704258294154,
+            "reaccion_principal_n": 2730308.174952004,
+            "momento_aero_nm": 12081045.515445955,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 20111661.948972497,
+            "saldo_nm": -7193304.579318516
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.26461,
+            "Cm_cg": 0.9280948392246481,
+            "reaccion_principal_n": 2922712.9503131895,
+            "momento_aero_nm": 19021066.2045464,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 21226486.10160067,
+            "saldo_nm": -1368108.0428462438
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.0,
+        "elevador_requerido_deg": null,
+        "margen_recorrido_supuesto_deg": null,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.01790817738184057,
+            "reaccion_principal_n": 1935630.930417027,
+            "momento_aero_nm": 367023.5122386008,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 15507174.435143784,
+            "saldo_nm": -15140150.922905182
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5133562393153824,
+            "reaccion_principal_n": 2218432.9569762344,
+            "momento_aero_nm": 10521104.742584728,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 17145774.771484498,
+            "saldo_nm": -6624670.02889977
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.84897814084274,
+            "reaccion_principal_n": 2408770.435532476,
+            "momento_aero_nm": 17399589.71937963,
+            "momento_empuje_nm": 0.0,
+            "momento_necesario_nm": 18248620.6745891,
+            "saldo_nm": -849030.9552094713
+          }
+        ]
+      },
+      {
+        "caso": "MTOW delantero con corrección CAD",
+        "masa_kg": 337300.0,
+        "x_cg_m": 34.40972171732159,
+        "delta_x_cg_m": -0.1624258321096061,
+        "z_cg_m": -1.1469182973982388,
+        "origen": "Límite geométrico delantero",
+        "pivote": "último eje del tren de fuselaje",
+        "x_pivote_m": 40.099647600000004,
+        "flaps_deg": 20.0,
+        "fraccion_empuje_estatico": 0.8,
+        "elevador_requerido_deg": null,
+        "margen_recorrido_supuesto_deg": null,
+        "puntos": [
+          {
+            "elevador_deg": 0.0,
+            "CL": 0.73731,
+            "Cm_cg": 0.01790817738184057,
+            "reaccion_principal_n": 1935630.930417027,
+            "momento_aero_nm": 367023.5122386008,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 15507174.435143784,
+            "saldo_nm": -14302839.068697158
+          },
+          {
+            "elevador_deg": -15.0,
+            "CL": 0.60188,
+            "Cm_cg": 0.5133562393153824,
+            "reaccion_principal_n": 2218432.9569762344,
+            "momento_aero_nm": 10521104.742584728,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 17145774.771484498,
+            "saldo_nm": -5787358.174691744
+          },
+          {
+            "elevador_deg": -25.0,
+            "CL": 0.51073,
+            "Cm_cg": 0.84897814084274,
+            "reaccion_principal_n": 2408770.435532476,
+            "momento_aero_nm": 17399589.71937963,
+            "momento_empuje_nm": 837311.8542080255,
+            "momento_necesario_nm": 18248620.6745891,
+            "saldo_nm": -11719.101001445204
+          }
+        ]
+      }
+    ]
+  },
+  "aproximacion": {
+    "senda_descendente_deg": 3.0,
+    "factor_Vref": 1.23,
+    "casos": [
+      {
+        "caso": "Llegada de ruta con corrección CAD",
+        "masa_kg": 218498.5093157845,
+        "x_cg_m": 35.32268820089167,
+        "delta_x_cg_m": -0.250739619881756,
+        "z_cg_m": -0.8680932676375734,
+        "origen": "Estado directo de ALAS",
+        "TAS_m_s": 70.92460432894619,
+        "flaps_deg": 30.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714408,
+        "alpha_deg": 7.69706,
+        "elevador_deg": -8.35627,
+        "CL": 1.40596,
+        "Cm": -0.0,
+        "CX": 0.09346,
+        "CZ": -1.40611,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 16.643729999999998
+      },
+      {
+        "caso": "Llegada de ruta con corrección CAD",
+        "masa_kg": 218498.5093157845,
+        "x_cg_m": 35.32268820089167,
+        "delta_x_cg_m": -0.250739619881756,
+        "z_cg_m": -0.8680932676375734,
+        "origen": "Estado directo de ALAS",
+        "TAS_m_s": 70.92460432894619,
+        "flaps_deg": 40.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714408,
+        "alpha_deg": 4.33384,
+        "elevador_deg": -4.45299,
+        "CL": 1.40596,
+        "Cm": 0.0,
+        "CX": -0.00168,
+        "CZ": -1.41012,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 20.54701
+      },
+      {
+        "caso": "MLW con corrección CAD",
+        "masa_kg": 236110.0,
+        "x_cg_m": 35.96608505553777,
+        "delta_x_cg_m": -0.23203690301372298,
+        "z_cg_m": -0.8188524865573283,
+        "origen": "Interpolación de la curva de tanques ALAS",
+        "TAS_m_s": 73.72756200582586,
+        "flaps_deg": 30.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714404,
+        "alpha_deg": 7.24689,
+        "elevador_deg": -4.61538,
+        "CL": 1.40596,
+        "Cm": -0.0,
+        "CX": 0.08405,
+        "CZ": -1.4066,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 20.384619999999998
+      },
+      {
+        "caso": "MLW con corrección CAD",
+        "masa_kg": 236110.0,
+        "x_cg_m": 35.96608505553777,
+        "delta_x_cg_m": -0.23203690301372298,
+        "z_cg_m": -0.8188524865573283,
+        "origen": "Interpolación de la curva de tanques ALAS",
+        "TAS_m_s": 73.72756200582586,
+        "flaps_deg": 40.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714404,
+        "alpha_deg": 3.88731,
+        "elevador_deg": -0.73152,
+        "CL": 1.40596,
+        "Cm": 0.0,
+        "CX": -0.01079,
+        "CZ": -1.40994,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 24.26848
+      },
+      {
+        "caso": "MLW delantero con corrección CAD",
+        "masa_kg": 236110.0,
+        "x_cg_m": 34.040356849404745,
+        "delta_x_cg_m": -0.23203690301372298,
+        "z_cg_m": -1.0660704531319336,
+        "origen": "Límite geométrico delantero",
+        "TAS_m_s": 73.72756200582586,
+        "flaps_deg": 30.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714404,
+        "alpha_deg": 8.54315,
+        "elevador_deg": -15.83051,
+        "CL": 1.40596,
+        "Cm": -0.0,
+        "CX": 0.10939,
+        "CZ": -1.40531,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 9.16949
+      },
+      {
+        "caso": "MLW delantero con corrección CAD",
+        "masa_kg": 236110.0,
+        "x_cg_m": 34.040356849404745,
+        "delta_x_cg_m": -0.23203690301372298,
+        "z_cg_m": -1.0660704531319336,
+        "origen": "Límite geométrico delantero",
+        "TAS_m_s": 73.72756200582586,
+        "flaps_deg": 40.0,
+        "ih_deg": -3.0,
+        "CL_objetivo": 1.4059626604714404,
+        "alpha_deg": 5.16587,
+        "elevador_deg": -11.8437,
+        "CL": 1.40596,
+        "Cm": -0.0,
+        "CX": 0.01343,
+        "CZ": -1.41048,
+        "paneles": 1780,
+        "margen_recorrido_supuesto_deg": 13.1563
+      }
+    ]
+  },
+  "procedencia": {
+    "base_alas": {
+      "archivo": "estabilidad/campana_md1_final/datos/design_database.json",
+      "sha256": "81108f7419e51f0893ddaa0e6da2334625fe9c3783339009f3c0af39e3cc800b"
+    },
+    "configuracion": {
+      "archivo": "estabilidad/campana_md1_final/datos/MD1_configuracion_final_ALAS.json",
+      "sha256": "9ad455652b18cb05ea6d3980547f546603f415a7c9f72e9396f3e422e2e851e4"
+    },
+    "geometria_avl": {
+      "archivo": "estabilidad/campana_md1_final/datos/avl_linear_cruise/avl/optimized_aircraft.avl",
+      "sha256": "2494e99f546d2b9af7fb0071ef490c1af5ca6c740e42d028fdcc55ffb3344e8d"
+    },
+    "centrados_tren": {
+      "archivo": "sizing_tren_aterrizaje/resultados/md1_final/estados_centrado.csv",
+      "sha256": "79fed6e961121536dd9548acd26c2977ec75b9eff7d867a2fc861566b939ee3c"
+    },
+    "entradas_tren": {
+      "archivo": "sizing_tren_aterrizaje/resultados/md1_final/entrada_dimensionado.json",
+      "sha256": "65491a5983f4310e9a970915f44ead05e75f1e739cc1ce2a7cad148c333438c6"
+    },
+    "resultados_tren": {
+      "archivo": "sizing_tren_aterrizaje/resultados/md1_final/resultado.json",
+      "sha256": "8709d875d14085fedd639fb59da3b7836ae83767b5d5231d0b42d3ad1459922b"
+    }
+  }
+}

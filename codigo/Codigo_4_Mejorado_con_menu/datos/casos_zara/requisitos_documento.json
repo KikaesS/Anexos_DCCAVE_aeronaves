@@ -1,0 +1,82 @@
+{
+  "fuente_pdf": "C:/Users/<usuario>/Downloads/main_informe_zara-1.pdf",
+  "casos": [
+    {
+      "caso": "primer_orden",
+      "archivo": "datos/casos_zara/primer_orden.json",
+      "mtow_publicada_kg": 220300.0,
+      "nota": "Reproduce pp33–35, incluida la hipótesis Swet/S=6.0 y factor1.06."
+    },
+    {
+      "caso": "primer_orden_calibrado",
+      "archivo": "datos/casos_zara/primer_orden_calibrado.json",
+      "mtow_publicada_kg": 310200.0,
+      "nota": "Reproduce p41: A=1.073 y pareja L/Dcr=18.25,c=.563. Factor documental, no calibración nueva ni medición de motor."
+    },
+    {
+      "caso": "initial_sin_calibrar",
+      "archivo": "datos/casos_zara/initial_sin_calibrar.json",
+      "mtow_publicada_kg": 296800.0,
+      "nota": "Reproduce pp44–46: motor fijo4×299.8kN, polar/consumo emparejados y vacío refinado. La tripulación de la referencia OEW requiere armonización para una calibración física."
+    },
+    {
+      "caso": "initial_calibrado",
+      "archivo": "datos/casos_zara/initial_calibrado.json",
+      "mtow_publicada_kg": 369500.0,
+      "nota": "Reproduce pp44–46: motor fijo4×299.8kN, polar/consumo emparejados y vacío refinado. La tripulación de la referencia OEW requiere armonización para una calibración física."
+    },
+    {
+      "caso": "historico_6",
+      "archivo": "datos/casos_zara/historico_6.json",
+      "mtow_publicada_kg": null,
+      "nota": "Usa realmente AR,WS,TW,Swet y demás estimaciones disponibles6; no es reproducción de los parámetros manuales de Zara."
+    },
+    {
+      "caso": "primer_orden_sin_6pct",
+      "archivo": "datos/casos_zara/primer_orden_sin_6pct.json",
+      "mtow_publicada_kg": null,
+      "nota": "Sensibilidad al factor adicional de combustible; no se presenta como corrección obligatoria del libro."
+    },
+    {
+      "caso": "initial_polar_analitica",
+      "archivo": "datos/casos_zara/initial_polar_analitica.json",
+      "mtow_publicada_kg": null,
+      "nota": "Integra exactamente la variación de masa con polar parabólica fija en vez de Breguet a masa media; no modelo CFD."
+    }
+  ],
+  "requisitos": {
+    "ocupantes": 101,
+    "tripulantes": 30,
+    "payload_kg": 12785,
+    "equipos_kg": 10000,
+    "rango_equipos_kg": [
+      8000,
+      12000
+    ],
+    "ruta_nmi": 5980,
+    "alternativo_nmi": 320,
+    "reserva_tiempo_fraccion": 0.1,
+    "espera_min": 30,
+    "pista_to_m": 2900,
+    "pista_landing_m": 2200,
+    "delta_isa_to_k": 15,
+    "envergadura_m": [
+      65,
+      80
+    ],
+    "l_max_m": 80,
+    "altura_max_m": 24.4,
+    "md2_h": 72,
+    "intervalo_aar_h": 12,
+    "contactos": 5
+  },
+  "discrepancias_documentales": [
+    "ZaraSwet/S6.0 frente a lecturafigura6~6.3; se mantienen dos casos.",
+    "El incremento receptor legado0.0003 no pertenece a la polar de Tabla24. La reproducción documental usa0; los incrementos de misión deben declararse para el diseño operativo.",
+    "Tabla24 presenta redondeos de LD/e/CD0; el cálculo usa sus CD0=.0144,e=.742 y AR exacto, no fuerza LD publicado.",
+    "El texto p42 menciona masa de aterrizaje para segundo segmento; la Tabla26(.182) corresponde a MTOW. El programa usa beta=1 para TO y.70 para aproximación.",
+    "Tabla29 no incluye crew en su fila de vacío con equipos; el programa informa We,crew,equipos y OEW por separado.",
+    "RamaA no calculada en el PDF. MD2B parte del combustible MD1 hastaW0; no se usa toda capacidad geométrica si excede MTOW.",
+    "MD2 verifica también el primer tramo, que ya consumió calentamiento/ascenso: comprobar sólo12.5h desdeW0 no garantiza que sea el tramo de menor reserva."
+  ]
+}

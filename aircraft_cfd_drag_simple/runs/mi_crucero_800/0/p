@@ -1,0 +1,18 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object p;
+}
+
+dimensions [1 -1 -2 0 0 0 0];
+internalField uniform 23842.27292;
+boundaryField
+{
+    farfield { type freestreamPressure; freestreamValue uniform 23842.27292; value uniform 23842.27292; }
+    aircraft { type zeroGradient; }
+    inlet { type zeroGradient; }
+    outlet { type fixedValue; value uniform 23842.27292; }
+    midPlane { type symmetryPlane; }
+}

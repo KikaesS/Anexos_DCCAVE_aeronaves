@@ -1,0 +1,1629 @@
+{
+  "version": 1,
+  "fuente_catalogo_sha256": "185e21b2b07d96166f33549c8723f6ba9a668e1b48d099246c8b786dd34996c1",
+  "datos_sha256": {
+    "edicion_6/empty_fraction.csv": "75eee8147216f393c986c0459ce15db5b79291b2c8d70da9ae2d348f82e59fdc",
+    "edicion_7/tabla_3_1.csv": "7eff5a07e183478622d8ac77d49c445d7a7089226786f26f93eb07dafb59b167",
+    "edicion_6/empty_fraction_refined.csv": "8de0fd59243d9267a32574cd3d60e041480ec25a95690ccd4d97abe0a7a97b7f",
+    "edicion_7/tabla_6_1.csv": "16840869ae8d5e1f4eb7c925b2fd9e11a5790d04bd8f98dd766365a7c09c9215",
+    "edicion_6/fuselage_length.csv": "e9b82aca28b3aa2741fee674d8fabb03c00ce34c8eecb0dc3345055c3526072d",
+    "edicion_7/tabla_6_3.csv": "1670785b7df27dd35f7432ddc095fd12a60e947933456d264dcff683a1162075",
+    "edicion_6/thrust_loading_mach.csv": "1c69ffbdf3003fb058891f17aca17e505a5af0e627585fe4d5674f936e0e0e71",
+    "edicion_7/tabla_5_3.csv": "115bfab58adb266cc8be0722ba536d02631c9be1c5b11046a3f8702e7ca96d4f",
+    "edicion_6/aspect_ratio.csv": "0ef650f827cccc8d27e868f9a64248942cd96572ce70a422e35a9ab2f63fe246",
+    "edicion_6/wetted_ratio_graph.csv": "946a2790748623f109c303ab970ef9d830f5e653097ad338c181acd3d08cf3f0",
+    "edicion_6/equivalent_skin_friction.csv": "d39d6c46c490074cb0a33253719343e67a0383b1c6cf821639f741770566d1c9",
+    "edicion_7/valores_citados_no_tabla_completa.csv": "e65f51235d79e2ecad8d05a3d0c862c7b4808c1dade9a44d9e944c1065c6ed4b",
+    "edicion_6/oswald.csv": "ee3efb0accebc6e9b30da95b46778f52c30b35032d69b4277cd2f7530da4da42",
+    "edicion_7/formulas_catalogo.csv": "29b70cfa82ebd85f19a4ad7ffbf86ff2a6e0bbce8ed4ca4aa215a0358fb7e3e1",
+    "edicion_6/thickness_mach_graph.csv": "623b5c40c6ae8e1f2c40b6ea4633555821b5d71ad9e0e2a74a269dc23e08e938",
+    "edicion_6/taper_sweep_graph.csv": "7f116f118baa16565c854797ae15f2cbe15f6d9aacac194b6cdbfe7266c95188",
+    "edicion_6/clmax_sweep_graph.csv": "3ee553c37d23889af3de55a2b143af286fda5e0a197b91cc7057569ff3f54114"
+  },
+  "condiciones_comparacion": {
+    "mtow_kg": 200000.0,
+    "ar": 9.5,
+    "tw": 0.3,
+    "ws_n_m2": 6000.0,
+    "mach_max": 0.9,
+    "mach_crucero": 0.85,
+    "kvs": 1.0,
+    "sweep_le_deg": 0.0,
+    "sweep_deg": 0.0,
+    "swet_s": 6.0,
+    "e": 0.8
+  },
+  "politica": "Sin herencia entre ediciones; sólo ajustes propios a lecturas reales de figuras, nunca a datos sintéticos de leyes.",
+  "figuras": [
+    {
+      "id": "01_fraccion_vacio",
+      "titulo": "Fracción de peso vacío: edición 6 y 7",
+      "nota": "Leyes publicadas evaluadas sin nuevo ajuste; Kvs=1 (flecha fija). We excluye la tripulación. El intervalo dibujado es ilustrativo: las capturas no publican aquí límites de validación por masa.",
+      "categoria": "Coeficientes publicados",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 3.1, libro p.31 / PDF 61",
+          "csv": "edicion_6/empty_fraction.csv"
+        },
+        {
+          "texto": "Ed.7, tabla 3.1, libro p.33 / Cambios PDF 1",
+          "csv": "edicion_7/tabla_3_1.csv"
+        }
+      ],
+      "png": "01_fraccion_vacio.png",
+      "svg": "01_fraccion_vacio.svg"
+    },
+    {
+      "id": "02_vacio_refinado",
+      "titulo": "Peso vacío refinado: mismo estado, ediciones distintas",
+      "nota": "Condiciones fijas de comparación: AR=9.5, T/W0=0.30, W0/S=6000 N/m², Mmax=0.90 y Kvs=1. El motor convierte a lb y lb/ft². Son fórmulas distintas publicadas, sin calibrar ni sustituir Mmax por Mach de crucero.",
+      "categoria": "Coeficientes publicados",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 6.1, libro p.148 / PDF 178",
+          "csv": "edicion_6/empty_fraction_refined.csv"
+        },
+        {
+          "texto": "Ed.7, tabla 6.1, libro p.154 / Cambios PDF 3",
+          "csv": "edicion_7/tabla_6_1.csv"
+        }
+      ],
+      "png": "02_vacio_refinado.png",
+      "svg": "02_vacio_refinado.svg"
+    },
+    {
+      "id": "03_empuje_peso_mach",
+      "titulo": "Relación empuje/peso frente al Mach máximo",
+      "nota": "Tendencias estadísticas publicadas, sin reajuste. Mmax es una entrada separada del Mach de crucero. No son un mapa de empuje disponible ni verifican restricciones de ascenso OEI. El intervalo de dibujo no establece un dominio validado.",
+      "categoria": "Coeficientes publicados",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 5.3, libro p.119 / PDF 149",
+          "csv": "edicion_6/thrust_loading_mach.csv"
+        },
+        {
+          "texto": "Ed.7, tabla 5.3, apunte V4 PDF 12 / p.9",
+          "csv": "edicion_7/tabla_5_3.csv"
+        }
+      ],
+      "png": "03_empuje_peso_mach.png",
+      "svg": "03_empuje_peso_mach.svg"
+    },
+    {
+      "id": "04_longitud_fuselaje",
+      "titulo": "Longitud preliminar del fuselaje: edición 6 y 7",
+      "nota": "Leyes publicadas, sin ajuste propio; Mmax=0.90 (el exponente Mach de ambas familias de edición 7 es cero). En transportes prevalece el espacio exigido por la cabina; estas curvas son una preestimación, no una distribución interior.",
+      "categoria": "Coeficientes publicados",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 6.3, libro p.157 / PDF 187",
+          "csv": "edicion_6/fuselage_length.csv"
+        },
+        {
+          "texto": "Ed.7, tabla 6.3, libro p.163 / Cambios PDF 4",
+          "csv": "edicion_7/tabla_6_3.csv"
+        }
+      ],
+      "png": "04_longitud_fuselaje.png",
+      "svg": "04_longitud_fuselaje.svg"
+    },
+    {
+      "id": "05_alargamiento_tabla",
+      "titulo": "Alargamiento: valores y rango tabulados",
+      "nota": "Edición 6: puntos azules = valores típicos; segmento naranja = rango 7.5–10 para transporte a reacción. El eje vertical es categórico. No se ajusta OLS a los límites. Edición 7: no hay tabla equivalente disponible; AR=9.5 en el apunte es una elección del ejercicio.",
+      "categoria": "Tabla y rango; sin ajuste",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 4.1, libro p.78 / PDF 108",
+          "csv": "edicion_6/aspect_ratio.csv"
+        }
+      ],
+      "png": "05_alargamiento_tabla.png",
+      "svg": "05_alargamiento_tabla.svg"
+    },
+    {
+      "id": "06_superficie_mojada",
+      "titulo": "Superficie mojada: lecturas de la figura 3.6",
+      "nota": "Edición 6: ordenadas aproximadas con incertidumbre de lectura ±0.1. Aeronaves en un eje categórico: no hay una variable X continua para ajustar una tendencia. No son mediciones primarias de fabricantes; no se rellena la edición 7 con estos puntos.",
+      "categoria": "Lecturas de gráfico; sin ajuste",
+      "referencias": [
+        {
+          "texto": "Ed.6, figura 3.6, libro p.40 / PDF 70",
+          "csv": "edicion_6/wetted_ratio_graph.csv"
+        }
+      ],
+      "png": "06_superficie_mojada.png",
+      "svg": "06_superficie_mojada.svg"
+    },
+    {
+      "id": "07_oswald_flecha",
+      "titulo": "Oswald: flecha LE y alcance de cada fuente",
+      "nota": "Ed.6 interpola entre ala recta y la expresión barrida de 30° para LE<30°; usa la expresión barrida después. Apunte de ed.7 sólo documenta la fórmula de poca flecha: aquí se limita a LE≤30°. No se importa la expresión de 6 para completar 7 ni se recortan resultados imposibles.",
+      "categoria": "Fórmulas y dominios separados",
+      "referencias": [
+        {
+          "texto": "Ed.6, ecuaciones 12.48–12.49, libro p.444 / PDF 474",
+          "csv": "edicion_6/oswald.csv"
+        },
+        {
+          "texto": "Ed.7, fórmula del apunte V4, PDF 11 / p.8, ecuación 21",
+          "csv": "edicion_7/formulas_catalogo.csv"
+        }
+      ],
+      "png": "07_oswald_flecha.png",
+      "svg": "07_oswald_flecha.svg"
+    },
+    {
+      "id": "08_friccion_equivalente",
+      "titulo": "Fricción equivalente por clase de aeronave",
+      "nota": "Tabla publicada de edición 6; no regresión. Cfe incluye efectos equivalentes de resistencia: Cfe·Swet/S es una alternativa al desglose por componentes, no un término para sumarle. En edición 7 sólo se cita 0.0026 en el apunte; la tabla completa no está disponible.",
+      "categoria": "Coeficientes tabulados",
+      "referencias": [
+        {
+          "texto": "Ed.6, tabla 12.3, libro p.417 / PDF 447",
+          "csv": "edicion_6/equivalent_skin_friction.csv"
+        },
+        {
+          "texto": "Apunte adaptado a 7, PDF 8 / p.5: cita secundaria de 0.0026",
+          "csv": "edicion_7/valores_citados_no_tabla_completa.csv"
+        }
+      ],
+      "png": "08_friccion_equivalente.png",
+      "svg": "08_friccion_equivalente.svg"
+    },
+    {
+      "id": "09_espesor_mach",
+      "titulo": "Espesor relativo y Mach: dos ramas distintas",
+      "nota": "Sólo edición 6. Se ajustan las cinco lecturas subsónicas con una recta; las siete supersónicas se muestran sin ajuste y sin unirlas con la rama subsónica. Incertidumbre visual ±0.003, no intervalo de confianza. El factor opcional de perfil supercrítico no está incorporado.",
+      "categoria": "Lecturas y ajuste propio",
+      "referencias": [
+        {
+          "texto": "Ed.6, figura 4.14, libro p.71 / PDF 101",
+          "csv": "edicion_6/thickness_mach_graph.csv"
+        }
+      ],
+      "png": "09_espesor_mach.png",
+      "svg": "09_espesor_mach.svg"
+    },
+    {
+      "id": "10_taper_flecha",
+      "titulo": "Estrechamiento y flecha para ala sin torsión",
+      "nota": "Sólo edición 6. Ajuste exponencial propio a siete lecturas de la curva de carga aproximadamente elíptica SIN torsión. No se ajusta a las marcas de aeronaves del fondo. Valores mucho menores de 0.2 requieren revisar torsión, pérdida y configuración; no son una recomendación universal de diseño.",
+      "categoria": "Lecturas y ajuste propio",
+      "referencias": [
+        {
+          "texto": "Ed.6, figura 4.24, libro p.84 / PDF 114",
+          "csv": "edicion_6/taper_sweep_graph.csv"
+        }
+      ],
+      "png": "10_taper_flecha.png",
+      "svg": "10_taper_flecha.svg"
+    },
+    {
+      "id": "11_clmax_flecha",
+      "titulo": "CLmax y flecha: configuración y dominio AR=4–8",
+      "nota": "Sólo edición 6: 49 lecturas (7 por configuración), barras ±0.03. Líneas = ajustes propios a+b·cos(Λ), no regresiones publicadas por Raymer. Fuente limitada a AR=4–8; aquí la API se consulta con AR=6. No aplicar como validación del VVIP con AR mayor de 8.",
+      "categoria": "Lecturas y siete ajustes propios",
+      "referencias": [
+        {
+          "texto": "Ed.6, figura 5.3, libro p.127 / PDF 157",
+          "csv": "edicion_6/clmax_sweep_graph.csv"
+        }
+      ],
+      "png": "11_clmax_flecha.png",
+      "svg": "11_clmax_flecha.svg"
+    }
+  ],
+  "series": [
+    {
+      "figura": "01_fraccion_vacio",
+      "id": "fraccion_vacio_basica",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_empty_basic_13",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "jet_transport",
+        "A_lb": "1.02",
+        "A_kg": "0.97",
+        "C": "-0.06",
+        "Kvs_fixed": "1.0",
+        "Kvs_variable": "1.04",
+        "unit": "We/W0 dimensionless; W0 lb with A_lb or kg with A_kg",
+        "notes": "Empty fraction excludes crew; published initial estimate",
+        "book_page": "31",
+        "pdf_page": "61",
+        "source_label": "Table 3.1",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 31,
+          "pdf_page": 61,
+          "source_label": "Table 3.1",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": "Initial prelayout sizing; book encourages calibration to similar recent aircraft, not new coefficients invented here"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "01_fraccion_vacio",
+      "id": "fraccion_vacio_basica",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "jet_transport",
+        "a_fps": "1.272",
+        "a_mks": "1.202",
+        "C": "-0.072",
+        "tabla": "3.1",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "1",
+        "pagina_impresa": "33",
+        "unidades": "W0 en lb para a_fps o kg para a_mks; We/W0 adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "We excluye la tripulación del balance explícito; Kvs=1.00 para flecha fija o 1.04 para variable. No es OEW comercial sin transformar la convención."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "3.1",
+          "archivo_csv": "tabla_3_1.csv",
+          "formula_id": "empty_simple",
+          "filas": 19,
+          "calidad": "coeficientes exactos de tabla capturada"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "01_fraccion_vacio",
+      "id": "fraccion_vacio_basica",
+      "edicion": "edicion_6",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_empty_basic_12",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "military_cargo_bomber",
+        "A_lb": "0.93",
+        "A_kg": "0.88",
+        "C": "-0.07",
+        "Kvs_fixed": "1.0",
+        "Kvs_variable": "1.04",
+        "unit": "We/W0 dimensionless; W0 lb with A_lb or kg with A_kg",
+        "notes": "Empty fraction excludes crew; published initial estimate",
+        "book_page": "31",
+        "pdf_page": "61",
+        "source_label": "Table 3.1",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 31,
+          "pdf_page": 61,
+          "source_label": "Table 3.1",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": "Initial prelayout sizing; book encourages calibration to similar recent aircraft, not new coefficients invented here"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "01_fraccion_vacio",
+      "id": "fraccion_vacio_basica",
+      "edicion": "edicion_7",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "military_cargo_bomber",
+        "a_fps": "0.737",
+        "a_mks": "0.712",
+        "C": "-0.043",
+        "tabla": "3.1",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "1",
+        "pagina_impresa": "33",
+        "unidades": "W0 en lb para a_fps o kg para a_mks; We/W0 adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "We excluye la tripulación del balance explícito; Kvs=1.00 para flecha fija o 1.04 para variable. No es OEW comercial sin transformar la convención."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "3.1",
+          "archivo_csv": "tabla_3_1.csv",
+          "formula_id": "empty_simple",
+          "filas": 19,
+          "calidad": "coeficientes exactos de tabla capturada"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "02_vacio_refinado",
+      "id": "fraccion_vacio_refinada",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_empty_refined_4",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "jet_transport",
+        "a": "0.32",
+        "b": "0.66",
+        "C1": "-0.13",
+        "C2": "0.3",
+        "C3": "0.06",
+        "C4": "-0.05",
+        "C5": "0.05",
+        "Kvs_fixed": "1.0",
+        "Kvs_variable": "1.04",
+        "unit": "FPS: W0 lb; W0/S lb/ft2; AR,T/W,Mmax dimensionless",
+        "notes": "Mmax is maximum Mach, not cruise Mach; prelayout only, not suitable for design trade studies per p149",
+        "book_page": "148",
+        "pdf_page": "178",
+        "source_label": "Table 6.1",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 148,
+          "pdf_page": 178,
+          "source_label": "Table 6.1",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "02_vacio_refinado",
+      "id": "fraccion_vacio_refinada",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "jet_transport",
+        "a": "0.869",
+        "C1": "-0.037",
+        "C2": "0.398",
+        "C3": "0.1",
+        "C4": "-0.161",
+        "C5": "0.05",
+        "tabla": "6.1",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "3",
+        "pagina_impresa": "154",
+        "unidades": "FPS: W0 en lb; AR, T/W0 y Mmax adimensionales; W0/S en lb/ft²; salida We/W0 adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "PDF 2 repite parcialmente el mismo pliego; confirmado también en apunte V4 PDF 13/p.10. Kvs=1.00 para flecha fija o 1.04 para variable."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "6.1",
+          "archivo_csv": "tabla_6_1.csv",
+          "formula_id": "empty_refined_jet",
+          "filas": 6,
+          "calidad": "coeficientes exactos de tabla capturada"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "02_vacio_refinado",
+      "id": "fraccion_vacio_refinada",
+      "edicion": "edicion_6",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_empty_refined_3",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "military_cargo_bomber",
+        "a": "0.07",
+        "b": "1.71",
+        "C1": "-0.1",
+        "C2": "0.1",
+        "C3": "0.06",
+        "C4": "-0.1",
+        "C5": "0.05",
+        "Kvs_fixed": "1.0",
+        "Kvs_variable": "1.04",
+        "unit": "FPS: W0 lb; W0/S lb/ft2; AR,T/W,Mmax dimensionless",
+        "notes": "Mmax is maximum Mach, not cruise Mach; prelayout only, not suitable for design trade studies per p149",
+        "book_page": "148",
+        "pdf_page": "178",
+        "source_label": "Table 6.1",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 148,
+          "pdf_page": 178,
+          "source_label": "Table 6.1",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "02_vacio_refinado",
+      "id": "fraccion_vacio_refinada",
+      "edicion": "edicion_7",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "military_cargo_bomber",
+        "a": "1.057",
+        "C1": "-0.012",
+        "C2": "0.141",
+        "C3": "0.017",
+        "C4": "-0.21",
+        "C5": "0.05",
+        "tabla": "6.1",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "3",
+        "pagina_impresa": "154",
+        "unidades": "FPS: W0 en lb; AR, T/W0 y Mmax adimensionales; W0/S en lb/ft²; salida We/W0 adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "PDF 2 repite parcialmente el mismo pliego; confirmado también en apunte V4 PDF 13/p.10. Kvs=1.00 para flecha fija o 1.04 para variable."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "6.1",
+          "archivo_csv": "tabla_6_1.csv",
+          "formula_id": "empty_refined_jet",
+          "filas": 6,
+          "calidad": "coeficientes exactos de tabla capturada"
+        }
+      },
+      "advertencias": [
+        "Estimación global previa al layout; no valida pesos por componentes. Raymer6 p149 desaconseja usar las ecuaciones refinadas en estudios de optimización tras definir el layout."
+      ]
+    },
+    {
+      "figura": "04_longitud_fuselaje",
+      "id": "longitud_fuselaje",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_fuselage_length_13",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "jet_transport",
+        "a_ft_lb": "0.67",
+        "a_m_kg": "0.287",
+        "C": "0.43",
+        "unit": "ft with lb or m with kg",
+        "notes": "Fuselage length initial estimate; packaging requirements take priority",
+        "book_page": "157",
+        "pdf_page": "187",
+        "source_label": "Table 6.3",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 157,
+          "pdf_page": 187,
+          "source_label": "Table 6.3",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "04_longitud_fuselaje",
+      "id": "longitud_fuselaje",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "jet_transport",
+        "a_fps": "1.702",
+        "a_mks": "0.69",
+        "C1": "0.36",
+        "C2": "0",
+        "tabla": "6.3",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "4",
+        "pagina_impresa": "163",
+        "unidades": "a_fps: W0 en lb, L en ft; a_mks: W0 en kg, L en m; M adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "Sólo 15 filas visibles; borde inferior recortado. No completar desde edición 6. La cabina determina longitud de transportes; ley para preestimación/contraste. Homebuilt-Composite: C1=0.130 publicado produce longitudes sospechosas, pendiente verificar errata; no corregido."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "6.3",
+          "archivo_csv": "tabla_6_3.csv",
+          "formula_id": "length_power_mach",
+          "filas": 15,
+          "calidad": "sólo filas visibles; sin completar recorte"
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "04_longitud_fuselaje",
+      "id": "longitud_fuselaje",
+      "edicion": "edicion_6",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_fuselage_length_12",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "military_cargo_bomber",
+        "a_ft_lb": "0.23",
+        "a_m_kg": "0.104",
+        "C": "0.5",
+        "unit": "ft with lb or m with kg",
+        "notes": "Fuselage length initial estimate; packaging requirements take priority",
+        "book_page": "157",
+        "pdf_page": "187",
+        "source_label": "Table 6.3",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 157,
+          "pdf_page": 187,
+          "source_label": "Table 6.3",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "04_longitud_fuselaje",
+      "id": "longitud_fuselaje",
+      "edicion": "edicion_7",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "military_cargo_bomber",
+        "a_fps": "0.087",
+        "a_mks": "0.042",
+        "C1": "0.58",
+        "C2": "0",
+        "tabla": "6.3",
+        "edicion": "7",
+        "fuente_id": "capturas_7",
+        "pagina_pdf": "4",
+        "pagina_impresa": "163",
+        "unidades": "a_fps: W0 en lb, L en ft; a_mks: W0 en kg, L en m; M adimensional",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "Sólo 15 filas visibles; borde inferior recortado. No completar desde edición 6. La cabina determina longitud de transportes; ley para preestimación/contraste. Homebuilt-Composite: C1=0.130 publicado produce longitudes sospechosas, pendiente verificar errata; no corregido."
+      },
+      "entradas_fijas": {
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        20000.0,
+        500000.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "6.3",
+          "archivo_csv": "tabla_6_3.csv",
+          "formula_id": "length_power_mach",
+          "filas": 15,
+          "calidad": "sólo filas visibles; sin completar recorte"
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "03_empuje_peso_mach",
+      "id": "tw_referencia",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_tw_mach_5",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "jet_transport",
+        "a": "0.267",
+        "C": "0.363",
+        "unit": "1",
+        "notes": "Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck",
+        "book_page": "119",
+        "pdf_page": "149",
+        "source_label": "Table 5.3",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.45,
+        1.05
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 119,
+          "pdf_page": 149,
+          "source_label": "Table 5.3",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "03_empuje_peso_mach",
+      "id": "tw_referencia",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "jet_transport",
+        "a": "0.297",
+        "C": "0.35",
+        "tabla": "5.3",
+        "edicion": "7",
+        "fuente_id": "apunte_7_v4",
+        "pagina_pdf": "12",
+        "pagina_impresa": "9",
+        "unidades": "T/W0 y Mmax adimensionales",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "Captura incluida en apuntes declarados Raymer 7; no procede del PDF Cambios. T/W=0.30 elegido en el ejemplo no es resultado directo de tabla 5.3."
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.45,
+        1.05
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "5.3",
+          "archivo_csv": "tabla_5_3.csv",
+          "formula_id": "thrust_weight_mach",
+          "filas": 6,
+          "calidad": "captura incluida en apunte"
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "03_empuje_peso_mach",
+      "id": "tw_referencia",
+      "edicion": "edicion_6",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_tw_mach_4",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "military_cargo_bomber",
+        "a": "0.244",
+        "C": "0.341",
+        "unit": "1",
+        "notes": "Mmax maximum Mach; only normal maximum-speed range for class, not an available-thrust deck",
+        "book_page": "119",
+        "pdf_page": "149",
+        "source_label": "Table 5.3",
+        "source_type": "tabla_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.45,
+        1.05
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 119,
+          "pdf_page": 149,
+          "source_label": "Table 5.3",
+          "source_type": "tabla_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "03_empuje_peso_mach",
+      "id": "tw_referencia",
+      "edicion": "edicion_7",
+      "clase": "military_cargo_bomber",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "familia": "military_cargo_bomber",
+        "a": "0.248",
+        "C": "0.401",
+        "tabla": "5.3",
+        "edicion": "7",
+        "fuente_id": "apunte_7_v4",
+        "pagina_pdf": "12",
+        "pagina_impresa": "9",
+        "unidades": "T/W0 y Mmax adimensionales",
+        "evidencia": "coeficientes de tabla inspeccionada visualmente",
+        "nota": "Captura incluida en apuntes declarados Raymer 7; no procede del PDF Cambios. T/W=0.30 elegido en el ejemplo no es resultado directo de tabla 5.3."
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_le_deg": 0.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.45,
+        1.05
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "metadatos": {
+          "id": "5.3",
+          "archivo_csv": "tabla_5_3.csv",
+          "formula_id": "thrust_weight_mach",
+          "filas": 6,
+          "calidad": "captura incluida en apunte"
+        }
+      },
+      "advertencias": []
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_oswald_2",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "normal_swept_wing",
+        "coefficient": "4.61",
+        "ar_coefficient": "0.045",
+        "ar_exponent": "0.68",
+        "offset": "-3.1",
+        "cos_exponent": "0.15",
+        "sweep_reference": "leading_edge",
+        "sweep_domain": "LE>30deg",
+        "unit": "1",
+        "notes": "Eq12.49; interpolate between straight and swept results for0..30deg per text. No invented numerical normal-AR bounds, no clipping to hide out-of-domain predictions",
+        "book_page": "444",
+        "pdf_page": "474",
+        "source_label": "Equations 12.48/12.49",
+        "source_type": "formula_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 8.0,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        60.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 444,
+          "pdf_page": 474,
+          "source_label": "Equations 12.48/12.49",
+          "source_type": "formula_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": [
+        "Oswald fuera de la banda típica 0.70–0.85 citada en edición 6 p444; la banda no es un límite ni justifica recortar el resultado. Revisar aplicabilidad y validar e independientemente.",
+        "Método Oswald simplificado: Raymer6 p444 recomienda el método de succión de borde de ataque para una mejor estimación; no se modela aquí su dependencia de Mach/CL."
+      ]
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_oswald_2",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "normal_swept_wing",
+        "coefficient": "4.61",
+        "ar_coefficient": "0.045",
+        "ar_exponent": "0.68",
+        "offset": "-3.1",
+        "cos_exponent": "0.15",
+        "sweep_reference": "leading_edge",
+        "sweep_domain": "LE>30deg",
+        "unit": "1",
+        "notes": "Eq12.49; interpolate between straight and swept results for0..30deg per text. No invented numerical normal-AR bounds, no clipping to hide out-of-domain predictions",
+        "book_page": "444",
+        "pdf_page": "474",
+        "source_label": "Equations 12.48/12.49",
+        "source_type": "formula_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        60.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 444,
+          "pdf_page": 474,
+          "source_label": "Equations 12.48/12.49",
+          "source_type": "formula_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": [
+        "Oswald fuera de la banda típica 0.70–0.85 citada en edición 6 p444; la banda no es un límite ni justifica recortar el resultado. Revisar aplicabilidad y validar e independientemente.",
+        "Método Oswald simplificado: Raymer6 p444 recomienda el método de succión de borde de ataque para una mejor estimación; no se modela aquí su dependencia de Mach/CL."
+      ]
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_6",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "id": "raymer6_oswald_2",
+        "source_id": "raymer_6_2018",
+        "aircraft_class": "normal_swept_wing",
+        "coefficient": "4.61",
+        "ar_coefficient": "0.045",
+        "ar_exponent": "0.68",
+        "offset": "-3.1",
+        "cos_exponent": "0.15",
+        "sweep_reference": "leading_edge",
+        "sweep_domain": "LE>30deg",
+        "unit": "1",
+        "notes": "Eq12.49; interpolate between straight and swept results for0..30deg per text. No invented numerical normal-AR bounds, no clipping to hide out-of-domain predictions",
+        "book_page": "444",
+        "pdf_page": "474",
+        "source_label": "Equations 12.48/12.49",
+        "source_type": "formula_publicada",
+        "visual_checked": "True"
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 11.0,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        60.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 6,
+        "metadatos": {
+          "book_page": 444,
+          "pdf_page": 474,
+          "source_label": "Equations 12.48/12.49",
+          "source_type": "formula_publicada",
+          "visual_checked": true,
+          "applicability": null
+        }
+      },
+      "advertencias": [
+        "Oswald fuera de la banda típica 0.70–0.85 citada en edición 6 p444; la banda no es un límite ni justifica recortar el resultado. Revisar aplicabilidad y validar e independientemente.",
+        "Método Oswald simplificado: Raymer6 p444 recomienda el método de succión de borde de ataque para una mejor estimación; no se modela aquí su dependencia de Mach/CL."
+      ]
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "coefficient": 1.78,
+        "ar_coefficient": 0.045,
+        "ar_exponent": 0.68,
+        "offset": -0.64,
+        "cos_exponent": 0.0
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 8.0,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        30.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "documento": "apunte_7_v4",
+        "pagina_pdf": 11,
+        "ecuacion": "21",
+        "nivel_evidencia": "fórmula del apunte adaptado; no libro completo7"
+      },
+      "advertencias": [
+        "Se aplica la regla del apunte adaptado a edición 7 para LE≤30°; no se ha verificado el capítulo 12 completo de esa edición."
+      ]
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "coefficient": 1.78,
+        "ar_coefficient": 0.045,
+        "ar_exponent": 0.68,
+        "offset": -0.64,
+        "cos_exponent": 0.0
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 9.5,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        30.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "documento": "apunte_7_v4",
+        "pagina_pdf": 11,
+        "ecuacion": "21",
+        "nivel_evidencia": "fórmula del apunte adaptado; no libro completo7"
+      },
+      "advertencias": [
+        "Se aplica la regla del apunte adaptado a edición 7 para LE≤30°; no se ha verificado el capítulo 12 completo de esa edición."
+      ]
+    },
+    {
+      "figura": "07_oswald_flecha",
+      "id": "oswald",
+      "edicion": "edicion_7",
+      "clase": "jet_transport",
+      "naturaleza": "coeficientes_publicados_sin_reajuste",
+      "coeficientes": {
+        "coefficient": 1.78,
+        "ar_coefficient": 0.045,
+        "ar_exponent": 0.68,
+        "offset": -0.64,
+        "cos_exponent": 0.0
+      },
+      "entradas_fijas": {
+        "mtow_kg": 200000.0,
+        "ar": 11.0,
+        "tw": 0.3,
+        "ws_n_m2": 6000.0,
+        "mach_max": 0.9,
+        "mach_crucero": 0.85,
+        "kvs": 1.0,
+        "sweep_deg": 0.0,
+        "swet_s": 6.0,
+        "e": 0.8
+      },
+      "rango_x_visualizado": [
+        0.0,
+        30.0
+      ],
+      "rango_validado": false,
+      "fuente": {
+        "edicion": 7,
+        "documento": "apunte_7_v4",
+        "pagina_pdf": 11,
+        "ecuacion": "21",
+        "nivel_evidencia": "fórmula del apunte adaptado; no libro completo7"
+      },
+      "advertencias": [
+        "Se aplica la regla del apunte adaptado a edición 7 para LE≤30°; no se ha verificado el capítulo 12 completo de esa edición."
+      ]
+    },
+    {
+      "figura": "09_espesor_mach",
+      "id": "espesor_grafica",
+      "edicion": "edicion_6",
+      "clase": "subsonic_conventional",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "lineal",
+      "a": 0.1572105719237435,
+      "b": -0.022062391681109184,
+      "n": 5,
+      "r2_transformada": 0.9987704342123753,
+      "r2_en_y": 0.9987704342123753,
+      "rmse_y": 0.0002629653587376312,
+      "residuo_maximo_y": 0.00033622183708839626,
+      "rango_x": [
+        0.0,
+        0.95
+      ],
+      "incertidumbre_lectura_y": 0.003,
+      "entradas_fijas": {},
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "09_espesor_mach",
+      "id": "espesor_grafica",
+      "edicion": "edicion_6",
+      "clase": "supersonic_conventional",
+      "naturaleza": "lecturas_sin_ajuste",
+      "n": 7,
+      "motivo": "Rama no monótona separada de la subsónica; no se fuerza ajuste lineal ni se unen ambas ramas."
+    },
+    {
+      "figura": "10_taper_flecha",
+      "id": "taper_grafica",
+      "edicion": "edicion_6",
+      "clase": "untwisted_approximately_elliptic_loading",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "exponencial",
+      "a": 0.47739026320269806,
+      "b": -0.04013367570754224,
+      "n": 7,
+      "r2_transformada": 0.9970234390715305,
+      "r2_en_y": 0.9935446127588781,
+      "rmse_y": 0.011082879142485494,
+      "residuo_maximo_y": 0.02739026320269805,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.02,
+      "entradas_fijas": {},
+      "advertencias": [
+        "Curva de carga aproximadamente elíptica SIN torsión: Raymer desaconseja taper mucho menor que 0.2 salvo alas delta; revisar torsión y pérdida",
+        "El residuo máximo del ajuste supera la incertidumbre de lectura de los puntos; inspeccionar curva y residuos",
+        "El ajuste funcional no pasa por todas las barras de lectura; consultar residuo máximo. No tratar la barra como incertidumbre total del modelo."
+      ],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "triple_slotted_flap_and_slat",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": 0.14480361009492615,
+      "b": 3.2032336401121224,
+      "n": 7,
+      "r2_transformada": 0.9963944765644412,
+      "r2_en_y": 0.9963944765644412,
+      "rmse_y": 0.03357167248010296,
+      "residuo_maximo_y": 0.051962749792951346,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [
+        "El residuo máximo del ajuste supera la incertidumbre de lectura de los puntos; inspeccionar curva y residuos",
+        "El ajuste funcional no pasa por todas las barras de lectura; consultar residuo máximo. No tratar la barra como incertidumbre total del modelo."
+      ],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "double_slotted_flap_and_slat",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": 0.267970880181283,
+      "b": 2.6975326512678675,
+      "n": 7,
+      "r2_transformada": 0.9991080711831335,
+      "r2_en_y": 0.9991080711831335,
+      "rmse_y": 0.014042402894204413,
+      "residuo_maximo_y": 0.024496468550849748,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "double_slotted_flap",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": 0.21845855785040547,
+      "b": 2.488138228387317,
+      "n": 7,
+      "r2_transformada": 0.999917858816726,
+      "r2_en_y": 0.999917858816726,
+      "rmse_y": 0.00392906011705913,
+      "residuo_maximo_y": 0.0065436905612905605,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "fowler_flap",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": 0.1735780456759881,
+      "b": 2.306392065818586,
+      "n": 7,
+      "r2_transformada": 0.9998410015405997,
+      "r2_en_y": 0.9998410015405997,
+      "rmse_y": 0.0050673392136797125,
+      "residuo_maximo_y": 0.009623128649983936,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "slotted_flap",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": 0.16990431643488346,
+      "b": 2.038943707481612,
+      "n": 7,
+      "r2_transformada": 0.9983782416925431,
+      "r2_en_y": 0.9983782416925431,
+      "rmse_y": 0.014317480576643048,
+      "residuo_maximo_y": 0.019376170175689822,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "plain_flap",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": -0.10226726919714335,
+      "b": 1.8994895927850282,
+      "n": 7,
+      "r2_transformada": 0.9988143805183463,
+      "r2_en_y": 0.9988143805183463,
+      "rmse_y": 0.011402052692858858,
+      "residuo_maximo_y": 0.01747752719537099,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    },
+    {
+      "figura": "11_clmax_flecha",
+      "id": "clmax_grafica",
+      "edicion": "edicion_6",
+      "clase": "no_flap",
+      "naturaleza": "ajuste_propio_a_lecturas_de_curva",
+      "metodo": "coseno",
+      "a": -0.10302434262415372,
+      "b": 1.6249498055710736,
+      "n": 7,
+      "r2_transformada": 0.988827006602242,
+      "r2_en_y": 0.988827006602242,
+      "rmse_y": 0.030094034657785297,
+      "residuo_maximo_y": 0.0419254629469199,
+      "rango_x": [
+        0.0,
+        60.0
+      ],
+      "incertidumbre_lectura_y": 0.03,
+      "entradas_fijas": {
+        "ar": 6.0
+      },
+      "advertencias": [
+        "El residuo máximo del ajuste supera la incertidumbre de lectura de los puntos; inspeccionar curva y residuos",
+        "El ajuste funcional no pasa por todas las barras de lectura; consultar residuo máximo. No tratar la barra como incertidumbre total del modelo."
+      ],
+      "interpretacion": "R² y RMSE reproducen lecturas de una curva; no son exactitud física ni validación independiente."
+    }
+  ],
+  "originales": [
+    {
+      "archivo": "ed6_p040_pdf070_swet.png",
+      "descripcion": "Ed.6, figura 3.6, libro p.40 / PDF 70",
+      "sha256": "b546a44dbc790a679f0470ebe6be294e8354d1379ac71a0c046c5d36b99e6394"
+    },
+    {
+      "archivo": "ed6_p071_pdf101_espesor.png",
+      "descripcion": "Ed.6, figura 4.14, libro p.71 / PDF 101",
+      "sha256": "e2d8fdd2d5040ab79014a52e778b5b20ba4b99ecfd7b12294c8125f3b1e027f1"
+    },
+    {
+      "archivo": "ed6_p084_pdf114_taper.png",
+      "descripcion": "Ed.6, figura 4.24, libro p.84 / PDF 114",
+      "sha256": "a2f07be67f6166b9c73bf05e9f7e1d1c67e9e2ed05f6a7dd98209ff8050d8135"
+    },
+    {
+      "archivo": "ed6_p127_pdf157_clmax.png",
+      "descripcion": "Ed.6, figura 5.3, libro p.127 / PDF 157",
+      "sha256": "c1b841df6589e99c7e92adc2c4cc3b43591f54c4aeccdf8022e0a133129f49a8"
+    },
+    {
+      "archivo": "ed7_cambios_pdf1_tabla3_1.png",
+      "descripcion": "Atribuida a ed.7, Cambios PDF 1, libro pp.32–33",
+      "sha256": "d570ce47e79ad0fd71d55a3d67e27614ec596e37a62b705e368c10562237b143"
+    },
+    {
+      "archivo": "ed7_cambios_pdf3_tablas6_1_6_2.png",
+      "descripcion": "Atribuida a ed.7, Cambios PDF 3, libro pp.154–155",
+      "sha256": "5d418d45e0997278db47119096f467a0f6190edf82c4a208286582afca749372"
+    },
+    {
+      "archivo": "ed7_cambios_pdf4_tabla6_3.png",
+      "descripcion": "Atribuida a ed.7, Cambios PDF 4, libro pp.162–163",
+      "sha256": "0338fdf88ff3f8de4ad5826879ab798115548bbd532447b41a10ccb01b437983"
+    }
+  ]
+}

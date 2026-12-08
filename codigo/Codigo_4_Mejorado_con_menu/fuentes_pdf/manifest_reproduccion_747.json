@@ -1,0 +1,195 @@
+{
+  "fecha_consulta": "2026-10-16",
+  "objetivo": "Ensayo de reproducción 747-8 Intercontinental convencional, sin deck GEnx público ni reservas de misión completamente especificadas.",
+  "fuentes": [
+    {
+      "id": "B747_ACAP_2026",
+      "editor": "Boeing",
+      "titulo": "747-8 Airplane Characteristics for Airport Planning, D6-58326-3, Rev E, January 2026",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "archivo": "Boeing_747_8_ACAP_Rev_E_2026.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 11,
+          "impresa": "1-3",
+          "uso": "Crucero Intercontinental M0.855 y motores GEnx-2B67"
+        },
+        {
+          "pdf": 12,
+          "impresa": "2-1",
+          "uso": "Definiciones OEW, MTOW al soltar frenos, MLW y MZFW"
+        },
+        {
+          "pdf": 14,
+          "impresa": "2-3",
+          "uso": "Masas y fuel; OEW estándar estimado"
+        },
+        {
+          "pdf": 16,
+          "impresa": "2-5",
+          "uso": "Longitud76.25m, envergadura68.40m, diámetro6.50m; no superficie alar"
+        },
+        {
+          "pdf": 33,
+          "impresa": "3-1",
+          "uso": "Interpretación payload/range, ZFW y masa al soltar frenos"
+        },
+        {
+          "pdf": 35,
+          "impresa": "3-3",
+          "uso": "Payload/range Intercontinental y condiciones de misión"
+        }
+      ],
+      "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a",
+      "tamano_bytes": 15929983
+    },
+    {
+      "id": "EASA_GENX_2026",
+      "editor": "EASA",
+      "titulo": "TCDS IM.E.102 GEnx Series Engines, Issue12, 25February2026",
+      "url": "https://www.easa.europa.eu/en/downloads/7641/en",
+      "archivo": "EASA_GEnx_IM_E102_Issue12_2026.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 8,
+          "impresa": "8",
+          "uso": "Dimensiones2B:4.699m×3.2004m×3.2334m; masa seca5613.2kg incluye equipos especificados"
+        },
+        {
+          "pdf": 9,
+          "impresa": "9",
+          "uso": "TO299.8kN; continuo260.2kN para2B67/B/P"
+        },
+        {
+          "pdf": 17,
+          "impresa": "17",
+          "uso": "Condiciones rating de banco; duración TO5min,10min OEI"
+        },
+        {
+          "pdf": 18,
+          "impresa": "18",
+          "uso": "Respuesta instalada específica de747-8; otro avión requiere reevaluación"
+        }
+      ],
+      "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a",
+      "tamano_bytes": 533076
+    },
+    {
+      "id": "GE_GENX_DATASHEET",
+      "editor": "GE Aerospace",
+      "titulo": "GEnx high bypass turbofan engines, public datasheet",
+      "url": "https://www.geaerospace.com/sites/default/files/2022-01/GEnx-Datasheet.pdf",
+      "archivo": "GE_GEnx_Datasheet.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 1,
+          "impresa": "sin numerar",
+          "uso": "Mejoras relativas SFC sin TSFC absoluto"
+        },
+        {
+          "pdf": 2,
+          "impresa": "sin numerar",
+          "uso": "Rating marketing66500lbf; BPR8.0/7.4; fan104.7in; longitud base169.7in"
+        }
+      ],
+      "sha256": "4ed08c4b836e9b3fa3dc3f4e26929d16821eb4698b716d6c67f2b33e6b509422",
+      "tamano_bytes": 620813
+    }
+  ],
+  "fuentes_no_descargables": [
+    {
+      "url": "https://www.boeing.com/productstory/Commercial_Airplanes_Reference_Guide.pdf",
+      "estado": "404 al abrir/descargar; resultado indexado define BET aM0.25, no PDF verificado"
+    },
+    {
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf",
+      "estado": "404; documento indexado2018 usa OEW223850kg, diferente deACAP2026; no mezclar"
+    }
+  ],
+  "aeronave_7478i_acap2026": {
+    "mtow_kg_publicado": 447695,
+    "mtow_lb_publicado": 987000,
+    "oew_kg_publicado": 220128,
+    "oew_lb_publicado": 485300,
+    "mzfw_kg_publicado": 295288,
+    "mlw_kg_publicado": 312071,
+    "fuel_kg_tabla_publicado": 191603,
+    "fuel_lb_tabla_publicado": 422327,
+    "fuel_litros_tabla_publicado": 238609,
+    "fuel_kg_grafico_publicado": 191565,
+    "fuel_lb_grafico_publicado": 422328,
+    "longitud_m": 76.25,
+    "envergadura_m": 68.4,
+    "diametro_m": 6.5,
+    "superficie_alar_m2_fuente_primaria_verificada": null,
+    "superficie_alar_m2_auxiliar_ensayo": 554,
+    "nota_superficie": "Entrada auxiliar pendiente de fuente primaria Boeing/EASA. No atribuir554m² al ACAP inspeccionado.",
+    "payload_max_derivado_mzfw_menos_oew_kg": 75160,
+    "payload_max_kg_tabla_publicado": 76067,
+    "discrepancias": [
+      "Fuel tabla191603kg difiere del gráfico191565kg y de conversión422327lb; no ocultar diferencia.",
+      "Payload tabla76067kg no coincide con295288−220128=75160kg; usar ZFW/OEW explícitos.",
+      "OEW es estimación de configuración estándar; no fija peso de una matrícula VVIP ni cargas de servicio del operador."
+    ]
+  },
+  "condiciones_payload_range": {
+    "fuente": "B747_ACAP_2026",
+    "pagina_pdf": 35,
+    "pagina_impresa": "3-3",
+    "isa": true,
+    "viento": "cero",
+    "mach_crucero": 0.855,
+    "step_climb_incremento_ft": 2000,
+    "extraccion_potencia_sangrado": "normal y aire acondicionado",
+    "reservas_publicadas": null,
+    "reglas_mision_texto": "typical mission rules",
+    "advertencia": "No usar para despacho. No se publica altura inicial, reserva/alternativo exactos ni polar/deck. Reservas propias requieren hipótesis etiquetadas."
+  },
+  "puntos_lectura_grafica_aproximados": [
+    {
+      "alcance_nmi": 6500,
+      "gross_brake_release_lb": 987000,
+      "zfw_lb_aprox": 626000,
+      "zfw_kg_aprox": 283949,
+      "payload_kg_aprox": 63821,
+      "fuel_despegue_kg_aprox": 163746
+    },
+    {
+      "alcance_nmi": 7000,
+      "gross_brake_release_lb": 987000,
+      "zfw_lb_aprox": 606000,
+      "zfw_kg_aprox": 274877,
+      "payload_kg_aprox": 54749,
+      "fuel_despegue_kg_aprox": 172818
+    },
+    {
+      "alcance_nmi": 7500,
+      "gross_brake_release_lb": 987000,
+      "zfw_lb_aprox": 586000,
+      "zfw_kg_aprox": 265805,
+      "payload_kg_aprox": 45677,
+      "fuel_despegue_kg_aprox": 181890
+    }
+  ],
+  "metodo_lectura_grafica": {
+    "tipo": "Lectura visual manual línea987000lb; no tabla digital del fabricante",
+    "incertidumbre_zfw_lb_estimativa": 2000,
+    "incertidumbre_alcance_nmi_estimativa": 75,
+    "nota": "Intervalos orientativos de lectura, no incertidumbre estadística ni garantía Boeing.",
+    "imagen_original_render": "payload_range_7478_pdf35.png",
+    "imagen_legible_render": "payload_range_7478_legible.png"
+  },
+  "motor": {
+    "modelo": "GEnx-2B67",
+    "easa_to_kn": 299.8,
+    "easa_continuo_kn": 260.2,
+    "rating_easa_condiciones": "Banco calibrado SL estático15°C, sin potencia ni sangrado cliente, entrada ideal100%recuperación; cowling e instrumentación producción. No empuje instalado neto con cargas normales.",
+    "ge_marketing_to_lbf": 66500,
+    "tsfc_crucero_primario_verificado": null,
+    "deck_publico_primario_verificado": null,
+    "nota": "No derivar factor instalación de ratings con convenciones diferentes; porcentajes mejoraSFC no son TSFC absoluto. Conservar mapa sintético y mostrar errores."
+  }
+}

@@ -1,0 +1,3 @@
+SCREENING ONLY: standard checks passed, with the following extended mesh findings.
+ ***Concave cells (using face planes) found, number of cells: 38186
+ ***Faces with small interpolation weight (< 0.05) found, number of faces: 17

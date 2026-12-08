@@ -1,0 +1,23 @@
+ ---------------------------------------------------------------
+ Surface Forces (referred to Sref,Cref,Bref about Xref,Yref,Zref)
+ Standard axis orientation,  X fwd, Z down         
+
+     Sref =   575.5       Cref =   10.3281   Bref =   68.4000
+     Xref =     35.1140   Yref =    0.0000   Zref =    0.0000
+
+ n      Area      CL      CD      Cm      CY      Cn      Cl     CDi     CDv
+ 1   288.921  0.2480  0.0057 -0.0989 -0.0234  0.0017 -0.0488  0.0057  0.0000   Main Wing
+ 2   288.921  0.2480  0.0057 -0.0989  0.0234 -0.0017  0.0488  0.0057  0.0000   Main Wing (YDUP)
+ 3    70.911 -0.0351 -0.0008  0.1133  0.0057 -0.0029  0.0026 -0.0008  0.0000   Horizontal Stabilizer
+ 4    70.911 -0.0351 -0.0008  0.1133 -0.0057  0.0029 -0.0026 -0.0008  0.0000   Horizontal Stabilizer (YDUP)
+ 5    79.570 -0.0000  0.0000  0.0000  0.0000 -0.0000  0.0000  0.0000  0.0000   Vertical Stabilizer
+
+ Surface Forces (referred to Ssurf, Cave about root LE on hinge axis)
+
+   n     Ssurf      Cave       cl       cd      cdv
+   1   288.921     8.412   0.4962   0.0113   0.0000  Main Wing
+   2   288.921     8.412   0.4962   0.0113   0.0000  Main Wing (YDUP)
+   3    70.911     6.393  -0.2887  -0.0062   0.0000  Horizontal Stabilizer
+   4    70.911     6.393  -0.2887  -0.0062   0.0000  Horizontal Stabilizer (YDUP)
+   5    79.570     7.912  -0.0000   0.0000   0.0000  Vertical Stabilizer
+ ---------------------------------------------------------------

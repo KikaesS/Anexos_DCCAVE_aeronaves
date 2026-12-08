@@ -1,0 +1,22 @@
+{
+  "alas_exe": "<RAIZ_PROYECTO>/06_Herramientas/ALAS/alas_v1.5.0_v2.exe",
+  "mses_dir": "<RAIZ_PROYECTO>/06_Herramientas/mses",
+  "osmap_path": "<RAIZ_PROYECTO>/06_Herramientas/mses/osmapDP.dat",
+  "catalog_path": "<RAIZ_PROYECTO>/09_Aerodinamica/optimizacion_perfiles_mk2/data/selig.txt",
+  "aircraft_file": "<RAIZ_PROYECTO>/03_Resultados/21112026_ALAS_v1.5_v2/Raymer/Raymer_MD1_ajustado.json",
+  "mach": 0.85,
+  "altitude_m": 10668,
+  "section": "all",
+  "comparison_mode": "target",
+  "cl_targets": {"root": 0.9, "kink": 0.7, "tip": 0.3},
+  "weights": {"cd_at_target": 100},
+  "criteria_order": ["cd_at_target"],
+  "scan_mode": "pilot",
+  "pilot_limit": 2,
+  "profile_names": "sc20610, sc20712",
+  "alpha_halfwidth_deg": 3,
+  "alpha_points": 7,
+  "timeout_seconds": 900,
+  "workers": 4,
+  "unknown_policy": "provisional"
+}

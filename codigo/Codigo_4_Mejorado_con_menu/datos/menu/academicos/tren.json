@@ -1,0 +1,14 @@
+{
+  "academicos": {
+    "tren": {
+      "masa_kg": 10000.0,
+      "x_cg": 15.0,
+      "z_cg": 2.0,
+      "x_nose": 3.0,
+      "x_main": 17.0,
+      "via_m": 5.0,
+      "x_cola": 24.0,
+      "h_cola": 3.0
+    }
+  }
+}

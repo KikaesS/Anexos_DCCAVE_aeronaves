@@ -1,0 +1,266 @@
+[
+  {
+    "fuente": "Tema1; Memoria §2",
+    "analisis": "Requisitos, misión, carga y unidades",
+    "implementacion": "ecuaciones/entradas_mejorado.py; convenciones_mision.py",
+    "estado_Zara": "ejecutado",
+    "datos_necesarios": "JSON base + requisitos parciales + selectores; CSV sólo para integrado",
+    "limite": "Requisitos de proyecto, no criterios normativos completos"
+  },
+  {
+    "fuente": "Tema1; Memoria §3",
+    "analisis": "Selección W/S y T/W por actuaciones",
+    "implementacion": "initial_sizing_mejorado.matching_academico; actuaciones.Restricciones",
+    "estado_Zara": "ejecutado académico",
+    "datos_necesarios": "Pistas, CLmax, gradientes, beta, lapse de motor",
+    "limite": "Matching inicial empírico; integrado resuelve campo/energía con otro nivel de detalle"
+  },
+  {
+    "fuente": "Tema1; Memoria §4; Raymer6 cap3",
+    "analisis": "First order sizing",
+    "implementacion": "ecuaciones/first_order.py",
+    "estado_Zara": "ejecutado",
+    "datos_necesarios": "Alcance, payload, crew, vacío, L/D, TSFC y política de reservas",
+    "limite": "Balance global, no confirma control, campo o tanques"
+  },
+  {
+    "fuente": "Tema1; Memoria §5; Raymer6 cap6",
+    "analisis": "Initial sizing",
+    "implementacion": "ecuaciones/initial_sizing_mejorado.py",
+    "estado_Zara": "ejecutado",
+    "datos_necesarios": "Polar, W/S, motor fijo/dimensionado, fases, calibración de vacío",
+    "limite": "Evolución de masa; polar fija/masa media; no full mission"
+  },
+  {
+    "fuente": "Tema1; Zara MD1",
+    "analisis": "Misión integrada con ascenso por energía",
+    "implementacion": "ecuaciones/mision.py; ascenso_energia.py; trayectoria.py",
+    "estado_Zara": "ejecutado sobre avión fijo de initial; trim y drag de descenso pendientes",
+    "datos_necesarios": "CSV de transiciones, ratings, deck motor y drag de cada configuración",
+    "limite": "No se deduce un perfil completo del alcance escalar"
+  },
+  {
+    "fuente": "Zara MD2B",
+    "analisis": "72h, cinco contactos, avión de MD1 fijo",
+    "implementacion": "ecuaciones/md2_mejorado.py",
+    "estado_Zara": "ejecutado ideal y polar/CAS/viraje",
+    "datos_necesarios": "Duración, órbita, caudal/tiempo reales para validar capacidad",
+    "limite": "Sin caudal sólo calcula la transferencia requerida. RamaA no desarrollada en PDF"
+  },
+  {
+    "fuente": "Memoria §6; Tema2",
+    "analisis": "Geometría de perfil",
+    "implementacion": "academicos_mejorado.perfil_naca4",
+    "estado_Zara": "disponible; perfil real pendiente",
+    "datos_necesarios": "Código NACA4 o coordenadas propias",
+    "limite": "NACA4 no representa el perfil supercrítico real del747; geometría sin polar viscosa"
+  },
+  {
+    "fuente": "Memoria §6.1.1–6.2; §14",
+    "analisis": "CFD2D/3D y polar experimental",
+    "implementacion": "academicos_mejorado.importar_polar",
+    "estado_Zara": "interfaz disponible; simulación externa pendiente",
+    "datos_necesarios": "Malla, modelo físico, Re/M, condiciones y CSV CL;CD con Sref",
+    "limite": "No se ejecuta Ansys ni CFD transónico. El ajuste propio no es una tabla Raymer"
+  },
+  {
+    "fuente": "Tema2 pp13–19; Memoria §7",
+    "analisis": "Ala multitrapecio, MAC y posición",
+    "implementacion": "academicos_mejorado.mac_multitramo; geometria.dimensionar",
+    "estado_Zara": "ejecutado",
+    "datos_necesarios": "Paneles y referencia de superficie",
+    "limite": "El ala de referencia da602.8736m² brutos; no sustituye Sref554m²"
+  },
+  {
+    "fuente": "Tema2 p37",
+    "analisis": "Pendiente CLalpha DATCOM",
+    "implementacion": "academicos_mejorado.pendiente_datcom",
+    "estado_Zara": "ejecutado con hipótesis docentes",
+    "datos_necesarios": "AR, M, flecha50%, eta del perfil y superficie expuesta",
+    "limite": "Aproximación lineal; no reproduce onda/pérdida transónicas"
+  },
+  {
+    "fuente": "Tema2 pp41–44",
+    "analisis": "Desplazamiento centro aerodinámico con Mach",
+    "implementacion": "estabilidad.py; control.py: posición prescrita",
+    "estado_Zara": "entrada disponible; curva específica pendiente",
+    "datos_necesarios": "Curva xAC(M) digitalizada/CFD del ala real",
+    "limite": "No se ha inventado una regresión de gráficos sin puntos suficientes"
+  },
+  {
+    "fuente": "Raymer6 cap12; Memoria §7 y §14",
+    "analisis": "CD0, fricción, forma, onda y resistencia inducida",
+    "implementacion": "aerodinamica.py; componentes.py; raymer.py",
+    "estado_Zara": "polar prescrita/histórica ejecutada; buildup disponible",
+    "datos_necesarios": "Re, Mach, Swet, longitudes, espesores, forma, uniones y acabados",
+    "limite": "CD0 histórico y buildup son alternativas; dato6 no rellena edición7"
+  },
+  {
+    "fuente": "Tema3 pp4,13–16; Memoria §11",
+    "analisis": "Alerones, CVA, efectividad y velocidad de alabeo",
+    "implementacion": "academicos_mejorado.aleron_datcom",
+    "estado_Zara": "pendiente de datos reales",
+    "datos_necesarios": "Área, cuerda, bisagra, Cl_delta, Clp, TAS y deflexión",
+    "limite": "Clp y eficacia de perfil son entradas; no se inventan para Zara"
+  },
+  {
+    "fuente": "Tema3 pp21–23",
+    "analisis": "Inversión de alerón y divergencia torsional",
+    "implementacion": "academicos_mejorado.aeroelasticidad_aleron",
+    "estado_Zara": "pendiente de rigidez/derivadas",
+    "datos_necesarios": "Kt en N·m/rad y brazos/derivadas consistentes",
+    "limite": "Modelo2×2 de semiala, no certificación flutter"
+  },
+  {
+    "fuente": "Memoria §11; Raymer6 cap12",
+    "analisis": "Hipersustentadores y CLmax",
+    "implementacion": "raymer.py; aerodinamica.parametros_estado; datos/modelo_componentes.json",
+    "estado_Zara": "prescrito en Zara; histórico opcional",
+    "datos_necesarios": "Perfil, CLmax2D, flap/slat, área afectada y geometría",
+    "limite": "No se suman un CLmax global y un incremento que ya esté incluido"
+  },
+  {
+    "fuente": "Tema4 pp39–54; Memoria §12,15",
+    "analisis": "Cola horizontal, punto neutro, trim y scissors",
+    "implementacion": "control.py; estabilidad.py; academicos_mejorado.scissors",
+    "estado_Zara": "scissors docente ejecutado; cierre real pendiente",
+    "datos_necesarios": "CG, derivadas ala/fuselaje/HTP, downwash, elevador y bisagra",
+    "limite": "Mando libre sólo con CHalpha, CHdelta y CLdelta_e; no fuerza de palanca real"
+  },
+  {
+    "fuente": "Tema5 pp24–31; Memoria §12,15",
+    "analisis": "Cola vertical y derivadas direccionales",
+    "implementacion": "estabilidad.py; academicos_mejorado.derivadas_vtp",
+    "estado_Zara": "motor disponible; derivadas reales pendientes",
+    "datos_necesarios": "Sv, brazos, sidewash, eficacia timón y contribuciones ala/fuselaje",
+    "limite": "La contribución de la cola no equivale a derivadas de avión completo"
+  },
+  {
+    "fuente": "Tema5 pp33–41",
+    "analisis": "Trim lateral y motor inoperativo",
+    "implementacion": "control.py; academicos_mejorado.trim_lateral",
+    "estado_Zara": "pendiente de derivadas/CG reales",
+    "datos_necesarios": "Matriz de derivadas, momento asimétrico, masa, q y banco",
+    "limite": "OEI de gradiente no demuestra autoridad de timón/VMC"
+  },
+  {
+    "fuente": "Tema5 p41",
+    "analisis": "Equilibrio con viento cruzado",
+    "implementacion": "academicos_mejorado.trim_viento_cruzado",
+    "estado_Zara": "pendiente de derivadas reales",
+    "datos_necesarios": "Viento, TAS, límites de banco/mando y derivadas",
+    "limite": "Lineal, eje alineado con pista; no demuestra aterrizaje dinámico"
+  },
+  {
+    "fuente": "Tema6; Memoria §8",
+    "analisis": "Cabina, sección, LOPA y áreas de servicio",
+    "implementacion": "geometria.py; academicos_mejorado.cabina_lopa",
+    "estado_Zara": "método disponible; LOPA Zara detallada pendiente",
+    "datos_necesarios": "Zonas VVIP, asientos, pasillos, cubiertas, bodegas y servicios",
+    "limite": "101ocupantes no bastan para definir puestos/descanso/volumen reales"
+  },
+  {
+    "fuente": "Tema6; Memoria §8.4",
+    "analisis": "Puertas, transparencias y evacuación",
+    "implementacion": "geometría por entrada; documentación externa",
+    "estado_Zara": "pendiente externo",
+    "datos_necesarios": "Plano, salidas, accesibilidad, resistencia de ventanas y demostración",
+    "limite": "No es verificable con un balance numérico de sizing"
+  },
+  {
+    "fuente": "Memoria §9",
+    "analisis": "Tren: reacciones, tipback, vuelco y cola",
+    "implementacion": "academicos_mejorado.tren_estatico",
+    "estado_Zara": "pendiente de estaciones/CG definitivos",
+    "datos_necesarios": "Apoyos, CG3D, vía y cola",
+    "limite": "No dimensiona neumáticos, amortiguadores o energía de frenada"
+  },
+  {
+    "fuente": "Memoria §10",
+    "analisis": "Motor, ratings, empuje instalado y OEI",
+    "implementacion": "propulsion.py; catalogo_motor.py; campo.py; oei_ruta.py",
+    "estado_Zara": "empuje fijo de documento; integrado ejecutado con mapa sintético",
+    "datos_necesarios": "Deck/rating, instalación, TSFC, arrastre de motor parado",
+    "limite": "N/(N−1) se aplica una vez; alpha=.20 académico no es mapa GEnx"
+  },
+  {
+    "fuente": "Memoria §10.4",
+    "analisis": "Diseño de hélice",
+    "implementacion": "no aplicable al VVIP turbofán",
+    "estado_Zara": "no aplicable",
+    "datos_necesarios": "Sólo si se redefine la propulsión como turbohélice",
+    "limite": "No se importa la hélice del avión regional al747"
+  },
+  {
+    "fuente": "Memoria §13",
+    "analisis": "Masas, crew, equipos, margen OEW y CG",
+    "implementacion": "pesos.py; convenciones_masas.py; control.py",
+    "estado_Zara": "masas ejecutadas; CG con distribución propia pendiente",
+    "datos_necesarios": "Inventarios, estaciones y tanques",
+    "limite": "We excluye crew. Margen OEW final r usa (We+crew+extras)/(1−r)"
+  },
+  {
+    "fuente": "Memoria §16",
+    "analisis": "Estabilidad dinámica",
+    "implementacion": "academicos_mejorado.modos_lineales",
+    "estado_Zara": "pendiente de matriz dinámica del avión",
+    "datos_necesarios": "MatrizA, estados, inercias y derivadas dimensionales",
+    "limite": "Autovalores no generan derivadas ni identifican modos sin estados"
+  },
+  {
+    "fuente": "Tema2 cargas; comprobación estructural conceptual",
+    "analisis": "Carga de sustentación, cortante y momento",
+    "implementacion": "academicos_mejorado.cargas_elipticas",
+    "estado_Zara": "ejecutado como carga bruta",
+    "datos_necesarios": "Masa, n y envergadura; después masas distribuidas/puntuales",
+    "limite": "La distribución elíptica no resta peso de ala, motores ni fuel"
+  },
+  {
+    "fuente": "Complemento estructural",
+    "analisis": "Viga1D estática y frecuencias propias",
+    "implementacion": "academicos_mejorado.viga_fem",
+    "estado_Zara": "probado con solución analítica; rigidez real pendiente",
+    "datos_necesarios": "EI, masa lineal, cargas, malla y apoyos",
+    "limite": "No es FEM de célula ni flutter acoplado"
+  },
+  {
+    "fuente": "Memoria §17",
+    "analisis": "CAD3D y render de aeronave",
+    "implementacion": "planta y geometría numérica; modelo externo",
+    "estado_Zara": "pendiente CAD externo",
+    "datos_necesarios": "Superficies, sólidos, integración y tolerancias",
+    "limite": "Una figura de planta no es un modelo CAD completo"
+  },
+  {
+    "fuente": "Memoria §18; Zara equipos",
+    "analisis": "Balances eléctrico, térmico y consumibles",
+    "implementacion": "academicos_mejorado.balance_sistemas",
+    "estado_Zara": "pendiente de inventario y perfiles de carga",
+    "datos_necesarios": "Potencia, redundanciaN−1, disipación, batería y agua",
+    "limite": "No se inventa potencia a partir de masa total de equipos"
+  },
+  {
+    "fuente": "Memoria §19",
+    "analisis": "Costes y viabilidad",
+    "implementacion": "academicos_mejorado.costes_partidas",
+    "estado_Zara": "pendiente de cantidades/precios/año",
+    "datos_necesarios": "Partidas recurrentes/desarrollo, unidades y producción",
+    "limite": "Sin coeficientes DAPCA inventados ni precios de mercado supuestos"
+  },
+  {
+    "fuente": "Excel A-C Preliminary Sizing",
+    "analisis": "Lectura, recálculo y banco de ecuaciones comunes",
+    "implementacion": "excel_hoja.py; herramientas/comparar_excel_mejorado.py",
+    "estado_Zara": "ejecutado",
+    "datos_necesarios": "Libro original y caso resuelto",
+    "limite": "239fórmulas contrastadas. No es ejecución nativa de Excel ni equivalencia Loftin–Raymer"
+  },
+  {
+    "fuente": "Memoria §2.3 y conclusiones",
+    "analisis": "Certificación y validación final",
+    "implementacion": "informe de comprobaciones y pendientes",
+    "estado_Zara": "externo/no demostrado",
+    "datos_necesarios": "Base aplicable, verificaciones de ingeniería, ensayos y autoridades",
+    "limite": "Convergencia numérica ≠ predicción independiente ≠ certificación"
+  }
+]

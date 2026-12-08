@@ -1,0 +1,42 @@
+[
+  {
+    "archivo": "NASA_TP1837_Mision_Reabastecimiento_1981.pdf",
+    "url_pdf": "https://ntrs.nasa.gov/api/citations/19810011498/downloads/19810011498.pdf",
+    "titulo": "Foss, NASA TP-1837, 1981. A Computer Technique for Detailed Analysis of Mission Radius and Maneuverability Characteristics of Fighter Aircraft",
+    "uso": "Módulos de misión, energía y consumo del receptor durante reabastecimiento; no coeficientes ni transferencia de caza al VVIP.",
+    "sha256": "505c1adef6a407becb60660ff789224dfca8924e5f456111c916c6cc9f027953",
+    "bytes": 2719725
+  },
+  {
+    "archivo": "NASA_Campo_Despegue_1976.pdf",
+    "url_pdf": "https://ntrs.nasa.gov/api/citations/19760007025/downloads/19760007025.pdf",
+    "titulo": "NASA, Thrust and wing loading requirements for short haul aircraft constrained by engine noise and field length, 1976",
+    "uso": "Referencia de campo crítico V1, aceleración-parada y continuación; implementación propia conceptual.",
+    "sha256": "f3f0d1786d68b66a23a9cb55326d9dbae186760fd3ef288d1b50d71b6d209a98",
+    "bytes": 1815437
+  },
+  {
+    "archivo": "NASA_VSP_Diseno_Conceptual_2010.pdf",
+    "url_pdf": "https://ntrs.nasa.gov/api/citations/20100003048/downloads/20100003048.pdf",
+    "titulo": "Aircraft Conceptual Design Using Vehicle Sketch Pad, NASA NTRS 20100003048",
+    "uso": "Referencia de buildup por fricción, área mojada y factores de forma; configuración propia explícita.",
+    "sha256": "f217e5ccd951d224f772032aa546a27557169fa97a809556ceb5cc9b8eff85d7",
+    "bytes": 6883607
+  },
+  {
+    "archivo": "NASA_Dryden_Aerial_Refueling_2005.pdf",
+    "url_pdf": "https://ntrs.nasa.gov/api/citations/20050071533/downloads/20050071533.pdf",
+    "titulo": "Hansen, Murray y Campos. NASA/TM-2005-212859. The NASA Dryden Flight Test Approach to an Aerial Refueling System, 2005",
+    "uso": "Contexto y limitaciones de dinámica/formación del sistema AAR. No se modela hose/drogue ni se transfieren coeficientes del F18 al VVIP.",
+    "sha256": "aa6ab14cbc82c7e0daceebe1a4e061a9bf3a6e540a363f587e50f70df78383cc",
+    "bytes": 690960
+  },
+  {
+    "archivo": "NASA_Comparacion_Metodos_Pesos_2019.pdf",
+    "url_pdf": "https://ntrs.nasa.gov/api/citations/20190000431/downloads/20190000431.pdf",
+    "titulo": "Comparison of Aircraft Conceptual Design Weight Estimation Methods, NASA NTRS 20190000431",
+    "uso": "Referencia para distinguir métodos y validación de pesos; no se implementan sus coeficientes sin calibración.",
+    "sha256": "3690e6b138c3590a4f52a3c85299d7dedf3a7ae9df2aaaa516139b6b384541ab",
+    "bytes": 590941
+  }
+]

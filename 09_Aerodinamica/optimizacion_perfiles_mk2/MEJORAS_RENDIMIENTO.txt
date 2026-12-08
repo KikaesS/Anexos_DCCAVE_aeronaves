@@ -1,0 +1,82 @@
+PROPUESTA PARA REDUCIR LOS TIEMPOS DEL OPTIMIZADOR DE PERFILES MK2
+Fecha: 29 de octubre de 2026
+
+Este documento explica el rendimiento actual y propone mejoras. Las propuestas no se han implementado con esta entrega. El objetivo es ahorrar simulaciones repetidas y organizar mejor las necesarias, manteniendo ALAS intacto y sin reducir de entrada la malla, las tolerancias o las iteraciones del solver.
+
+1. POR QUÉ TARDA
+
+El coste principal procede de las simulaciones de ALAS y MSES. Rust organiza el trabajo, interpreta las salidas y calcula el ranking; cambiar el lenguaje del organizador no elimina el trabajo del solver.
+
+La configuración inicial utiliza un trabajador: analiza un perfil cada vez. Para cada perfil y condición se inicia ALAS, se prepara el caso y se calculan las polares de raíz, quiebro del ala y punta. ALAS las calcula secuencialmente y obtiene además una distribución de presión en raíz. Con 13 ángulos son 39 puntos de polar solicitados por perfil y condición, antes de contar preparación, presión, recuperación de convergencia o repeticiones internas.
+
+Elegir una sola sección en el optimizador actualmente no evita los demás cálculos internos de ALAS: el organizador selecciona después las salidas de interés. Por tanto, no debe prometerse que seleccionar solo raíz divida el tiempo entre tres.
+
+Un perfil difícil puede necesitar más intentos que otro. El límite de tiempo configura cuánto se permite esperar; no es una espera fija que siempre se consuma. Añadir condiciones de vuelo, rondas adaptativas, refinamiento u optimizaciones añade evaluaciones.
+
+También hay costes propios del organizador: tras cada perfil recalcula el ranking y guarda otra vez los resultados completos. Parte del ranking se calcula de nuevo durante el guardado. Este coste crecerá con el catálogo, pero todavía no se ha medido por separado y no debe presentarse como el cuello de botella principal sin datos.
+
+2. LO QUE YA EXISTE
+
+- Trabajadores configurables entre 1 y 4, con 1 como valor inicial. Existe la opción de concurrencia, pero falta medir qué valor conviene en este ordenador.
+- Recalcular las notas cambiando los pesos o los criterios sobre resultados disponibles, sin repetir MSES. Esto no genera condiciones de vuelo ni métricas que no se hayan simulado.
+- Reanudar un mismo caso con condiciones físicas y catálogo compatibles. Se reutilizan los perfiles que quedaron completamente correctos; los parciales o fallidos se vuelven a evaluar.
+- Barridos adaptativos opcionales para ampliar la cobertura y refinamiento opcional de finalistas. Estas funciones ya están implementadas y añaden trabajo cuando se activan.
+
+No existe todavía una caché global de resultados entre campañas independientes ni una campaña automática de dos etapas que haga una criba y decida de forma general qué perfiles deben pasar a un estudio más completo. El refinamiento actual de finalistas no equivale a esa selección automática con métricas incompletas.
+
+3. PROPUESTAS PENDIENTES
+
+A. Caché exacta entre campañas
+
+Antes de lanzar ALAS, buscar una evaluación previa físicamente equivalente. Guardar las polares, las condiciones efectivas, los estados de convergencia y su procedencia, no solo la nota final. Así se podrán reutilizar datos y cambiar los pesos después.
+
+La clave de reutilización debe identificar, como mínimo, la geometría exacta y el avión, el catálogo utilizado, las condiciones y secciones, el barrido, la malla, la transición, Ncrit y los controles numéricos. También debe identificar las versiones o huellas de ALAS, MSES y los archivos auxiliares relevantes. Reutilizar un caso parecido con otra geometría o condición no es una caché exacta.
+
+Los fallos y los resultados parciales conservarán sus estados. Una consulta de caché no debe convertirlos en evaluaciones correctas. La reutilización por sección o punto sería una mejora adicional, condicionada a lo que admita ALAS; no basta con que el organizador conserve esos archivos.
+
+B. Medir 1, 2 y 4 trabajadores
+
+Probar el mismo conjunto de perfiles y las mismas condiciones con cada número de trabajadores. Incluir casos fáciles y difíciles, mantener las campañas aisladas y distinguir pruebas con caché vacía y con caché disponible.
+
+Dos trabajadores pueden reducir el tiempo total, pero no garantizan el doble de velocidad. Cuatro pueden aumentar la presión sobre CPU, memoria o disco y llegar a empeorar el rendimiento. Se elegirá el valor con mejor rendimiento medido sin empeorar la convergencia ni la consistencia de los resultados.
+
+C. Barridos ajustados y campaña en dos etapas
+
+Como propuesta inicial de criba para métricas de crucero, evaluar 5 puntos entre -1 y +1 grados respecto al ángulo de diseño, con paso de 0,5 grados. El intervalo se ajustará al caso; no es una configuración universal.
+
+Pasar de 13 a 5 reduce aproximadamente un 62 % los puntos solicitados por polar, pero no demuestra un 62 % de ahorro de tiempo. Persisten el arranque, la preparación, los cálculos de las otras secciones y los intentos de convergencia.
+
+El Cl objetivo puede quedar fuera del intervalo en cualquiera de las secciones. En ese caso se ampliará o reajustará el estudio y el perfil quedará pendiente de caracterización. La falta de cobertura no es evidencia de que su rendimiento sea peor. No se extrapolarán valores para completar el ranking.
+
+La ampliación adaptativa actual vuelve a lanzar ALAS y calcula una polar completa en otro directorio; no reutiliza automáticamente los puntos de la ronda anterior. Si muchos perfiles necesitan varias rondas, la criba estrecha puede resultar más lenta que un barrido suficiente desde el principio. Es necesario medir la frecuencia y el coste de estas repeticiones.
+
+Una polar estrecha no demuestra Cl máximo, ángulo de pérdida ni margen real frente a la pérdida. Si esos criterios tienen peso, sus datos faltantes no se sustituirán por cero ni por el mayor Cl muestreado. Esos candidatos necesitan una fase adecuada para medirlos.
+
+La segunda etapa estudiará con mayor detalle a los finalistas y a los candidatos cuya información incompleta aún pueda cambiar la decisión. No bastará con conservar únicamente los mejores según Cd si el usuario también prioriza Cl máximo u otra métrica. La regla de paso debe respetar todos los criterios activos, las distintas secciones y la incertidumbre de la criba; hasta completar esa evidencia, el ranking será provisional. Elegir un número fijo de finalistas sin más comprobaciones puede eliminar al ganador real.
+
+D. Ranking y escritura incremental
+
+Evitar el segundo cálculo del mismo ranking durante el guardado. Guardar los resultados nuevos de forma incremental y producir los resúmenes completos periódicamente o al finalizar, manteniendo recuperación tras una interrupción. Separar el refresco de la interfaz de la frecuencia de escritura a disco.
+
+Esta propuesta puede mejorar la respuesta de la aplicación con campañas grandes, pero su impacto debe medirse antes de atribuirle una reducción importante del tiempo de simulación.
+
+4. PLAN PRIORITARIO Y MEDICIÓN
+
+Primero: registrar una referencia con la configuración actual. Separar el tiempo de ALAS/MSES del de clasificación y guardado. Medir tiempo total, perfiles terminados por hora, mediana y percentil 90 del tiempo por perfil, uso de CPU, pico de memoria, fallos, tiempos agotados, convergencia por sección y cobertura del Cl objetivo.
+
+Segundo: implementar la caché exacta y comprobar que repetir el mismo caso evita las simulaciones previstas, mientras que cambiar geometría, condiciones o herramientas invalida las entradas correspondientes. Registrar aciertos de caché y evaluaciones realmente evitadas.
+
+Tercero: comparar 1, 2 y 4 trabajadores sobre un conjunto representativo. Repetir o alternar el orden de las pruebas para reducir el efecto de calentamiento y de tareas ajenas. Elegir según tiempo total y calidad de resultados, sin prometer una aceleración de antemano.
+
+Cuarto: probar los barridos ajustados frente a un estudio de referencia más completo. Medir cuántos perfiles requieren ampliación, puntos repetidos, tiempo total, cobertura, diferencias de Cd al Cl objetivo y cambios en los candidatos que pasarían a la segunda etapa. No declarar un ganador definitivo a partir de una criba insuficiente.
+
+Quinto: introducir la campaña automática de dos etapas con una regla explícita de selección y revisión de candidatos incompletos. Después optimizar el ranking y el guardado incremental según los tiempos medidos.
+
+Todos los ensayos deben conservar configuración, versiones, resultados y diagnósticos. Las mejoras se harán en el organizador MK2; ALAS permanecerá intacto. La primera vía de ahorro será evitar trabajo redundante y ajustar la campaña, manteniendo inicialmente la malla y los controles de convergencia.
+
+5. REFERENCIA SOBRE EL PASO ANGULAR
+
+El manual oficial de MSES recomienda incrementos de ángulo de ataque no mayores de 0,5 grados para facilitar la reconvergencia y pasos menores, de 0,25 o 0,1 grados, en casos transónicos fuertes. Por ello, reducir puntos debe hacerse principalmente ajustando la cobertura a la necesidad del caso, no aumentando indiscriminadamente el paso. Esta recomendación no garantiza la convergencia de todos los perfiles.
+
+Fuente: Mark Drela, A User's Guide to MSES 3.05, sección 2.5 (MPOLAR), página impresa 27.
+https://web.mit.edu/drela/Public/web/mses/mses.pdf

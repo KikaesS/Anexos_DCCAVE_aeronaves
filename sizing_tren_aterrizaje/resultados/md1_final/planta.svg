@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 355" role="img" aria-label="Planta del tren con ruedas, polígono de apoyo y centros de gravedad">
+<rect width="100%" height="100%" fill="#f5f8f8" rx="10"/>
+<line x1="20" x2="840" y1="177.5" y2="177.5" stroke="#92a8aa" stroke-dasharray="6 5"/>
+<polygon points="123.7,169.1 635.1,65.6 661.6,65.6 718.0,131.3 718.0,223.7 661.6,289.4 635.1,289.4 123.7,185.9" fill="#dcefeb" fill-opacity=".72" stroke="#387a72"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#193b3d">
+<rect x="116.7" y="165.1" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="116.7" y="181.9" width="14" height="8" rx="2" fill="#23474d"/>
+<text x="132.7" y="205.5">Morro</text>
+<rect x="628.1" y="263.6" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="628.1" y="285.4" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="654.6" y="263.6" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="654.6" y="285.4" width="14" height="8" rx="2" fill="#23474d"/>
+<text x="657.4" y="306.5">Ala D</text>
+<rect x="628.1" y="61.6" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="628.1" y="83.4" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="654.6" y="61.6" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="654.6" y="83.4" width="14" height="8" rx="2" fill="#23474d"/>
+<text x="657.4" y="56.5">Ala I</text>
+<rect x="684.5" y="197.8" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="684.5" y="219.7" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="711.0" y="197.8" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="711.0" y="219.7" width="14" height="8" rx="2" fill="#23474d"/>
+<text x="713.7" y="240.8">Fuselaje D</text>
+<rect x="684.5" y="127.3" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="684.5" y="149.2" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="711.0" y="127.3" width="14" height="8" rx="2" fill="#23474d"/>
+<rect x="711.0" y="149.2" width="14" height="8" rx="2" fill="#23474d"/>
+<text x="713.7" y="122.2">Fuselaje I</text>
+<circle cx="610.9" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="610.9" cy="179.7" r="3.5" fill="#a65128"/>
+<circle cx="612.8" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="612.8" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="616.5" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="616.5" cy="179.7" r="3.5" fill="#a65128"/>
+<circle cx="617.2" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="617.2" cy="179.7" r="3.5" fill="#a65128"/>
+<circle cx="617.8" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="634.8" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="636.3" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="641.7" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="641.9" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="653.7" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="654.9" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="654.9" cy="179.7" r="3.5" fill="#a65128"/>
+<circle cx="655.4" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="655.4" cy="179.7" r="3.5" fill="#a65128"/>
+<circle cx="661.3" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="661.5" cy="177.5" r="3.5" fill="#a65128"/>
+<circle cx="666.0" cy="175.3" r="3.5" fill="#a65128"/>
+<circle cx="666.0" cy="179.7" r="3.5" fill="#a65128"/>
+<path d="M86.9 325v5h91.8v-5" fill="none" stroke="#23474d"/>
+<text x="86.9" y="320">5 m</text>
+<circle cx="670" cy="330" r="4" fill="#a65128"/><text x="680" y="335">Casos de CG</text>
+</g></svg>

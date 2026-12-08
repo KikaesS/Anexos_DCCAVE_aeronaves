@@ -1,0 +1,23 @@
+{
+  "oew_alas_kg": 188927,
+  "carga_con_tripulacion_kg": 15785,
+  "zfw_kg": 204712,
+  "x_zfw_m": 34.99,
+  "x_despegue_ruta_m": 35.96,
+  "despegue_ruta_kg": 322012,
+  "combustible_viaje_kg": 103514,
+  "capacidad_memoria_kg": 164454,
+  "tren_alas_kg": 16653,
+  "mlw_kg": 236100,
+  "taxi_hipotesis_kg": 1200,
+  "superficie_alas_m2": 519.7,
+  "espesor_relativo_ala": 0.121,
+  "cabeceo_toma_hipotesis_deg": 10.2,
+  "desviacion_isa_diseno_c": 15,
+  "fuentes": [
+    "Memoria DCCAVE, cap. 7, RP-03 y RP-04",
+    "Memoria DCCAVE, cap. 8, masa máxima de aterrizaje",
+    "Memoria DCCAVE, cap. 10, análisis ALAS y criterio de superficie",
+    "Memoria DCCAVE, cap. 13, avión con los perfiles elegidos, desglose de masas y combustible en ruta"
+  ]
+}

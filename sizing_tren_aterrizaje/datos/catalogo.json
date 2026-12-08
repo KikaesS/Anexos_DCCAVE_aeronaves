@@ -1,0 +1,72 @@
+[
+  {
+    "id": "APR07630",
+    "medida": "50×20.0R22 26PR",
+    "fabricante": "Bridgestone",
+    "carga_lb": 45200,
+    "presion_psi": 177,
+    "velocidad_mph": 235,
+    "diametro_max_in": 51.75,
+    "ancho_max_in": 20.8,
+    "radio_cargado_in": 21.9,
+    "diametro_nominal_in": 50,
+    "llanta_in": 22,
+    "fuente": "Bridgestone 2022, tabla Product Lineup"
+  },
+  {
+    "id": "APR07700",
+    "medida": "52×21.0R22 36PR",
+    "fabricante": "Bridgestone",
+    "carga_lb": 66500,
+    "presion_psi": 227,
+    "velocidad_mph": 235,
+    "diametro_max_in": 53.85,
+    "ancho_max_in": 21.85,
+    "radio_cargado_in": 22.75,
+    "diametro_nominal_in": 52,
+    "llanta_in": 22,
+    "fuente": "Bridgestone 2022, tabla Product Lineup"
+  },
+  {
+    "id": "502Q29-1",
+    "medida": "50×20.0R22 32PR",
+    "fabricante": "Goodyear",
+    "carga_lb": 57100,
+    "presion_psi": 220,
+    "velocidad_mph": 235,
+    "diametro_max_in": 51.75,
+    "ancho_max_in": 20.8,
+    "radio_cargado_in": 21.9,
+    "diametro_nominal_in": 50,
+    "llanta_in": 22,
+    "fuente": "Goodyear Aviation Data Book 2022, pág. PDF 11"
+  },
+  {
+    "id": "502Q49-1",
+    "medida": "50×20.0R22 34PR",
+    "fabricante": "Goodyear",
+    "carga_lb": 61525,
+    "presion_psi": 235,
+    "velocidad_mph": 235,
+    "diametro_max_in": 51.75,
+    "ancho_max_in": 20.8,
+    "radio_cargado_in": 21.9,
+    "diametro_nominal_in": 50,
+    "llanta_in": 22,
+    "fuente": "Goodyear Aviation Data Book 2022, pág. PDF 11"
+  },
+  {
+    "id": "522Q69-1",
+    "medida": "52×21.0R22 36PR",
+    "fabricante": "Goodyear",
+    "carga_lb": 66500,
+    "presion_psi": 227,
+    "velocidad_mph": 235,
+    "diametro_max_in": 53.85,
+    "ancho_max_in": 21.85,
+    "radio_cargado_in": 22.75,
+    "diametro_nominal_in": 52,
+    "llanta_in": 22,
+    "fuente": "Goodyear Aviation Data Book 2022, pág. PDF 11"
+  }
+]

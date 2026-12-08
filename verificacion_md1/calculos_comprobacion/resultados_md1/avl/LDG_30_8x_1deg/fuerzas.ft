@@ -1,0 +1,36 @@
+ ---------------------------------------------------------------
+ Vortex Lattice Output -- Total Forces
+
+ Configuration: ALAS Aircraft                                               
+     # Surfaces =   5
+     # Strips   = 136
+     # Vortices =1088
+
+  Sref =  519.68       Cref =  9.8147       Bref =  65.000    
+  Xref =  35.573       Yref =  0.0000       Zref =-0.86809    
+
+ Standard axis orientation,  X fwd, Z down         
+
+ Run case:  -unnamed-                              
+
+  Alpha =   7.72871     pb/2V =  -0.00000     p'b/2V =  -0.00000
+  Beta  =   0.00000     qc/2V =   0.00000
+  Mach  =     0.211     rb/2V =  -0.00000     r'b/2V =  -0.00000
+
+  CXtot =   0.09657     Cltot =  -0.00162     Cl'tot =  -0.00164
+  CYtot =   0.00023     Cmtot =   0.00000
+  CZtot =  -1.40769     Cntot =  -0.00024     Cn'tot =  -0.00002
+
+  CLtot =   1.40789
+  CDtot =   0.09361
+  CDvis =   0.00000     CDind = 0.0936143
+  CLff  =   1.41013     CDff  = 0.0946655    | Trefftz
+  CYff  =  -0.00035         e =    0.8224    | Plane  
+
+   slat            =  10.00000
+   flap            =  30.00000
+   aileron         =   1.00000
+   elevator        =  -7.07164
+   rudder          =   0.00000
+
+ ---------------------------------------------------------------

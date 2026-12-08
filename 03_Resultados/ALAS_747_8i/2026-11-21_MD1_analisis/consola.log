@@ -1,0 +1,90 @@
+$ <RAIZ_PROYECTO>\06_Herramientas\ALAS\alas_v1.5.0_v2.exe --config <RAIZ_PROYECTO>\03_Resultados\21112026_ALAS_v1.5_v2\747_8I\B-747-8i_MD1_analisis.json --output <RAIZ_PROYECTO>\03_Resultados\ALAS_747_8i\2026-11-21_MD1_analisis --plot-data --no-baseline --seed 20260922 --no-optimize
+
+Wrote run manifest to <RAIZ_PROYECTO>\03_Resultados\ALAS_747_8i\2026-11-21_MD1_analisis\run_manifest.json.
+Saved 53 SVG plot(s) to <RAIZ_PROYECTO>\03_Resultados\ALAS_747_8i\2026-11-21_MD1_analisis\plots.
+
+=========== ALAS Design Summary ===========
+  Cruise alpha (reported):  -0.84 deg
+  Cruise CL        :  0.454
+  Cruise CD        : 0.02747
+  L/D (cruise)     :  16.53
+  NOTE             : cruise L/D and mission fuel are extrapolated above M 0.80: linear compressible model at Mach 0.85, not validated there
+  Cruise point     : no mission priced, all loaded fuel burned; from 416987 kg, mid-cruise 321186 kg (trip fuel 191603 kg)
+  Aero static marg :  26.0 %
+  Trimmed body alpha:   0.46 deg  (reported =  0.46 deg, h-stab i_h = -1.73 deg, L/D = 16.95)
+  ------------------ Weights -------------------
+  MTOW (specified) :     447695 kg
+  MTOW sizing      : payload_adjusted (not applied: analysed at the configured MTOW)
+  MTOW (computed)  :     416987 kg
+  OEW              :     209599 kg
+  Systems mass     : Some(FlopsTransportV1) (FLOPS-based architecture; cabin and installation sources exported separately)
+  Payload          :      15785 kg
+  Fuel             :     191603 kg
+  Wing structure   :      51262 kg
+  Fuselage struct  :      39407 kg
+  Physical CG X    :  36.20 m
+  ----------------------------------------------
+  Polar fit status  : fitted
+  CD0 (clean fit)  : 0.02102
+  k factor         : 0.0504
+  Oswald e         :  0.777
+  Aspect ratio     :   8.13
+  ----------------------------------------------
+  Span             :  68.40 m
+  Wing area        :  575.5 m^2
+  Taper ratio      :  0.165
+  Root / break / tip chord : 16.60 /  9.22 /  2.74 m
+  Wing break       : 12.60 m semispan; sweep 43.1 -> 41.6 deg
+  Sweep            :   41.6 deg
+  Fuselage length  :  74.22 m
+================================================
+  Route cruise pt  : KADW-Tokyo Haneda (RJTT), 11040 km from 346532 kg, mid-cruise 293074 kg at 10668 m, Mach 0.858: CL 0.407, L/D 18.22
+Delivery verdict: NOT ACCEPTED - DIAGNOSTIC INCUMBENT ONLY (clean-sheet result)
+  blocker: physical: minimum_nose_gear_load_violation (analyzed TOW loading state violates the model minimum nose-gear load constraint)
+  advisory: no source-backed design mission is registered for the aircraft this design was derived from; the result is a physical-feasibility statement only
+  advisory: the model CG envelope's aft boundary is the aerodynamic one at 43.952 % MAC while the ground minimum-nose-load boundary is 28.328 % MAC, 15.624 % MAC further forward (effective main gear 43.574 % MAC): the envelope admits a band of centres of gravity this gear cannot carry, so a nose-load finding on this aircraft is a symptom of the aft boundary, not of the loading state
+Physical status     : INFEASIBLE (1 finding(s))
+  - WARNING: ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review (actual 0.282 fraction, limit 0.050 fraction)
+  - WARNING: the reported polar is a linear Prandtl-Glauert solve at Mach 0.85, above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8); lift slope, induced drag and trim are not validated there (actual 0.850 Mach, limit 0.800 Mach)
+  - WARNING: the mission drag table reaches Mach 0.91 (cruise Mach 0.85 plus 0.06), above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8): above the cruise Mach the compressible part of the trimmed induced drag is not solved but extrapolated, at the top by a factor of 1.57 on the cruise-Mach value; mission fuel flown above Mach 0.8 is not validated (actual 0.910 Mach, limit 0.800 Mach)
+  - WARNING: the held-engine oversize check could not be evaluated: drag_table: drag-table VLM solve failed: the panel influence matrix is too ill-conditioned to trust: pivot ratio 2.130e4 against a limit of 1e4. A control point lies almost on another panel's vortex, because a trailing wake runs through a lifting surface behind it or because the panels are far finer than the geometry supports; change the tail height, incidence or dihedral, or the aerodynamic panel resolution (centre of gravity at x = 35.24 m, cruise CL 0.633)
+  - WARNING: analyzed TOW loading state's usable CG range is 5.03 % MAC, below the configured requirement of 30.00 % MAC (cg_range_pct_mac; a configured assumption, not a physical limit -- the physical forward/aft boundaries themselves are unaffected); the forward limit of this state is governed by nose-wheel liftoff (rotation) and its aft limit by minimum nose-gear load (actual 5.025 % MAC, limit 30.000 % MAC)
+  - ERROR: analyzed TOW loading state violates the model minimum nose-gear load constraint (actual 0.038 fraction weight, limit 0.053 fraction weight)
+  - WARNING: fuel-vector point at 231442 kg lies at 24.70 % MAC, outside the physical [25.70, 28.33] % MAC band of the fuel loading to takeoff phase (the forward limit is governed by nose-wheel liftoff (rotation)) (actual 24.705 % MAC, limit 25.697 % MAC)
+  - WARNING: the reported cruise body attitude (0.46 deg) lies below the design window [2.00, 4.00] deg this configuration declares. That window is a design preference for a transport's cruise attitude, not a flight limit. When a search runs it evaluates the window on the in-loop panel mesh while this analysis re-solves it on the finer reported mesh, so a candidate selected inside the window can be reported outside it by roughly the coarser mesh's own error; raise analysis.chordwise_resolution toward analysis.fine_chordwise_resolution to close that gap. Without a search this is simply the analysed design's own reported attitude. (actual 0.457 deg, limit 2.000 deg)
+  - WARNING: engine-out second-segment climb: no leading-edge device is stated (the high-lift chord extension is the class default and the preset declares no high-lift system): the V2 climb-out drag locus (Torenbeek 1982, Eq. 5-29) is taken as the higher of its slats-extended pair (C0 0.018, E 0.70) and its no-slat pair (C0 0.005, E 0.61) at the flown lift coefficient; state the slat chord extension (zero without slats) to select one
+  - WARNING: the native flight flew 21 of 512 control points outside the propulsion deck's evidence domain (segments: final_landing_path_entry, final_landing): thrust and fuel flow there are extrapolated; first reason: Mach 0.282 is outside the maximum-climb charts' 0.3-0.9
+  - WARNING: the design mission could not be closed, so the reported cruise point is the mean of the take-off and zero-fuel masses with all loaded fuel burned, not a flown mission: its lift coefficient, lift-to-drag ratio and trip fuel are not a mission result
+  - WARNING: native primary structure 33962.841 kg differs from the empirical FLOPS complete-wing estimate 51261.761 kg by -17298.919 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty. (actual 33962.841 kg, limit 51261.761 kg)
+  - WARNING: FE primary material 32755.869 kg differs from the empirical FLOPS complete-wing estimate 51261.761 kg by -18505.892 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty. (actual 32755.869 kg, limit 51261.761 kg)
+  - WARNING: ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review (actual 0.282 fraction, limit 0.050 fraction)
+  - WARNING: MSC Nastran pull-up sampled front-spar bending rotation or translation gradient exceeds the linear curvature error budget (actual 0.221 fraction, limit 0.050 fraction)
+Model CG status     : HARD CONSTRAINTS FAIL (2) (5 diagnostic limit(s) not met); analyzed-TOW SM 24.2%, hard floor 6.3%, target preference 10.0% (at/above preference)
+Forward CG boundary : 23.3% MAC; landing trim 20.9% MAC (approach at 1.23 V_SR0, stabiliser          stop), maximum nose load -13.9% MAC; Torenbeek eq. 6.2 design rule 19.9% MAC (reported, not a limit)
+Aft CG boundary     : NOT GOVERNING; aerodynamic 44.0% MAC against ground minimum-nose-load 28.3% MAC (15.6% MAC further forward), effective main gear 43.6% MAC; no analyzed loading state has left the two-point compression domain
+CG reference status : NO REGISTERED SOURCE
+Cruise force balance : SOLVER CONVERGED; 64 point(s), |T-D| max 125451.6 N, |L-W| max 6260.0 N, inertial |Fx|/|Fz| max 125453.9/0.0 N, |a| max 5.209e-1 m/s^2, altitude 3048-10668 m, TAS 150.0-265.2 m/s
+
+--- MSES 2-D polar analysis ---
+  airfoil          : morphed
+  Mach / Re        : 0.661 / 1.108e8
+  converged points : 7
+
+--- FLOWUnsteady analysis: not_configured ---
+  note             : FLOWUnsteady request V2 retained, but execution requires an explicitly configured reviewed adapter (ALAS_FLOWUNSTEADY_EXE)
+
+--- Wingbox structural sizing ---
+  wing box (one side, primary structure): 16981.4 kg; mass-ledger wing (complete wing, both sides): 51261.8 kg
+  ribs / spacing   : 36 / 0.98 m installed (max 1.00 m allowable)
+  sizing load case : pull-up
+  mesh elements    : CQUAD4: 2193, CTRIA3: 94
+  tip deflection (case: pull-up) : 5.884 m
+  first bending mode freq : 1.15 Hz
+
+--- CPACS aircraft: <RAIZ_PROYECTO>\03_Resultados\ALAS_747_8i\2026-11-21_MD1_analisis\cpacs/optimized_aircraft.cpacs.xml (v3.5) ---
+
+--- stderr ---
+Configuration Warning: ignored program locations in the config file (mses.mses_dir); pass --trust-config-tool-paths to use them
+Delivery: NOT ACCEPTED - DIAGNOSTIC INCUMBENT ONLY (exit code 3)
+
+--- código de salida 3, 204 s ---

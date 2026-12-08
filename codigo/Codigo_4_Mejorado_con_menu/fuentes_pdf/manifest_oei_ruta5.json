@@ -1,0 +1,52 @@
+[
+  {
+    "id": "CFR_25_123_edicion_2025",
+    "archivo": "CFR_25_123_edicion_2025.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-123.pdf",
+    "uso": "14 CFR25.123, edición anual2025: trayectorias en ruta OEI y reducciones netas, no obligación de conservar crucero.",
+    "edicion_documento": 2025,
+    "consultado_utc": "2026-10-17T15:24:35.521010+00:00",
+    "sha256": "910c3553237aafef3ac351d72133dc3a4a45cf748d33788d60ec98c649d26438",
+    "limite": "Referencia conceptual; cotejar en eCFR actual. No sustituye AFM ni certificación."
+  },
+  {
+    "id": "CFR_121_191_edicion_2025",
+    "archivo": "CFR_121_191_edicion_2025.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol3/pdf/CFR-2025-title14-vol3-sec121-191.pdf",
+    "uso": "14 CFR121.191: alternativas de ruta en fallo motor; requiere AFM/terreno, fuera del alcance del simulador conceptual.",
+    "edicion_documento": 2025,
+    "consultado_utc": "2026-10-17T15:24:35.521010+00:00",
+    "sha256": "3b9b2526d5214143a4d9dad678917b7661655045019e138ae4530932cebb2c4d",
+    "limite": "Referencia conceptual; cotejar en eCFR actual. No sustituye AFM ni certificación."
+  },
+  {
+    "id": "CFR_25_109_edicion_2025",
+    "archivo": "CFR_25_109_edicion_2025.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-109.pdf",
+    "uso": "14 CFR25.109: distancias y trayectorias de despegue, edición anual2025; modelo conceptual parcial.",
+    "edicion_documento": 2025,
+    "consultado_utc": "2026-10-17T15:24:36.608277+00:00",
+    "sha256": "452b0982871bc58df43de5e75e6be515478159f6aa870f77119b570e05a74b9a",
+    "limite": "Referencia conceptual; cotejar en eCFR actual. No sustituye AFM ni certificación."
+  },
+  {
+    "id": "CFR_25_111_edicion_2025",
+    "archivo": "CFR_25_111_edicion_2025.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-111.pdf",
+    "uso": "14 CFR25.111: distancias y trayectorias de despegue, edición anual2025; modelo conceptual parcial.",
+    "edicion_documento": 2025,
+    "consultado_utc": "2026-10-17T15:24:37.459582+00:00",
+    "sha256": "b0c1c4812bd3df2d93802ff11d0b4b6074ab0725be1e2c5af89950ba41bffb12",
+    "limite": "Referencia conceptual; cotejar en eCFR actual. No sustituye AFM ni certificación."
+  },
+  {
+    "id": "CFR_25_113_edicion_2025",
+    "archivo": "CFR_25_113_edicion_2025.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-113.pdf",
+    "uso": "14 CFR25.113: distancias y trayectorias de despegue, edición anual2025; modelo conceptual parcial.",
+    "edicion_documento": 2025,
+    "consultado_utc": "2026-10-17T15:24:38.082345+00:00",
+    "sha256": "9df347b24414a2f1751c973897749e5555ba907b06ccd828d9fd21004f32c058",
+    "limite": "Referencia conceptual; cotejar en eCFR actual. No sustituye AFM ni certificación."
+  }
+]

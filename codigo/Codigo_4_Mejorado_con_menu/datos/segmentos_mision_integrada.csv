@@ -1,0 +1,15 @@
+nombre;tipo;grupo;valor;altitud_m;mach;duracion_s;altitud_fin_m;mach_fin;tasa_transferencia_kg_s;eficiencia_transferencia;combustible_objetivo_bruto_kg;reserva_min_precontacto_kg;contacto_exitoso;procedencia
+Despegue;fraccion;mision;.997;0;;;;;;;;;;Fracción de despegue explícita
+Ascenso inicial;ascenso;mision;1;300;.25;3600;11000;.85;;;;;;Trayectoria académica energía total
+Crucero 1;crucero;mision;.40;11000;;;;;;;;;;Fracción del alcance de crucero
+Cambio nivel 1;step_climb;mision;1;11000;.85;900;12000;.85;;;;;;Trayectoria prescrita
+Crucero 2;crucero;mision;.35;12000;;;;;;;;;;Fracción alcance
+Cambio nivel 2;step_climb;mision;1;12000;.85;900;12500;.85;;;;;;Trayectoria prescrita
+Crucero 3;crucero;mision;.25;12500;;;;;;;;;;Fracción alcance
+Descenso destino;descenso;mision;1;12500;.85;2400;300;.25;;;;;;Trayectoria con empuje idle mínimo
+Aterrizaje destino;fraccion;mision;.998;;;;;;;;;;;Fracción explícita
+Ascenso alternativo;ascenso;reserva;1;300;.25;1800;6000;.60;;;;;;Trayectoria alternativa
+Alternativo;alternativo;reserva;1;6000;.60;;;;;;;;;Alcance reserva
+Descenso espera;descenso;reserva;1;6000;.60;1200;1500;.42;;;;;;Trayectoria reserva
+Espera;espera;reserva;1;1500;.42;;;;;;;;;Tiempo reserva
+Aterrizaje alternativo;fraccion;reserva;.997;;;;;;;;;;;Fracción final

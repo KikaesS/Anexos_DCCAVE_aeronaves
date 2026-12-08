@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-11-24",
+  "caso": "MD1_ih30",
+  "archivos": [
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/design_database.json",
+      "destino": "datos\\design_database.json",
+      "sha256": "81108f7419e51f0893ddaa0e6da2334625fe9c3783339009f3c0af39e3cc800b"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/run_manifest.json",
+      "destino": "datos\\run_manifest.json",
+      "sha256": "ce72b4a44cb07d9d14597e545c6c27863e52c2f6f6ac425328473400f4fd0e35"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/avl_linear_cruise/avl/optimized_aircraft.avl",
+      "destino": "datos\\avl_linear_cruise\\avl\\optimized_aircraft.avl",
+      "sha256": "2494e99f546d2b9af7fb0071ef490c1af5ca6c740e42d028fdcc55ffb3344e8d"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/cpacs/optimized_aircraft.cpacs.xml",
+      "destino": "datos\\cpacs\\optimized_aircraft.cpacs.xml",
+      "sha256": "04508ede00ffef38fb7b3e66392c5b8da211982879337b1224aa7805fbf8a368"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/cpacs/adapter_manifest.json",
+      "destino": "datos\\cpacs\\adapter_manifest.json",
+      "sha256": "6c0b36823728894b4a937aa4953dc4e7dcc6137807e52b75e6cf83b13a6b604e"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/dynamic_modes.json",
+      "destino": "datos\\plots\\dynamic_modes.json",
+      "sha256": "bcb2968a621e0618e167553d2bdc32c022caf7a7fdd0f5cc8441edb93f8dce14"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/dynamic_modes.csv",
+      "destino": "datos\\plots\\dynamic_modes.csv",
+      "sha256": "bc7384ca04308d6826e6bce6777053c1df53e19522766fd695f5e12b20f78ba9"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/dynamic_modes.svg",
+      "destino": "datos\\plots\\dynamic_modes.svg",
+      "sha256": "df30f94a7b536e5faf0a905e198303f339cc60d713d0027d49a000ba23136e37"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/mission_profile.json",
+      "destino": "datos\\plots\\mission_profile.json",
+      "sha256": "51ffa5c179f69fd3feb46584cf0e2dedd20e310fe0050d45ae11d8a178d3158f"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/mission_aero_coefficients.json",
+      "destino": "datos\\plots\\mission_aero_coefficients.json",
+      "sha256": "e386dc4cd8926d715693106f2a1fe0dae43a3a4b1e0a5aa674ccf3ad18f6e557"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/cg_envelope.json",
+      "destino": "datos\\plots\\cg_envelope.json",
+      "sha256": "2a18eb4e3ff4d56e5ea73d5ab32674cabb2d3feedbd9666a862393191fe313d8"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/cg_envelope.csv",
+      "destino": "datos\\plots\\cg_envelope.csv",
+      "sha256": "10bf1a861f9a591f72a9633580e2f82107cf15a2f1f03bc9042b5cae440bc7a4"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\aerodinamica_13.zip!/aerodinamica_13/casos/MD1_ih30/plots/stability_side_view.json",
+      "destino": "datos\\plots\\stability_side_view.json",
+      "sha256": "d18525eaba60d794f8ab64a51885f486f441c552e6551f3c52043d2d0d459a1e"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\MD1_ih30.json",
+      "destino": "datos/MD1_ih30.json",
+      "sha256": "2bff55b391df5b6cc9ea123b419b0f4a132d51b2d10c726fc27f8c917d297b5c"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Downloads\\MD1_configuracion_final_ALAS.json",
+      "destino": "datos/MD1_configuracion_final_ALAS.json",
+      "sha256": "9ad455652b18cb05ea6d3980547f546603f415a7c9f72e9396f3e422e2e851e4"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\10_Optimizacion_ALAS.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "ef2e0c37694e5346982637d376a08b37df4ffd2a80ec11342f083ea287ef49ad"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\11_Fuselaje_Cabina.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "6024993f18455bf49529badc5d4376e61d97f2d07428883d8448c6b8acf1c0bd"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\13_Configuracion_aerodinamica.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "2af89bf55783abfc777d6711b4a2d6b4017cc1b18a7aa4d25a51a51e1f1098c0"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\15_AnálisisEconómico.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\16_Verificación_Requisitos_Motor.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\1_introduccion.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "4a586544a2f589ecffcda621e2e6edbf6d4bccc4aa4c63454f242aca2c809f34"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\2_objetivos.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "e6a7f9ded95e21806fa9aa2513b42b02be19979acc0659648903f05ef3bc0015"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\3_Contexto_Geopolitico.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "22d0337e5546631af2708ed3ca5cb2a51dcd437b4298b5e5d90267082d11bb17"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\4_Mision_CONOPS.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "b4a342547409a0f3882f92efa81332e4b4c710a943bbd85c6b6d8dc35c5c823b"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\5_Normativa_referencias.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "ddd49aab3af66cf421ed087ff4df1a7c45f9b0732d0f842b3b97a0c570654b81"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\6_Aeronaves_referencia.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "0eb99ce7082924f73ece7b16531af358749b31076c0424f44d266377cb1ab874"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\7_Requisitos de la misión.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "023b6235bb942d7c0e982ce35212b424ce277c65b39171fbdcdc67d070625645"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\8_Dimensionado_inicial.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "dc046f835da7ef1e1aa4fa0fef6990177bfd44bfcbd1c0f528470da316cd4c6d"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\9_Predimensionamiento_Superficies.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "fe607c90324cbdadf21aa4099a2d5407228ab5916abffbc2d8fe3cb5d828ba7a"
+    },
+    {
+      "origen": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\Memoria_Aeronave_DCCAVE\\capitulos\\bibliografia.typ",
+      "uso": "Referencia de lectura, sin modificar",
+      "sha256": "cd7d9d894558282a301a2c1a64926795f9b0d810e4e0be947bc45b340aea1718"
+    }
+  ],
+  "excluidos": [
+    "12_Tren_Aterrizaje.typ",
+    "14_Estabilidad.typ"
+  ]
+}

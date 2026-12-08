@@ -1,0 +1,15 @@
+﻿parametro;estado;accion;nota
+AR_historico_Raymer7;no disponible;"selección manual explícita o error; sin importar edición 6";"Apunte contiene AR=9.5 supuesto y dos ejemplos geométricos; no figura del libro 7"
+sweep_historico_Raymer7;no disponible;"selección manual explícita o error; sin importar edición 6";Sólo supuesto 25°
+thickness_ratio_historico_Raymer7;no disponible;"selección manual explícita o error; sin importar edición 6";No hay cifras t/c verificadas en estos dos PDF
+Swet_S_grafico_Raymer7;no disponible;"selección manual explícita o error; sin importar edición 6";Sólo 6.0 supuesto y estimaciones por avión
+CD0_Cfe_tabla12_3_completa;no disponible;"selección manual explícita o error; sin importar edición 6";Sólo Cfe=0.0026 citado
+tail_volumes_tabla6_4_completa;no disponible;"selección manual explícita o error; sin importar edición 6";Sólo VH=1 y VV=0.09 citados
+oswald_high_sweep_formula;no disponible;"selección manual explícita o error; sin importar edición 6";Referencia 12.49 sin expresión ni coeficientes de edición 7
+engine_thrust_mass;no disponible;"selección manual explícita o error; sin importar edición 6";Sin correlación de masa de motor en PDF de edición 7
+takeoff_landing_field_correlations;no disponible;"selección manual explícita o error; sin importar edición 6";"Apunte usa sustentación/pérdida; sin curva TOP/campo de edición 7"
+empty_fraction_potential;tabla exacta disponible;"selección manual explícita o error; sin importar edición 6";"19 familias; tabla 3.1"
+empty_fraction_refined_jet;tabla exacta disponible;"selección manual explícita o error; sin importar edición 6";"6 familias; tabla 6.1"
+empty_fraction_refined_prop;tabla exacta disponible;"selección manual explícita o error; sin importar edición 6";"13 familias; tabla 6.2"
+fuselage_length_potential;tabla visible parcial;"selección manual explícita o error; sin importar edición 6";"15 filas; borde inferior de captura recortado"
+TW_Mmax;tabla exacta disponible;"selección manual explícita o error; sin importar edición 6";"6 familias; tabla 5.3 capturada en apunte"

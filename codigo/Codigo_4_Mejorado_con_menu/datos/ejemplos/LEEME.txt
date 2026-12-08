@@ -1,0 +1,8 @@
+Requisitos_mision y parametros_mixtos reproducen la configuración nominal Zara.
+Los campos parciales se combinan con el caso base seleccionado. Los ejemplos
+de contacto finito y caudal son hipótesis para estudiar capacidad; no datos reales.
+Para método por componentes seleccione perfil=componentes y revise
+datos/modelo_componentes.json. No combine vacío global y desglose.
+Las rutas relativas de tablas se resuelven desde la carpeta del programa.
+Los snapshots conservan rutas absolutas de archivos externos; mantenga esos
+archivos disponibles o vuelva a seleccionarlos si mueve el proyecto.

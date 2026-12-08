@@ -1,0 +1,468 @@
+{
+ "objetos": {
+  "LAV_Ceiling": {
+   "min": [
+    -0.025,
+    -0.1583,
+    2.05
+   ],
+   "max": [
+    1.175,
+    0.525,
+    2.075
+   ],
+   "caras": 6,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Wall_Front": {
+   "min": [
+    1.15,
+    -0.5249,
+    0.0
+   ],
+   "max": [
+    1.175,
+    0.525,
+    2.05
+   ],
+   "caras": 48,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Door": {
+   "min": [
+    1.15,
+    -0.096,
+    0.01
+   ],
+   "max": [
+    1.175,
+    0.456,
+    1.876
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Door_Latch": {
+   "min": [
+    1.175,
+    0.37,
+    1.0
+   ],
+   "max": [
+    1.187,
+    0.43,
+    1.04
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Door_Sign": {
+   "min": [
+    1.175,
+    0.35,
+    1.55
+   ],
+   "max": [
+    1.179,
+    0.45,
+    1.63
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Floor": {
+   "min": [
+    0.0,
+    -0.4404,
+    -0.02
+   ],
+   "max": [
+    1.15,
+    0.5,
+    0.0
+   ],
+   "caras": 6,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Wall_Back": {
+   "min": [
+    -0.025,
+    -0.5249,
+    0.0
+   ],
+   "max": [
+    0.0,
+    0.525,
+    2.05
+   ],
+   "caras": 44,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Wall_Inboard": {
+   "min": [
+    -0.025,
+    0.5,
+    0.0
+   ],
+   "max": [
+    1.15,
+    0.525,
+    2.05
+   ],
+   "caras": 6,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Wall_Outboard": {
+   "min": [
+    0.0,
+    -0.5249,
+    0.0
+   ],
+   "max": [
+    1.15,
+    -0.1333,
+    2.05
+   ],
+   "caras": 82,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Shroud": {
+   "min": [
+    0.53,
+    -0.495,
+    0.0
+   ],
+   "max": [
+    0.97,
+    -0.285,
+    0.8
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Bowl": {
+   "min": [
+    0.575,
+    -0.305,
+    0.2
+   ],
+   "max": [
+    0.925,
+    0.195,
+    0.4
+   ],
+   "caras": 1586,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Seat": {
+   "min": [
+    0.57,
+    -0.26,
+    0.402
+   ],
+   "max": [
+    0.93,
+    0.22,
+    0.424
+   ],
+   "caras": 1440,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Lid": {
+   "min": [
+    0.565,
+    -0.2856,
+    0.4135
+   ],
+   "max": [
+    0.935,
+    -0.2499,
+    0.8835
+   ],
+   "caras": 218,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Hinge_L": {
+   "min": [
+    0.64,
+    -0.261,
+    0.413
+   ],
+   "max": [
+    0.68,
+    -0.239,
+    0.435
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Hinge_Arm_L": {
+   "min": [
+    0.652,
+    -0.29,
+    0.412
+   ],
+   "max": [
+    0.668,
+    -0.25,
+    0.422
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Hinge_R": {
+   "min": [
+    0.82,
+    -0.261,
+    0.413
+   ],
+   "max": [
+    0.86,
+    -0.239,
+    0.435
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Toilet_Hinge_Arm_R": {
+   "min": [
+    0.832,
+    -0.29,
+    0.412
+   ],
+   "max": [
+    0.848,
+    -0.25,
+    0.422
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Flush_Panel": {
+   "min": [
+    0.69,
+    -0.455,
+    0.8
+   ],
+   "max": [
+    0.81,
+    -0.335,
+    0.806
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Flush_Button": {
+   "min": [
+    0.728,
+    -0.417,
+    0.806
+   ],
+   "max": [
+    0.772,
+    -0.373,
+    0.814
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Vanity_Cabinet": {
+   "min": [
+    0.0,
+    -0.44,
+    0.0
+   ],
+   "max": [
+    0.45,
+    0.5,
+    0.85
+   ],
+   "caras": 132,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Countertop": {
+   "min": [
+    0.0,
+    -0.4841,
+    0.85
+   ],
+   "max": [
+    0.47,
+    0.5,
+    0.88
+   ],
+   "caras": 120,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Backsplash_Aft": {
+   "min": [
+    0.0,
+    -0.4841,
+    0.88
+   ],
+   "max": [
+    0.012,
+    0.5,
+    0.94
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Backsplash_Inboard": {
+   "min": [
+    0.012,
+    0.488,
+    0.88
+   ],
+   "max": [
+    0.47,
+    0.5,
+    0.94
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Sink_Basin": {
+   "min": [
+    0.075,
+    0.025,
+    0.7501
+   ],
+   "max": [
+    0.365,
+    0.415,
+    0.884
+   ],
+   "caras": 1282,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Sink_Drain": {
+   "min": [
+    0.2,
+    0.2,
+    0.7521
+   ],
+   "max": [
+    0.24,
+    0.24,
+    0.7571
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Faucet": {
+   "min": [
+    0.026,
+    0.196,
+    0.88
+   ],
+   "max": [
+    0.159,
+    0.244,
+    1.021
+   ],
+   "caras": 104,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Faucet_Handle_L": {
+   "min": [
+    0.034,
+    0.124,
+    0.88
+   ],
+   "max": [
+    0.1063,
+    0.156,
+    0.9279
+   ],
+   "caras": 52,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Faucet_Handle_R": {
+   "min": [
+    0.034,
+    0.284,
+    0.88
+   ],
+   "max": [
+    0.1063,
+    0.316,
+    0.9279
+   ],
+   "caras": 52,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Mirror_Frame_Bottom": {
+   "min": [
+    0.0,
+    -0.12,
+    1.0
+   ],
+   "max": [
+    0.02,
+    0.44,
+    1.025
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Mirror_Frame_Top": {
+   "min": [
+    0.0,
+    -0.12,
+    1.675
+   ],
+   "max": [
+    0.02,
+    0.44,
+    1.7
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Mirror_Frame_Outboard": {
+   "min": [
+    0.0,
+    -0.12,
+    1.0
+   ],
+   "max": [
+    0.02,
+    -0.095,
+    1.7
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Mirror_Frame_Inboard": {
+   "min": [
+    0.0,
+    0.415,
+    1.0
+   ],
+   "max": [
+    0.02,
+    0.44,
+    1.7
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "LAV_Mirror_Glass": {
+   "min": [
+    0.01,
+    -0.095,
+    1.025
+   ],
+   "max": [
+    0.014,
+    0.415,
+    1.675
+   ],
+   "caras": 6,
+   "aristas_no_variedad": 0
+  }
+ },
+ "avisos": [],
+ "angulo_tapa_deg": 91.98
+}

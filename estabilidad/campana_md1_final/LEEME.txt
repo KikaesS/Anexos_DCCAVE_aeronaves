@@ -1,0 +1,25 @@
+MD-1 FINAL / ALAS MD1_ih30 / 24 NOVIEMBRE 2026
+
+1. Abra INICIAR_MD1_FINAL.bat en la carpeta superior.
+2. Lea Memoria_MD1_Final.pdf. resultados/informe.html contiene tablas y matrices.
+3. Para repetir: Python con NumPy, actualizar_md1.py y después preparar_informe.py.
+   La geometría, datos y configuración necesarios están copiados en datos/.
+   AVL debe estar instalado; ESTABILIDAD_AVL permite indicar otra ruta.
+   Las corridas idénticas reutilizan su resultado. Si cambia la malla o entrada,
+   use otra carpeta de campaña; el programa rechaza mezclar resultados distintos.
+
+El ZIP original y la memoria NO se modifican. Solo se usa el caso MD1_ih30.
+Consulte fuentes/ORIGEN_Y_USO.txt para procedencia. Las fuentes anteriores del
+proyecto están conservadas en la carpeta superior fuentes/.
+No sustituya las entradas por la salida ALAS 1.4 de compatibilidad del tren.
+
+ALAS y AVL son modelos distintos. Las diferencias se muestran, no se ocultan.
+El estudio permite trabajo académico de anteproyecto. El cálculo limpio OEI no
+demuestra VMC, ascenso con fallo de motor ni el despegue de la nueva configuración.
+Los cálculos históricos del avión anterior no son resultados de esta MD-1 final.
+
+El caso con amortiguador se guarda en caso_md1_aumentado.json y en
+resultados/aumentado/informe.html. Permite repetirlo también con el motor general.
+Se comprueban 7 pruebas específicas mediante verificar_md1.py, además de las 7
+del motor general. Las dependencias de generación están en requirements_md1.txt;
+NumPy y Matplotlib ya están disponibles en el intérprete usado en este equipo.

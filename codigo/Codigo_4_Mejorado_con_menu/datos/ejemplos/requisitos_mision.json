@@ -1,0 +1,16 @@
+{
+  "_ayuda": "Archivo parcial. Cambie valores; no borre las demás secciones del caso base.",
+  "mision": {
+    "alcance_nominal_destino_nmi": 5980.0,
+    "reserva_tiempo_fraccion": 0.1,
+    "alternativo_nmi": 320.0,
+    "espera_min": 30.0,
+    "mach_crucero": 0.85
+  },
+  "masas": {
+    "payload_kg": 12785.0,
+    "tripulantes": 30,
+    "masa_por_tripulante_kg": 100.0,
+    "sistemas_adicionales_kg": 10000.0
+  }
+}

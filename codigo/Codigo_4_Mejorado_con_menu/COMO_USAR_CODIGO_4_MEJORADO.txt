@@ -1,0 +1,165 @@
+CÓDIGO_4_MEJORADO — CÓMO CARGAR REQUISITOS Y CALCULAR
+Versión de distribución:4_MEJORADO_1.0
+
+1. EMPEZAR CON LA VENTANA
+Abra Cargar_requisitos_y_calcular.bat. Seleccione:
+  • Caso base JSON: por defecto datos/casos_zara/initial_calibrado.json.
+  • Requisitos parciales JSON: opcional; sustituye sólo campos escritos.
+  • Selectores de parámetros JSON: opcional; elige manual/histórico/modelo.
+  • Misión CSV: sólo si va a simular el perfil detallado en integrado.
+  • Excel: opcional; se incluye copia idéntica del original en datos/referencia.
+  • Salida: carpeta para informes; sus resultados anteriores se sobrescriben.
+Seleccione perfil de estimación y etapa. Valide, guarde configuración si lo
+desea y calcule. La ventana guarda ejecucion.log y muestra el código de salida.
+Guardar configuración conserva las entradas combinadas, incluida la etapa.
+No inserte fuentes PDF dentro de las ecuaciones ni modifique fuentes originales.
+
+2. PERFILES Y MODOS
+conservar: respeta los selectores guardados en el caso base.
+manual: fija los campos numéricos presentes en el JSON. Los campos ausentes
+conservan los selectores del caso (pueden seguir siendo históricos). Para
+vacío totalmente manual aporte We sin crew o una fracción vacía, alternativamente.
+historico_6: activa métodos disponibles6 para AR, W/S, T/W, Swet/S, Cfe, L/D,
+CD0, vacío, TSFC y geometría. Rango: posición0.5 explícita. Clase por defecto:
+jet_transport; Swet/S usa Boeing747 como categoría. Cambie clase/entradas en
+el archivo de parámetros cuando estudie otra familia.
+historico_7: sólo métodos documentados7. El material aportado es parcial:
+exige valores manuales para lo ausente. Un error de datos faltantes no se
+resuelve mezclando coeficientes6/7. Puede usar selectores manuales para completar7.
+componentes: estima vacío por desglose y CD0 por buildup con geometría,
+datos/modelo_componentes.json y modelos configurados. Requiere initial_sizing
+o integrado. No puede mejorar precisión sin layout/materiales/datos propios.
+
+Por parámetro use modo=manual con valor; historico con correlacion/edicion;
+o modelo_actual para conservar la ruta del modelo. Los nombres válidos y
+sus métodos están en documentacion/METODOS_Y_DATOS.md. Las opciones por fila
+prevalecen sobre el perfil. Para comparar modos use carpetas de salida distintas.
+
+Si el caso base usa estrategia aerodinámica actual, una fila explícita nueva
+de resistencia activa por_parametro y desactiva auxiliares heredados inoperantes;
+esa normalización se registra. En first_order CD0 y L/Dmax manuales se respetan,
+pero e y k se deducen de ellos y AR: no son tres entradas independientes.
+Una combinación que exige e>1 se rechaza, no se recorta para hacerla converger.
+
+PRIORIDAD: caso base < requisitos parciales < perfil < selectores por fila
+< CSV explícito. Un parámetro manual en el selector prevalece sobre el valor
+numérico del JSON. En first_order/initial_sizing el selector TSFC de crucero
+prevalece sobre el valor de fase. TSFC de espera y fracciones se definen en
+primer_orden/initial_sizing; para usar sus tablas retire la sustitución manual
+según el método. La misión integrada usa la forma del mapa de motor configurado;
+un único TSFC sólo ancla ese mapa, no crea un deck real.
+
+3. ARCHIVOS A DEFINIR
+No es necesario rellenar todos desde cero: copie un caso completo y cambie
+los datos de su avión. Los ejemplos parciales se combinan con ese caso.
+— JSON requisitos: masas/payload/crew/equipos, misión y reservas, Mach,
+  pistas/atmósfera, geometría/límites, motor, combustible y etapa.
+— JSON parámetros: método elegido para AR, CD0, e, vacío, TSFC, W/S, etc.
+— CSV misión (integrado): orden cronológico, tipo, grupo, condiciones y duración.
+— CSV payload/inventario, si se activan: sustituyen sus totales del JSON.
+— Zonas de cabina/reparto vacío: necesarios para layout y CG del integrado.
+— Mapa motor: altitud, Mach, alpha y TSFC; ratings si existen. El incluido es
+  sintético, no un mapa del fabricante. Selección fija/dimensionada es independiente.
+— Modelo de componentes: necesario para buildup/desglose.
+— Tablas históricas: datos/raymer/catalogo.json y CSV separados por edición.
+— Bloques academicos: sólo los que posean datos; los restantes quedan pendientes.
+
+Unidades: masas kg; fuerza N; W/S N/m² (685kg/m² equivale a6717.55525N/m²);
+distancia de misión nmi; geometría/altitud m; tiempo de tramos s; espera min;
+TSFC en peso/empuje h^−1; ángulos de entrada en grados salvo nombre explícito.
+TSFC kg/(N·s) se convierte a h^−1 multiplicando por3600g. No confundir kg/h
+de gasto total con TSFC. Los CSV usan punto decimal y separador punto y coma.
+Las ecuaciones FPS convierten internamente a sus unidades; no cambie sus coeficientes.
+
+4. MISIÓN Y RESERVAS
+Para una misión nueva escriba alcance_nominal_destino_nmi, reserva_tiempo_fraccion,
+alternativo_nmi y espera_min. En preliminar R_equivalente=R_nominal*(1+r)+R_alt.
+En integrado la fila reserva_tiempo vuela r veces la duración real al destino;
+su grupo debe ser reserva. Alternativo/espera requieren sus filas explícitas.
+No vuelva a añadir esas reservas como porcentaje del combustible.
+El factor1.06 de Zara se reproduce explícitamente; no se impone como una
+regla universal y no se permite duplicarlo con la política factor_1_06.
+Crew se suma una vez: We no es OEW. El margen sobre OEW final r se calcula
+como (We+crew+extras)/(1−r), no como r multiplicado al subtotal.
+
+El CSV detallado debe tener las fracciones de crucero sumando1, transiciones
+continuas de altitud/Mach y reservas después del destino. Las fracciones de
+masa de los preliminares no se transforman automáticamente en ascensos reales.
+El ejemplo mision_integrada_MD1.csv propone un perfil para contrastar; sus
+tiempos/velocidades fuera de lo exigido son hipótesis editables, no datos del PDF.
+
+5. MD2 Y REPOSTAJE EN AIRE
+En la ventana puede elegir MD2=documento, polar o ambos después de initial_sizing.
+Los requisitos se cargan en zara.md2 del JSON (ejemplos incluidos).
+Se conserva masa, superficie, envergadura y masa seca de MD1. Las72h se cuentan
+desde despegue; cinco contactos a12/24/36/48/60h. Comprueba las seis piernas
+y la reserva30min de cada una. Omitir un contacto no redimensiona el avión.
+Sin duración/caudal sólo se obtiene transferencia ideal requerida; no se
+demuestra capacidad del cisterna. Con duración positiva puede calcular el
+caudal requerido; con caudal_cisterna_kg_s declarado comprueba capacidad.
+El contacto continuo descuenta simultáneamente el consumo y limita el lleno.
+Si se agota fuel, la simulación se detiene en el instante del agotamiento.
+IAS≈CAS desprecia errores de instrumento/posición; CAS↔TAS usa ISA compresible.
+La ramaA de crisis tardía no se calcula automáticamente; necesita política de
+rendezvous y debe estudiarse con un perfil integrado explícito.
+
+6. EJECUTAR POR CONSOLA (DESDE ESTA CARPETA)
+Use el Python con numpy y matplotlib, por ejemplo el entorno de Codigo_3.
+En estos ejemplos python representa ese ejecutable:
+
+python main.py --sin-sensibilidad
+python main.py --casos-zara --salida resultados_zara --comparar-excel datos/referencia/A-C_Preliminary_Sizing.xlsx
+python main.py --config datos/casos_zara/primer_orden.json --perfil-estimacion historico_6 --salida resultados_historicos
+python main.py --config datos/casos_zara/primer_orden.json --perfil-estimacion historico_7 --parametros datos/ejemplos/parametros_edicion7_completada.json --salida resultados_edicion7
+python main.py --config datos/casos_zara/initial_calibrado.json --requisitos datos/ejemplos/requisitos_mision.json --parametros datos/ejemplos/parametros_mixtos.json --guardar-configuracion resultados_usuario/caso_cargado.json --salida resultados_usuario
+python main.py --config datos/casos_zara/initial_calibrado.json --md2 ambos --salida resultados_md2
+python main.py --config datos/casos_zara/initial_calibrado.json --md2 polar --omitir-contacto 1 --salida resultados_contacto_perdido
+python main.py --auditar-historicos --sin-graficos --salida resultados_auditoria
+python -m validacion.pruebas_mejorado
+python -m validacion.carga_cli_mejorado
+python -m herramientas.documentar_mejorado
+
+El ejemplo7 usa las leyes de vacío/TW disponibles7 y polar/AR/WS/consumo
+manuales de Zara. No representa disponer de todas las tablas de esa edición.
+Para contrastar el nivel integrado con el avión obtenido del sizing:
+python main.py --config datos/ejemplos/caso_integrado_Zara.json --salida resultados_integrado_Zara --sin-sensibilidad
+Este perfil propuesto termina con puntos de trim y drag adicional de descenso
+sin satisfacer; esos resultados se conservan para orientar el desarrollo.
+El perfil por componentes con datos heredados también genera un avión que
+incumple empuje y envergadura. Es una prueba de carga del método, no una
+alternativa aprobada. Revise el layout y sus datos antes de usarlo en el trabajo.
+
+--etapa first_order: balance global. --etapa initial_sizing: prelayout y matching.
+--etapa integrado: misión, actuaciones y control. --modo verificar_aeronave sólo
+en integrado, con aeronave_fijada y motor fijo. Puede diagnosticar incumplimientos;
+una masa/ala/motor fijados son entradas, nunca una predicción que se valide sola.
+--sin-graficos evita matplotlib. --sin-sensibilidad evita barridos adicionales.
+--validacion-estricta devuelve3 si fallan comprobaciones implementadas.
+Un error de carga/cálculo se registra en estado_ejecucion.json; no acepte un
+informe viejo de una ejecución fallida. El estado vigente de esa carpeta manda.
+--casos-zara usa los archivos editables de datos/casos_zara y no admite overrides;
+para variantes cargue un solo caso. La generación de casos no se repite al ejecutar.
+
+7. QUÉ LEER EN LOS RESULTADOS
+informe_mejorado.html: masas, checks, gráficos y análisis por tema.
+resultados.json: magnitudes completas; analisis_academicos.json: entradas/pendientes.
+entradas_cargadas.json: requisitos y selectores usados; estimaciones_aplicadas.json:
+método, unidades, fuentes y edición efectivamente evaluados.
+comparacion_excel/comparacion_excel.html: comparación normal y banco armonizado.
+RESUMEN_ZARA.html: siete casos y MD2. COBERTURA_TEMAS.html: trabajo aún pendiente.
+Las figuras se guardan en PNG/SVG; las tablas numéricas en JSON/CSV.
+
+8. ALCANCE DE LA VALIDACIÓN
+Las masas del PDF se usan para contrastar después del cálculo, no como objetivo
+del solver. La calibración publicada se mantiene etiquetada. Una coincidencia
+con el documento prueba reproducción; no acredita la precisión física de Raymer.
+El Excel usa Loftin y otras convenciones. No tiene por qué dar el mismo avión
+que Raymer. Las ecuaciones comunes sólo se igualan al armonizar hipótesis.
+La lectura del libro es segura y no ejecuta macros ni enlaces ni modifica su ZIP.
+No sustituye a un motor de cálculo general de Excel: funciones no admitidas se
+rechazan. Sus239fórmulas originales sí se contrastan con las cachés guardadas.
+
+Faltan datos reales para cerrar CG/control/dinámica, integración de equipos,
+deck, CFD2D/3D, estructura de célula, fatiga/flutter, evacuación y certificación.
+Las funciones de viga1D, Prandtl, balances y costes son herramientas académicas;
+no rellenan la información ausente ni se presentan como modelos de alta fidelidad.

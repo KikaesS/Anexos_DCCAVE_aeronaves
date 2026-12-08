@@ -1,0 +1,1734 @@
+{
+  "metadata": {
+    "name": "ALAS optimized design",
+    "source": "alas.pipeline",
+    "tool": "ALAS"
+  },
+  "design_vector": {
+    "airfoil_camber_scale": 1.0,
+    "airfoil_thickness_scale": 1.0,
+    "break_chord_m": 9.2151,
+    "bump_lower_mid": 0.0,
+    "bump_lower_rear": 0.0,
+    "bump_upper_front": 0.0,
+    "bump_upper_rear": 0.0,
+    "fuselage_length_m": 74.22,
+    "root_chord_m": 16.5951,
+    "span_m": 68.4,
+    "sweep_deg": 41.5921,
+    "tail_scale": 1.0,
+    "tail_x_shift_m": 0.0,
+    "tip_chord_m": 2.7367,
+    "tip_twist_deg": 0.895,
+    "wing_x_shift_m": 0.0
+  },
+  "geometry": {
+    "analysis_loaded_takeoff_mass_kg": 416987.12798577384,
+    "analysis_mtow_limit_kg": 447695.0,
+    "aspect_ratio": 8.12992972345671,
+    "break_chord_m": 9.2151,
+    "break_leading_edge_x_offset_m": 11.779078186656745,
+    "break_span_fraction": 0.368421,
+    "break_span_m": 12.599998200000002,
+    "cruise_point_loaded_fuel_kg": 191603.027,
+    "cruise_point_mid_cruise_mass_kg": 321185.61448577384,
+    "cruise_point_mission": 0.0,
+    "cruise_point_takeoff_mass_kg": 416987.12798577384,
+    "cruise_point_trip_fuel_kg": 191603.027,
+    "fuselage_length_m": 74.22,
+    "h_stab_area_m2": 140.53026116488908,
+    "inboard_sweep_deg": 43.0714,
+    "load_plan_applied": 0.0,
+    "load_plan_fits": 0.0,
+    "load_plan_gap_pct_mac_TOW": 3.706750122380047,
+    "load_plan_gap_pct_mac_ZFW": 0.0,
+    "load_plan_gap_pct_mac_landing": 1.5737894854003187,
+    "load_plan_gap_pct_mac_mid-mission": 0.3605901092497952,
+    "load_plan_gap_pct_mac_reserve": 0.0,
+    "load_plan_no_window_states": 0.0,
+    "load_plan_nominal_gap_pct_mac_TOW": 3.706750122380047,
+    "load_plan_nominal_gap_pct_mac_ZFW": 0.0,
+    "load_plan_nominal_gap_pct_mac_landing": 1.5737894854003187,
+    "load_plan_nominal_gap_pct_mac_mid-mission": 0.3605901092497952,
+    "load_plan_nominal_gap_pct_mac_reserve": 0.0,
+    "load_plan_payload_cg_shift_m": 0.0,
+    "load_plan_steer_payload_cg_x_m": 31.83359521175133,
+    "loft_mean_aerodynamic_chord_m": 10.326219072802504,
+    "mean_aerodynamic_chord_m": 10.328050728357152,
+    "np_tunnel_ac_correction_pct_mac": -7.70989234286849,
+    "outboard_sweep_deg": 41.5921,
+    "outer_panel_quarter_chord_sweep_deg": 39.09777696307102,
+    "projected_span_m": 68.4,
+    "projected_wing_area_m2": 575.4736091385,
+    "reference_area_m2": 575.4736091385,
+    "reference_span_m": 68.4,
+    "root_chord_m": 16.5951,
+    "span_m": 68.4,
+    "sweep_deg": 41.5921,
+    "tail_dynamic_pressure_ratio": 0.9,
+    "tail_eta_slipstream_increment": 0.0,
+    "tail_eta_stated": 1.0,
+    "takeoff_capacity_verified": 1.0,
+    "takeoff_carried_usable_fuel_kg": 191603.027,
+    "takeoff_mtow_fuel_budget_kg": 222310.89901422613,
+    "takeoff_mtow_margin_kg": 30707.87201422616,
+    "takeoff_usable_capacity_margin_kg": 0.0,
+    "takeoff_volume_limited": 1.0,
+    "taper_ratio": 0.16491012407276848,
+    "tip_chord_m": 2.7367,
+    "unfolded_span_m": 68.69502641415643,
+    "unfolded_wing_area_m2": 577.8615842701105,
+    "v_stab_area_m2": 79.57025750186715,
+    "wing_area_m2": 575.4736091385
+  },
+  "aerodynamics": {
+    "aspect_ratio": 8.12992972345671,
+    "cd0_cruise": 0.013273039933374036,
+    "clean_polar_basis": "trimmed_table_wave_free_two_term",
+    "clean_polar_low_speed": {
+      "cd0": 0.014159594550626509,
+      "k_factor": 0.049176162332957546,
+      "mach": 0.5,
+      "oswald_efficiency": 0.7961753034275899
+    },
+    "cruise_altitude_m": 10668.0,
+    "cruise_mach": 0.85,
+    "cruise_point": {
+      "cruise_altitude_m": null,
+      "cruise_mach": null,
+      "cruise_tas_m_s": null,
+      "loaded_fuel_kg": 191603.027,
+      "mid_cruise_mass_kg": 321185.61448577384,
+      "mission": "all_loaded_fuel_burned",
+      "reserve_plan_range_m": null,
+      "takeoff_mass_kg": 416987.12798577384,
+      "trip_fuel_kg": 191603.027
+    },
+    "cruise_polar": {
+      "altitude_m": 10668.0,
+      "basis": "trimmed_table_with_wave",
+      "mach": 0.85,
+      "max_l_over_d": {
+        "cl": 0.49701009721385625,
+        "condition": "lift coefficient of maximum trimmed L/D at the cruise Mach and the table reference altitude (fixed-Mach specific-range optimum, a and TSFC constant with altitude)",
+        "l_over_d": 18.64767651895703
+      },
+      "points": [
+        [
+          0.3,
+          0.018186953758582973,
+          16.495340780113928,
+          0.0003678455738643863
+        ],
+        [
+          0.35,
+          0.019934111881861727,
+          17.55784266057365,
+          0.0004756110800822816
+        ],
+        [
+          0.4,
+          0.02193735649761624,
+          18.23373750813891,
+          0.0006019830502704307
+        ],
+        [
+          0.45,
+          0.024234453696450144,
+          18.568605079218926,
+          0.0007450371141930046
+        ],
+        [
+          0.5,
+          0.026813404236155414,
+          18.647389775513695,
+          0.0009006961988831406
+        ],
+        [
+          0.55,
+          0.029622115028195836,
+          18.567208974662414,
+          0.0010625948118769583
+        ],
+        [
+          0.6,
+          0.032652135224417476,
+          18.375521106849884,
+          0.0012222821050205336
+        ],
+        [
+          0.65,
+          0.035909515728507826,
+          18.101051679847032,
+          0.0013858089820013382
+        ],
+        [
+          0.7,
+          0.039423762834768686,
+          17.75578863270389,
+          0.0015727843504968664
+        ]
+      ]
+    },
+    "design_point": {
+      "alpha_deg": -0.8380624338080518,
+      "cd": 0.027467772292220687,
+      "cl": 0.45390795440485227,
+      "l_over_d": 16.525109847856363
+    },
+    "k_factor": 0.0504828241045182,
+    "linear_lift_drag_coefficient": -0.010323708130629496,
+    "oswald_efficiency": 0.7755676640788944,
+    "polar_fit_status": "fitted",
+    "profile_cd0_low_speed": {
+      "altitude_m": 10668.0,
+      "basis": "zero_lift_profile_build_up",
+      "cd0": 0.01399490878532805,
+      "mach": 0.5
+    },
+    "route_cruise_point": {
+      "arrival": "Tokyo Haneda (RJTT)",
+      "cd": 0.022322445805934878,
+      "cl": 0.40680315883557083,
+      "cruise_altitude_m": 10668.0,
+      "cruise_mach": 0.8576715915970489,
+      "cruise_tas_m_s": 262.90308147566896,
+      "departure": "KADW",
+      "distance_m": 11040145.171578603,
+      "l_over_d": 18.223951012008456,
+      "level_unplanned_reason": null,
+      "mid_cruise_mass_kg": 293073.67336503975,
+      "outside_polar": false,
+      "takeoff_mass_kg": 346532.4267373864,
+      "trip_fuel_kg": 106917.50674469332
+    },
+    "shifted_polar_fit": {
+      "cd0": 0.021017437922581976,
+      "k_factor": 0.050381291229248774,
+      "oswald_efficiency": 0.777130657265028
+    },
+    "static_margin": 0.26013101250047643,
+    "trimmed_design_point": {
+      "alpha_deg": 0.45705480309768926,
+      "cd": 0.026781366361740375,
+      "cl": 0.45390795440485227,
+      "cm_residual": -5.085266925435039e-9,
+      "geometric_body_alpha_deg": 0.45705480309768926,
+      "l_over_d": 16.94864811129656,
+      "trim_ih_deg": -1.729542502054823
+    },
+    "wave_drag_design_point": {
+      "cd": 0.0007568179143519359,
+      "cl": 0.45390795440485227,
+      "critical_mach": 0.8595831111993808,
+      "mach": 0.85
+    }
+  },
+  "weights": {
+    "analysis_mass_basis": "configured_mtow",
+    "analysis_mass_basis_kg": 447695.0,
+    "component_masses_kg": {
+      "Fuel": 191603.027,
+      "Furnishings": 38792.61152362499,
+      "Fuselage": 39406.748861970365,
+      "Gear": 21832.226564429177,
+      "H-Stab": 4231.270553913403,
+      "Payload": 15785.035,
+      "Propulsion": 38998.03071907993,
+      "Systems": 12708.054616512858,
+      "V-Stab": 2368.362390901571,
+      "Wing": 51261.76075534161
+    },
+    "flops_mass_buildup": {
+      "airframe_ownership": {
+        "nacelle_kg": 5836.905847066798,
+        "nacelles_counted_once": true,
+        "nacelles_owned_by": "propulsion",
+        "propulsion_without_nacelles_kg": 33161.12487201313
+      },
+      "component_masses_kg": {
+        "Fuel": 222310.89901422613,
+        "Furnishings": 38792.61152362499,
+        "Fuselage": 39406.748861970365,
+        "Gear": 21832.226564429177,
+        "H-Stab": 4231.270553913403,
+        "Payload": 15785.035,
+        "Propulsion": 38998.03071907993,
+        "Systems": 12708.054616512858,
+        "V-Stab": 2368.362390901571,
+        "Wing": 51261.76075534161
+      },
+      "equation_methods": {
+        "cabin_equipment": "lth_civil_transport_v1",
+        "installed_propulsion": "FLOPS + LTH pylons",
+        "nozzle_scope": "included_in_baseline",
+        "pylons": "lth_box_beam_v1",
+        "starter_scope": "separate_equation_89"
+      },
+      "inputs": {
+        "apu_installed": true,
+        "business_class_passenger_count": 31,
+        "cabin_equipment_method": "lth_civil_transport_v1",
+        "containerized_cargo_kg": 0.0,
+        "design_gross_mass_kg": 447695.0,
+        "design_range_nmi": 5980.0,
+        "engine_count": 4,
+        "first_class_passenger_count": 0,
+        "flight_attendant_count": 10,
+        "flight_crew_count": 2,
+        "fuel_tank_count": 8,
+        "fuselage_count": 1,
+        "fuselage_depth_m": 7.592499999999999,
+        "fuselage_length_m": 74.22,
+        "fuselage_mounted_engine_count": 0,
+        "fuselage_width_m": 6.5358,
+        "galley_crew_count": 0,
+        "haul_class": "long_haul",
+        "hydraulic_pressure_pa": 20684271.879504,
+        "maximum_fuel_capacity_kg": 191603.0,
+        "maximum_mach": 0.9,
+        "movable_surface_area_m2": 215.35882199844582,
+        "nacelle_diameter_m": 3.46377366,
+        "passenger_compartment_length_m": 51.22,
+        "quarter_chord_sweep_deg": 40.063867013490224,
+        "rated_thrust_per_engine_n": 299800.0,
+        "tourist_class_passenger_count": 70,
+        "variable_sweep_penalty": 0.0,
+        "wing_area_m2": 575.4736091385,
+        "wing_mounted_engine_count": 4,
+        "wing_span_m": 68.4
+      },
+      "operating_items_kg": {
+        "cabin_crew_and_baggage": 703.0681735000001,
+        "cargo_containers": 635.029318,
+        "engine_oil": 204.71938693462226,
+        "flight_crew_and_baggage": 204.1165665,
+        "passenger_service": 4399.262160422794,
+        "total": 6118.980284723524,
+        "unusable_fuel": 607.8139973661072
+      },
+      "provenance": {
+        "architecture": {
+          "applicability": "four wing-mounted GEnx-2B67; 3,000 psi hydraulics and eight tanks are estimates",
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "evidence": "user_declared",
+          "location": "sections 1.3, 2.1.2 and 2.2.2",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "uncertainty": "hydraulic pressure and tank count unverified"
+        },
+        "cabin": {
+          "applicability": "747-8; 19 first, 96 business and 352 economy, 467 seats including the upper deck",
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "evidence": "source_backed",
+          "location": "section 2.1.2 typical seating capacity",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "uncertainty": "typical Boeing layout; the ALAS cabin model has a single deck"
+        },
+        "mission": {
+          "applicability": "747-8 Intercontinental / GEnx-2B67 at 987,000 lb brake-release weight; maximum Mach 0.90 from EASA TCDS IM.A.196 Issue 19 section 7",
+          "document": "Boeing 747-8 Airplane Characteristics for Airport Planning",
+          "evidence": "user_declared",
+          "location": "memoria RP-01 (cap. 7), alcance minimo de 5980 nmi; ACAP section 3.2.2 (MZFW corner at about 5,900 nmi) as reference",
+          "revision": "D6-58326-3 Rev E, January 2026",
+          "uncertainty": "MMO unverified; reserves not fully specified by the ACAP"
+        }
+      },
+      "systems_kg": {
+        "air_conditioning": 1781.5319427321767,
+        "anti_ice": 225.94282411675243,
+        "apu": 475.3820921715737,
+        "avionics": 1102.461793659283,
+        "electrical": 1862.531466895682,
+        "furnishings": 14673.731238901466,
+        "hydraulics": 1928.0757374803363,
+        "instruments": 516.3236372499139,
+        "pneumatic": 727.6679766089172,
+        "surface_controls": 4088.137145598222,
+        "total": 27381.785855414324
+      },
+      "turbofan_propulsion_kg": {
+        "engine_controls": 122.46773507383601,
+        "engine_cores": 22452.8,
+        "engine_each": 5613.2,
+        "engines": 22452.8,
+        "fuel_system": 1557.0586622231403,
+        "inlets": 0.0,
+        "nozzles": 0.0,
+        "pylons": 3928.5215913999814,
+        "starters": 942.6083624655331,
+        "thrust_reversers": 4157.668520850649,
+        "total_without_nacelles": 33161.12487201313
+      },
+      "turboprop_propulsion_kg": null,
+      "wing_composite_assumption": {
+        "fcomp": 0.0,
+        "meaning": "FLOPS wing composite utilization factor (NASA/TM-2017-219627: 0.0 no composites, 1.0 maximum use of composites), not aircraft composite mass fraction",
+        "scenario_scope": "fixed geometry, loads and other inputs; not applied to OEW, not an uncertainty interval or aircraft calibration",
+        "scenarios": [
+          {
+            "fcomp": 0.0,
+            "wing_mass_kg": 51261.76075534161
+          },
+          {
+            "fcomp": 0.5,
+            "wing_mass_kg": 43810.64535030182
+          },
+          {
+            "fcomp": 1.0,
+            "wing_mass_kg": 36138.9431718271
+          }
+        ],
+        "zero_meaning": "metallic wing endpoint of the index; set from the wing-box construction fact per preset, so 0 means no composite wing was established"
+      }
+    },
+    "mass_architecture": "pure_flops_transport_v1",
+    "mass_coordinates_m": {
+      "Fuel": [
+        37.36182122702873,
+        0.0,
+        -1.1181057155923897
+      ],
+      "Furnishings": [
+        27.95293439418071,
+        0.0,
+        0.13747324375569567
+      ],
+      "Fuselage": [
+        33.399,
+        0.0,
+        0.1773
+      ],
+      "Gear": [
+        35.15664055728357,
+        0.0,
+        -5.04665
+      ],
+      "H-Stab": [
+        69.38851375894441,
+        0.0,
+        2.042260603570038
+      ],
+      "Payload": [
+        37.384814325865506,
+        0.0,
+        0.1773
+      ],
+      "Propulsion": [
+        35.293988464723455,
+        0.0,
+        -2.596740615680636
+      ],
+      "Systems": [
+        33.399,
+        0.0,
+        0.1773
+      ],
+      "V-Stab": [
+        68.86449687584937,
+        0.0,
+        7.187229
+      ],
+      "Wing": [
+        37.492089672008895,
+        0.0,
+        -1.0291380570548379
+      ]
+    },
+    "mtow_kg": 447695.0,
+    "mtow_limit_kg": 447695.0,
+    "mtow_sizing": "payload_adjusted",
+    "physical_cg_m": [
+      36.20318051991286,
+      0.0,
+      -1.0441577406884588
+    ],
+    "physical_validation": "not_established_by_equation_evaluation",
+    "sizing_map_jump": null,
+    "systems_mass_method": "flops_transport_v1",
+    "systems_mass_status": "evaluated_declared_inputs"
+  },
+  "feasibility": {
+    "cruise_equilibrium": {
+      "all_segments_converged": true,
+      "control_points": 64,
+      "max_abs_lift_minus_weight_n": 6259.9916277877055,
+      "max_abs_longitudinal_residual_n": 125453.88780183332,
+      "max_abs_residual_acceleration_m_s2": 0.520857992072592,
+      "max_abs_thrust_minus_drag_n": 125451.64173517976,
+      "max_abs_vertical_residual_n": 0.00013315817341208458,
+      "maximum_altitude_m": 10668.0,
+      "maximum_true_airspeed_m_s": 265.2289255889086,
+      "minimum_altitude_m": 3048.0,
+      "minimum_true_airspeed_m_s": 150.0,
+      "status": "finite"
+    },
+    "findings": [
+      {
+        "actual": 0.28205078268756734,
+        "code": "StructuralLinearModelDomain",
+        "limit": 0.05,
+        "message": "ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review",
+        "severity": "Warning",
+        "unit": "fraction"
+      },
+      {
+        "actual": 0.85,
+        "code": "AeroLinearModelDomain",
+        "limit": 0.8,
+        "message": "the reported polar is a linear Prandtl-Glauert solve at Mach 0.85, above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8); lift slope, induced drag and trim are not validated there",
+        "severity": "Warning",
+        "unit": "Mach"
+      },
+      {
+        "actual": 0.9099999999999999,
+        "code": "AeroLinearModelDomain",
+        "limit": 0.8,
+        "message": "the mission drag table reaches Mach 0.91 (cruise Mach 0.85 plus 0.06), above the range DATCOM substantiates for compressible lift and induced drag (M <= 0.8): above the cruise Mach the compressible part of the trimmed induced drag is not solved but extrapolated, at the top by a factor of 1.57 on the cruise-Mach value; mission fuel flown above Mach 0.8 is not validated",
+        "severity": "Warning",
+        "unit": "Mach"
+      },
+      {
+        "actual": null,
+        "code": "EngineOversize",
+        "limit": null,
+        "message": "the held-engine oversize check could not be evaluated: drag_table: drag-table VLM solve failed: the panel influence matrix is too ill-conditioned to trust: pivot ratio 2.130e4 against a limit of 1e4. A control point lies almost on another panel's vortex, because a trailing wake runs through a lifting surface behind it or because the panels are far finer than the geometry supports; change the tail height, incidence or dihedral, or the aerodynamic panel resolution (centre of gravity at x = 35.24 m, cruise CL 0.633)",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": 5.025038064769138,
+        "code": "ModelCgForwardRangeViolation",
+        "limit": 30.0,
+        "message": "analyzed TOW loading state's usable CG range is 5.03 % MAC, below the configured requirement of 30.00 % MAC (cg_range_pct_mac; a configured assumption, not a physical limit -- the physical forward/aft boundaries themselves are unaffected); the forward limit of this state is governed by nose-wheel liftoff (rotation) and its aft limit by minimum nose-gear load",
+        "severity": "Warning",
+        "unit": "% MAC"
+      },
+      {
+        "actual": 0.03773336944048616,
+        "code": "MinimumNoseGearLoadViolation",
+        "limit": 0.0531,
+        "message": "analyzed TOW loading state violates the model minimum nose-gear load constraint",
+        "severity": "Error",
+        "unit": "fraction weight"
+      },
+      {
+        "actual": 24.704715877599043,
+        "code": "ModelCgForwardRangeViolation",
+        "limit": 25.697066332415766,
+        "message": "fuel-vector point at 231442 kg lies at 24.70 % MAC, outside the physical [25.70, 28.33] % MAC band of the fuel loading to takeoff phase (the forward limit is governed by nose-wheel liftoff (rotation))",
+        "severity": "Warning",
+        "unit": "% MAC"
+      },
+      {
+        "actual": 0.45705480309768926,
+        "code": "ReportedCruiseAttitudeOutsideWindow",
+        "limit": 2.0,
+        "message": "the reported cruise body attitude (0.46 deg) lies below the design window [2.00, 4.00] deg this configuration declares. That window is a design preference for a transport's cruise attitude, not a flight limit. When a search runs it evaluates the window on the in-loop panel mesh while this analysis re-solves it on the finer reported mesh, so a candidate selected inside the window can be reported outside it by roughly the coarser mesh's own error; raise analysis.chordwise_resolution toward analysis.fine_chordwise_resolution to close that gap. Without a search this is simply the analysed design's own reported attitude.",
+        "severity": "Warning",
+        "unit": "deg"
+      },
+      {
+        "actual": null,
+        "code": "TakeoffClimbOutPolarDomain",
+        "limit": null,
+        "message": "engine-out second-segment climb: no leading-edge device is stated (the high-lift chord extension is the class default and the preset declares no high-lift system): the V2 climb-out drag locus (Torenbeek 1982, Eq. 5-29) is taken as the higher of its slats-extended pair (C0 0.018, E 0.70) and its no-slat pair (C0 0.005, E 0.61) at the flown lift coefficient; state the slat chord extension (zero without slats) to select one",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": null,
+        "code": "PropulsionDeckExtrapolated",
+        "limit": null,
+        "message": "the native flight flew 21 of 512 control points outside the propulsion deck's evidence domain (segments: final_landing_path_entry, final_landing): thrust and fuel flow there are extrapolated; first reason: Mach 0.282 is outside the maximum-climb charts' 0.3-0.9",
+        "severity": "Warning",
+        "unit": ""
+      },
+      {
+        "actual": 191603.027,
+        "code": "CruisePointUnpriced",
+        "limit": null,
+        "message": "the design mission could not be closed, so the reported cruise point is the mean of the take-off and zero-fuel masses with all loaded fuel burned, not a flown mission: its lift coefficient, lift-to-drag ratio and trip fuel are not a mission result",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 33962.841342216874,
+        "code": "StructuralMassModelDifference",
+        "limit": 51261.76075534161,
+        "message": "native primary structure 33962.841 kg differs from the empirical FLOPS complete-wing estimate 51261.761 kg by -17298.919 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty.",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 32755.86888465122,
+        "code": "StructuralMassModelDifference",
+        "limit": 51261.76075534161,
+        "message": "FE primary material 32755.869 kg differs from the empirical FLOPS complete-wing estimate 51261.761 kg by -18505.892 kg. These inventories have different model scopes; the discrepancy is diagnostic only, not a physical limit or objective penalty.",
+        "severity": "Warning",
+        "unit": "kg"
+      },
+      {
+        "actual": 0.28205078268756734,
+        "code": "StructuralLinearModelDomain",
+        "limit": 0.05,
+        "message": "ultimate-load wing response exceeds the linear beam curvature budget; deflection and stresses require geometric-nonlinearity review",
+        "severity": "Warning",
+        "unit": "fraction"
+      },
+      {
+        "actual": 0.22131603659471932,
+        "code": "StructuralFemModelDomain",
+        "limit": 0.05,
+        "message": "MSC Nastran pull-up sampled front-spar bending rotation or translation gradient exceeds the linear curvature error budget",
+        "severity": "Warning",
+        "unit": "fraction"
+      }
+    ],
+    "fuel_loading": {
+      "analyzed_carried_fuel_kg": 121148.32575161254,
+      "analyzed_landing_mass_kg": 239614.91999269306,
+      "analyzed_takeoff_mass_kg": 346532.4267373864,
+      "carried_fuel_basis": "reserve_policy_closure",
+      "design_takeoff_loading": null,
+      "dispatch": {
+        "design_mission": null,
+        "native_trip_fuel_kg": 106917.56049512554,
+        "offloaded_payload_kg": 0.0,
+        "outcome": "converged",
+        "plan": {
+          "additional": {
+            "kg": 0.0,
+            "rule": "Declared"
+          },
+          "alternate": {
+            "kg": 1290.4251115734226,
+            "rule": "Diversion { distance_m: 61116.0 }"
+          },
+          "block_fuel_kg": 107899.49773938739,
+          "contingency": {
+            "kg": 9669.657034706068,
+            "rule": "FlightTimeFraction { fraction: 0.1 }"
+          },
+          "destination_landing_mass_kg": 239614.91999269306,
+          "extra": {
+            "kg": 0.0,
+            "rule": "Declared"
+          },
+          "final_reserve": {
+            "kg": 2909.1142728824434,
+            "rule": "Holding { minutes: 30.0 }"
+          },
+          "ramp_fuel_kg": 121768.69415854932,
+          "reserve_landing_mass_kg": 238324.49488111964,
+          "scheme": "faa_flag_supplemental",
+          "takeoff_fuel_kg": 121148.48931979518,
+          "taxi": {
+            "kg": 620.2048387541506,
+            "rule": "TaxiTime { minutes: 12.0, idle_fuel_flow_kg_s: 0.8613956093807646 }"
+          },
+          "trip": {
+            "kg": 106917.50674469332,
+            "rule": "TripBurn"
+          },
+          "trip_time_s": 43392.96916991744
+        },
+        "reserve_margin_kg": 69834.33284145068,
+        "route_distance_m": 11040145.171578603,
+        "shortfall_kg": 0.0,
+        "takeoff_mass_kg": 346532.4267373864,
+        "zero_fuel_mass_kg": 225384.10098577384
+      },
+      "flown_carried_fuel_kg": null,
+      "mission": {
+        "burned_fuel_kg": 106917.50674469332,
+        "native": {
+          "burned_fuel_kg": 106917.56049512554,
+          "error": null,
+          "status": "completed",
+          "throttle_limited": false
+        },
+        "required_trip_fuel_kg": 106917.50674469332,
+        "status": "completed"
+      },
+      "mtow_closure_fuel_kg": 191603.027,
+      "mtow_shortfall_kg": 0.0,
+      "usable_capacity_evidence": "geometry_estimate",
+      "usable_capacity_kg": 191603.027,
+      "zero_fuel_mass_kg": 225384.10098577384
+    },
+    "mass_balance": {
+      "fuel_cg_curve": [
+        {
+          "cg_m": [
+            43.44362703585833,
+            0.0,
+            -0.2567969443998486
+          ],
+          "fuel_kg": 0.0
+        },
+        {
+          "cg_m": [
+            44.110731743322276,
+            0.0,
+            -0.1693987529311294
+          ],
+          "fuel_kg": 8330.566391304348
+        },
+        {
+          "cg_m": [
+            44.777836530865386,
+            0.0,
+            -0.0820005509711425
+          ],
+          "fuel_kg": 16661.132782608696
+        },
+        {
+          "cg_m": [
+            45.4449413184085,
+            0.0,
+            0.005397650988844371
+          ],
+          "fuel_kg": 24991.699173913046
+        },
+        {
+          "cg_m": [
+            45.73336438611456,
+            0.0,
+            0.04307776004121419
+          ],
+          "fuel_kg": 33322.26556521739
+        },
+        {
+          "cg_m": [
+            42.98257226611108,
+            0.0,
+            -0.318383110584609
+          ],
+          "fuel_kg": 41652.83195652174
+        },
+        {
+          "cg_m": [
+            41.26828272688245,
+            0.0,
+            -0.54389622756852
+          ],
+          "fuel_kg": 49983.39834782609
+        },
+        {
+          "cg_m": [
+            40.146280376668024,
+            0.0,
+            -0.6917249138999092
+          ],
+          "fuel_kg": 58313.96473913044
+        },
+        {
+          "cg_m": [
+            39.39445751958746,
+            0.0,
+            -0.7910008310734725
+          ],
+          "fuel_kg": 66644.53113043479
+        },
+        {
+          "cg_m": [
+            38.889420991262824,
+            0.0,
+            -0.8579082354751522
+          ],
+          "fuel_kg": 74975.09752173914
+        },
+        {
+          "cg_m": [
+            38.557134893067335,
+            0.0,
+            -0.9021576809365129
+          ],
+          "fuel_kg": 83305.66391304348
+        },
+        {
+          "cg_m": [
+            38.3504854713294,
+            0.0,
+            -0.9299286108049147
+          ],
+          "fuel_kg": 91636.23030434783
+        },
+        {
+          "cg_m": [
+            38.23806355693463,
+            0.0,
+            -0.9453406539785973
+          ],
+          "fuel_kg": 99966.79669565219
+        },
+        {
+          "cg_m": [
+            38.19812434049615,
+            0.0,
+            -0.9512458612332647
+          ],
+          "fuel_kg": 108297.36308695652
+        },
+        {
+          "cg_m": [
+            38.215135815309026,
+            0.0,
+            -0.9496814116944207
+          ],
+          "fuel_kg": 116627.92947826088
+        },
+        {
+          "cg_m": [
+            38.277707843123,
+            0.0,
+            -0.9421412367207671
+          ],
+          "fuel_kg": 124958.49586956522
+        },
+        {
+          "cg_m": [
+            37.82189913420365,
+            0.0,
+            -1.0013267347506374
+          ],
+          "fuel_kg": 133289.06226086957
+        },
+        {
+          "cg_m": [
+            37.32624830860758,
+            0.0,
+            -1.0655940323830186
+          ],
+          "fuel_kg": 141619.6286521739
+        },
+        {
+          "cg_m": [
+            36.88566979696663,
+            0.0,
+            -1.1227205191673582
+          ],
+          "fuel_kg": 149950.19504347828
+        },
+        {
+          "cg_m": [
+            36.491467970761576,
+            0.0,
+            -1.1738336915533456
+          ],
+          "fuel_kg": 158280.76143478262
+        },
+        {
+          "cg_m": [
+            36.13668632717702,
+            0.0,
+            -1.2198355467007347
+          ],
+          "fuel_kg": 166611.32782608696
+        },
+        {
+          "cg_m": [
+            35.8156934115529,
+            0.0,
+            -1.2614562727864673
+          ],
+          "fuel_kg": 174941.89421739132
+        },
+        {
+          "cg_m": [
+            35.896839852695905,
+            0.0,
+            -1.2610587288642638
+          ],
+          "fuel_kg": 183272.46060869566
+        },
+        {
+          "cg_m": [
+            37.36182122702873,
+            0.0,
+            -1.1181057155923897
+          ],
+          "fuel_kg": 191603.027
+        }
+      ],
+      "geometric_calibration_factor": 1.0,
+      "ledger_items": [
+        {
+          "group": "wing structure",
+          "id": "wing",
+          "mass_kg": 51261.76075534161,
+          "method": "FLOPS",
+          "position_m": [
+            37.49208967199607,
+            0.0,
+            -1.0291380570560853
+          ]
+        },
+        {
+          "group": "horizontal tail",
+          "id": "h_stab",
+          "mass_kg": 4231.270553913403,
+          "method": "FLOPS",
+          "position_m": [
+            69.38851375894441,
+            0.0,
+            2.042260603570038
+          ]
+        },
+        {
+          "group": "vertical tail",
+          "id": "v_stab",
+          "mass_kg": 2368.362390901571,
+          "method": "FLOPS",
+          "position_m": [
+            68.86449687584937,
+            0.0,
+            7.187229
+          ]
+        },
+        {
+          "group": "fuselage",
+          "id": "fuselage",
+          "mass_kg": 39406.748861970365,
+          "method": "FLOPS",
+          "position_m": [
+            33.399,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "landing gear",
+          "id": "nose_gear",
+          "mass_kg": 1647.9221986733835,
+          "method": "FLOPS",
+          "position_m": [
+            7.740403799999999,
+            0.0,
+            -5.04665
+          ]
+        },
+        {
+          "group": "landing gear",
+          "id": "main_gear",
+          "mass_kg": 20184.304365755794,
+          "method": "FLOPS",
+          "position_m": [
+            37.395004799999995,
+            0.0,
+            -5.04665
+          ]
+        },
+        {
+          "group": "propulsion",
+          "id": "propulsion-0",
+          "mass_kg": 9749.507679769982,
+          "method": "FLOPS + LTH pylons",
+          "position_m": [
+            31.17303197156607,
+            11.93,
+            -3.066749383616054
+          ]
+        },
+        {
+          "group": "propulsion",
+          "id": "propulsion-1",
+          "mass_kg": 9749.507679769982,
+          "method": "FLOPS + LTH pylons",
+          "position_m": [
+            31.17303197156607,
+            -11.93,
+            -3.066749383616054
+          ]
+        },
+        {
+          "group": "propulsion",
+          "id": "propulsion-2",
+          "mass_kg": 9749.507679769982,
+          "method": "FLOPS + LTH pylons",
+          "position_m": [
+            39.41494495788085,
+            21.18,
+            -2.126731847745218
+          ]
+        },
+        {
+          "group": "propulsion",
+          "id": "propulsion-3",
+          "mass_kg": 9749.507679769982,
+          "method": "FLOPS + LTH pylons",
+          "position_m": [
+            39.41494495788085,
+            -21.18,
+            -2.126731847745218
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-apu",
+          "mass_kg": 475.3820921715737,
+          "method": "FLOPS",
+          "position_m": [
+            70.509,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-instruments",
+          "mass_kg": 516.3236372499139,
+          "method": "FLOPS",
+          "position_m": [
+            7.422000000000001,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-avionics",
+          "mass_kg": 1102.461793659283,
+          "method": "FLOPS",
+          "position_m": [
+            7.422000000000001,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-anti_ice",
+          "mass_kg": 225.94282411675243,
+          "method": "FLOPS",
+          "position_m": [
+            37.49208967199607,
+            0.0,
+            -1.0291380570560853
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-hydraulics",
+          "mass_kg": 1928.0757374803363,
+          "method": "FLOPS",
+          "position_m": [
+            26.259338823337163,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-pneumatic",
+          "mass_kg": 727.6679766089172,
+          "method": "FLOPS",
+          "position_m": [
+            26.259338823337163,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-electrical",
+          "mass_kg": 1862.531466895682,
+          "method": "FLOPS",
+          "position_m": [
+            26.259338823337163,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-air_conditioning",
+          "mass_kg": 1781.5319427321767,
+          "method": "FLOPS",
+          "position_m": [
+            26.259338823337163,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-surface_controls-wing",
+          "mass_kg": 2452.8822873589334,
+          "method": "FLOPS",
+          "position_m": [
+            37.49208967199607,
+            0.0,
+            -1.0291380570560853
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-surface_controls-htail",
+          "mass_kg": 817.6274291196445,
+          "method": "FLOPS",
+          "position_m": [
+            69.38851375894441,
+            0.0,
+            2.042260603570038
+          ]
+        },
+        {
+          "group": "systems",
+          "id": "systems-surface_controls-vtail",
+          "mass_kg": 817.6274291196445,
+          "method": "FLOPS",
+          "position_m": [
+            68.86449687584937,
+            0.0,
+            7.187229
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-flight_crew",
+          "mass_kg": 204.1165665,
+          "method": "FLOPS crew allocation within LTH total",
+          "position_m": [
+            3.145801622594094,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-cabin_crew",
+          "mass_kg": 703.0681735000001,
+          "method": "FLOPS crew allocation within LTH total",
+          "position_m": [
+            27.934550723237873,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-passenger_service",
+          "mass_kg": 4399.262160422794,
+          "method": "LTH civil transport cabin",
+          "position_m": [
+            27.934550723237873,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-engine_oil-0",
+          "mass_kg": 51.179846733655566,
+          "method": "FLOPS",
+          "position_m": [
+            31.17303197156607,
+            11.93,
+            -3.066749383616054
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-engine_oil-1",
+          "mass_kg": 51.179846733655566,
+          "method": "FLOPS",
+          "position_m": [
+            31.17303197156607,
+            -11.93,
+            -3.066749383616054
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-engine_oil-2",
+          "mass_kg": 51.179846733655566,
+          "method": "FLOPS",
+          "position_m": [
+            39.41494495788085,
+            21.18,
+            -2.126731847745218
+          ]
+        },
+        {
+          "group": "operating items",
+          "id": "operating-engine_oil-3",
+          "mass_kg": 51.179846733655566,
+          "method": "FLOPS",
+          "position_m": [
+            39.41494495788085,
+            -21.18,
+            -2.126731847745218
+          ]
+        },
+        {
+          "group": "furnishings",
+          "id": "furnishings",
+          "mass_kg": 32673.631238901467,
+          "method": "LTH civil transport cabin",
+          "position_m": [
+            27.934550723237873,
+            0.0,
+            0.1773
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "wing_inner_right_unusable",
+          "mass_kg": 148.57893428735554,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            31.570053997574405,
+            3.439133986925924,
+            -1.8171560460556755
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "wing_inner_left_unusable",
+          "mass_kg": 148.57893428735554,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            31.570053997574405,
+            -3.439133986925924,
+            -1.8171560460556755
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "wing_outer_right_unusable",
+          "mass_kg": 51.68516697424789,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            43.45190476564561,
+            20.531190669046115,
+            -0.25571246904720873
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "wing_outer_left_unusable",
+          "mass_kg": 51.68516697424789,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            43.45190476564561,
+            -20.531190669046115,
+            -0.25571246904720873
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "center_unusable",
+          "mass_kg": 175.4646462060199,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            29.39583509907049,
+            0.0,
+            -2.0938707945011235
+          ]
+        },
+        {
+          "group": "fuel",
+          "id": "trim_unusable",
+          "mass_kg": 31.82114863688047,
+          "method": "FLOPS equation 121",
+          "position_m": [
+            69.59141146235108,
+            0.0,
+            2.0268605763888496
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-0-zone_0",
+          "mass_kg": 406.14,
+          "method": "payload layout",
+          "position_m": [
+            6.440024379837825,
+            0.0,
+            3.24529966660225
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-1-zone_1",
+          "mass_kg": 812.28,
+          "method": "payload layout",
+          "position_m": [
+            15.818881074452465,
+            0.0,
+            3.402644218351759
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-2-zone_2",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            5.589585243033697,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-3-zone_3",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            9.503758612413792,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-4-zone_4",
+          "mass_kg": 304.605,
+          "method": "payload layout",
+          "position_m": [
+            12.749999999999993,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-5-zone_5",
+          "mass_kg": 1015.3499999999999,
+          "method": "payload layout",
+          "position_m": [
+            18.2,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-6-zone_6",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            22.900000000000013,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-7-zone_7",
+          "mass_kg": 2030.6999999999998,
+          "method": "payload layout",
+          "position_m": [
+            28.799999999999997,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-8-zone_8",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            34.70000000000001,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-9-zone_9",
+          "mass_kg": 406.14,
+          "method": "payload layout",
+          "position_m": [
+            37.79999999999998,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-10-zone_10",
+          "mass_kg": 1218.42,
+          "method": "payload layout",
+          "position_m": [
+            42.99999999999998,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-11-zone_11",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            46.30000000000004,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-12-zone_12",
+          "mass_kg": 1624.56,
+          "method": "payload layout",
+          "position_m": [
+            51.40000000000002,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-13-zone_13",
+          "mass_kg": 1218.42,
+          "method": "payload layout",
+          "position_m": [
+            57.35000000000002,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-14-zone_14",
+          "mass_kg": 203.07,
+          "method": "payload layout",
+          "position_m": [
+            60.78960602146582,
+            0.0,
+            0.6626442183517584
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-15-point_mass_15",
+          "mass_kg": 1010.0,
+          "method": "payload layout",
+          "position_m": [
+            39.3,
+            0.0,
+            -1.44
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-16-point_mass_16",
+          "mass_kg": 1010.0,
+          "method": "payload layout",
+          "position_m": [
+            40.9,
+            0.0,
+            -1.44
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-17-point_mass_17",
+          "mass_kg": 1010.0,
+          "method": "payload layout",
+          "position_m": [
+            42.5,
+            0.0,
+            -1.44
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-18-point_mass_18",
+          "mass_kg": 1250.0,
+          "method": "payload layout",
+          "position_m": [
+            44.1,
+            0.0,
+            -1.44
+          ]
+        },
+        {
+          "group": "payload",
+          "id": "payload-19-point_mass_19",
+          "mass_kg": 1250.0,
+          "method": "payload layout",
+          "position_m": [
+            45.7,
+            0.0,
+            -1.44
+          ]
+        }
+      ],
+      "lumped_takeoff_cg_pct_mac": 32.73973878553531,
+      "radii_of_gyration_m": {
+        "ledger": [
+          13.37113095662413,
+          12.062579056492389,
+          17.811539319899527
+        ],
+        "ratio": [
+          1.5638749656870325,
+          0.8553928616554191,
+          1.2809034817211615
+        ],
+        "raymer_jet_transport": [
+          8.55,
+          14.1018,
+          13.90545
+        ]
+      },
+      "states": [
+        {
+          "cg_m": [
+            35.05503037648636,
+            0.0,
+            -1.0493466032581362
+          ],
+          "cg_pct_mac": 20.9175039758253,
+          "inertia_cg_kg_m2": {
+            "ixx": 33261698.077751383,
+            "iyy": 43546649.79370039,
+            "izz": 74580725.28850493,
+            "pxy": 0.0,
+            "pxz": 964109.0925393599,
+            "pyz": 0.0
+          },
+          "mass_kg": 209599.06598577392,
+          "state": "operating empty"
+        },
+        {
+          "cg_m": [
+            35.21819947768975,
+            0.0,
+            -0.9665067786502914
+          ],
+          "cg_pct_mac": 22.49736745147022,
+          "inertia_cg_kg_m2": {
+            "ixx": 33329041.078336786,
+            "iyy": 46758598.10362591,
+            "izz": 77758705.9657607,
+            "pxy": 0.0,
+            "pxz": 862205.0278469623,
+            "pyz": 0.0
+          },
+          "mass_kg": 225384.10098577404,
+          "state": "zero fuel"
+        },
+        {
+          "cg_m": [
+            36.276036784856785,
+            0.0,
+            -0.9594259465093226
+          ],
+          "cg_pct_mac": 32.73973878551673,
+          "inertia_cg_kg_m2": {
+            "ixx": 61955542.55374616,
+            "iyy": 50422482.65451803,
+            "izz": 109937735.67789748,
+            "pxy": 0.0,
+            "pxz": 1226026.9394844712,
+            "pyz": 0.0
+          },
+          "mass_kg": 346532.42673738656,
+          "state": "flown takeoff"
+        },
+        {
+          "cg_m": [
+            35.77439146417543,
+            0.0,
+            -0.9154899061833777
+          ],
+          "cg_pct_mac": 27.88262359625826,
+          "inertia_cg_kg_m2": {
+            "ixx": 40351377.73330172,
+            "iyy": 47949565.35635853,
+            "izz": 85952149.33495167,
+            "pxy": 0.0,
+            "pxz": 969887.6932268041,
+            "pyz": 0.0
+          },
+          "mass_kg": 239614.91999269326,
+          "state": "flown landing"
+        },
+        {
+          "cg_m": [
+            36.20318051991127,
+            0.0,
+            -1.0361655600817392
+          ],
+          "cg_pct_mac": 32.03431753167377,
+          "inertia_cg_kg_m2": {
+            "ixx": 63698219.70226617,
+            "iyy": 64594102.89780928,
+            "izz": 125497577.579929,
+            "pxy": 0.0,
+            "pxz": 2645719.8901090943,
+            "pyz": 0.0
+          },
+          "mass_kg": 416987.127985774,
+          "state": "maximum fuel takeoff"
+        }
+      ],
+      "tanks": [
+        {
+          "burn_priority": 3,
+          "capacity_source": "published",
+          "centroid_m": [
+            35.59087538079606,
+            9.45166401147749,
+            -1.2972586813518276
+          ],
+          "id": "wing_inner_right",
+          "kind": "inner wing tank",
+          "unusable_kg": 148.57893428735554,
+          "usable_capacity_kg": 46836.9825
+        },
+        {
+          "burn_priority": 3,
+          "capacity_source": "published",
+          "centroid_m": [
+            35.59087538079606,
+            -9.45166401147749,
+            -1.2972586813518276
+          ],
+          "id": "wing_inner_left",
+          "kind": "inner wing tank",
+          "unusable_kg": 148.57893428735554,
+          "usable_capacity_kg": 46836.9825
+        },
+        {
+          "burn_priority": 4,
+          "capacity_source": "published",
+          "centroid_m": [
+            46.0530657548416,
+            24.047668123278086,
+            0.08506876608895636
+          ],
+          "id": "wing_outer_right",
+          "kind": "outer wing tank",
+          "unusable_kg": 51.68516697424789,
+          "usable_capacity_kg": 16292.869999999999
+        },
+        {
+          "burn_priority": 4,
+          "capacity_source": "published",
+          "centroid_m": [
+            46.0530657548416,
+            -24.047668123278086,
+            0.08506876608895636
+          ],
+          "id": "wing_outer_left",
+          "kind": "outer wing tank",
+          "unusable_kg": 51.68516697424789,
+          "usable_capacity_kg": 16292.869999999999
+        },
+        {
+          "burn_priority": 2,
+          "capacity_source": "published",
+          "centroid_m": [
+            29.39583509907049,
+            0.0,
+            -2.0938707945011235
+          ],
+          "id": "center",
+          "kind": "center tank",
+          "unusable_kg": 175.4646462060199,
+          "usable_capacity_kg": 55312.24600000001
+        },
+        {
+          "burn_priority": 1,
+          "capacity_source": "published",
+          "centroid_m": [
+            69.59141146235108,
+            0.0,
+            2.0268605763888496
+          ],
+          "id": "trim",
+          "kind": "trim tank",
+          "unusable_kg": 31.82114863688047,
+          "usable_capacity_kg": 10031.076000000001
+        }
+      ],
+      "unusable_fuel_kg": 607.8139973661072,
+      "usable_capacity_kg": 191603.027
+    }
+  },
+  "characteristics": {
+    "cruise_and_ceiling": {
+      "thrust_limited": {
+        "condition": "standard day, report drag table and propulsion deck at maximum-climb rating, at the analysed take-off mass (conservative for the end of cruise)",
+        "mass_kg": 447695.0,
+        "service_ceiling_criterion_climb_rate_m_s": 0.508,
+        "service_ceiling_is_scan_bound": false,
+        "service_ceiling_m": 10277.976963154257
+      },
+      "top_of_climb_initial_cruise_level": {
+        "basis": "design_payload",
+        "capability_found": true,
+        "closure_plan": {
+          "condition": "the sizing closure's frozen plan (the route's trip for a baseline, the design mission for a sized mode): residual climb at maximum-climb thrust at its initial cruise level less 30 m, top-of-climb mass (the report's 300 ft/min finding)",
+          "initial_cruise_level_m": 10668.0,
+          "residual_climb_rate_m_s": 4.606874043442244
+        },
+        "condition": "design-payload trip (no charted point for this configuration: the configured design payload at the payload-range takeoff-mass limit, fuel = min(tank less taxi, limit less OEW less payload), configured reserves, its range): highest level, up to the certified maximum operating altitude (the design cruise altitude where none is declared), at which maximum-climb thrust leaves 300 ft/min at the cruise speed at the top-of-climb mass its own climb reaches (Jenkinson et al. 1999 p. 268) and the wing keeps 1.3 g to buffet onset at the cruise speed (Airbus 2002, Maximum altitude); a propeller aircraft's rate is its best rate of climb (cruise ceiling, Sadraey 2013 Sec. 4.3.6) and its cruise speed must be held on maximum-cruise power",
+        "flown_initial_cruise_level_m": 10363.2,
+        "initial_cruise_level_m": 10655.979167819009,
+        "level_basis": "the capability search",
+        "payload_kg": 15293.035,
+        "range_m": 16604003.90625,
+        "search_ceiling_m": 10668.0,
+        "takeoff_mass_kg": 415874.9231470197
+      }
+    },
+    "design_point_range": {
+      "unavailable": "not a preset run"
+    },
+    "field_isa_sea_level": {
+      "balanced_field_length_m": 3071.1909398067205,
+      "condition": "ISA sea level, still air, dry level runway; take-off speeds and field at the configured MTOW, landing speeds and field at the design landing mass; speed model of the report (computed VMC, geometry-scaled CLmax, improved-climb V2)",
+      "landing_distance_unfactored_m": 1419.9793800866305,
+      "landing_mass_kg": 312071.17209,
+      "lfl_basis": "FAR 25 factored dry landing field length: unfactored 25.125 distance from 50 ft (FAA AC 25-7D 4.11 air distance, 2 s transition, truck-class braking) at MLW, ISA sea level, divided by 0.6 (14 CFR 121.195(b)); k_land (W/S)/(sigma CLmax_land) only in the legacy replay",
+      "lfl_m": 2366.6323001443843,
+      "oei_available_gradient": 0.05946919322905639,
+      "oei_required_gradient": 0.03,
+      "static_thrust_basis": "certificated static jet rating",
+      "static_thrust_n": 1199200.0,
+      "static_tw": 0.2731421352937003,
+      "takeoff_climb_limit_basis": "CS 25.121(b) second-segment gradient not met at any V2 between the schedule and the overspeed limit V2/VS maxi (Airbus, Getting to Grips with Aircraft Performance, 2002, p. 194) in any offered take-off configuration: no take-off field length exists at this mass, so tofl_m is null and the field flown at the best speed within the limit is tofl_at_climb_limit_m",
+      "takeoff_climb_limited": false,
+      "takeoff_flap_deg": null,
+      "takeoff_flap_selection": null,
+      "takeoff_mass_kg": 447695.0,
+      "tofl_at_climb_limit_m": null,
+      "tofl_basis": "CS 25.113(a) take-off field length by integration: max(1.15 x all-engine distance to 35 ft, balanced field length), dry level hard runway, still air, ISA sea level. Ground roll with the deck take-off thrust at every speed (Raymer Eqs. 17.100-17.101, mu 0.02 Torenbeek p. 168), 3 s rotation (Raymer p. 673), airborne distance the larger of the energy (Torenbeek Eq. 5-85, integrated with the drag at each height) and transition-arc (Raymer Eqs. 17.105-17.112) distances, the lift-dependent drag reduced in ground effect (Torenbeek 1982 App. G-7.2 Eq. G-77; CS 25.111(d)) and the drag table read at the flown lift coefficient, gear down to 35 ft (AMC 25.111(b)(2); Torenbeek 1982 p. 551); one-engine continued take-off with the failure at VEF and the failed-engine windmilling plus trim drag; VR searched between the schedule minimum and V2 for the shortest field. Conceptual, not certificated",
+      "tofl_m": 3071.1909398067205,
+      "v1_m_s": 82.76644141752354,
+      "v1_vr_basis": "CS 25.113 integration: balanced V1 (CS 25.109 accelerate-stop equal to the one-engine continued take-off distance) and the VR searched between the schedule minimum and V2 for the shortest field",
+      "v2_m_s": 93.57486902477564,
+      "v2_over_vsr": 1.2,
+      "vapp_basis": "approach speed of the speed model, still air: the configured approach multiple of the landing-configuration 1 g stall speed (1.23 for every preset that declares a landing reference); no wind or gust additive",
+      "vapp_m_s": 81.98420347702236,
+      "vmc_m_s": 78.89462155350896,
+      "vr_m_s": 89.18854703923928,
+      "vref_basis": "VREF = 1.23 VS1g (14 CFR 25.125(b)(2)(i)) at the landing mass",
+      "vref_m_s": 81.98420347702236,
+      "vs1g_landing_m_s": 66.65382396505883,
+      "vsr_takeoff_m_s": 77.97905752064636
+    },
+    "maximum_operating_altitude_basis": "certified limit declared with the preset (type certificate data sheet cited at alas-config preset_flops/structure.rs); null when the aircraft has none declared",
+    "maximum_operating_altitude_m": null,
+    "note": "Datasheet quantities of this design computed by the report's own routines (see the module documentation of alas-pipeline export/characteristics.rs). SI units.",
+    "tail_volume_coefficients": {
+      "definition": "Vh = Sh Lh / (S c_bar), Vv = Sv Lv / (S b) on the built planforms (alas_stab::trim::tail_volume_coefficients), as printed on the control-surface figure",
+      "horizontal": 0.7727783897880933,
+      "vertical": 0.0645421869656517
+    }
+  },
+  "cpacs": {
+    "path": "cpacs/optimized_aircraft.cpacs.xml",
+    "version": "3.5",
+    "aircraft_model_uid": "alas-aircraft-model",
+    "engine_uid": "alas-engine"
+  }
+}

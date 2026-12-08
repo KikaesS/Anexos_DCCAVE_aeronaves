@@ -1,0 +1,140 @@
+MK2 0.3.5 - THIRD-PARTY RUST DEPENDENCIES
+Cargo.lock fixes the versions. Original license texts are retained in licenses/.
+The list covers dependencies resolved for the Windows x64 MSVC build, including build tools.
+ALAS and MSES are separate user-provided programs and are not distributed here.
+
+ascii-1.1.0 | Apache-2.0 OR MIT
+https://github.com/tomprogrammer/rust-ascii
+License texts: licenses/ascii-1.1.0/
+
+block-buffer-0.10.4 | MIT OR Apache-2.0
+https://github.com/RustCrypto/utils
+License texts: licenses/block-buffer-0.10.4/
+
+cfg-if-1.0.5 | MIT OR Apache-2.0
+https://github.com/rust-lang/cfg-if
+License texts: licenses/cfg-if-1.0.5/
+
+chunked_transfer-1.5.0 | MIT OR Apache-2.0
+https://github.com/frewsxcv/rust-chunked-transfer
+License texts: licenses/chunked_transfer-1.5.0/
+
+cpufeatures-0.2.17 | MIT OR Apache-2.0
+https://github.com/RustCrypto/utils
+License texts: licenses/cpufeatures-0.2.17/
+
+crypto-common-0.1.7 | MIT OR Apache-2.0
+https://github.com/RustCrypto/traits
+License texts: licenses/crypto-common-0.1.7/
+
+ctrlc-3.5.2 | MIT/Apache-2.0
+https://github.com/Detegr/rust-ctrlc.git
+License texts: licenses/ctrlc-3.5.2/
+
+digest-0.10.7 | MIT OR Apache-2.0
+https://github.com/RustCrypto/traits
+License texts: licenses/digest-0.10.7/
+
+equivalent-1.0.3 | Apache-2.0 OR MIT
+https://github.com/indexmap-rs/equivalent
+License texts: licenses/equivalent-1.0.3/
+
+generic-array-0.14.7 | MIT
+https://github.com/fizyk20/generic-array.git
+License texts: licenses/generic-array-0.14.7/
+
+hashbrown-0.17.1 | MIT OR Apache-2.0
+https://github.com/rust-lang/hashbrown
+License texts: licenses/hashbrown-0.17.1/
+
+httpdate-1.0.3 | MIT OR Apache-2.0
+https://github.com/pyfisch/httpdate
+License texts: licenses/httpdate-1.0.3/
+
+indexmap-2.14.2 | Apache-2.0 OR MIT
+https://github.com/indexmap-rs/indexmap
+License texts: licenses/indexmap-2.14.2/
+
+itoa-1.0.18 | MIT OR Apache-2.0
+https://github.com/dtolnay/itoa
+License texts: licenses/itoa-1.0.18/
+
+log-0.4.34 | MIT OR Apache-2.0
+https://github.com/rust-lang/log
+License texts: licenses/log-0.4.34/
+
+memchr-2.8.3 | Unlicense OR MIT
+https://github.com/BurntSushi/memchr
+License texts: licenses/memchr-2.8.3/
+
+proc-macro2-1.0.107 | MIT OR Apache-2.0
+https://github.com/dtolnay/proc-macro2
+License texts: licenses/proc-macro2-1.0.107/
+
+quote-1.0.47 | MIT OR Apache-2.0
+https://github.com/dtolnay/quote
+License texts: licenses/quote-1.0.47/
+
+ryu-1.0.23 | Apache-2.0 OR BSL-1.0
+https://github.com/dtolnay/ryu
+License texts: licenses/ryu-1.0.23/
+
+serde-1.0.229 | MIT OR Apache-2.0
+https://github.com/serde-rs/serde
+License texts: licenses/serde-1.0.229/
+
+serde_core-1.0.229 | MIT OR Apache-2.0
+https://github.com/serde-rs/serde
+License texts: licenses/serde_core-1.0.229/
+
+serde_derive-1.0.229 | MIT OR Apache-2.0
+https://github.com/serde-rs/serde
+License texts: licenses/serde_derive-1.0.229/
+
+serde_json-1.0.154 | MIT OR Apache-2.0
+https://github.com/serde-rs/json
+License texts: licenses/serde_json-1.0.154/
+
+serde_yaml-0.9.34+deprecated | MIT OR Apache-2.0
+https://github.com/dtolnay/serde-yaml
+License texts: licenses/serde_yaml-0.9.34+deprecated/
+
+sha2-0.10.9 | MIT OR Apache-2.0
+https://github.com/RustCrypto/hashes
+License texts: licenses/sha2-0.10.9/
+
+syn-3.0.9 | MIT OR Apache-2.0
+https://github.com/dtolnay/syn
+License texts: licenses/syn-3.0.9/
+
+tiny_http-0.12.0 | MIT OR Apache-2.0
+https://github.com/tiny-http/tiny-http
+License texts: licenses/tiny_http-0.12.0/
+
+typenum-1.20.1 | MIT OR Apache-2.0
+https://github.com/paholg/typenum
+License texts: licenses/typenum-1.20.1/
+
+unicode-ident-1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0
+https://github.com/dtolnay/unicode-ident
+License texts: licenses/unicode-ident-1.0.27/
+
+unsafe-libyaml-0.2.11 | MIT
+https://github.com/dtolnay/unsafe-libyaml
+License texts: licenses/unsafe-libyaml-0.2.11/
+
+version_check-0.9.5 | MIT/Apache-2.0
+https://github.com/SergioBenitez/version_check
+License texts: licenses/version_check-0.9.5/
+
+windows-link-0.2.1 | MIT OR Apache-2.0
+https://github.com/microsoft/windows-rs
+License texts: licenses/windows-link-0.2.1/
+
+windows-sys-0.61.2 | MIT OR Apache-2.0
+https://github.com/microsoft/windows-rs
+License texts: licenses/windows-sys-0.61.2/
+
+zmij-1.0.23 | MIT
+https://github.com/dtolnay/zmij
+License texts: licenses/zmij-1.0.23/

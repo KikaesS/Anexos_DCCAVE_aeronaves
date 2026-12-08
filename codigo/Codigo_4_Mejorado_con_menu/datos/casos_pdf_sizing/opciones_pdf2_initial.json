@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "activo": true,
+  "edicion": "edicion_7",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "permitir_fuera_dominio": false,
+  "estrategia_aerodinamica": "por_parametro",
+  "origen_swet_s": "seleccion",
+  "entradas": {
+    "mach_max": 0.82,
+    "kvs": 1.0,
+    "altitud_referencia_motor_m": 11000.0
+  },
+  "parametros": {
+    "aerodinamica.ar": {
+      "modo": "manual",
+      "valor": 9.5
+    },
+    "aerodinamica.cd0": {
+      "modo": "manual",
+      "valor": 0.016
+    },
+    "aerodinamica.swet_s": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.k_ld": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.ld_max": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.e": {
+      "modo": "historico",
+      "correlacion": "oswald"
+    },
+    "masas.fraccion_vacio": {
+      "modo": "historico",
+      "correlacion": "fraccion_vacio_refinada"
+    },
+    "geometria.longitud_fuselaje_m": {
+      "modo": "historico",
+      "correlacion": "longitud_fuselaje"
+    },
+    "geometria.taper": {
+      "modo": "manual",
+      "valor": 0.24
+    },
+    "geometria.vh": {
+      "modo": "manual",
+      "valor": 1.0
+    },
+    "geometria.vv": {
+      "modo": "manual",
+      "valor": 0.09
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "modo": "manual",
+      "valor": 5883.99
+    },
+    "seleccion.tw_min": {
+      "modo": "manual",
+      "valor": 0.3
+    },
+    "propulsion.tsfc_crucero_h_inv": {
+      "modo": "manual",
+      "valor": 0.5
+    }
+  },
+  "componentes": {},
+  "nota": "Valores del caso docente; solo vacío y longitud son tablas7 completas. TSFC y datos aerodinámicos se prescriben explícitamente. Mmax=.82 distinto de Mcrucero=.78."
+}

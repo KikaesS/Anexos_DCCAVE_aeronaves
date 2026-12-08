@@ -1,0 +1,750 @@
+{
+  "estado": "INTEGRIDAD_DOCUMENTAL_OK_CON_LIMITACIONES",
+  "validacion_fisica": false,
+  "errores": 0,
+  "advertencias": 6,
+  "sha256_catalogo": "682a509e3e9690bf892581587ef664fcd4ccb30828fcf9dd39084b3f0758adb5",
+  "sha256_manifest": "7d7dacd27d5a7196ee860a91180d6ad935302e82eb9ce39ef336025e56202ce6",
+  "comprobaciones": [
+    {
+      "id": "ids_unicos",
+      "estado": "OK",
+      "evidencia": "b737_800, b777_300er, b787_8, b747_8i"
+    },
+    {
+      "id": "particion_sin_solape",
+      "estado": "OK",
+      "evidencia": "{'entrenamiento': ['b737_800', 'b777_300er'], 'holdout': ['b747_8i'], 'holdout_exploratorio': ['b787_8'], 'orden': 'Definida antes de cualquier calibración5.1; 747 excluido del ajuste.', 'estado': 'CONGELADA_ANTES_DE_AJUSTAR', 'familias_entrenamiento': ['737NG', '777'], 'familias_holdout': ['747', '787'], 'prohibiciones': ['No mover familias después de ver errores.', 'No usar747 para calibración ni selección de modelo si se informa comoholdout.', 'Con2familiastrain no justificar regresión multiparamétrica libre; distinguir LOFO deinsample.', '787 holdout exploratorio por OEW histórico y motor de curva no específico.'], 'limite_independencia': 'Partición previa a calibración nueva5.1. El747 ya fue usado en desarrollo y ensayos anteriores: no es validación ciega del proceso completo. La pertenencia a bases originales Raymer tampoco está demostrada. Holdout sólo respecto al nuevo ajuste declarado.'}"
+    },
+    {
+      "id": "747_excluido_ajuste",
+      "estado": "OK",
+      "evidencia": "747 queda reservado fuera de entrenamiento."
+    },
+    {
+      "id": "familias_sin_solape",
+      "estado": "OK",
+      "evidencia": "train=['737NG', '777'], holdout=['747', '787']"
+    },
+    {
+      "id": "plan_previo",
+      "estado": "OK",
+      "evidencia": "La declaración temporal es documental; este auditor no demuestra por sí solo ausencia de contaminación previa."
+    },
+    {
+      "id": "BOEING737NG_C2025.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_737NG_ACAP_Rev_C_2025.pdf"
+    },
+    {
+      "id": "BOEING737NG_C2025.sha256",
+      "estado": "OK",
+      "evidencia": "22b1746201262dc34bb3ea46ae710b8802aff5c7df45ee73106f6f5ce9eb65bf"
+    },
+    {
+      "id": "BOEING737NG_C2025.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_737NG_ACAP_Rev_C_2025.pdf"
+    },
+    {
+      "id": "BOEING737NG_C2025.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "BOEING777_G2024.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_777_200LR_300ER_F_ACAP_Rev_G_2024.pdf"
+    },
+    {
+      "id": "BOEING777_G2024.sha256",
+      "estado": "OK",
+      "evidencia": "9c98f2e9c013615c0eaa9dc87ccb82544b7a3333ed1b725d996e283d50da142a"
+    },
+    {
+      "id": "BOEING777_G2024.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_777_200LR_300ER_F_ACAP_Rev_G_2024.pdf"
+    },
+    {
+      "id": "BOEING777_G2024.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "BOEING787_Q2025.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_787_ACAP_Rev_Q_2025.pdf"
+    },
+    {
+      "id": "BOEING787_Q2025.sha256",
+      "estado": "OK",
+      "evidencia": "b9f0398de13da78aa0391b9aefa32b1ecdecf5032d83413381018aeae81c57f6"
+    },
+    {
+      "id": "BOEING787_Q2025.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_787_ACAP_Rev_Q_2025.pdf"
+    },
+    {
+      "id": "BOEING787_Q2025.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "BOEING747_E2026.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_747_8_ACAP_Rev_E_2026.pdf"
+    },
+    {
+      "id": "BOEING747_E2026.sha256",
+      "estado": "OK",
+      "evidencia": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a"
+    },
+    {
+      "id": "BOEING747_E2026.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_747_8_ACAP_Rev_E_2026.pdf"
+    },
+    {
+      "id": "BOEING747_E2026.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "BOEING_LCG2014.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_FAQ_LCG_LCN_2014.pdf"
+    },
+    {
+      "id": "BOEING_LCG2014.sha256",
+      "estado": "OK",
+      "evidencia": "18989078c5bf1a371deded9f332f7b634c083d3c6bbcf4b8a31ca2c5a9113d9a"
+    },
+    {
+      "id": "BOEING_LCG2014.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_FAQ_LCG_LCN_2014.pdf"
+    },
+    {
+      "id": "BOEING_LCG2014.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "BOEING_CHART2014.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\Boeing_FAQ_Utilizar_Curvas_ACAP_2014.pdf"
+    },
+    {
+      "id": "BOEING_CHART2014.sha256",
+      "estado": "OK",
+      "evidencia": "f225e3882daf34a634f91e7ac390a81a4e06940d2e022d0de44fdc5f8406897e"
+    },
+    {
+      "id": "BOEING_CHART2014.pdf",
+      "estado": "OK",
+      "evidencia": "Boeing_FAQ_Utilizar_Curvas_ACAP_2014.pdf"
+    },
+    {
+      "id": "BOEING_CHART2014.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "EASA_CFM7B2023.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\EASA_CFM56_7B_E004_Issue07_2023.pdf"
+    },
+    {
+      "id": "EASA_CFM7B2023.sha256",
+      "estado": "OK",
+      "evidencia": "34b207437bd3303ca2032320aed0bef6aae5ef88d2bc2a4f6c8c5903441975db"
+    },
+    {
+      "id": "EASA_CFM7B2023.pdf",
+      "estado": "OK",
+      "evidencia": "EASA_CFM56_7B_E004_Issue07_2023.pdf"
+    },
+    {
+      "id": "EASA_CFM7B2023.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "EASA_GE902023.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\EASA_GE90_IME002_Issue05_2023.pdf"
+    },
+    {
+      "id": "EASA_GE902023.sha256",
+      "estado": "OK",
+      "evidencia": "d421cf170bb6c79ec1f57b21e24c38dbbec7d1b880f09a85fe3cf7482c73a025"
+    },
+    {
+      "id": "EASA_GE902023.pdf",
+      "estado": "OK",
+      "evidencia": "EASA_GE90_IME002_Issue05_2023.pdf"
+    },
+    {
+      "id": "EASA_GE902023.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "EASA_GENX2026.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\EASA_GEnx_IM_E102_Issue12_2026.pdf"
+    },
+    {
+      "id": "EASA_GENX2026.sha256",
+      "estado": "OK",
+      "evidencia": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a"
+    },
+    {
+      "id": "EASA_GENX2026.pdf",
+      "estado": "OK",
+      "evidencia": "EASA_GEnx_IM_E102_Issue12_2026.pdf"
+    },
+    {
+      "id": "EASA_GENX2026.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "NASA_TM_20205007448.archivo",
+      "estado": "OK",
+      "evidencia": "C:\\Users\\<usuario>\\Documents\\Codex\\2026-10-16\\revisa-el-codigo-c-users-saul\\work\\codigo_5_1_revision\\codigo_5\\fuentes_pdf\\NASA_TM_20205007448_Engine_2020.pdf"
+    },
+    {
+      "id": "NASA_TM_20205007448.sha256",
+      "estado": "OK",
+      "evidencia": "1941000095cf3eed9fcecfdc9915e7e99c90cd14a9be0bac429489e0534e4449"
+    },
+    {
+      "id": "NASA_TM_20205007448.pdf",
+      "estado": "OK",
+      "evidencia": "NASA_TM_20205007448_Engine_2020.pdf"
+    },
+    {
+      "id": "NASA_TM_20205007448.paginas",
+      "estado": "OK",
+      "evidencia": "Páginas documentadas dentro de los límites del PDF."
+    },
+    {
+      "id": "b737_800.masas",
+      "estado": "OK",
+      "evidencia": "OEW < MZFW/MLW <= MTOW; no afirma que MTOW admita full fuel + full payload."
+    },
+    {
+      "id": "b737_800.fuente.mtow_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b737_800.fuente.oew_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'kg', 'metodo': 'kg/lb publicados', 'nota': 'ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado.'}"
+    },
+    {
+      "id": "b737_800.fuente.mlw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b737_800.fuente.mzfw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b737_800.fuente.combustible_util_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b737_800.fuente.combustible_util_l",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 25, 'pagina_impresa': '2-4', 'unidad': 'L', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b737_800.fuente.envergadura_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 34, 'pagina_impresa': '2-13', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b737_800.fuente.longitud_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 34, 'pagina_impresa': '2-13', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b737_800.fuente.diametro_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING737NG_C2025', 'pagina_pdf': 34, 'pagina_impresa': '2-13', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b737_800.fuente.empuje_to_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_CFM7B2023', 'pagina_pdf': 15, 'pagina_impresa': '15', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b737_800.fuente.empuje_mct_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_CFM7B2023', 'pagina_pdf': 15, 'pagina_impresa': '15', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b737_800.crew_no_inventado",
+      "estado": "OK",
+      "evidencia": "OEW incluye cierto personal/equipos/suministros operativos. No se separa crew en kg. No sustraer crew inventado como dato conocido."
+    },
+    {
+      "id": "b737_800.S_auxiliar",
+      "estado": "OK",
+      "evidencia": "Superficie auxiliar separada de referencia primaria no disponible."
+    },
+    {
+      "id": "b737_800.sin_deck_ficticio",
+      "estado": "OK",
+      "evidencia": "Un rating estático no se transforma en un mapa certificado de vuelo."
+    },
+    {
+      "id": "b737_800.balance_lectura",
+      "estado": "OK",
+      "evidencia": "BRGW-ZFW = combustible cargado al soltar frenos, no consumo."
+    },
+    {
+      "id": "b737_800.payload_lectura",
+      "estado": "OK",
+      "evidencia": "Payload derivado del OEW de la misma fila, no de un peso vacío ajeno."
+    },
+    {
+      "id": "b737_800.lectura_dentro_capacidad",
+      "estado": "OK",
+      "evidencia": "Capacidad contrastada con incertidumbre orientativa de lectura."
+    },
+    {
+      "id": "b737_800.reservas_no_inventadas",
+      "estado": "OK",
+      "evidencia": "Typical mission rules no especifica reservas cuantitativas."
+    },
+    {
+      "id": "b737_800.pista_to",
+      "estado": "OK",
+      "evidencia": "2350–2450 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b737_800.pista_landing",
+      "estado": "OK",
+      "evidencia": "1750–1850 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b737_800.landing_a_mlw",
+      "estado": "OK",
+      "evidencia": "No se extrapola la curva landing a MTOW."
+    },
+    {
+      "id": "b737_800.mision_comparable_exacta",
+      "estado": "ADVERTENCIA",
+      "evidencia": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo"
+    },
+    {
+      "id": "b777_300er.masas",
+      "estado": "OK",
+      "evidencia": "OEW < MZFW/MLW <= MTOW; no afirma que MTOW admita full fuel + full payload."
+    },
+    {
+      "id": "b777_300er.fuente.mtow_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 16, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b777_300er.fuente.oew_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_historica_publicada', 'fuente': 'BOEING_LCG2014', 'pagina_pdf': 3, 'pagina_impresa': '3', 'unidad': 'kg', 'metodo': 'lb publicados; kg convertidos por0.45359237', 'nota': 'Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo.'}"
+    },
+    {
+      "id": "b777_300er.fuente.mlw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 16, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b777_300er.fuente.mzfw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 16, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b777_300er.fuente.combustible_util_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 16, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b777_300er.fuente.combustible_util_l",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 16, 'pagina_impresa': '2-2', 'unidad': 'L', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b777_300er.fuente.envergadura_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 18, 'pagina_impresa': '2-4', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b777_300er.fuente.longitud_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 18, 'pagina_impresa': '2-4', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b777_300er.fuente.diametro_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING777_G2024', 'pagina_pdf': 18, 'pagina_impresa': '2-4', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b777_300er.fuente.empuje_to_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GE902023', 'pagina_pdf': 9, 'pagina_impresa': '9', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b777_300er.fuente.empuje_mct_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GE902023', 'pagina_pdf': 9, 'pagina_impresa': '9', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b777_300er.crew_no_inventado",
+      "estado": "OK",
+      "evidencia": "OEW incluye cierto personal/equipos/suministros operativos. No se separa crew en kg. No sustraer crew inventado como dato conocido."
+    },
+    {
+      "id": "b777_300er.S_auxiliar",
+      "estado": "OK",
+      "evidencia": "Superficie auxiliar separada de referencia primaria no disponible."
+    },
+    {
+      "id": "b777_300er.sin_deck_ficticio",
+      "estado": "OK",
+      "evidencia": "Un rating estático no se transforma en un mapa certificado de vuelo."
+    },
+    {
+      "id": "b777_300er.balance_lectura",
+      "estado": "OK",
+      "evidencia": "BRGW-ZFW = combustible cargado al soltar frenos, no consumo."
+    },
+    {
+      "id": "b777_300er.payload_lectura",
+      "estado": "OK",
+      "evidencia": "Payload derivado del OEW de la misma fila, no de un peso vacío ajeno."
+    },
+    {
+      "id": "b777_300er.lectura_dentro_capacidad",
+      "estado": "OK",
+      "evidencia": "Capacidad contrastada con incertidumbre orientativa de lectura."
+    },
+    {
+      "id": "b777_300er.reservas_no_inventadas",
+      "estado": "OK",
+      "evidencia": "Typical mission rules no especifica reservas cuantitativas."
+    },
+    {
+      "id": "b777_300er.pista_to",
+      "estado": "OK",
+      "evidencia": "3000–3150 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b777_300er.pista_landing",
+      "estado": "OK",
+      "evidencia": "1750–1850 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b777_300er.landing_a_mlw",
+      "estado": "OK",
+      "evidencia": "No se extrapola la curva landing a MTOW."
+    },
+    {
+      "id": "b777_300er.mision_comparable_exacta",
+      "estado": "ADVERTENCIA",
+      "evidencia": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo"
+    },
+    {
+      "id": "b787_8.masas",
+      "estado": "OK",
+      "evidencia": "OEW < MZFW/MLW <= MTOW; no afirma que MTOW admita full fuel + full payload."
+    },
+    {
+      "id": "b787_8.fuente.mtow_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 18, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b787_8.fuente.oew_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_historica_publicada', 'fuente': 'BOEING_LCG2014', 'pagina_pdf': 3, 'pagina_impresa': '3', 'unidad': 'kg', 'metodo': 'lb publicados; kg convertidos por0.45359237', 'nota': 'Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual.'}"
+    },
+    {
+      "id": "b787_8.fuente.mlw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 18, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b787_8.fuente.mzfw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 18, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b787_8.fuente.combustible_util_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 18, 'pagina_impresa': '2-2', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b787_8.fuente.combustible_util_l",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 18, 'pagina_impresa': '2-2', 'unidad': 'L', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b787_8.fuente.envergadura_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 21, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b787_8.fuente.longitud_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 21, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b787_8.fuente.diametro_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING787_Q2025', 'pagina_pdf': 21, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b787_8.fuente.empuje_to_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GENX2026', 'pagina_pdf': 8, 'pagina_impresa': '8', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b787_8.fuente.empuje_mct_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GENX2026', 'pagina_pdf': 9, 'pagina_impresa': '9', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b787_8.crew_no_inventado",
+      "estado": "OK",
+      "evidencia": "OEW incluye cierto personal/equipos/suministros operativos. No se separa crew en kg. No sustraer crew inventado como dato conocido."
+    },
+    {
+      "id": "b787_8.S_auxiliar",
+      "estado": "OK",
+      "evidencia": "Superficie auxiliar separada de referencia primaria no disponible."
+    },
+    {
+      "id": "b787_8.sin_deck_ficticio",
+      "estado": "OK",
+      "evidencia": "Un rating estático no se transforma en un mapa certificado de vuelo."
+    },
+    {
+      "id": "b787_8.balance_lectura",
+      "estado": "OK",
+      "evidencia": "BRGW-ZFW = combustible cargado al soltar frenos, no consumo."
+    },
+    {
+      "id": "b787_8.payload_lectura",
+      "estado": "OK",
+      "evidencia": "Payload derivado del OEW de la misma fila, no de un peso vacío ajeno."
+    },
+    {
+      "id": "b787_8.lectura_dentro_capacidad",
+      "estado": "OK",
+      "evidencia": "Capacidad contrastada con incertidumbre orientativa de lectura."
+    },
+    {
+      "id": "b787_8.reservas_no_inventadas",
+      "estado": "OK",
+      "evidencia": "Typical mission rules no especifica reservas cuantitativas."
+    },
+    {
+      "id": "b787_8.pista_to",
+      "estado": "OK",
+      "evidencia": "3050–3200 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b787_8.pista_landing",
+      "estado": "OK",
+      "evidencia": "1600–1700 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b787_8.landing_a_mlw",
+      "estado": "OK",
+      "evidencia": "No se extrapola la curva landing a MTOW."
+    },
+    {
+      "id": "b787_8.mision_comparable_exacta",
+      "estado": "ADVERTENCIA",
+      "evidencia": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo"
+    },
+    {
+      "id": "b747_8i.masas",
+      "estado": "OK",
+      "evidencia": "OEW < MZFW/MLW <= MTOW; no afirma que MTOW admita full fuel + full payload."
+    },
+    {
+      "id": "b747_8i.fuente.mtow_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b747_8i.fuente.oew_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'kg', 'metodo': 'kg/lb publicados', 'nota': 'ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo.'}"
+    },
+    {
+      "id": "b747_8i.fuente.mlw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b747_8i.fuente.mzfw_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b747_8i.fuente.combustible_util_kg",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'kg', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b747_8i.fuente.combustible_util_l",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 14, 'pagina_impresa': '2-3', 'unidad': 'L', 'metodo': 'transcripción tabla/columna seleccionada'}"
+    },
+    {
+      "id": "b747_8i.fuente.envergadura_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 16, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b747_8i.fuente.longitud_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 16, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b747_8i.fuente.diametro_m",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_publicada', 'fuente': 'BOEING747_E2026', 'pagina_pdf': 16, 'pagina_impresa': '2-5', 'unidad': 'm', 'metodo': 'cota rotulada, no medida del dibujo'}"
+    },
+    {
+      "id": "b747_8i.fuente.empuje_to_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GENX2026', 'pagina_pdf': 9, 'pagina_impresa': '9', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b747_8i.fuente.empuje_mct_por_motor_n",
+      "estado": "OK",
+      "evidencia": "{'rol': 'referencia_rating_banco', 'fuente': 'EASA_GENX2026', 'pagina_pdf': 9, 'pagina_impresa': '9', 'unidad': 'N', 'metodo': 'kN×1000 o daN×10; por motor; no deck instalado'}"
+    },
+    {
+      "id": "b747_8i.crew_no_inventado",
+      "estado": "OK",
+      "evidencia": "OEW incluye cierto personal/equipos/suministros operativos. No se separa crew en kg. No sustraer crew inventado como dato conocido."
+    },
+    {
+      "id": "b747_8i.S_auxiliar",
+      "estado": "OK",
+      "evidencia": "Superficie auxiliar separada de referencia primaria no disponible."
+    },
+    {
+      "id": "b747_8i.sin_deck_ficticio",
+      "estado": "OK",
+      "evidencia": "Un rating estático no se transforma en un mapa certificado de vuelo."
+    },
+    {
+      "id": "b747_8i.balance_lectura",
+      "estado": "OK",
+      "evidencia": "BRGW-ZFW = combustible cargado al soltar frenos, no consumo."
+    },
+    {
+      "id": "b747_8i.payload_lectura",
+      "estado": "OK",
+      "evidencia": "Payload derivado del OEW de la misma fila, no de un peso vacío ajeno."
+    },
+    {
+      "id": "b747_8i.lectura_dentro_capacidad",
+      "estado": "OK",
+      "evidencia": "Capacidad contrastada con incertidumbre orientativa de lectura."
+    },
+    {
+      "id": "b747_8i.reservas_no_inventadas",
+      "estado": "OK",
+      "evidencia": "Typical mission rules no especifica reservas cuantitativas."
+    },
+    {
+      "id": "b747_8i.pista_to",
+      "estado": "OK",
+      "evidencia": "3050–3150 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b747_8i.pista_landing",
+      "estado": "OK",
+      "evidencia": "1930–2030 m; Lectura visual manual; intervalo orientativo"
+    },
+    {
+      "id": "b747_8i.landing_a_mlw",
+      "estado": "OK",
+      "evidencia": "No se extrapola la curva landing a MTOW."
+    },
+    {
+      "id": "b747_8i.mision_comparable_exacta",
+      "estado": "ADVERTENCIA",
+      "evidencia": "CONDICIONAL: reservas/perfil inicial no completamente especificados; no interpretar diferenciafuel como errorconsumo"
+    },
+    {
+      "id": "muestra_pequena",
+      "estado": "ADVERTENCIA",
+      "evidencia": "Dos familias de entrenamiento: no sustentan ajuste multiparamétrico ni una validación estadística general."
+    },
+    {
+      "id": "tsfc_modelos_exactos",
+      "estado": "OK",
+      "evidencia": "Sólo estos dos modelos solicitados aparecen en la tabla IX."
+    },
+    {
+      "id": "tsfc_ausencias_explicitas",
+      "estado": "OK",
+      "evidencia": "Un vecino de familia y un motor simulado no rellenan automáticamente la ausencia."
+    },
+    {
+      "id": "tsfc_unidad.CFM56-7B26",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.GE90-115B",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.GEnx-1B54",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.GEnx-1B58",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.GEnx-1B64",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.GEnx-1B70",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_unidad.Simulated Genx",
+      "estado": "OK",
+      "evidencia": "Conversión lb/(lbf h) a kg/(N s), con gravedad estándar y altitud/Mach separados."
+    },
+    {
+      "id": "tsfc_no_deck",
+      "estado": "ADVERTENCIA",
+      "evidencia": "La recopilación NASA no declara throttle, sangrados, instalación o degradación por fila; no certifica un mapa de vuelo."
+    }
+  ]
+}

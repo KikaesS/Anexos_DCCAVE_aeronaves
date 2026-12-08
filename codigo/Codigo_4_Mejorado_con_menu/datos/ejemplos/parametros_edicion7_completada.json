@@ -1,0 +1,17 @@
+{
+  "activo": true,
+  "edicion": "edicion_7",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "estrategia_aerodinamica": "raymer_first_order",
+  "entradas": {"mach_max": 0.90, "kvs": 1.0},
+  "nota": "Edición7 para las correlaciones disponibles. Polar, AR, W/S, longitud y consumo son datos manuales del caso Zara; no se atribuyen a tablas7 ni se rellenan con tablas6. CD0 y LDmax determinan algebraicamente e y k.",
+  "parametros": {
+    "aerodinamica.ar": {"modo": "manual", "valor": 8.44505415162455},
+    "aerodinamica.cd0": {"modo": "manual", "valor": 0.0144},
+    "aerodinamica.ld_max": {"modo": "manual", "valor": 18.487018108802232},
+    "seleccion.ws_objetivo_n_m2": {"modo": "manual", "valor": 6717.55525},
+    "geometria.longitud_fuselaje_m": {"modo": "manual", "valor": 74.22},
+    "propulsion.tsfc_crucero_h_inv": {"modo": "manual", "valor": 0.570}
+  }
+}

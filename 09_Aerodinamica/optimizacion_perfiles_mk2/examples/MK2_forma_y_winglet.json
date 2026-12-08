@@ -1,0 +1,58 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 11278,
+  "scan_mode": "pilot",
+  "pilot_limit": 2,
+  "profile_names": "sc20610, sc20410",
+  "comparison_mode": "target",
+  "cl_targets": {
+    "root": 0.9,
+    "kink": 0.7,
+    "tip": 0.3
+  },
+  "alpha_halfwidth_deg": 3,
+  "alpha_points": 13,
+  "timeout_seconds": 1200,
+  "weights": {
+    "cd_at_target": 80,
+    "valid_fraction": 20
+  },
+  "combination": {
+    "enabled": true,
+    "top_n": 2,
+    "max_evaluations": 4,
+    "cl_tolerance": 0.02
+  },
+  "shape_optimization": {
+    "enabled": true,
+    "max_evaluations": 7,
+    "parameters": {
+      "airfoil_thickness_scale": [
+        0.95,
+        1.05
+      ],
+      "airfoil_camber_scale": [
+        0.95,
+        1.05
+      ]
+    }
+  },
+  "winglet_optimization": {
+    "enabled": true,
+    "max_evaluations": 6,
+    "parameters": {
+      "cant_deg": [
+        0,
+        15
+      ],
+      "toe_out_deg": [
+        -1,
+        1
+      ]
+    },
+    "cl_tolerance": 0.02
+  },
+  "_note": "Búsquedas acotadas y propuestas experimentales. La morfología de ALAS actúa en raíz/quiebro y mezcla hacia la punta de catálogo; no ofrece deformación continua independiente de la punta. El winglet se compara con el ala principal fija y puede cambiar la envergadura total. No hay comprobación estructural automática."
+}

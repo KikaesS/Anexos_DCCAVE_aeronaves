@@ -1,0 +1,469 @@
+[
+  {
+    "id": "empty_simple",
+    "tipo": "potencial_publicada",
+    "formula": "a * W0**C * Kvs",
+    "tabla_csv": "tabla_3_1.csv",
+    "salida": "We/W0",
+    "fuente_id": "capturas_7",
+    "pagina_pdf": 1,
+    "pagina_impresa": "33",
+    "parametros": [
+      "W0",
+      "a",
+      "C",
+      "Kvs"
+    ],
+    "dominio": "W0>0; Kvs según flecha; límites de masa por familia no publicados en captura",
+    "edicion": 7,
+    "origen": "tabla_capturada",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "empty_refined_jet",
+    "tipo": "potencial_publicada",
+    "formula": "a * W0**C1 * AR**C2 * TW**C3 * WS**C4 * Mmax**C5 * Kvs",
+    "tabla_csv": "tabla_6_1.csv",
+    "salida": "We/W0",
+    "fuente_id": "capturas_7",
+    "pagina_pdf": 3,
+    "pagina_impresa": "154",
+    "parametros": [
+      "W0_lb",
+      "AR",
+      "TW",
+      "WS_psf",
+      "Mmax",
+      "Kvs"
+    ],
+    "dominio": "Variables positivas; FPS; Mmax no Mach de crucero",
+    "edicion": 7,
+    "origen": "tabla_capturada",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "empty_refined_prop",
+    "tipo": "potencial_publicada",
+    "formula": "a * W0**C1 * AR**C2 * PW**C3 * WS**C4 * Vmax**C5",
+    "tabla_csv": "tabla_6_2.csv",
+    "salida": "We/W0",
+    "fuente_id": "capturas_7",
+    "pagina_pdf": 3,
+    "pagina_impresa": "155",
+    "parametros": [
+      "W0_lb",
+      "AR",
+      "PW_hp_per_lb",
+      "WS_psf",
+      "Vmax_kt"
+    ],
+    "dominio": "Variables positivas cuando su exponente no sea cero; FPS; sin Kvs en expresión impresa",
+    "edicion": 7,
+    "origen": "tabla_capturada",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "length_power_mach",
+    "tipo": "potencial_publicada",
+    "formula": "a * W0**C1 * M**C2",
+    "tabla_csv": "tabla_6_3.csv",
+    "salida": "L",
+    "fuente_id": "capturas_7",
+    "pagina_pdf": 4,
+    "pagina_impresa": "163",
+    "parametros": [
+      "W0",
+      "M"
+    ],
+    "dominio": "FPS lb/ft o MKS kg/m; captura denomina M sin subíndice; jet_transport C2=0. Homebuilt-Composite tiene anomalía publicada, pendiente verificación",
+    "edicion": 7,
+    "origen": "tabla_capturada",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "thrust_weight_mach",
+    "tipo": "potencial_publicada",
+    "formula": "a * Mmax**C",
+    "tabla_csv": "tabla_5_3.csv",
+    "salida": "T/W0",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 12,
+    "pagina_impresa": "9",
+    "parametros": [
+      "Mmax"
+    ],
+    "dominio": "Mmax>0; tendencia estadística no sustituye curvas de restricciones ni comprobación OEI",
+    "edicion": 7,
+    "origen": "tabla_capturada",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "oswald_low_sweep",
+    "tipo": "formula",
+    "formula": "1.78 * (1 - 0.045 * AR**0.68) - 0.64",
+    "salida": "e",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 11,
+    "pagina_impresa": "8",
+    "ecuacion_apunte": "21",
+    "parametros": [
+      "AR"
+    ],
+    "dominio": "AR>0; flecha del borde de ataque <=30 grados según criterio del apunte; si e queda fuera de (0,1], avisar sin recortar",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "ld_max_wetted",
+    "tipo": "formula",
+    "formula": "KLD * sqrt(AR / Swet_S)",
+    "salida": "L/Dmax",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 8,
+    "pagina_impresa": "5",
+    "ecuacion_apunte": "12",
+    "parametros": [
+      "KLD",
+      "AR",
+      "Swet_S"
+    ],
+    "dominio": "Parámetros positivos; KLD=15.5 y Swet/S=6 son valores citados/elegidos, no tablas completas",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "cd0_equivalent_friction",
+    "tipo": "formula",
+    "formula": "Cfe * Swet_S",
+    "salida": "CD0",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 8,
+    "pagina_impresa": "5",
+    "parametros": [
+      "Cfe",
+      "Swet_S"
+    ],
+    "dominio": "Cfe y Swet/S positivos; tabla 12.3 completa de edición 7 no disponible",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "k_induced",
+    "tipo": "formula",
+    "formula": "1 / (pi * AR * e)",
+    "salida": "k",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 11,
+    "pagina_impresa": "8",
+    "ecuacion_apunte": "20",
+    "parametros": [
+      "AR",
+      "e"
+    ],
+    "dominio": "AR>0 y 0<e<=1",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "cl_opt_jet_range",
+    "tipo": "formula",
+    "formula": "sqrt(CD0 / (3*k))",
+    "salida": "CLopt",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 11,
+    "pagina_impresa": "8",
+    "ecuacion_apunte": "20",
+    "parametros": [
+      "CD0",
+      "k"
+    ],
+    "dominio": "Polar parabólica; no condición universal para misión integrada",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "ld_parabolic_at_ws",
+    "tipo": "formula",
+    "formula": "1 / (q*CD0/WS + k*WS/q)",
+    "salida": "L/D",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 14,
+    "pagina_impresa": "11",
+    "parametros": [
+      "q",
+      "CD0",
+      "WS",
+      "k"
+    ],
+    "dominio": "q en Pa y WS en N/m²; no aplicar 0.866 de nuevo a L/D evaluado al CL real",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "ld_jet_range_from_max",
+    "tipo": "formula",
+    "formula": "sqrt(3)/2 * LDmax",
+    "salida": "L/Dcruise_rangeopt",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 8,
+    "pagina_impresa": "5",
+    "ecuacion_apunte": "14",
+    "parametros": [
+      "LDmax"
+    ],
+    "dominio": "Estimación ideal con polar parabólica; evitar doble factor 0.866 en polares evaluadas",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "breguet_jet_cruise",
+    "tipo": "formula",
+    "formula": "exp(-R*cT/(3600*V*LD))",
+    "salida": "Wfin/Win",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 7,
+    "pagina_impresa": "4",
+    "ecuacion_apunte": "6",
+    "parametros": [
+      "R_m",
+      "cT_h_inv",
+      "V_m_s",
+      "LD"
+    ],
+    "dominio": "TSFC por peso en 1/h; masa/peso consistente; vuelo nivelado ideal",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "breguet_jet_loiter",
+    "tipo": "formula",
+    "formula": "exp(-t*cT/(3600*LD))",
+    "salida": "Wfin/Win",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 8,
+    "pagina_impresa": "5",
+    "ecuacion_apunte": "9",
+    "parametros": [
+      "t_s",
+      "cT_h_inv",
+      "LD"
+    ],
+    "dominio": "Espera ideal; no usar TSFC en kg/(N s) directamente",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "fuel_fraction_first_order",
+    "tipo": "formula",
+    "formula": "1.06 * (1 - product(segment_fractions))",
+    "salida": "Wfuel/W0",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 8,
+    "pagina_impresa": "5",
+    "ecuacion_apunte": "11",
+    "parametros": [
+      "segment_fractions"
+    ],
+    "dominio": "Convención de primer orden; 6% no se suma automáticamente a misión con reserva/inutilizable ya explícitos",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "climb_acceleration_fraction",
+    "tipo": "formula",
+    "formula": "1.0065 - 0.0325 * Mfinal",
+    "salida": "Wfin/Win",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 14,
+    "pagina_impresa": "11",
+    "ecuacion_apunte": "31",
+    "parametros": [
+      "Mfinal"
+    ],
+    "dominio": "Resultado debe cumplir 0<fracción<=1; correlación simple sin trayectoria ni energía validadas",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "ws_stall",
+    "tipo": "formula",
+    "formula": "0.5 * rho * Vs**2 * CLmax",
+    "salida": "Wlanding/S_N_m2",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 10,
+    "pagina_impresa": "7",
+    "ecuacion_apunte": "19",
+    "parametros": [
+      "rho",
+      "Vs",
+      "CLmax"
+    ],
+    "dominio": "SI: resultado en N/m²; dividir por g para kg/m²; referenciar beta al despegue",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "mass_balance_fixed_payload",
+    "tipo": "formula",
+    "formula": "(crew + payload)/(1-fuel_fraction-empty_fraction)",
+    "salida": "W0",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 6,
+    "pagina_impresa": "3",
+    "ecuacion_apunte": "2",
+    "parametros": [
+      "crew",
+      "payload",
+      "fuel_fraction",
+      "empty_fraction"
+    ],
+    "dominio": "Denominador positivo; We excluye tripulación; iterar si depende de W0",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "wing_area",
+    "tipo": "formula",
+    "formula": "W0 / WS",
+    "salida": "S",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 11,
+    "pagina_impresa": "8",
+    "ecuacion_apunte": "23",
+    "parametros": [
+      "W0",
+      "WS"
+    ],
+    "dominio": "W0 en N con WS en N/m² o masa en kg con WS en kg/m²; no mezclar",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "wing_span",
+    "tipo": "formula",
+    "formula": "sqrt(AR*S)",
+    "salida": "b_m",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 12,
+    "pagina_impresa": "9",
+    "ecuacion_apunte": "24",
+    "parametros": [
+      "AR",
+      "S_m2"
+    ],
+    "dominio": "Ala equivalente",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "root_chord_trapezoid",
+    "tipo": "formula",
+    "formula": "2*S/(b*(1+taper))",
+    "salida": "cr_m",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 12,
+    "pagina_impresa": "9",
+    "ecuacion_apunte": "25",
+    "parametros": [
+      "S_m2",
+      "b_m",
+      "taper"
+    ],
+    "dominio": "Ala trapezoidal simple",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "mac_trapezoid",
+    "tipo": "formula",
+    "formula": "2/3*cr*(1+taper+taper**2)/(1+taper)",
+    "salida": "MAC_m",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 12,
+    "pagina_impresa": "9",
+    "ecuacion_apunte": "26",
+    "parametros": [
+      "cr_m",
+      "taper"
+    ],
+    "dominio": "Ala trapezoidal simple",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "horizontal_tail_volume",
+    "tipo": "formula",
+    "formula": "VH*MAC*S/lH",
+    "salida": "SH_m2",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 18,
+    "pagina_impresa": "15",
+    "ecuacion_apunte": "38",
+    "parametros": [
+      "VH",
+      "MAC",
+      "S",
+      "lH"
+    ],
+    "dominio": "Volumen prescrito; tabla 6.4 completa de edición 7 no disponible; no verifica autoridad de mando",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "vertical_tail_volume",
+    "tipo": "formula",
+    "formula": "VV*b*S/lV",
+    "salida": "SV_m2",
+    "fuente_id": "apunte_7_v4",
+    "pagina_pdf": 18,
+    "pagina_impresa": "15",
+    "ecuacion_apunte": "40",
+    "parametros": [
+      "VV",
+      "b",
+      "S",
+      "lV"
+    ],
+    "dominio": "Volumen prescrito; tabla 6.4 completa de edición 7 no disponible; no verifica OEI",
+    "edicion": 7,
+    "origen": "formula_apunte",
+    "activar_automaticamente": false
+  },
+  {
+    "id": "selected_engine_takeoff_weight",
+    "tipo": "formula",
+    "formula": "N*T_per_engine/TW_required",
+    "salida": "W0_force",
+    "fuente_id": "capturas_7",
+    "pagina_pdf": 4,
+    "pagina_impresa": "162",
+    "ecuacion_libro": "6.25",
+    "parametros": [
+      "N",
+      "T_per_engine",
+      "TW_required"
+    ],
+    "dominio": "Motor prefijado; W0 es fuerza si T está en N; capacidad de alcance se calcula después",
+    "edicion": 7,
+    "origen": "formula_capturada",
+    "activar_automaticamente": false
+  }
+]

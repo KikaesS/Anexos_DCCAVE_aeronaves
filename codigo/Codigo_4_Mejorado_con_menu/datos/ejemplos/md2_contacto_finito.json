@@ -1,0 +1,11 @@
+{
+  "zara": {
+    "md2": {
+      "duracion_h": 72.0,
+      "intervalo_contactos_h": 12.0,
+      "duracion_contacto_s": 1800.0,
+      "eficiencia_transferencia": 0.95,
+      "nota": "Hipótesis de30min de contacto; al no dar caudal se calcula el mínimo requerido. Añada caudal_cisterna_kg_s para comprobar capacidad real declarada."
+    }
+  }
+}

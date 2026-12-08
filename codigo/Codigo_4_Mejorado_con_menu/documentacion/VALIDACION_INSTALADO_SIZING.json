@@ -1,0 +1,151 @@
+{
+  "version": "Codigo_4_Mejorado_con_menu_1.1",
+  "archivos_entrega_verificados": 122,
+  "casos_menu_instalado": [
+    {
+      "caso": "pdf2_raymer_v4_initial",
+      "ejecucion": "20261020_212633_260a23049e",
+      "estado": "completado",
+      "m0_kg": 72824.41847188519,
+      "comprobaciones": {
+        "filas": [
+          {
+            "nombre": "Balance de masas",
+            "cumple": true,
+            "detalle": {
+              "residuo_kg": -5.420450179371983e-05,
+              "tolerancia_kg": 7.282441847188519e-05,
+              "balance_cumple": true,
+              "fracciones_admisibles": true
+            }
+          },
+          {
+            "nombre": "balance de masas",
+            "cumple": true
+          },
+          {
+            "nombre": "capacidad de combustible conceptual",
+            "cumple": true,
+            "valor_kg": 16999.957762641516,
+            "limite_kg": 17530.92441550279
+          },
+          {
+            "nombre": "aterrizaje pista y aproximación",
+            "cumple": true,
+            "valor_kg_m2": 600.0,
+            "limite_kg_m2": 655.9319819808121
+          },
+          {
+            "nombre": "empuje en restricciones evaluadas",
+            "cumple": true,
+            "valor_tw": 0.3,
+            "limite_tw": 0.2731942714819427
+          },
+          {
+            "nombre": "dominio de crucero requerido",
+            "cumple": true
+          },
+          {
+            "nombre": "punto automático disponible para la masa cerrada",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura máxima",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura mínima de la configuración",
+            "cumple": true
+          },
+          {
+            "nombre": "ancho geométrico de cabina",
+            "cumple": true
+          },
+          {
+            "nombre": "longitud geométrica LOPA",
+            "cumple": true
+          }
+        ],
+        "factible_comprobaciones_implementadas": true,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      },
+      "coincide_programa_principal": true,
+      "graficas_png": 3
+    },
+    {
+      "caso": "pdf1_v4b_motor_fijo",
+      "ejecucion": "20261020_212643_af8bc357dc",
+      "estado": "completado",
+      "m0_kg": 72189.87354342567,
+      "comprobaciones": {
+        "filas": [
+          {
+            "nombre": "Balance de masas",
+            "cumple": true,
+            "detalle": {
+              "residuo_kg": -5.4633303079754114e-05,
+              "tolerancia_kg": 7.218987354342567e-05,
+              "balance_cumple": true,
+              "fracciones_admisibles": true
+            }
+          },
+          {
+            "nombre": "balance de masas",
+            "cumple": true
+          },
+          {
+            "nombre": "capacidad de combustible conceptual",
+            "cumple": false,
+            "valor_kg": 16499.665500955387,
+            "limite_kg": 16495.22706835372
+          },
+          {
+            "nombre": "aterrizaje pista y aproximación",
+            "cumple": true,
+            "valor_kg_m2": 627.1999999999999,
+            "limite_kg_m2": 627.1999999999999
+          },
+          {
+            "nombre": "empuje en restricciones evaluadas",
+            "cumple": true,
+            "valor_tw": 0.33901138636499323,
+            "limite_tw": 0.2855790784557907
+          },
+          {
+            "nombre": "dominio de crucero requerido",
+            "cumple": true
+          },
+          {
+            "nombre": "punto automático disponible para la masa cerrada",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura máxima",
+            "cumple": true
+          },
+          {
+            "nombre": "envergadura mínima de la configuración",
+            "cumple": true
+          },
+          {
+            "nombre": "ancho geométrico de cabina",
+            "cumple": true
+          },
+          {
+            "nombre": "longitud geométrica LOPA",
+            "cumple": true
+          }
+        ],
+        "factible_comprobaciones_implementadas": false,
+        "convergido": true,
+        "certificacion": false,
+        "nota": "Terminar el cálculo y cerrar el balance no demuestran la factibilidad completa ni certifican la aeronave."
+      },
+      "coincide_programa_principal": true,
+      "graficas_png": 3
+    }
+  ],
+  "nota": "Verificación del gestor que usa el menú y su main.py, sin sobrescribir proyectos existentes. Las gráficas se inspeccionaron como archivos; no se pudo observar una pestaña antigua de error del navegador por su política de URL."
+}

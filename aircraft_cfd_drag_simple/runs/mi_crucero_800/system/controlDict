@@ -1,0 +1,128 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version         2;
+    format          ascii;
+    class           dictionary;
+    object          controlDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+application     rhoSimpleFoam;
+
+startFrom       startTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         800;
+
+deltaT          1;
+
+writeControl    timeStep;
+
+writeInterval   800;
+
+purgeWrite      2;
+
+writeFormat     binary;
+
+writePrecision  10;
+
+runTimeModifiable true;
+
+functions
+{
+    coefficients
+    {
+        type            forceCoeffs;
+        libs            ( "libforces.so" );
+        patches         ( aircraft );
+        pRef            23842.3;
+        CofR            ( 35.41 0 4.66 );
+        writeControl    timeStep;
+        writeInterval   1;
+        rhoInf          0.379597;
+        magUInf         252.055;
+        liftDir         ( -0.0348995 0 0.999391 );
+        dragDir         ( 0.999391 0 0.0348995 );
+        pitchAxis       ( 0 1 0 );
+        lRef            10.31;
+        Aref            286.6;
+    }
+    loads
+    {
+        type            forces;
+        libs            ( "libforces.so" );
+        patches         ( aircraft );
+        pRef            23842.3;
+        CofR            ( 35.41 0 4.66 );
+        writeControl    timeStep;
+        writeInterval   1;
+    }
+    farfieldMassFlux
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        regionType      patch;
+        name            farfield;
+        operation       sum;
+        fields          ( phi );
+    }
+    inletMassFlux
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        regionType      patch;
+        name            inlet;
+        operation       sum;
+        fields          ( phi );
+    }
+    outletMassFlux
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        regionType      patch;
+        name            outlet;
+        operation       sum;
+        fields          ( phi );
+    }
+    Mach
+    {
+        type            MachNo;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    writeTime;
+    }
+    yPlus
+    {
+        type            yPlus;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    writeTime;
+    }
+    wallShearStress
+    {
+        type            wallShearStress;
+        libs            ( "libfieldFunctionObjects.so" );
+        patches         ( aircraft );
+        writeControl    writeTime;
+    }
+}
+
+
+// ************************************************************************* //

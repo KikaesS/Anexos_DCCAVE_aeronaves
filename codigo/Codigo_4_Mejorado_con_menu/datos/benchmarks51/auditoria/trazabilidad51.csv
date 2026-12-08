@@ -1,0 +1,66 @@
+﻿aeronave;parametro;valor;rol;fuente;pagina_pdf;pagina_impresa;unidad;metodo;nota
+b737_800;mtow_kg;79015;referencia_publicada;BOEING737NG_C2025;25;2-4;kg;transcripción tabla/columna seleccionada;
+b737_800;mtow_lb;174200;referencia_publicada;BOEING737NG_C2025;25;2-4;lb;transcripción tabla/columna seleccionada;
+b737_800;mlw_kg;66360;referencia_publicada;BOEING737NG_C2025;25;2-4;kg;transcripción tabla/columna seleccionada;
+b737_800;mzfw_kg;62731;referencia_publicada;BOEING737NG_C2025;25;2-4;kg;transcripción tabla/columna seleccionada;
+b737_800;combustible_util_kg;20897;referencia_publicada;BOEING737NG_C2025;25;2-4;kg;transcripción tabla/columna seleccionada;
+b737_800;combustible_util_l;26024;referencia_publicada;BOEING737NG_C2025;25;2-4;L;transcripción tabla/columna seleccionada;
+b737_800;envergadura_m;34.32;referencia_publicada;BOEING737NG_C2025;34;2-13;m;cota rotulada, no medida del dibujo;
+b737_800;longitud_m;39.47;referencia_publicada;BOEING737NG_C2025;34;2-13;m;cota rotulada, no medida del dibujo;
+b737_800;diametro_m;3.76;referencia_publicada;BOEING737NG_C2025;34;2-13;m;cota rotulada, no medida del dibujo;
+b737_800;oew_kg;41412;referencia_publicada;BOEING737NG_C2025;25;2-4;kg;kg/lb publicados;"ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado."
+b737_800;oew_lb;91300;referencia_publicada;BOEING737NG_C2025;25;2-4;lb;kg/lb publicados;"ACAP2025 baseline mixed class160 plazas; OEW incluye personal/servicios, crew exacto no cuantificado."
+b737_800;superficie_alar_m2;NO_DISPONIBLE;no_disponible;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;No localizada en fuentes primarias inspeccionadas.
+b737_800;superficie_auxiliar_m2;124.6;hipotesis_entrada;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción.
+b737_800;empuje_to_por_motor_n;116990;referencia_rating_banco;EASA_CFM7B2023;15;15;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b737_800;empuje_mct_por_motor_n;115210;referencia_rating_banco;EASA_CFM7B2023;15;15;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b737_800;mach_crucero;NO_DISPONIBLE;no_disponible;BOEING737NG_C2025;65;3-5;1;;LRC es variable, no un Mach fijo.
+b737_800;mach_auxiliar_ensayo;0.78;hipotesis_entrada;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;1;;"0.78 elegido para sensibilidad; no reproduce programa LRC."
+b777_300er;mtow_kg;351534;referencia_publicada;BOEING777_G2024;16;2-2;kg;transcripción tabla/columna seleccionada;
+b777_300er;mtow_lb;775000;referencia_publicada;BOEING777_G2024;16;2-2;lb;transcripción tabla/columna seleccionada;
+b777_300er;mlw_kg;251290;referencia_publicada;BOEING777_G2024;16;2-2;kg;transcripción tabla/columna seleccionada;
+b777_300er;mzfw_kg;237682;referencia_publicada;BOEING777_G2024;16;2-2;kg;transcripción tabla/columna seleccionada;
+b777_300er;combustible_util_kg;145570;referencia_publicada;BOEING777_G2024;16;2-2;kg;transcripción tabla/columna seleccionada;
+b777_300er;combustible_util_l;181283;referencia_publicada;BOEING777_G2024;16;2-2;L;transcripción tabla/columna seleccionada;
+b777_300er;envergadura_m;64.8;referencia_publicada;BOEING777_G2024;18;2-4;m;cota rotulada, no medida del dibujo;
+b777_300er;longitud_m;73.86;referencia_publicada;BOEING777_G2024;18;2-4;m;cota rotulada, no medida del dibujo;
+b777_300er;diametro_m;6.2;referencia_publicada;BOEING777_G2024;18;2-4;m;cota rotulada, no medida del dibujo;
+b777_300er;oew_kg;167829.17690000002;referencia_historica_publicada;BOEING_LCG2014;3;3;kg;"lb publicados; kg convertidos por0.45359237";"Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo."
+b777_300er;oew_lb;370000;referencia_historica_publicada;BOEING_LCG2014;3;3;lb;"lb publicados; kg convertidos por0.45359237";"Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,370000lb. Referencia histórica de planificación; no confirma cabina2024 ni crew cuantitativo."
+b777_300er;superficie_alar_m2;NO_DISPONIBLE;no_disponible;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;No localizada en fuentes primarias inspeccionadas.
+b777_300er;superficie_auxiliar_m2;436.8;hipotesis_entrada;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción.
+b777_300er;empuje_to_por_motor_n;513950;referencia_rating_banco;EASA_GE902023;9;9;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b777_300er;empuje_mct_por_motor_n;489300;referencia_rating_banco;EASA_GE902023;9;9;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b777_300er;mach_crucero;0.84;condicion_publicada_curva;BOEING777_G2024;44;3-3;1;;Condición de curva payload/range.
+b787_8;mtow_kg;227930;referencia_publicada;BOEING787_Q2025;18;2-2;kg;transcripción tabla/columna seleccionada;
+b787_8;mtow_lb;502500;referencia_publicada;BOEING787_Q2025;18;2-2;lb;transcripción tabla/columna seleccionada;
+b787_8;mlw_kg;172365;referencia_publicada;BOEING787_Q2025;18;2-2;kg;transcripción tabla/columna seleccionada;
+b787_8;mzfw_kg;161025;referencia_publicada;BOEING787_Q2025;18;2-2;kg;transcripción tabla/columna seleccionada;
+b787_8;combustible_util_kg;101343;referencia_publicada;BOEING787_Q2025;18;2-2;kg;transcripción tabla/columna seleccionada;
+b787_8;combustible_util_l;126206;referencia_publicada;BOEING787_Q2025;18;2-2;L;transcripción tabla/columna seleccionada;
+b787_8;envergadura_m;60.12;referencia_publicada;BOEING787_Q2025;21;2-5;m;cota rotulada, no medida del dibujo;
+b787_8;longitud_m;56.72;referencia_publicada;BOEING787_Q2025;21;2-5;m;cota rotulada, no medida del dibujo;
+b787_8;diametro_m;5.77;referencia_publicada;BOEING787_Q2025;21;2-5;m;cota rotulada, no medida del dibujo;
+b787_8;oew_kg;117752.57925200001;referencia_historica_publicada;BOEING_LCG2014;3;3;kg;"lb publicados; kg convertidos por0.45359237";"Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual."
+b787_8;oew_lb;259600;referencia_historica_publicada;BOEING_LCG2014;3;3;lb;"lb publicados; kg convertidos por0.45359237";"Boeing FAQ LCG/LCN10feb2014,tabla2 PDF3,259600lb; valor histórico, no sustituir por120000kg sin fuente ni mezclar cabina actual."
+b787_8;superficie_alar_m2;NO_DISPONIBLE;no_disponible;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;No localizada en fuentes primarias inspeccionadas.
+b787_8;superficie_auxiliar_m2;377.0;hipotesis_entrada;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción.
+b787_8;empuje_to_por_motor_n;308700;referencia_rating_banco;EASA_GENX2026;8;8;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b787_8;empuje_mct_por_motor_n;273600;referencia_rating_banco;EASA_GENX2026;9;9;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b787_8;mach_crucero;0.85;condicion_publicada_curva;BOEING787_Q2025;37;3-2;1;;Condición de curva payload/range.
+b747_8i;mtow_kg;447695;referencia_publicada;BOEING747_E2026;14;2-3;kg;transcripción tabla/columna seleccionada;
+b747_8i;mtow_lb;987000;referencia_publicada;BOEING747_E2026;14;2-3;lb;transcripción tabla/columna seleccionada;
+b747_8i;mlw_kg;312071;referencia_publicada;BOEING747_E2026;14;2-3;kg;transcripción tabla/columna seleccionada;
+b747_8i;mzfw_kg;295288;referencia_publicada;BOEING747_E2026;14;2-3;kg;transcripción tabla/columna seleccionada;
+b747_8i;combustible_util_kg;191603;referencia_publicada;BOEING747_E2026;14;2-3;kg;transcripción tabla/columna seleccionada;
+b747_8i;combustible_util_l;238609;referencia_publicada;BOEING747_E2026;14;2-3;L;transcripción tabla/columna seleccionada;
+b747_8i;envergadura_m;68.4;referencia_publicada;BOEING747_E2026;16;2-5;m;cota rotulada, no medida del dibujo;
+b747_8i;longitud_m;76.25;referencia_publicada;BOEING747_E2026;16;2-5;m;cota rotulada, no medida del dibujo;
+b747_8i;diametro_m;6.5;referencia_publicada;BOEING747_E2026;16;2-5;m;cota rotulada, no medida del dibujo;
+b747_8i;oew_kg;220128;referencia_publicada;BOEING747_E2026;14;2-3;kg;kg/lb publicados;"ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+b747_8i;oew_lb;485300;referencia_publicada;BOEING747_E2026;14;2-3;lb;kg/lb publicados;"ACAP2026 PDF14/2-3 pesoestimado configuraciónestándar, no pesoreal por matrícula. Datos747 reutilizados del manifiesto existente; páginaspista pendiente cotejo en este catálogo."
+b747_8i;superficie_alar_m2;NO_DISPONIBLE;no_disponible;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;No localizada en fuentes primarias inspeccionadas.
+b747_8i;superficie_auxiliar_m2;554.0;hipotesis_entrada;NO_DISPONIBLE;NO_DISPONIBLE;NO_DISPONIBLE;m2;;Hipótesis de entrada de ensayo, sin fuente primaria verificada. No objetivo independiente ni predicción.
+b747_8i;empuje_to_por_motor_n;299800;referencia_rating_banco;EASA_GENX2026;9;9;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b747_8i;empuje_mct_por_motor_n;260200;referencia_rating_banco;EASA_GENX2026;9;9;N;"kN×1000 o daN×10; por motor; no deck instalado";
+b747_8i;mach_crucero;0.855;condicion_publicada_curva;BOEING747_E2026;35;3-3;1;;Condición de curva payload/range.

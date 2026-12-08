@@ -1,0 +1,18 @@
+OPTIMIZADOR DE PERFILES MK2 - PAQUETE PARA COMPARTIR
+Windows x64 | Rust 0.2.0 | Entrega: 29 de octubre de 2026
+
+1. Extrae TODO el ZIP en una carpeta con permiso de escritura.
+2. Lee INSTRUCCIONES.txt. Necesitas tu propio ALAS y MSES instalado y autorizado.
+3. Ejecuta Configurar.bat e indica las rutas de tu ALAS.exe y carpeta MSES.
+4. Ejecuta Comprobar.bat. Comprueba dependencias y seleccion, sin simular.
+5. Ejecuta Iniciar.bat y revisa las condiciones antes del piloto de 3 perfiles.
+
+No necesitas Rust ni Python para utilizar el ejecutable incluido.
+Este ZIP no incluye ALAS, MSES, licencias de terceros ni resultados personales.
+No comienza automaticamente un analisis de todo el catalogo.
+
+MEJORAS_RENDIMIENTO.txt explica como reducir tiempos y que cambios quedan
+pendientes de implementar. Las propuestas NO estan incorporadas por empaquetar.
+
+El codigo fuente Rust y Cargo.lock se incluyen para revisar y recompilar.
+No se han cambiado el motor ni los resultados de la version MK2 validada.

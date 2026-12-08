@@ -1,0 +1,211 @@
+{
+  "name": "Ejemplo de centrado por componentes (ficticio)",
+  "model": "geometry",
+  "source": "Supuestos didácticos para un transporte de fuselaje ancho. No representan geometría, masas ni derivados certificados de Boeing. El benchmark está en 747_publicado.json.",
+  "aircraft": {
+    "S_m2": 505,
+    "b_m": 61,
+    "c_m": 8.25,
+    "LEMAC_m": 27
+  },
+  "geometry": {
+    "Sh_m2": 134,
+    "Sv_m2": 78,
+    "lh_m": 30.8,
+    "lv_m": 28.6,
+    "zv_m": 5.6,
+    "xac_v_MAC": 0.12,
+    "elev_chord": 0.32,
+    "elev_span_fraction": 0.85,
+    "rud_chord": 0.37,
+    "rud_span_fraction": 0.87,
+    "ail_chord": 0.3,
+    "ail_span": 0.24,
+    "ail_start": 0.65,
+    "wing_taper": 0.27,
+    "ih_deg": -1.6,
+    "yaw_gain_s": 0,
+    "kg_m2_h": 25,
+    "kg_m2_v": 31
+  },
+  "yaw_damper": {
+    "washout_s": 4,
+    "rudder_tau_s": 0.17
+  },
+  "loads": {
+    "estaciones": {
+      "components": [
+        {
+          "id": "célula y sistemas sin cola",
+          "m_kg": 150000,
+          "x_m": 28.95,
+          "z_m": 0,
+          "Ix": 15000000,
+          "Iy": 30000000,
+          "Iz": 43000000,
+          "Ixz": -1000000
+        },
+        {
+          "id": "semiala derecha con combustible",
+          "m_kg": 50000,
+          "x_m": 29.7,
+          "y_m": 12,
+          "z_m": 0
+        },
+        {
+          "id": "semiala izquierda con combustible",
+          "m_kg": 50000,
+          "x_m": 29.7,
+          "y_m": -12,
+          "z_m": 0
+        },
+        {
+          "id": "carga",
+          "m_kg": 25000,
+          "x_m": 24.5,
+          "z_m": 1.5
+        },
+        {
+          "id": "carga y depósito central",
+          "m_kg": 20000,
+          "x_m": 28,
+          "z_m": -1.5
+        }
+      ]
+    }
+  },
+  "targets": {
+    "sm_min": 0.035
+  },
+  "cases": [
+    {
+      "id": "Crucero por componentes",
+      "load_id": "estaciones",
+      "a_w": 5.16,
+      "a_h": 4.1,
+      "a_v": 3.05,
+      "eta_h": 0.92,
+      "eta_v": 0.95,
+      "deps_da": 0.39,
+      "xac_MAC": 0.12,
+      "CL0_w": 0.22,
+      "Cm0": -0.085,
+      "eps0_deg": 1.25,
+      "CD0": 0.022,
+      "k_w": 0.045,
+      "k_h": 0.1,
+      "k_de": 0.027,
+      "Cm_q_w": -3,
+      "lateral_wb": {
+        "CY_b": -0.23,
+        "Cl_b": -0.1,
+        "Cn_b": -0.05,
+        "Cl_p": -0.35,
+        "Cl_r": 0.13,
+        "Cn_p": -0.025,
+        "Cn_r": -0.055
+      },
+      "factor_e": 0.85,
+      "factor_r": 0.79,
+      "factor_a": 0.76,
+      "yaw_per_ail": -0.12,
+      "de_deg": [
+        -24,
+        22
+      ],
+      "da_deg": [
+        -24,
+        24
+      ],
+      "dr_deg": [
+        -25,
+        25
+      ],
+      "beta_max_deg": 7,
+      "CL_w": [
+        -0.25,
+        1.42
+      ],
+      "CL_h": [
+        -1.03,
+        1.04
+      ],
+      "alpha_deg": [
+        -5,
+        13
+      ],
+      "T_max_N": 320000,
+      "alt_m": 10670,
+      "Mach": 0.8,
+      "CL_M": 0.1,
+      "CD_M": 0.035,
+      "Cm_M": -0.075
+    }
+  ],
+  "uncertainty": [],
+  "sizing": {
+    "budget": 640,
+    "bounds": {
+      "Sh_m2": [
+        70,
+        160
+      ],
+      "Sv_m2": [
+        45,
+        114
+      ],
+      "lh_m": [
+        27.5,
+        34
+      ],
+      "lv_m": [
+        24,
+        31
+      ],
+      "elev_chord": [
+        0.18,
+        0.44
+      ],
+      "rud_chord": [
+        0.24,
+        0.5
+      ],
+      "ail_chord": [
+        0.16,
+        0.38
+      ],
+      "ail_span": [
+        0.12,
+        0.34
+      ],
+      "ih_deg": [
+        -4,
+        1.2
+      ],
+      "yaw_gain_s": [
+        0,
+        0.95
+      ]
+    },
+    "weights": {
+      "Sh_m2": 1,
+      "Sv_m2": 1,
+      "lh_m": 0.24,
+      "lv_m": 0.25,
+      "ail_chord": 0.2,
+      "ail_span": 0.2,
+      "yaw_gain_s": 0.1
+    }
+  },
+  "scissors": {
+    "cg_MAC": [
+      0.08,
+      0.49
+    ],
+    "Sh_m2": [
+      45,
+      195
+    ]
+  },
+  "responses": []
+}

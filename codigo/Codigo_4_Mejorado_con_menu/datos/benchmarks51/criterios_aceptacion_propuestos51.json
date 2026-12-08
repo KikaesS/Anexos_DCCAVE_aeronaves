@@ -1,0 +1,78 @@
+{
+  "version": "51.1",
+  "estado": "PROPUESTA_PREVIA_A_EVALUACION_NO_NORMA",
+  "fecha": "2026-10-17",
+  "objetivo": "Evitar confundir coincidencia de entradas, ajuste y reproducción independiente.",
+  "niveles": [
+    {
+      "id": "documental",
+      "aplicacion": "Fuentes, hashes, variante, unidades y roles; obligatorio antes de comparar."
+    },
+    {
+      "id": "subsistemas_fijados",
+      "aplicacion": "Geometría y MTOW fijados: OEW sin ancla, capacidades, demanda de empuje y pista. Los datos fijados no cuentan como aciertos."
+    },
+    {
+      "id": "mision_integral",
+      "aplicacion": "Sólo comparación cuantitativa fuerte cuando reservas, perfil, payload/OEW y deck específico sean comparables; en este catálogo es condicional."
+    }
+  ],
+  "criterios": [
+    {
+      "id": "oew_sin_ancla",
+      "metrica": "error relativo absoluto de OEW estimado sin anclar al publicado",
+      "umbral_propuesto_pct": 10,
+      "condicion": "Misma convención crew/equipamiento; OEW histórico implica resultado condicional, no peso actual exacto."
+    },
+    {
+      "id": "capacidad_combustible",
+      "metrica": "Volumen físico y masa con densidad explícita, comparados por separado",
+      "umbral_propuesto_pct": 10,
+      "condicion": "Igual número de depósitos utilizables; no ocultar masa extra en fuel inicial."
+    },
+    {
+      "id": "pista_to_landing",
+      "metrica": "Distancia a intervalo de lectura de referencia bajo iguales condiciones",
+      "umbral_propuesto_pct": 15,
+      "condicion": "SL/ISA/dry, masa correctaTO/MLW, flaps/cg/bleeds y rating comparables. No extrapolar landing aMTOW."
+    },
+    {
+      "id": "thrust_disponible",
+      "metrica": "Demanda de empuje y cumplimiento de restricciones con rating disponible correctamente aplicado",
+      "umbral_propuesto_pct": null,
+      "condicion": "No exigir que mínimo requerido=Treal de la aeronave: margen de diseño real no publicado. Exigir coherencia de TO/OEI/pista y no comparar banco con instalado sin hipótesis."
+    },
+    {
+      "id": "dimensionamiento_global",
+      "metrica": "ErroresMTOW,OEW,S yfuel de un dimensionamiento libre sin entrada fijada a objetivo",
+      "umbral_propuesto_pct": 10,
+      "condicion": "El caso debe cerrar los requisitos; superficie auxiliar sin referencia primaria no tiene aceptación fuerte."
+    },
+    {
+      "id": "mision_fuel",
+      "metrica": "Error de consumo de misión con reglas y deck equiparados",
+      "umbral_propuesto_pct": 10,
+      "condicion": "NO_EVALUABLE_EXACTO ahora: BRGW−ZFW es combustible cargado, no consumo. Presentar balance y déficit bajo reservas propias rotuladas."
+    },
+    {
+      "id": "conservacion",
+      "metrica": "Cierres aritméticos de masa y combustible",
+      "umbral_propuesto_kg": 0.1,
+      "condicion": "Es verificación numérica, no validación física."
+    },
+    {
+      "id": "refinamiento_temporal",
+      "metrica": "Variación consumo al reducir paso temporal a la mitad",
+      "umbral_propuesto_pct": 1,
+      "condicion": "Usar trayectoria/leyes idénticas; no corrige sesgo de TSFC/polar/idle."
+    }
+  ],
+  "reglas": [
+    "Umbrales propuestos para este estudio conceptual, no límites Boeing/FAA/EASA ni prueba de certificación.",
+    "Registrar todos los casos incluidos fracasos. No excluir familias por malos errores.",
+    "No calibrar con el holdout ni usarlo para escoger el mejor modelo y luego llamarlo ciego.",
+    "747 ya fue visto en desarrollo: holdout sólo respecto a calibración nueva5.1.",
+    "Con2familiastrain limitar parámetros y reportar leave-one-family-out; el error insample no valida.",
+    "Si falta equivalencia de condiciones, informarCONDICIONAL/NO_EVALUABLE y mostrar diferencia descriptiva, sin convertirla en un aprobado."
+  ]
+}

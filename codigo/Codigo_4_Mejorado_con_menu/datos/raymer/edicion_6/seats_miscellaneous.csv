@@ -1,0 +1,5 @@
+﻿id;source_id;aircraft_class;component;valor_lb;valor_kg;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_seats_misc_1;raymer_6_2018;transport;flight_deck_seat;60;27;lb or kg per item/person;"Approximate historical table, not VVIP fitted cabin; passenger mass is payload and seats are empty mass";571;601;Table15.3 (selected civil rows);tabla_publicada;True
+raymer6_seats_misc_2;raymer_6_2018;transport;passenger_seat;32;15;lb or kg per item/person;"Approximate historical table, not VVIP fitted cabin; passenger mass is payload and seats are empty mass";571;601;Table15.3 (selected civil rows);tabla_publicada;True
+raymer6_seats_misc_3;raymer_6_2018;transport;troop_seat;11;5;lb or kg per item/person;"Approximate historical table, not VVIP fitted cabin; passenger mass is payload and seats are empty mass";571;601;Table15.3 (selected civil rows);tabla_publicada;True
+raymer6_seats_misc_4;raymer_6_2018;transport;commercial_passenger_incl_carryon;190;86;lb or kg per item/person;"Approximate historical table, not VVIP fitted cabin; passenger mass is payload and seats are empty mass";571;601;Table15.3 (selected civil rows);tabla_publicada;True

@@ -1,0 +1,1 @@
+0.485 falta 0 kg, viaje nan kg | carga-alcance: []

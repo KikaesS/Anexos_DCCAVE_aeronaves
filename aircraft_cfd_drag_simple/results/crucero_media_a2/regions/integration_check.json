@@ -1,0 +1,8 @@
+{
+  "iteration": 300.0,
+  "difference_vs_openfoam_N": {
+    "pressure": -0.02517972548957914,
+    "viscous": -0.000499178895552177
+  },
+  "accepted": true
+}

@@ -1,0 +1,62 @@
+{
+ "zfw_alas_t": 204.7119158733611,
+ "casos": [
+  {
+   "zfw_t": 203.1,
+   "factor_resistencia": 1.0,
+   "margen_tramo1_t": 38.784487175066204,
+   "margen_tramos_2_6_t": 47.23130588952108,
+   "contacto_1_t": 92.47657855753621,
+   "contactos_2_5_t": 83.93511860117925,
+   "combustible_72h_t": 428.2170529622532,
+   "duracion_contacto_min": 23.097200568539716,
+   "aterrizaje_t": 250.33130588952108,
+   "exceso_mlw_t": 14.231305889521082,
+   "prolongacion_orbita_h": 2.4230013484672903,
+   "autonomia_sin_reabastecer_h": 18.6802844442972
+  },
+  {
+   "zfw_t": 204.7119158733611,
+   "factor_resistencia": 1.0,
+   "margen_tramo1_t": 37.17257130170509,
+   "margen_tramos_2_6_t": 45.61939001615997,
+   "contacto_1_t": 92.47657855753621,
+   "contactos_2_5_t": 83.93511860117925,
+   "combustible_72h_t": 428.2170529622532,
+   "duracion_contacto_min": 23.097200568539716,
+   "aterrizaje_t": 250.33130588952108,
+   "exceso_mlw_t": 14.231305889521082,
+   "prolongacion_orbita_h": 2.4230013484672903,
+   "autonomia_sin_reabastecer_h": 18.35782670763882
+  },
+  {
+   "zfw_t": 204.7119158733611,
+   "factor_resistencia": 1.05,
+   "margen_tramo1_t": 33.92682522826331,
+   "margen_tramos_2_6_t": 42.12120735240782,
+   "contacto_1_t": 95.62415389249583,
+   "contactos_2_5_t": 87.33334136748829,
+   "combustible_72h_t": 444.957519362449,
+   "duracion_contacto_min": 24.03232086285851,
+   "aterrizaje_t": 246.83312322576893,
+   "exceso_mlw_t": 10.733123225768935,
+   "prolongacion_orbita_h": 1.7583601078560718,
+   "autonomia_sin_reabastecer_h": 17.523391645964644
+  },
+  {
+   "zfw_t": 204.7119158733611,
+   "factor_resistencia": 1.1,
+   "margen_tramo1_t": 30.72432819317399,
+   "margen_tramos_2_6_t": 38.67156627557512,
+   "contacto_1_t": 98.73153088352339,
+   "contactos_2_5_t": 90.68628997841361,
+   "combustible_72h_t": 461.47669079717787,
+   "duracion_contacto_min": 24.954982650358033,
+   "aterrizaje_t": 243.38348214893622,
+   "exceso_mlw_t": 7.28348214893623,
+   "prolongacion_orbita_h": 1.1504004231832154,
+   "autonomia_sin_reabastecer_h": 16.759678436779645
+  }
+ ],
+ "caudal_t_min": 3.6339953126399998
+}

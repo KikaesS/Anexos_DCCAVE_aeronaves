@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Aeronaves · Estudio conceptual</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="Menú principal">
+    <a href="#caso" class="brand" aria-label="Inicio Aeronaves"><span class="brand-mark" aria-hidden="true">↗</span><span>AERONAVES<small>ESTUDIO CONCEPTUAL</small></span></a>
+    <p class="nav-label">ESPACIO DE TRABAJO</p>
+    <nav id="navigation">
+      <a href="#caso" data-page="caso"><span aria-hidden="true">01</span>Caso</a>
+      <a href="#parametros" data-page="parametros"><span aria-hidden="true">02</span>Parámetros</a>
+      <a href="#mision" data-page="mision"><span aria-hidden="true">03</span>Misión por tramos</a>
+      <a href="#solver" data-page="solver"><span aria-hidden="true">04</span>Solver y análisis</a>
+      <a href="#resultados" data-page="resultados"><span aria-hidden="true">05</span>Resultados</a>
+      <a href="#comparaciones" data-page="comparaciones"><span aria-hidden="true">06</span>Comparaciones</a>
+      <a href="#datos" data-page="datos"><span aria-hidden="true">07</span>Datos y ayuda</a>
+    </nav>
+    <div class="sidebar-footer"><span class="connection-dot" id="connection-dot"></span><span id="connection-label">Conectando al programa…</span><small>Trabajo local · archivos propios</small></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="project-heading"><span class="eyebrow">PROYECTO ACTUAL</span><strong id="project-title">Cargando caso…</strong><span id="dirty-state" class="saved-label">Sin cambios pendientes</span></div>
+      <div class="toolbar"><button class="button quiet" id="open-project">Abrir proyecto</button><button class="button" id="save-project">Guardar proyecto</button><button class="button primary" id="quick-run">Calcular <span aria-hidden="true">↗</span></button></div>
+    </header>
+    <div id="global-message" class="message" role="status" hidden></div>
+    <main id="content" tabindex="-1"><div class="loading"><span class="spinner"></span>Cargando el espacio de trabajo…</div></main>
+    <footer class="page-footer"><span>Aeronaves · Diseño conceptual académico</span><span>Unidades SI salvo indicación · Alcance en nmi</span></footer>
+  </div>
+</div>
+<input type="file" id="project-file" accept=".json,application/json" hidden>
+<input type="file" id="reference-file" accept=".json,.csv,.xlsx" hidden>
+<dialog id="editor-dialog"><div class="dialog-header"><div><span class="eyebrow">EDICIÓN</span><h2 id="dialog-title"></h2></div><button class="icon-button" id="dialog-close" aria-label="Cerrar">×</button></div><div id="dialog-body"></div><div class="dialog-footer"><button class="button" id="dialog-cancel">Cancelar</button><button class="button primary" id="dialog-apply">Aplicar cambios</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Activa JavaScript para utilizar el menú de cálculo.</noscript>
+</body>
+</html>

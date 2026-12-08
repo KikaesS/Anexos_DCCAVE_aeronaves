@@ -1,0 +1,76 @@
+CASO PRINCIPAL · MI_CRUCERO_800
+
+Configuración
+
+El caso usa el archivo B-747-8i_cfd_simple.stl, suministrado en la carpeta
+CFD y copiado en aircraft_cfd_drag_simple/geometries. La geometría representa
+la configuración limpia, con el tren omitido y las góndolas macizas. El cálculo representa flujo
+exterior sin propulsión activa. Se resolvió el semimodelo con simetría en y = 0.
+
+Las condiciones de vuelo son Mach 0,85, altitud ISA de 35.000 ft e incidencia
+de 2° respecto al eje del CAD. El área de referencia es 286,6 m² para el
+semimodelo y 573,2 m² para el avión equivalente. Al reflejar el semimodelo se
+duplican las fuerzas longitudinales y el momento de cabeceo, y los coeficientes
+se conservan al duplicar también el área. El CL de referencia para equilibrar
+350.000 kg es 0,49659 con esta normalización. El CL calculado queda un 7,7 %
+por encima de ese valor y corresponde a los 2° simulados.
+
+El cálculo se ejecutó con OpenFOAM Foundation 10, rhoSimpleFoam, modelo de
+turbulencia k-omega SST y tres procesos MPI. Se usó gas perfecto compresible,
+viscosidad de Sutherland y la opción de presión transonic no. Las dos pruebas
+previas con transonic yes sobre la malla gruesa mostraron inestabilidad.
+
+Resultados de la iteración 800
+
+  CL   0,53483              Sustentación equivalente     3.696,6 kN
+  CD   0,11279              Resistencia equivalente        779,6 kN
+  Cm  -0,12852              Momento equivalente          -9.158,3 kN·m
+  L/D  4,74
+
+La fuerza de presión aporta 725,4 kN de resistencia, aproximadamente el 93 %.
+La parte viscosa aporta 54,2 kN. Las contribuciones se integran sobre la
+superficie del cálculo y se expresan para el avión equivalente.
+
+Convergencia
+
+El control analiza las ventanas 601–700 y 701–800. Verifica la variación
+pico a pico de CL, CD y Cm en cada ventana, la diferencia entre sus medias,
+el balance de masa y la actividad del limitador.
+
+  Magnitud             601–700        701–800        Límite
+  Rango de CL          0,00023609     0,00014909     0,005
+  Rango de CD          0,00003639     0,00003682     0,00050
+  Rango de Cm          0,00013099     0,00009386     0,002
+  Desequilibrio máx.   8,83 × 10⁻¹⁰    1,04 × 10⁻⁹    10⁻⁵
+  Pasos con limitador  0              0
+
+La deriva de CD entre las medias de ambas ventanas fue 0,00000247. El archivo
+acceptance.json registra iteratively_converged = true y extended_mesh_ok = false.
+
+Calidad de malla y alcance
+
+La malla media tiene 604.506 celdas, no ortogonalidad máxima de 64,96° y
+asimetría máxima de 3,42. Pasó checkMesh estándar. El chequeo ampliado detectó
+38.186 celdas cóncavas y 17 caras con pesos de interpolación inferiores a
+0,05. El registro de snappyHexMesh señaló además una cara ilegal al acabar
+el mallado. En el postproceso de la corrida de 800 pasos, OpenFOAM registró
+un y+ medio de pared de 3.344, por encima del rango objetivo 30–100.
+
+Al Mach y sustentación de este caso, usando la misma área de referencia
+y las variantes con corrección de onda, las polares dan CD = 0,05674
+para Sun/TU Delft y CD = 0,03421 para OpenAP B748. El CFD da 1,99 y 3,30 veces
+esos valores, respectivamente. El CSV conserva las hipótesis de normalización
+y también las variantes de polar limpia. Las polares son estimaciones
+empíricas y las góndolas macizas del CAD alteran la resistencia instalada.
+En la memoria, describe el CD como el resultado convergido del modelo
+simplificado, con alcance de diagnóstico para el arrastre del avión real.
+
+Archivos de respaldo en aircraft_cfd_drag_simple
+
+  results/mi_crucero_800/summary.json       Resultados y fuerzas.
+  results/mi_crucero_800/acceptance.json    Control de convergencia.
+  results/mi_crucero_800/comparisons.csv     Comparación con las polares.
+  results/mi_crucero_800/history.svg         Evolución de los coeficientes.
+  results/mi_crucero_800/residuals.csv       Residuales del solver.
+  runs/mi_crucero_800/logs/                 Verificaciones y registros.
+  runs/mi_crucero_800/800/                  Campos finales.

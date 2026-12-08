@@ -1,0 +1,411 @@
+{
+  "schema_version": "51.1",
+  "fecha_consulta": "2026-10-17",
+  "fuentes": [
+    {
+      "id": "BOEING737NG_C2025",
+      "archivo": "Boeing_737NG_ACAP_Rev_C_2025.pdf",
+      "editor": "Boeing",
+      "titulo": "D6-58325-7 Next-Generation737 ACAP",
+      "revision": "C",
+      "fecha_documento": "2025-10",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+      "sha256": "22b1746201262dc34bb3ea46ae710b8802aff5c7df45ee73106f6f5ce9eb65bf",
+      "tamano_bytes": 20031940,
+      "numero_paginas": 342,
+      "paginas": [
+        {
+          "pdf": 22,
+          "impresa": "2-1",
+          "uso": "Definiciones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 25,
+          "impresa": "2-4",
+          "uso": "Masas/OEW/fuel737-800 tercera columna",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 34,
+          "impresa": "2-13",
+          "uso": "Dimensiones737 sinwinglets",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 65,
+          "impresa": "3-5",
+          "uso": "Payload/range LRC CFM56-7B",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 96,
+          "impresa": "3-36",
+          "uso": "TO SLISA dry26000lbSLST",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 111,
+          "impresa": "3-51",
+          "uso": "Landing Flaps30 dry/wet",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "BOEING777_G2024",
+      "archivo": "Boeing_777_200LR_300ER_F_ACAP_Rev_G_2024.pdf",
+      "editor": "Boeing",
+      "titulo": "D6-58329-2 777-200LR/300ER/F ACAP",
+      "revision": "G",
+      "fecha_documento": "2024-12",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+      "sha256": "9c98f2e9c013615c0eaa9dc87ccb82544b7a3333ed1b725d996e283d50da142a",
+      "tamano_bytes": 12858800,
+      "numero_paginas": 178,
+      "paginas": [
+        {
+          "pdf": 15,
+          "impresa": "2-1",
+          "uso": "Definiciones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 16,
+          "impresa": "2-2",
+          "uso": "Masas/fuel777-300ER",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 18,
+          "impresa": "2-4",
+          "uso": "Dimensiones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 44,
+          "impresa": "3-3",
+          "uso": "Payload/range M.84 GE90-115BL",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 54,
+          "impresa": "3-13",
+          "uso": "TO SLISA",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 71,
+          "impresa": "3-30",
+          "uso": "Landing Flaps30",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "BOEING787_Q2025",
+      "archivo": "Boeing_787_ACAP_Rev_Q_2025.pdf",
+      "editor": "Boeing",
+      "titulo": "D6-58333 787 ACAP",
+      "revision": "Q",
+      "fecha_documento": "2025-10",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "sha256": "b9f0398de13da78aa0391b9aefa32b1ecdecf5032d83413381018aeae81c57f6",
+      "tamano_bytes": 11726333,
+      "numero_paginas": 199,
+      "paginas": [
+        {
+          "pdf": 17,
+          "impresa": "2-1",
+          "uso": "Definiciones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 18,
+          "impresa": "2-2",
+          "uso": "Masas/fuel787-8",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 21,
+          "impresa": "2-5",
+          "uso": "Dimensiones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 37,
+          "impresa": "3-2",
+          "uso": "Payload/range M.85 Typical Engines",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 40,
+          "impresa": "3-5",
+          "uso": "TO Typical Thrust Rating",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 64,
+          "impresa": "3-29",
+          "uso": "Landing Flaps30 All Engines",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "BOEING747_E2026",
+      "archivo": "Boeing_747_8_ACAP_Rev_E_2026.pdf",
+      "editor": "Boeing",
+      "titulo": "D6-58326-3 747-8 ACAP",
+      "revision": "E",
+      "fecha_documento": "2026-01",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a",
+      "tamano_bytes": 15929983,
+      "numero_paginas": 135,
+      "paginas": [
+        {
+          "pdf": 11,
+          "impresa": "1-3",
+          "uso": "Crucero.855 GEnx2B67",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 12,
+          "impresa": "2-1",
+          "uso": "Definiciones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 14,
+          "impresa": "2-3",
+          "uso": "Masas/OEW/fuel747-8I",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 16,
+          "impresa": "2-5",
+          "uso": "Dimensiones",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 35,
+          "impresa": "3-3",
+          "uso": "Payload/range",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 40,
+          "impresa": "3-8",
+          "uso": "TO: cuadro747-8, encabezado errata747-8F",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 44,
+          "impresa": "3-12",
+          "uso": "Landing Flaps30",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "BOEING_LCG2014",
+      "archivo": "Boeing_FAQ_LCG_LCN_2014.pdf",
+      "editor": "Boeing Airport Compatibility",
+      "titulo": "British LCG/LCN Pavement Strength Reporting System",
+      "revision": null,
+      "fecha_documento": "2014-02-10",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/faq/lcglcn.pdf",
+      "sha256": "18989078c5bf1a371deded9f332f7b634c083d3c6bbcf4b8a31ca2c5a9113d9a",
+      "tamano_bytes": 110998,
+      "numero_paginas": 4,
+      "paginas": [
+        {
+          "pdf": 1,
+          "impresa": "1",
+          "uso": "Alcance/fecha",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 3,
+          "impresa": "3",
+          "uso": "Tabla2 OEW777-300ER370000lb y787-8259600lb",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "BOEING_CHART2014",
+      "archivo": "Boeing_FAQ_Utilizar_Curvas_ACAP_2014.pdf",
+      "editor": "Boeing Airport Compatibility",
+      "titulo": "Using the Payload/Range and Takeoff Field Length Charts",
+      "revision": null,
+      "fecha_documento": "2014-02-12",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/faq/sec3charts.pdf",
+      "sha256": "f225e3882daf34a634f91e7ac390a81a4e06940d2e022d0de44fdc5f8406897e",
+      "tamano_bytes": 733467,
+      "numero_paginas": 4,
+      "paginas": [
+        {
+          "pdf": 1,
+          "impresa": "1",
+          "uso": "MétodoZFW/payload ybalancedfieldlength; planificación",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "EASA_CFM7B2023",
+      "archivo": "EASA_CFM56_7B_E004_Issue07_2023.pdf",
+      "editor": "EASA",
+      "titulo": "TCDS E.004 CFM56-7B",
+      "revision": "07",
+      "fecha_documento": "2023-01-09",
+      "url": "https://www.easa.europa.eu/en/downloads/7795/en",
+      "sha256": "34b207437bd3303ca2032320aed0bef6aae5ef88d2bc2a4f6c8c5903441975db",
+      "tamano_bytes": 401600,
+      "numero_paginas": 22,
+      "paginas": [
+        {
+          "pdf": 15,
+          "impresa": "15",
+          "uso": "Ratings7B26/27",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 20,
+          "impresa": "20",
+          "uso": "Banco sin cargas/bleeds; duraciónTO",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "EASA_GE902023",
+      "archivo": "EASA_GE90_IME002_Issue05_2023.pdf",
+      "editor": "EASA",
+      "titulo": "TCDS IM.E.002 GE90",
+      "revision": "05",
+      "fecha_documento": "2023-03-05",
+      "url": "https://www.easa.europa.eu/en/downloads/7799/en",
+      "sha256": "d421cf170bb6c79ec1f57b21e24c38dbbec7d1b880f09a85fe3cf7482c73a025",
+      "tamano_bytes": 392541,
+      "numero_paginas": 17,
+      "paginas": [
+        {
+          "pdf": 9,
+          "impresa": "9",
+          "uso": "RatingsGE90-115B",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 14,
+          "impresa": "14",
+          "uso": "BancoSLestático15C; duraciónTO",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "EASA_GENX2026",
+      "archivo": "EASA_GEnx_IM_E102_Issue12_2026.pdf",
+      "editor": "EASA",
+      "titulo": "TCDS IM.E.102 GEnx",
+      "revision": "12",
+      "fecha_documento": "2026-02-25",
+      "url": "https://www.easa.europa.eu/en/downloads/7641/en",
+      "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a",
+      "tamano_bytes": 533076,
+      "numero_paginas": 20,
+      "paginas": [
+        {
+          "pdf": 8,
+          "impresa": "8",
+          "uso": "TO1B67",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 9,
+          "impresa": "9",
+          "uso": "TO2B67 yMCT1B/2B",
+          "inspeccion": "texto y/o render visual"
+        },
+        {
+          "pdf": 17,
+          "impresa": "17",
+          "uso": "BancoSL15C; duraciónTO",
+          "inspeccion": "texto y/o render visual"
+        }
+      ],
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria"
+    },
+    {
+      "id": "NASA_TM_20205007448",
+      "archivo": "NASA_TM_20205007448_Engine_2020.pdf",
+      "editor": "NASA Glenn Research Center",
+      "autor": "Michael T. Tong",
+      "titulo": "Machine Learning-Based Predictive Analytics for Aircraft Engine Conceptual Design",
+      "documento": "NASA/TM-20205007448; ISABE-2019-24377",
+      "fecha_documento": "2020-10",
+      "url": "https://ntrs.nasa.gov/api/citations/20205007448/downloads/TM-20205007448.pdf",
+      "sha256": "1941000095cf3eed9fcecfdc9915e7e99c90cd14a9be0bac429489e0534e4449",
+      "tamano_bytes": 765636,
+      "numero_paginas": 20,
+      "fecha_verificacion": "2026-10-17",
+      "tipo": "fuente_primaria_analisis_con_datos_comerciales_compilados",
+      "paginas": [
+        {
+          "pdf": 6,
+          "impresa": "2",
+          "uso": "Procedencia y183motores;144comerciales+39estudiosNASA"
+        },
+        {
+          "pdf": 13,
+          "impresa": "9",
+          "uso": "Fuentes agregadasrefs2–8, sinasignaciónporfila"
+        },
+        {
+          "pdf": 15,
+          "impresa": "11",
+          "uso": "TableIX CFM56-7B26 TSFC.603 M.8 FL350"
+        },
+        {
+          "pdf": 16,
+          "impresa": "12",
+          "uso": "GE90-115B .550 M.8 FL350;GEnx1B54/58/64/70 .514 M.85 FL400;1B67/2B67ausentes"
+        },
+        {
+          "pdf": 17,
+          "impresa": "13",
+          "uso": "Simulated Genx .523 M.85 FL350 esmodeloNASA, no2B67"
+        }
+      ]
+    }
+  ],
+  "indices_oficiales": [
+    "https://www.boeing.com/commercial/airports/plan-manuals",
+    "https://www.boeing.com/commercial/airports/faq"
+  ],
+  "limitaciones": [
+    "Superficies alares auxiliares no verificadas en fuentes primarias inspeccionadas.",
+    "No hay deck público específico de TSFC/empuje instalado de vuelo.",
+    "OEW777/787 Boeing2014 es referencia histórica de pavimentos; no configuración actual de operador."
+  ]
+}

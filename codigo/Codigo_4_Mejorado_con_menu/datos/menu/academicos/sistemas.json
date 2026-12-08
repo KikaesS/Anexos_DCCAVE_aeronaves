@@ -1,0 +1,19 @@
+{
+  "academicos": {
+    "sistemas": {
+      "cargas": [
+        {
+          "nombre": "Equipo docente",
+          "potencia_kw": 20.0,
+          "simultaneidad": 0.8,
+          "fraccion_calor": 0.9
+        }
+      ],
+      "capacidad_generador_kw": 30.0,
+      "numero_generadores": 2,
+      "horas": 12.0,
+      "masa_agua_persona_dia_kg": 3.0,
+      "personas": 101
+    }
+  }
+}

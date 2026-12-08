@@ -1,0 +1,29 @@
+{
+  "originales_codigo4_5_verificados": 335,
+  "originales_codigo4_5_sin_cambios": true,
+  "originales_diferentes": [],
+  "fuentes_originales_verificadas": 11,
+  "fuentes_originales_intactas": true,
+  "pdfs_de_consulta": 42,
+  "excel_original_intacto": true,
+  "pruebas": 294,
+  "pruebas_cumplen": true,
+  "casos_carga": 8,
+  "carga_cumple": true,
+  "historicos_comprobaciones": 68,
+  "historicos_cumple": true,
+  "casos_zara": 7,
+  "masas_documento_diferencia_max_pct": 0.12078742259737929,
+  "reproducciones_documentales_cumplen": true,
+  "balances_zara_cumplen": true,
+  "convergencia_MD2": {
+    "masa_final_delta_kg": 5.820766091346741e-10,
+    "fuel_recibido_delta_kg": -7.05476850271225e-08
+  },
+  "interfaz_grafica": "API y cálculo por main comprobados; no inspección visual interactiva",
+  "excel_formulas_originales_verificadas": 239,
+  "enlaces_locales_verificados": 66,
+  "enlaces_rotos": [],
+  "estado": "entrega verificada con límites físicos documentados",
+  "fecha_utc": "2026-10-19T15:37:23.220121+00:00"
+}

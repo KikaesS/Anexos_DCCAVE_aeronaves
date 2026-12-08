@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600.0 715.0" width="1600.0" height="715.0">
+  <rect width="1600.0" height="715.0" fill="#1e1e1e" fill-opacity="1.000"/>
+  <title>Structural normal modes</title>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="13.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="800.00" y="18.00">Structural normal modes</tspan></text>
+  <line x1="119.83" y1="55.00" x2="119.83" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="239.50" y1="55.00" x2="239.50" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="359.17" y1="55.00" x2="359.17" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="478.83" y1="55.00" x2="478.83" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="60.00" y1="475.00" x2="538.67" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="60.00" y1="384.71" x2="538.67" y2="384.71" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="60.00" y1="294.41" x2="538.67" y2="294.41" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="60.00" y1="204.12" x2="538.67" y2="204.12" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="60.00" y1="113.82" x2="538.67" y2="113.82" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <rect x="60.00" y="55.00" width="478.67" height="420.00" rx="0.00" fill="none" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <line x1="119.83" y1="475.00" x2="119.83" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="119.83" y="488.80">1</tspan></text>
+  <line x1="239.50" y1="475.00" x2="239.50" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="239.50" y="488.80">2</tspan></text>
+  <line x1="359.17" y1="475.00" x2="359.17" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="359.17" y="488.80">3</tspan></text>
+  <line x1="478.83" y1="475.00" x2="478.83" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="478.83" y="488.80">4</tspan></text>
+  <line x1="56.00" y1="475.00" x2="60.00" y2="475.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="53.00" y="475.00">0</tspan></text>
+  <line x1="56.00" y1="384.71" x2="60.00" y2="384.71" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="53.00" y="384.71">10</tspan></text>
+  <line x1="56.00" y1="294.41" x2="60.00" y2="294.41" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="53.00" y="294.41">20</tspan></text>
+  <line x1="56.00" y1="204.12" x2="60.00" y2="204.12" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="53.00" y="204.12">30</tspan></text>
+  <line x1="56.00" y1="113.82" x2="60.00" y2="113.82" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="53.00" y="113.82">40</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="299.33" y="512.00">Mode</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.0 22.00 265.00)"><tspan x="22.00" y="265.00">Frequency [Hz]</tspan></text>
+  <rect x="71.97" y="465.87" width="47.87" height="9.13" rx="0.00" fill="#1f77b4" fill-opacity="0.878" stroke="none"/>
+  <rect x="119.83" y="467.31" width="47.87" height="7.69" rx="0.00" fill="#d62728" fill-opacity="0.878" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="7.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="143.77" y="458.71">MAC 0.98</tspan></text>
+  <rect x="191.63" y="443.85" width="47.87" height="31.15" rx="0.00" fill="#1f77b4" fill-opacity="0.878" stroke="none"/>
+  <rect x="239.50" y="451.57" width="47.87" height="23.43" rx="0.00" fill="#d62728" fill-opacity="0.878" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="7.0pt" fill="#c0392b" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="263.43" y="442.97">MAC 0.69</tspan></text>
+  <rect x="311.30" y="404.52" width="47.87" height="70.48" rx="0.00" fill="#1f77b4" fill-opacity="0.878" stroke="none"/>
+  <rect x="430.97" y="326.14" width="47.87" height="148.86" rx="0.00" fill="#1f77b4" fill-opacity="0.878" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="299.33" y="36.20">Natural frequencies (bending)</tspan></text>
+  <rect x="68.00" y="63.00" width="14.00" height="8.00" rx="1.00" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="92.00" y="67.00">Rayleigh (analytical)</tspan></text>
+  <rect x="68.00" y="77.00" width="14.00" height="8.00" rx="1.00" fill="#d62728" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="92.00" y="81.00">NASTRAN SOL 103 (paired by MAC, 1 of 2 below 0.80)</tspan></text>
+  <line x1="570.67" y1="55.00" x2="570.67" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="717.95" y1="55.00" x2="717.95" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="865.23" y1="55.00" x2="865.23" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1012.51" y1="55.00" x2="1012.51" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="570.67" y1="455.91" x2="1049.33" y2="455.91" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="570.67" y1="360.45" x2="1049.33" y2="360.45" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="570.67" y1="265.00" x2="1049.33" y2="265.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="570.67" y1="169.55" x2="1049.33" y2="169.55" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="570.67" y1="74.09" x2="1049.33" y2="74.09" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <rect x="570.67" y="55.00" width="478.67" height="420.00" rx="0.00" fill="none" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <line x1="570.67" y1="475.00" x2="570.67" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="570.67" y="488.80">0</tspan></text>
+  <line x1="717.95" y1="475.00" x2="717.95" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="717.95" y="488.80">10</tspan></text>
+  <line x1="865.23" y1="475.00" x2="865.23" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="865.23" y="488.80">20</tspan></text>
+  <line x1="1012.51" y1="475.00" x2="1012.51" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1012.51" y="488.80">30</tspan></text>
+  <line x1="566.67" y1="455.91" x2="570.67" y2="455.91" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="563.67" y="455.91">-1.00</tspan></text>
+  <line x1="566.67" y1="360.45" x2="570.67" y2="360.45" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="563.67" y="360.45">-0.50</tspan></text>
+  <line x1="566.67" y1="265.00" x2="570.67" y2="265.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="563.67" y="265.00">0.00</tspan></text>
+  <line x1="566.67" y1="169.55" x2="570.67" y2="169.55" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="563.67" y="169.55">0.50</tspan></text>
+  <line x1="566.67" y1="74.09" x2="570.67" y2="74.09" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="563.67" y="74.09">1.00</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="810.00" y="512.00">Spanwise position Y [m]</tspan></text>
+  <line x1="1081.33" y1="55.00" x2="1081.33" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1228.62" y1="55.00" x2="1228.62" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1375.90" y1="55.00" x2="1375.90" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1523.18" y1="55.00" x2="1523.18" y2="475.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1081.33" y1="455.91" x2="1560.00" y2="455.91" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1081.33" y1="360.45" x2="1560.00" y2="360.45" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1081.33" y1="265.00" x2="1560.00" y2="265.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1081.33" y1="169.55" x2="1560.00" y2="169.55" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="1081.33" y1="74.09" x2="1560.00" y2="74.09" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <rect x="1081.33" y="55.00" width="478.67" height="420.00" rx="0.00" fill="none" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <line x1="1081.33" y1="475.00" x2="1081.33" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1081.33" y="488.80">0</tspan></text>
+  <line x1="1228.62" y1="475.00" x2="1228.62" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1228.62" y="488.80">10</tspan></text>
+  <line x1="1375.90" y1="475.00" x2="1375.90" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1375.90" y="488.80">20</tspan></text>
+  <line x1="1523.18" y1="475.00" x2="1523.18" y2="479.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1523.18" y="488.80">30</tspan></text>
+  <line x1="1077.33" y1="455.91" x2="1081.33" y2="455.91" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="1074.33" y="455.91">-1.00</tspan></text>
+  <line x1="1077.33" y1="360.45" x2="1081.33" y2="360.45" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="1074.33" y="360.45">-0.50</tspan></text>
+  <line x1="1077.33" y1="265.00" x2="1081.33" y2="265.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="1074.33" y="265.00">0.00</tspan></text>
+  <line x1="1077.33" y1="169.55" x2="1081.33" y2="169.55" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="1074.33" y="169.55">0.50</tspan></text>
+  <line x1="1077.33" y1="74.09" x2="1081.33" y2="74.09" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="1074.33" y="74.09">1.00</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="1320.67" y="512.00">Spanwise position Y [m]</tspan></text>
+  <polyline points="570.67,265.00 573.07,264.99 575.48,264.97 577.88,264.92 580.29,264.87 582.69,264.79 585.10,264.70 587.50,264.59 589.91,264.47 592.31,264.33 594.72,264.17 597.13,264.00 599.53,263.81 601.94,263.61 604.34,263.39 606.75,263.16 609.15,262.91 611.56,262.65 613.96,262.37 616.37,262.07 618.77,261.77 621.18,261.44 623.58,261.11 625.99,260.75 628.40,260.39 630.80,260.01 633.21,259.61 635.61,259.21 638.02,258.78 640.42,258.35 642.83,257.90 645.23,257.44 647.64,256.96 650.04,256.47 652.45,255.97 654.85,255.46 657.26,254.93 659.66,254.39 662.07,253.83 664.48,253.27 666.88,252.69 669.29,252.10 671.69,251.50 674.10,250.88 676.50,250.26 678.91,249.62 681.31,248.97 683.72,248.31 686.12,247.63 688.53,246.95 690.93,246.25 693.34,245.55 695.75,244.83 698.15,244.10 700.56,243.36 702.96,242.61 705.37,241.85 707.77,241.08 710.18,240.30 712.58,239.50 714.99,238.70 717.39,237.89 719.80,237.07 722.20,236.24 724.61,235.40 727.02,234.55 729.42,233.69 731.83,232.82 734.23,231.94 736.64,231.05 739.04,230.15 741.45,229.25 743.85,228.33 746.26,227.41 748.66,226.48 751.07,225.54 753.47,224.59 755.88,223.64 758.28,222.67 760.69,221.70 763.10,220.72 765.50,219.73 767.91,218.74 770.31,217.73 772.72,216.72 775.12,215.70 777.53,214.68 779.93,213.65 782.34,212.61 784.74,211.56 787.15,210.51 789.55,209.45 791.96,208.38 794.37,207.31 796.77,206.23 799.18,205.14 801.58,204.05 803.99,202.95 806.39,201.85 808.80,200.74 811.20,199.62 813.61,198.50 816.01,197.37 818.42,196.24 820.82,195.10 823.23,193.96 825.63,192.81 828.04,191.66 830.45,190.50 832.85,189.34 835.26,188.17 837.66,186.99 840.07,185.82 842.47,184.63 844.88,183.45 847.28,182.26 849.69,181.06 852.09,179.86 854.50,178.66 856.90,177.45 859.31,176.24 861.72,175.02 864.12,173.80 866.53,172.58 868.93,171.35 871.34,170.12 873.74,168.89 876.15,167.65 878.55,166.41 880.96,165.17 883.36,163.92 885.77,162.67 888.17,161.42 890.58,160.17 892.98,158.91 895.39,157.65 897.80,156.38 900.20,155.12 902.61,153.85 905.01,152.58 907.42,151.30 909.82,150.03 912.23,148.75 914.63,147.47 917.04,146.19 919.44,144.91 921.85,143.62 924.25,142.33 926.66,141.04 929.07,139.75 931.47,138.46 933.88,137.17 936.28,135.87 938.69,134.57 941.09,133.27 943.50,131.97 945.90,130.67 948.31,129.37 950.71,128.07 953.12,126.76 955.52,125.45 957.93,124.15 960.34,122.84 962.74,121.53 965.15,120.22 967.55,118.91 969.96,117.60 972.36,116.29 974.77,114.97 977.17,113.66 979.58,112.34 981.98,111.03 984.39,109.71 986.79,108.40 989.20,107.08 991.60,105.76 994.01,104.45 996.42,103.13 998.82,101.81 1001.23,100.49 1003.63,99.17 1006.04,97.85 1008.44,96.53 1010.85,95.22 1013.25,93.90 1015.66,92.58 1018.06,91.26 1020.47,89.94 1022.87,88.62 1025.28,87.30 1027.69,85.98 1030.09,84.65 1032.50,83.33 1034.90,82.01 1037.31,80.69 1039.71,79.37 1042.12,78.05 1044.52,76.73 1046.93,75.41 1049.33,74.09" fill="none" stroke="#1f77b4" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <polyline points="1081.33,265.00 1082.40,265.00 1083.47,265.00 1085.11,265.01 1086.76,265.01 1090.59,265.00 1094.51,264.98 1098.51,264.94 1102.56,264.90 1105.22,264.86 1106.61,264.84 1110.61,264.76 1114.61,264.67 1118.61,264.57 1122.58,264.45 1123.68,264.42 1126.72,264.31 1130.89,264.15 1134.98,263.98 1138.66,263.80 1142.14,263.63 1146.75,263.36 1151.37,263.08 1155.98,262.76 1160.60,262.42 1165.21,262.05 1169.83,261.65 1174.44,261.22 1179.06,260.76 1197.51,258.57 1215.97,255.81 1234.42,252.42 1253.07,248.31 1270.89,243.58 1288.65,238.05 1306.41,231.71 1324.17,224.53 1341.93,216.51 1359.69,207.70 1377.45,198.13 1395.21,187.88 1412.97,176.91 1430.73,165.29 1448.48,153.08 1466.24,140.39 1484.00,127.36 1501.76,114.15 1519.52,100.84 1537.28,87.47 1555.04,74.09" fill="none" stroke="#1f77b4" stroke-width="2.00" stroke-opacity="1.000"/>
+  <circle cx="1081.33" cy="265.00" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1082.40" cy="265.00" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1083.47" cy="265.00" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1085.11" cy="265.01" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1086.76" cy="265.01" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1090.59" cy="265.00" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1094.51" cy="264.98" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1098.51" cy="264.94" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1102.56" cy="264.90" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1105.22" cy="264.86" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1106.61" cy="264.84" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1110.61" cy="264.76" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1114.61" cy="264.67" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1118.61" cy="264.57" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1122.58" cy="264.45" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1123.68" cy="264.42" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1126.72" cy="264.31" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1130.89" cy="264.15" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1134.98" cy="263.98" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1138.66" cy="263.80" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1142.14" cy="263.63" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1146.75" cy="263.36" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1151.37" cy="263.08" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1155.98" cy="262.76" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1160.60" cy="262.42" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1165.21" cy="262.05" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1169.83" cy="261.65" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1174.44" cy="261.22" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1179.06" cy="260.76" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1197.51" cy="258.57" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1215.97" cy="255.81" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1234.42" cy="252.42" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1253.07" cy="248.31" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1270.89" cy="243.58" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1288.65" cy="238.05" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1306.41" cy="231.71" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1324.17" cy="224.53" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1341.93" cy="216.51" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1359.69" cy="207.70" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1377.45" cy="198.13" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1395.21" cy="187.88" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1412.97" cy="176.91" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1430.73" cy="165.29" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1448.48" cy="153.08" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1466.24" cy="140.39" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1484.00" cy="127.36" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1501.76" cy="114.15" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1519.52" cy="100.84" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1537.28" cy="87.47" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1555.04" cy="74.09" r="2.20" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <line x1="578.67" y1="67.00" x2="596.67" y2="67.00" stroke="#1f77b4" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="602.67" y="67.00">Mode 1: 1.01 Hz</tspan></text>
+  <polyline points="570.67,265.00 573.07,264.95 575.48,264.79 577.88,264.53 580.29,264.18 582.69,263.73 585.10,263.18 587.50,262.55 589.91,261.82 592.31,261.01 594.72,260.12 597.13,259.14 599.53,258.09 601.94,256.97 604.34,255.77 606.75,254.49 609.15,253.16 611.56,251.75 613.96,250.28 616.37,248.76 618.77,247.17 621.18,245.53 623.58,243.84 625.99,242.09 628.40,240.30 630.80,238.46 633.21,236.59 635.61,234.66 638.02,232.71 640.42,230.71 642.83,228.69 645.23,226.63 647.64,224.54 650.04,222.43 652.45,220.30 654.85,218.14 657.26,215.97 659.66,213.78 662.07,211.57 664.48,209.36 666.88,207.13 669.29,204.90 671.69,202.66 674.10,200.43 676.50,198.19 678.91,195.95 681.31,193.72 683.72,191.49 686.12,189.27 688.53,187.06 690.93,184.87 693.34,182.69 695.75,180.53 698.15,178.38 700.56,176.26 702.96,174.16 705.37,172.08 707.77,170.03 710.18,168.01 712.58,166.02 714.99,164.07 717.39,162.14 719.80,160.26 722.20,158.41 724.61,156.60 727.02,154.83 729.42,153.10 731.83,151.42 734.23,149.79 736.64,148.20 739.04,146.66 741.45,145.17 743.85,143.73 746.26,142.35 748.66,141.02 751.07,139.75 753.47,138.53 755.88,137.37 758.28,136.28 760.69,135.24 763.10,134.26 765.50,133.35 767.91,132.50 770.31,131.72 772.72,131.00 775.12,130.35 777.53,129.77 779.93,129.26 782.34,128.81 784.74,128.44 787.15,128.13 789.55,127.90 791.96,127.74 794.37,127.65 796.77,127.64 799.18,127.70 801.58,127.83 803.99,128.04 806.39,128.33 808.80,128.69 811.20,129.12 813.61,129.63 816.01,130.22 818.42,130.88 820.82,131.62 823.23,132.44 825.63,133.33 828.04,134.30 830.45,135.34 832.85,136.46 835.26,137.66 837.66,138.93 840.07,140.28 842.47,141.71 844.88,143.21 847.28,144.78 849.69,146.43 852.09,148.16 854.50,149.95 856.90,151.82 859.31,153.77 861.72,155.78 864.12,157.87 866.53,160.03 868.93,162.26 871.34,164.56 873.74,166.92 876.15,169.36 878.55,171.86 880.96,174.43 883.36,177.07 885.77,179.77 888.17,182.53 890.58,185.36 892.98,188.25 895.39,191.20 897.80,194.22 900.20,197.29 902.61,200.42 905.01,203.60 907.42,206.85 909.82,210.14 912.23,213.50 914.63,216.90 917.04,220.36 919.44,223.87 921.85,227.42 924.25,231.03 926.66,234.68 929.07,238.38 931.47,242.12 933.88,245.91 936.28,249.73 938.69,253.60 941.09,257.51 943.50,261.46 945.90,265.44" fill="none" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <polyline points="945.90,265.44 948.31,269.46 950.71,273.52 953.12,277.61 955.52,281.73 957.93,285.88 960.34,290.06 962.74,294.27 965.15,298.51 967.55,302.77 969.96,307.06 972.36,311.37 974.77,315.71 977.17,320.06 979.58,324.44 981.98,328.83 984.39,333.25 986.79,337.68 989.20,342.12 991.60,346.58 994.01,351.06 996.42,355.55 998.82,360.05 1001.23,364.56 1003.63,369.08 1006.04,373.61 1008.44,378.14 1010.85,382.69 1013.25,387.24 1015.66,391.80 1018.06,396.36 1020.47,400.93 1022.87,405.50 1025.28,410.07 1027.69,414.65 1030.09,419.23 1032.50,423.81 1034.90,428.40 1037.31,432.98 1039.71,437.57 1042.12,442.15 1044.52,446.74 1046.93,451.32 1049.33,455.91" fill="none" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <polyline points="1081.33,265.00 1082.40,265.02 1083.47,265.04 1085.11,265.09" fill="none" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000"/>
+  <polyline points="1085.11,265.09 1086.76,265.15 1090.59,265.29 1094.51,265.47 1098.51,265.68 1102.56,265.94 1105.22,266.13 1106.61,266.24 1110.61,266.58 1114.61,266.96 1118.61,267.37 1122.58,267.82 1123.68,267.96 1126.72,268.34 1130.89,268.91 1134.98,269.50 1138.66,270.07 1142.14,270.63 1146.75,271.43 1151.37,272.27 1155.98,273.16 1160.60,274.09 1165.21,275.08 1169.83,276.11 1174.44,277.18 1179.06,278.29 1197.51,283.15 1215.97,288.55 1234.42,294.12 1253.07,299.75 1270.89,304.88 1288.65,309.62 1306.41,313.67 1324.17,316.61 1341.93,317.86 1359.69,315.82 1377.45,309.87 1395.21,299.70 1412.97,285.80 1430.73,268.08" fill="none" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000"/>
+  <polyline points="1430.73,268.08 1448.48,246.63 1466.24,221.80 1484.00,194.32 1501.76,165.25 1519.52,135.27 1537.28,104.77 1555.04,74.09" fill="none" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000"/>
+  <circle cx="1081.33" cy="265.00" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1082.40" cy="265.02" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1083.47" cy="265.04" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1085.11" cy="265.09" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1086.76" cy="265.15" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1090.59" cy="265.29" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1094.51" cy="265.47" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1098.51" cy="265.68" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1102.56" cy="265.94" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1105.22" cy="266.13" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1106.61" cy="266.24" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1110.61" cy="266.58" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1114.61" cy="266.96" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1118.61" cy="267.37" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1122.58" cy="267.82" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1123.68" cy="267.96" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1126.72" cy="268.34" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1130.89" cy="268.91" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1134.98" cy="269.50" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1138.66" cy="270.07" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1142.14" cy="270.63" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1146.75" cy="271.43" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1151.37" cy="272.27" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1155.98" cy="273.16" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1160.60" cy="274.09" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1165.21" cy="275.08" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1169.83" cy="276.11" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1174.44" cy="277.18" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1179.06" cy="278.29" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1197.51" cy="283.15" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1215.97" cy="288.55" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1234.42" cy="294.12" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1253.07" cy="299.75" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1270.89" cy="304.88" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1288.65" cy="309.62" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1306.41" cy="313.67" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1324.17" cy="316.61" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1341.93" cy="317.86" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1359.69" cy="315.82" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1377.45" cy="309.87" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1395.21" cy="299.70" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1412.97" cy="285.80" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1430.73" cy="268.08" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1448.48" cy="246.63" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1466.24" cy="221.80" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1484.00" cy="194.32" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1501.76" cy="165.25" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1519.52" cy="135.27" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1537.28" cy="104.77" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <circle cx="1555.04" cy="74.09" r="2.20" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <line x1="578.67" y1="81.00" x2="596.67" y2="81.00" stroke="#ff7f0e" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="602.67" y="81.00">Mode 2: 3.45 Hz</tspan></text>
+  <polyline points="570.67,265.00 573.07,264.86 575.48,264.43 577.88,263.73 580.29,262.78 582.69,261.58 585.10,260.15 587.50,258.49 589.91,256.62 592.31,254.54 594.72,252.28 597.13,249.85 599.53,247.24 601.94,244.48 604.34,241.58 606.75,238.55 609.15,235.39 611.56,232.12 613.96,228.76 616.37,225.31 618.77,221.78 621.18,218.19 623.58,214.54 625.99,210.84 628.40,207.12 630.80,203.37 633.21,199.60 635.61,195.83 638.02,192.07 640.42,188.33 642.83,184.61 645.23,180.92 647.64,177.28 650.04,173.70 652.45,170.17 654.85,166.72 657.26,163.35 659.66,160.06 662.07,156.87 664.48,153.78 666.88,150.80 669.29,147.94 671.69,145.20 674.10,142.59 676.50,140.12 678.91,137.79 681.31,135.61 683.72,133.58 686.12,131.71 688.53,130.00 690.93,128.46 693.34,127.10 695.75,125.90 698.15,124.89 700.56,124.05 702.96,123.40 705.37,122.94 707.77,122.66 710.18,122.57 712.58,122.68 714.99,122.97 717.39,123.46 719.80,124.14 722.20,125.02 724.61,126.09 727.02,127.34 729.42,128.79 731.83,130.43 734.23,132.26 736.64,134.27 739.04,136.46 741.45,138.83 743.85,141.38 746.26,144.10 748.66,147.00 751.07,150.06 753.47,153.28 755.88,156.65 758.28,160.18 760.69,163.86 763.10,167.68 765.50,171.63 767.91,175.72 770.31,179.93 772.72,184.26 775.12,188.70 777.53,193.25 779.93,197.89 782.34,202.63 784.74,207.45 787.15,212.35 789.55,217.31 791.96,222.34 794.37,227.42 796.77,232.55 799.18,237.72 801.58,242.92 803.99,248.14 806.39,253.38 808.80,258.62 811.20,263.86 813.61,269.09 816.01,274.31 818.42,279.49 820.82,284.64 823.23,289.75 825.63,294.81 828.04,299.81 830.45,304.75 832.85,309.60 835.26,314.38 837.66,319.07 840.07,323.66 842.47,328.15 844.88,332.52 847.28,336.77 849.69,340.90 852.09,344.90 854.50,348.76 856.90,352.47 859.31,356.03 861.72,359.43 864.12,362.67 866.53,365.74 868.93,368.63 871.34,371.35 873.74,373.88 876.15,376.22 878.55,378.37 880.96,380.33 883.36,382.08 885.77,383.63 888.17,384.97 890.58,386.10 892.98,387.02 895.39,387.73 897.80,388.22 900.20,388.49 902.61,388.54 905.01,388.37 907.42,387.97 909.82,387.36 912.23,386.52 914.63,385.46 917.04,384.18 919.44,382.68 921.85,380.96 924.25,379.02 926.66,376.86 929.07,374.48 931.47,371.90 933.88,369.10 936.28,366.09 938.69,362.88 941.09,359.47 943.50,355.85 945.90,352.04 948.31,348.04 950.71,343.86 953.12,339.49 955.52,334.94 957.93,330.21 960.34,325.32 962.74,320.26 965.15,315.04 967.55,309.67 969.96,304.15 972.36,298.49 974.77,292.69 977.17,286.75 979.58,280.69 981.98,274.51 984.39,268.21" fill="none" stroke="#2ca02c" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <polyline points="984.39,268.21 986.79,261.81 989.20,255.30 991.60,248.69 994.01,241.99 996.42,235.20 998.82,228.34 1001.23,221.40 1003.63,214.38 1006.04,207.31 1008.44,200.18 1010.85,192.99 1013.25,185.75 1015.66,178.47 1018.06,171.15 1020.47,163.80 1022.87,156.42 1025.28,149.01 1027.69,141.57 1030.09,134.12 1032.50,126.65 1034.90,119.17 1037.31,111.67 1039.71,104.17 1042.12,96.66 1044.52,89.14 1046.93,81.62 1049.33,74.09" fill="none" stroke="#2ca02c" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <line x1="578.67" y1="95.00" x2="596.67" y2="95.00" stroke="#2ca02c" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="602.67" y="95.00">Mode 3: 7.81 Hz</tspan></text>
+  <polyline points="570.67,265.00 573.07,264.62 575.48,263.52 577.88,261.72 580.29,259.29 582.69,256.25 585.10,252.66 587.50,248.55 589.91,243.96 592.31,238.95 594.72,233.55 597.13,227.80 599.53,221.74 601.94,215.41 604.34,208.87 606.75,202.14 609.15,195.26 611.56,188.28 613.96,181.23 616.37,174.15 618.77,167.08 621.18,160.05 623.58,153.10 625.99,146.27 628.40,139.58 630.80,133.07 633.21,126.77 635.61,120.70 638.02,114.90 640.42,109.40 642.83,104.22 645.23,99.38 647.64,94.91 650.04,90.82 652.45,87.14 654.85,83.89 657.26,81.08 659.66,78.72 662.07,76.84 664.48,75.43 666.88,74.51 669.29,74.09 671.69,74.17 674.10,74.76 676.50,75.86 678.91,77.47 681.31,79.58 683.72,82.20 686.12,85.32 688.53,88.94 690.93,93.04 693.34,97.62 695.75,102.66 698.15,108.15 700.56,114.08 702.96,120.44 705.37,127.19 707.77,134.34 710.18,141.85 712.58,149.70 714.99,157.88 717.39,166.35 719.80,175.10 722.20,184.10 724.61,193.32 727.02,202.74 729.42,212.33 731.83,222.05 734.23,231.89 736.64,241.82 739.04,251.79 741.45,261.79 743.85,271.79 746.26,281.75 748.66,291.64 751.07,301.45 753.47,311.12 755.88,320.65 758.28,329.99 760.69,339.13 763.10,348.03 765.50,356.67 767.91,365.01 770.31,373.05 772.72,380.75 775.12,388.08 777.53,395.04 779.93,401.59 782.34,407.71 784.74,413.40 787.15,418.63 789.55,423.38 791.96,427.64 794.37,431.41 796.77,434.66 799.18,437.39 801.58,439.58 803.99,441.25 806.39,442.37 808.80,442.94 811.20,442.97 813.61,442.45 816.01,441.39 818.42,439.79 820.82,437.65 823.23,434.98 825.63,431.79 828.04,428.09 830.45,423.89 832.85,419.20 835.26,414.04 837.66,408.42 840.07,402.37 842.47,395.89 844.88,389.01 847.28,381.75 849.69,374.14 852.09,366.19 854.50,357.93 856.90,349.38 859.31,340.58 861.72,331.54 864.12,322.30 866.53,312.89 868.93,303.33 871.34,293.65 873.74,283.88 876.15,274.05 878.55,264.20 880.96,254.34 883.36,244.52 885.77,234.76 888.17,225.10 890.58,215.55 892.98,206.15 895.39,196.94 897.80,187.93 900.20,179.15 902.61,170.64 905.01,162.41 907.42,154.50 909.82,146.93 912.23,139.71 914.63,132.88 917.04,126.45 919.44,120.44 921.85,114.87 924.25,109.76 926.66,105.13 929.07,100.98 931.47,97.33 933.88,94.20 936.28,91.58 938.69,89.50 941.09,87.95 943.50,86.94 945.90,86.47 948.31,86.55 950.71,87.17 953.12,88.34 955.52,90.04 957.93,92.28 960.34,95.05 962.74,98.33 965.15,102.12 967.55,106.41 969.96,111.19 972.36,116.43 974.77,122.13 977.17,128.26 979.58,134.81 981.98,141.76 984.39,149.08 986.79,156.76 989.20,164.77 991.60,173.08 994.01,181.67 996.42,190.52 998.82,199.60 1001.23,208.87 1003.63,218.32 1006.04,227.91 1008.44,237.61 1010.85,247.39 1013.25,257.23 1015.66,267.10" fill="none" stroke="#d62728" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <polyline points="1015.66,267.10 1018.06,276.95 1020.47,286.77 1022.87,296.53 1025.28,306.18 1027.69,315.72 1030.09,325.09 1032.50,334.29 1034.90,343.27 1037.31,352.01 1039.71,360.49 1042.12,368.67 1044.52,376.54 1046.93,384.07 1049.33,391.24" fill="none" stroke="#d62728" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <line x1="578.67" y1="109.00" x2="596.67" y2="109.00" stroke="#d62728" stroke-width="2.00" stroke-opacity="1.000" stroke-dasharray="6.0,4.0"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="602.67" y="109.00">Mode 4: 16.49 Hz</tspan></text>
+  <line x1="570.67" y1="265.00" x2="1049.33" y2="265.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.400"/>
+  <line x1="1081.33" y1="265.00" x2="1560.00" y2="265.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.400"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="810.00" y="36.20">Rayleigh trial mode shapes</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="1320.67" y="36.20">NASTRAN mode shapes</tspan></text>
+  <line x1="1089.33" y1="67.00" x2="1107.33" y2="67.00" stroke="#cccccc" stroke-width="2.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="1113.33" y="67.00">NASTRAN - solid line</tspan></text>
+  <line x1="1089.33" y1="81.00" x2="1107.33" y2="81.00" stroke="#1f77b4" stroke-width="2.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="1113.33" y="81.00">Colour = matched Rayleigh mode</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="530.40">NASTRAN 3.10 Hz: local / chordwise, no beam counterpart (MAC 0.49)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="530.40">NASTRAN 5.60 Hz: local / chordwise, no beam counterpart (MAC 0.50)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="544.40">NASTRAN 6.99 Hz: local / chordwise, no beam counterpart (MAC 0.43)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="544.40">NASTRAN 10.14 Hz: local / chordwise, no beam counterpart (MAC 0.19)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="558.40">NASTRAN 13.70 Hz: local / chordwise, no beam counterpart (MAC 0.22)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="558.40">NASTRAN 13.76 Hz: local / chordwise, no beam counterpart (MAC 0.20)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="572.40">NASTRAN 15.53 Hz: local / chordwise, no beam counterpart (MAC 0.46)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="572.40">NASTRAN 16.07 Hz: local / chordwise, no beam counterpart (MAC 0.22)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="586.40">NASTRAN 18.49 Hz: local / chordwise, no beam counterpart (MAC 0.21)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="586.40">NASTRAN 19.01 Hz: local / chordwise, no beam counterpart (MAC 0.23)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="600.40">NASTRAN 19.83 Hz: local / chordwise, no beam counterpart (MAC 0.24)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="600.40">NASTRAN 22.26 Hz: local / chordwise, no beam counterpart (MAC 0.18)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="614.40">NASTRAN 25.12 Hz: local / chordwise, no beam counterpart (MAC 0.31)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="614.40">NASTRAN 27.25 Hz: local / chordwise, no beam counterpart (MAC 0.28)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="628.40">NASTRAN 34.47 Hz: local / chordwise, no beam counterpart (MAC 0.18)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="810.00" y="628.40">NASTRAN 34.70 Hz: local / chordwise, no beam counterpart (MAC 0.16)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="642.40">NASTRAN 42.29 Hz: local / chordwise, no beam counterpart (MAC 0.08)</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="665.20">Solver shapes: out-of-plane z along the front-spar line, divided by max |z| along the spar and sign-flipped so the tip is positive.</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="682.20">MAC = (a.b)<tspan font-size="70%" dy="-0.571em">2</tspan><tspan dy="0.400em"> / ((a.a)(b.b)) between a solver bending shape and a Rayleigh beam mode. A mode with MAC &lt; 0.5 against every beam mode, or torsion-dominated, is listed below and not paired.</tspan></tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="60.00" y="699.20">No torsion reference: the solver gave front-spar z only, so twist and twist*c/2 / w are not evaluated.</tspan></text>
+</svg>

@@ -1,0 +1,152 @@
+{
+  "activo": true,
+  "edicion": "edicion_6",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "permitir_fuera_dominio": false,
+  "entradas": {
+    "mach_max": 0.9,
+    "kvs": 1.0,
+    "aircraft_name": "Boeing 747"
+  },
+  "parametros": {
+    "aerodinamica.ar": {
+      "modo": "historico",
+      "correlacion": "ar",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.e": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.swet_s": {
+      "modo": "historico",
+      "correlacion": "swet_s",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.cfe": {
+      "modo": "historico",
+      "correlacion": "cf_equivalente",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.k_ld": {
+      "modo": "historico",
+      "correlacion": "k_ld",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.ld_max": {
+      "modo": "historico",
+      "correlacion": "ld_maximo",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.cd0": {
+      "modo": "historico",
+      "correlacion": "cd0",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "geometria.taper": {
+      "modo": "modelo_actual"
+    },
+    "geometria.espesor_relativo": {
+      "modo": "modelo_actual"
+    },
+    "geometria.flecha_cuarto_cuerda_deg": {
+      "modo": "modelo_actual"
+    },
+    "geometria.longitud_fuselaje_m": {
+      "modo": "historico",
+      "correlacion": "longitud_fuselaje",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "geometria.vh": {
+      "modo": "historico",
+      "correlacion": "volumen_cola_h",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "geometria.vv": {
+      "modo": "historico",
+      "correlacion": "volumen_cola_v",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "geometria.ar_horizontal": {
+      "modo": "modelo_actual"
+    },
+    "geometria.ar_vertical": {
+      "modo": "modelo_actual"
+    },
+    "geometria.taper_horizontal": {
+      "modo": "modelo_actual"
+    },
+    "geometria.taper_vertical": {
+      "modo": "modelo_actual"
+    },
+    "seleccion.tw_min": {
+      "modo": "historico",
+      "correlacion": "tw_referencia",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "modo": "historico",
+      "correlacion": "ws_tipico",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "masas.fraccion_vacio": {
+      "modo": "historico",
+      "correlacion": "fraccion_vacio_basica",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "masas.vacio_sin_crew_kg": {
+      "modo": "modelo_actual"
+    },
+    "propulsion.tsfc_crucero_h_inv": {
+      "modo": "historico",
+      "correlacion": "tsfc_crucero",
+      "edicion": "edicion_6",
+      "posicion_rango": 0.5
+    },
+    "aerodinamica.cd0_to": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.cd0_landing": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.cd0_approach": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.clmax_clean": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.clmax_to": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.clmax_landing": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.clmax_approach": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.factor_forma_ala": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.factor_forma_fuselaje": {
+      "modo": "modelo_actual"
+    },
+    "aerodinamica.factor_forma_nacela": {
+      "modo": "modelo_actual"
+    }
+  },
+  "componentes": {},
+  "estrategia_aerodinamica": "raymer_first_order",
+  "nota": "AR/WS/TW y demás filas disponibles se estiman realmente. Rangos usan posición0.5 declarada; categorías de Swet requieren aeronave de referencia, no regresión continua."
+}

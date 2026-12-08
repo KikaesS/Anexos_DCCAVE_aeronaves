@@ -1,0 +1,192 @@
+[
+  {
+    "ruta": "comprobar_ensayo.py",
+    "bytes": 4223,
+    "sha256": "0f9f6d15f5d4138b9d277d2691e86f3fd92c766ca557b62798af2f34df53420e"
+  },
+  {
+    "ruta": "config_747.json",
+    "bytes": 6136,
+    "sha256": "4f560fd52ac267fd07c3730af731dd7b7d6d4e0b3c229be19508285fb3d718f7"
+  },
+  {
+    "ruta": "crear_informe.py",
+    "bytes": 20876,
+    "sha256": "5b25d50cb691c2c0903a583f76cd236dedb132f8e9da7355e76cd81326d1709f"
+  },
+  {
+    "ruta": "Ejecutar_reproduccion_747.bat",
+    "bytes": 832,
+    "sha256": "fb38a6a17b729f122facdcd12975570dfabe203c8c1f96fa27fa2f6ef6b9462e"
+  },
+  {
+    "ruta": "ensayo_747.py",
+    "bytes": 18146,
+    "sha256": "b93025cd4c4d1aa8f2087c547f158164d4f535767d50bcc8108958e065006f01"
+  },
+  {
+    "ruta": "ensayo_campo_747.py",
+    "bytes": 13252,
+    "sha256": "465e4db9e7e01557f04ea3b7ce2de140a1eecebf8a7c76de661a5af78d3007d4"
+  },
+  {
+    "ruta": "geometria_747.json",
+    "bytes": 2209,
+    "sha256": "005fad160bfd92dd8d3554c1b9869673f8c65f3aa588ee2f123f75a503996a69"
+  },
+  {
+    "ruta": "graficos/01_tanques_y_campo.png",
+    "bytes": 63432,
+    "sha256": "918ceccfe73d36cbdec54d5ea8200483ae6ac55906988577841ae9454980b8f7"
+  },
+  {
+    "ruta": "graficos/01_tanques_y_campo.svg",
+    "bytes": 61121,
+    "sha256": "8610cf9e511ea1c736251588335ef9458915ce21603cf4f39d79ef6c76eab1dc"
+  },
+  {
+    "ruta": "graficos/02_margenes_mision.png",
+    "bytes": 40839,
+    "sha256": "2b1c943ef7a659b414d6314bd833917e5709af7b5d35c24e0eb1119a9d3662cc"
+  },
+  {
+    "ruta": "graficos/02_margenes_mision.svg",
+    "bytes": 35537,
+    "sha256": "455634f7ec8d2b32ab96e590ebbdd516fb224f26ee7e5debef6a9ae7c592d35e"
+  },
+  {
+    "ruta": "graficos/03_sensibilidades.png",
+    "bytes": 117466,
+    "sha256": "e0535c2dbd39b639a5e2ad219f2cb6830c201eeec538e2d2698a08a150fbc826"
+  },
+  {
+    "ruta": "graficos/03_sensibilidades.svg",
+    "bytes": 77506,
+    "sha256": "74204cdcf92c1c772b6e2c2fce0afe555571a370884483300e8dc1539f12d2eb"
+  },
+  {
+    "ruta": "informe_reproduccion_747.html",
+    "bytes": 305305,
+    "sha256": "c854949e0fe544138f89db60fa0c7f2f09dc28a2ea6986dd4d105af2aa540f2e"
+  },
+  {
+    "ruta": "README.md",
+    "bytes": 5816,
+    "sha256": "2a60eda3a914b8d8eee1509bc04e6dfd83f25e9978b79f35b2fd2528c09a526b"
+  },
+  {
+    "ruta": "referencias/Boeing_7478_ACAP-040_lectura.png",
+    "bytes": 144185,
+    "sha256": "f542108575d844dd977739e867774365f60329cda26b502d82f3131c06ac2eed"
+  },
+  {
+    "ruta": "referencias/Boeing_7478_ACAP-044_lectura.png",
+    "bytes": 195046,
+    "sha256": "01d2d849c87db7df446aeaca7e750231b596c8425e79eea1f77d93271e0cd91d"
+  },
+  {
+    "ruta": "referencias/Boeing_747_8_ACAP_Rev_E_2026.pdf",
+    "bytes": 15929983,
+    "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a"
+  },
+  {
+    "ruta": "referencias/descargar_referencias.py",
+    "bytes": 1220,
+    "sha256": "2ea66eb30d00b7df10b05d57a4e772aa098e35d3d13424bc053278d99851ce59"
+  },
+  {
+    "ruta": "referencias/EASA_GEnx_IM_E102_Issue12_2026.pdf",
+    "bytes": 533076,
+    "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a"
+  },
+  {
+    "ruta": "referencias/GE_GEnx_Datasheet.pdf",
+    "bytes": 620813,
+    "sha256": "4ed08c4b836e9b3fa3dc3f4e26929d16821eb4698b716d6c67f2b33e6b509422"
+  },
+  {
+    "ruta": "referencias/manifest_referencias.json",
+    "bytes": 7578,
+    "sha256": "091ea51ef9aa84c569fa4e0c4630bca334bea1aa2ea11acf8cb09b2f58399018"
+  },
+  {
+    "ruta": "referencias/payload_range_7478_legible.png",
+    "bytes": 480101,
+    "sha256": "794ad18e8135ca56553306fa48859392f5076dd4e2d9eba31ac6fba429f216d0"
+  },
+  {
+    "ruta": "referencias/verificacion_descargas.json",
+    "bytes": 540,
+    "sha256": "1cb3f9d4b773f163d87f770207922990ed86a0086c7837d73443b30553961b38"
+  },
+  {
+    "ruta": "resultados/comparacion_mision.csv",
+    "bytes": 7398,
+    "sha256": "c455f2f13ef80fbc370c6fd65c9af72f060167697e81600c5500c7a8fe726447"
+  },
+  {
+    "ruta": "resultados/convergencia.csv",
+    "bytes": 2222,
+    "sha256": "427fa0697a8d312f8a70ba0096d929164c3bf2e3ec11fc07be057aa4e10e08a9"
+  },
+  {
+    "ruta": "resultados/ejecucion.txt",
+    "bytes": 4788,
+    "sha256": "362d38b75e347f61d18339ed64b3c62bae0170e6a95761523f1c7f5bef1b1027"
+  },
+  {
+    "ruta": "resultados/ejecucion_campo.txt",
+    "bytes": 2147,
+    "sha256": "215515da222bc893ce82e291cae4fc92d6ca0ca07ef0b7332c203055af1a2410"
+  },
+  {
+    "ruta": "resultados/ensayo_campo_747.csv",
+    "bytes": 2117,
+    "sha256": "e94a6eeff1844d6e784b6a17971e8eb471642a81379779dbeb45ed8083f83745"
+  },
+  {
+    "ruta": "resultados/ensayo_campo_747.json",
+    "bytes": 16158,
+    "sha256": "f29ff9a555b6b3f8e4d1a372c8173a5f5f8912e5aacad5e1a0f214eb67ccef57"
+  },
+  {
+    "ruta": "resultados/preservacion_codigo4.json",
+    "bytes": 170,
+    "sha256": "bba7084071fc75718a874595caaaff0dc77426374f8e898aa19ce9d9fe564986"
+  },
+  {
+    "ruta": "resultados/pruebas_adaptador.txt",
+    "bytes": 969,
+    "sha256": "e6371e844b47805507c216c1c4022fe5d82fb730daf3fef0c153711a2668c09d"
+  },
+  {
+    "ruta": "resultados/reproduccion_747.json",
+    "bytes": 169842,
+    "sha256": "bd0901ab824db9c6e74aa5c589e82d4ec161aca0d01507608a669fa85b9a9ecb"
+  },
+  {
+    "ruta": "resultados/sensibilidad_ascenso.csv",
+    "bytes": 2708,
+    "sha256": "9034b47ec6bab0c09d4759c7a0117a7cb733cf1bffaac8df9b665d61a25c172a"
+  },
+  {
+    "ruta": "resultados/sensibilidad_idle.csv",
+    "bytes": 3098,
+    "sha256": "2a094cf3cceedb1a58a5c2c4c325a28e0c1e2c0d3bb8cf49f7d2fc1e8e1ecd0f"
+  },
+  {
+    "ruta": "resultados/sensibilidad_reservas.csv",
+    "bytes": 2252,
+    "sha256": "b58805f82b18a1bc418435c03d3b1e7fb0f03af119be0472fe10a377e33ae110"
+  },
+  {
+    "ruta": "resultados/sensibilidad_tsfc.csv",
+    "bytes": 2223,
+    "sha256": "99fcf9d28030aa7780186945860d268cae5a08be941c2f164fd342b43700c3df"
+  },
+  {
+    "ruta": "resumen_reproduccion_747.md",
+    "bytes": 5605,
+    "sha256": "4b76432193a5110d95c1b8c8a2f87ae46e9c82462344275027b4638466025d9b"
+  }
+]

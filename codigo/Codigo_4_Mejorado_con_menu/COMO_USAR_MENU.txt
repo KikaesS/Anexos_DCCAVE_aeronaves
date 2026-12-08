@@ -1,0 +1,110 @@
+CODIGO_4_MEJORADO_CON_MENU — GUÍA RÁPIDA
+
+INICIO
+1. Abra INICIAR_MENU.bat con doble clic desde esta carpeta.
+2. El lanzador abre el menú en su dirección local y puerto disponible.
+   No abra directamente menu_app/web/index.html ni necesita escribir un puerto.
+3. Mantenga abierto el proceso del menú durante el trabajo.
+
+PREPARAR EL ESTUDIO
+En Caso, elija una plantilla o pulse Abrir proyecto para cargar un JSON completo.
+Los ejemplos datos/menu/ejemplo_*.json reúnen requisitos, estimaciones, misión,
+opciones de ejecución y comparación. Un JSON antiguo sólo de requisitos del
+núcleo no tiene por sí solo la estructura del proyecto del menú.
+
+Revise los requisitos por apartados. El editor Proyecto completo · JSON permite
+acceder también a listas y campos avanzados. Pulse Aplicar JSON tras editar allí.
+Use punto decimal y true/false; JSON no admite comentarios //.
+
+En Parámetros, elija Modelo actual, Manual o Histórico para cada parámetro.
+Modelo actual conserva el método del caso; no impone automáticamente el número
+visible. Manual usa el valor del selector. Histórico usa correlación, edición,
+clase y entradas auxiliares. Para conservar estas elecciones por fila, elija
+Conservar selección por parámetro en Solver y análisis.
+
+Raymer 6 y 7 mantienen tablas separadas. La cobertura de la 7 es parcial y no
+se rellena automáticamente con la 6. CD0 global y desglose de componentes son
+rutas alternativas. Algunas estimaciones históricas son rangos de clase, no
+regresiones estadísticas ni una optimización del diseño.
+
+MISIÓN Y REABASTECIMIENTO
+En Misión por tramos, añada, edite, duplique, elimine y ordene las fases.
+La misión integrada utiliza ese orden y sus campos Mach/altitud. Mantenga
+continuidad entre fases y sitúe las reservas después de la misión nominal.
+Puede conservar y editar campos adicionales en JSON.
+
+Los contactos AAR arbitrarios por tramos corresponden a integrado.
+Cada contacto necesita duración, caudal, eficiencia, objetivo de transferencia
+y condiciones compatibles. Hay consumo durante el contacto y siguen aplicando
+los límites de tanques y masa en vuelo.
+Primer orden e initial sizing usan alcance, fracciones y reservas de su JSON;
+no integran esa trayectoria CSV. MD2 tiene una herramienta propia después
+del initial sizing sobre el avión fijo resultante.
+
+CALCULAR
+En Solver y análisis, elija etapa y opciones:
+- first_order: balance global y Breguet; no comprueba una misión completa.
+- initial_sizing: masa, polar/CL/L/D y matching académico; permite MD2.
+- integrado: misión multitramos y comprobaciones del avión.
+
+Dimensionar busca una solución con las variables libres del caso.
+Verificar aeronave definida requiere integrado y masa/geometría/motor fijados;
+reproducir una entrada fijada no es una predicción independiente.
+MD2 permite documento, polar o ambos y estudiar un contacto omitido.
+Sensibilidad y análisis adicionales del solver requieren integrado.
+Los bloques académicos sólo se calculan con sus entradas específicas.
+Las herramientas Zara y benchmarks utilizan sus propios casos distribuidos.
+
+Pulse Comprobar datos. Revise avisos y errores, guarde el proyecto y calcule.
+Puede seguir el registro y detener la tarea.
+
+LEER LOS RESULTADOS
+En Resultados, seleccione la ejecución y consulte resumen, comprobaciones,
+informes, gráficas, tablas y JSON completo. Completado significa que el proceso
+terminó; no significa que la aeronave cumpla todo. Convergencia numérica,
+balance y factibilidad son cuestiones distintas.
+
+El ejemplo inicial Zara reproduce aproximadamente 369 232,39 kg con sus
+hipótesis documentales. El caso integrado del avión fijo conserva incumplimientos
+de trim y resistencia de descenso y no se declara factible. El menú conserva
+estos diagnósticos y no convierte hipótesis en datos medidos.
+
+COMPARAR
+Seleccione ejecuciones completadas en Comparaciones. Puede contrastarlas entre
+sí, con una referencia real o con el XLSX del estudio. El adaptador lee y evalúa
+fórmulas compatibles: no ejecuta Microsoft Excel nativo ni modifica el libro.
+El banco armonizado de ecuaciones comunes y la comparación entre métodos con
+hipótesis distintas responden preguntas diferentes.
+
+La MTOW publicada es un límite, no el objetivo de masa de cualquier misión.
+Iguale variante, payload, reservas, perfil, motor y condiciones antes de
+interpretar diferencias. Una masa/geometría impuesta no es una predicción.
+Datos reales ausentes permanecen ausentes; superficies auxiliares y mapas
+sintéticos conservan su condición de hipótesis.
+
+GUARDAR Y COMPARTIR
+Guardar proyecto conserva sus entradas en proyectos/ como JSON.
+Cada cálculo crea ejecuciones_menu/<identificador>/ con entradas congeladas,
+registro y resultados. Cambios posteriores del proyecto no modifican esos
+resultados anteriores. Descargue el ZIP para archivar la evidencia.
+Incorpore tablas propias y referéncielas como asset:nombre.csv o asset:nombre.json.
+Use datos/... para los datos distribuidos; no use rutas absolutas ni ../.
+El XLSX puede incorporarse al proyecto para la comparación.
+
+La interfaz llama a main.py. La revisión 1.1 amplía el sizing y documenta sus
+cambios. La carpeta original codigo_4_MEJORADO y las fuentes se mantienen.
+
+DOCUMENTACIÓN
+- documentacion/REVISION_SIZING_PDF.md: fórmulas y puntos de diseño revisados.
+- documentacion/GUIA_ENTRADAS_FUNCIONES.md: datos para cada función y bloque.
+- validacion_sizing_pdf_20261020/RESUMEN.html: cuatro casos calculados de los PDF.
+- documentacion/GUIA_MENU.md: uso detallado, métodos, dominios y prioridades.
+- datos/menu/esquema_proyecto.json: estructura para revisar o editar con IA.
+- datos/menu/cobertura.json: 33 apartados con estado y datos pendientes.
+- datos/menu/academicos.json: 18 bloques, entradas, unidades y plantillas.
+- documentacion/VALIDACION_MENU_FINAL.json: evidencia de esta distribución.
+- documentacion/README_BASE.md e INICIO_BASE.html: documentación anterior.
+
+Mapas reales de motor, derivadas/CG definitivos, estructura y sistemas,
+validación aerodinámica y estudios normativos siguen requiriendo datos y trabajo
+específicos. Más detalle de cálculo no garantiza por sí solo más precisión.

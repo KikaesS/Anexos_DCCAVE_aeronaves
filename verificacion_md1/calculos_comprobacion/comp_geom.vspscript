@@ -1,0 +1,14 @@
+// OpenVSP 3.51.2. Ejecutar con el modelo de cálculo copiado como md1.vsp3.
+void main()
+{
+    ReadVSPFile("md1.vsp3");
+    array<string> ids = FindGeoms();
+    for (uint i = 0; i < ids.length(); ++i)
+    {
+        string name = GetGeomName(ids[i]);
+        SetSetFlag(ids[i], SET_FIRST_USER, name.findFirst("wheel") < 0);
+    }
+    Update();
+    Print(ComputeCompGeom(SET_FIRST_USER, false, 0));
+    WriteResultsCSVFile(FindLatestResultsID("Comp_Geom"), "areas_mojadas.csv");
+}

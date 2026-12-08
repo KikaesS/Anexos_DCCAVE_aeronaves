@@ -1,0 +1,833 @@
+{
+ "objetos": {
+  "GAL_Floor": {
+   "min": [
+    0.0,
+    -0.5054,
+    -0.02
+   ],
+   "max": [
+    1.24,
+    0.785,
+    0.0
+   ],
+   "caras": 6,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Wall_Back": {
+   "min": [
+    -0.025,
+    -0.59,
+    0.0
+   ],
+   "max": [
+    0.0,
+    0.81,
+    2.1
+   ],
+   "caras": 44,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Wall_Outboard": {
+   "min": [
+    0.0,
+    -0.59,
+    0.0
+   ],
+   "max": [
+    1.24,
+    -0.1707,
+    2.1
+   ],
+   "caras": 82,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Back_Panel": {
+   "min": [
+    0.0,
+    -0.485,
+    0.0
+   ],
+   "max": [
+    0.015,
+    0.485,
+    1.95
+   ],
+   "caras": 44,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Side_Outboard": {
+   "min": [
+    0.015,
+    -0.485,
+    0.0
+   ],
+   "max": [
+    0.84,
+    -0.465,
+    0.99
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Side_Inboard": {
+   "min": [
+    0.015,
+    0.465,
+    0.0
+   ],
+   "max": [
+    0.84,
+    0.485,
+    0.99
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Shelf": {
+   "min": [
+    0.015,
+    -0.465,
+    0.7
+   ],
+   "max": [
+    0.84,
+    0.465,
+    0.72
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Divider_Low_1": {
+   "min": [
+    0.015,
+    -0.161,
+    0.0
+   ],
+   "max": [
+    0.84,
+    -0.149,
+    0.7
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Divider_High_1": {
+   "min": [
+    0.015,
+    -0.161,
+    0.72
+   ],
+   "max": [
+    0.84,
+    -0.149,
+    0.99
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Divider_Low_2": {
+   "min": [
+    0.015,
+    0.149,
+    0.0
+   ],
+   "max": [
+    0.84,
+    0.161,
+    0.7
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Divider_High_2": {
+   "min": [
+    0.015,
+    0.149,
+    0.72
+   ],
+   "max": [
+    0.84,
+    0.161,
+    0.99
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Countertop": {
+   "min": [
+    0.0,
+    -0.485,
+    0.99
+   ],
+   "max": [
+    0.86,
+    0.485,
+    1.02
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1": {
+   "min": [
+    0.025,
+    -0.455,
+    0.05
+   ],
+   "max": [
+    0.835,
+    -0.165,
+    0.68
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1_Door": {
+   "min": [
+    0.835,
+    -0.43,
+    0.1
+   ],
+   "max": [
+    0.838,
+    -0.19,
+    0.5
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1_Door_Latch": {
+   "min": [
+    0.838,
+    -0.235,
+    0.27
+   ],
+   "max": [
+    0.841,
+    -0.205,
+    0.33
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1_Handle": {
+   "min": [
+    0.835,
+    -0.39,
+    0.62
+   ],
+   "max": [
+    0.837,
+    -0.23,
+    0.645
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1_Placard": {
+   "min": [
+    0.835,
+    -0.37,
+    0.53
+   ],
+   "max": [
+    0.837,
+    -0.25,
+    0.57
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_1_Wheels": {
+   "min": [
+    0.06,
+    -0.432,
+    0.0
+   ],
+   "max": [
+    0.8,
+    -0.188,
+    0.05
+   ],
+   "caras": 88,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_1L": {
+   "min": [
+    0.84,
+    -0.418,
+    0.645
+   ],
+   "max": [
+    0.848,
+    -0.402,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_1L_Pivot": {
+   "min": [
+    0.84,
+    -0.416,
+    0.698
+   ],
+   "max": [
+    0.852,
+    -0.404,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_1R": {
+   "min": [
+    0.84,
+    -0.218,
+    0.645
+   ],
+   "max": [
+    0.848,
+    -0.202,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_1R_Pivot": {
+   "min": [
+    0.84,
+    -0.216,
+    0.698
+   ],
+   "max": [
+    0.852,
+    -0.204,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2": {
+   "min": [
+    0.025,
+    -0.145,
+    0.05
+   ],
+   "max": [
+    0.835,
+    0.145,
+    0.68
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2_Door": {
+   "min": [
+    0.835,
+    -0.12,
+    0.1
+   ],
+   "max": [
+    0.838,
+    0.12,
+    0.5
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2_Door_Latch": {
+   "min": [
+    0.838,
+    0.075,
+    0.27
+   ],
+   "max": [
+    0.841,
+    0.105,
+    0.33
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2_Handle": {
+   "min": [
+    0.835,
+    -0.08,
+    0.62
+   ],
+   "max": [
+    0.837,
+    0.08,
+    0.645
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2_Placard": {
+   "min": [
+    0.835,
+    -0.06,
+    0.53
+   ],
+   "max": [
+    0.837,
+    0.06,
+    0.57
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_2_Wheels": {
+   "min": [
+    0.06,
+    -0.122,
+    0.0
+   ],
+   "max": [
+    0.8,
+    0.122,
+    0.05
+   ],
+   "caras": 88,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_2L": {
+   "min": [
+    0.84,
+    -0.108,
+    0.645
+   ],
+   "max": [
+    0.848,
+    -0.092,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_2L_Pivot": {
+   "min": [
+    0.84,
+    -0.106,
+    0.698
+   ],
+   "max": [
+    0.852,
+    -0.094,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_2R": {
+   "min": [
+    0.84,
+    0.092,
+    0.645
+   ],
+   "max": [
+    0.848,
+    0.108,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_2R_Pivot": {
+   "min": [
+    0.84,
+    0.094,
+    0.698
+   ],
+   "max": [
+    0.852,
+    0.106,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3": {
+   "min": [
+    0.025,
+    0.165,
+    0.05
+   ],
+   "max": [
+    0.835,
+    0.455,
+    0.68
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3_Door": {
+   "min": [
+    0.835,
+    0.19,
+    0.1
+   ],
+   "max": [
+    0.838,
+    0.43,
+    0.5
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3_Door_Latch": {
+   "min": [
+    0.838,
+    0.385,
+    0.27
+   ],
+   "max": [
+    0.841,
+    0.415,
+    0.33
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3_Handle": {
+   "min": [
+    0.835,
+    0.23,
+    0.62
+   ],
+   "max": [
+    0.837,
+    0.39,
+    0.645
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3_Placard": {
+   "min": [
+    0.835,
+    0.25,
+    0.53
+   ],
+   "max": [
+    0.837,
+    0.37,
+    0.57
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cart_3_Wheels": {
+   "min": [
+    0.06,
+    0.188,
+    0.0
+   ],
+   "max": [
+    0.8,
+    0.432,
+    0.05
+   ],
+   "caras": 88,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_3L": {
+   "min": [
+    0.84,
+    0.202,
+    0.645
+   ],
+   "max": [
+    0.848,
+    0.218,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_3L_Pivot": {
+   "min": [
+    0.84,
+    0.204,
+    0.698
+   ],
+   "max": [
+    0.852,
+    0.216,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_3R": {
+   "min": [
+    0.84,
+    0.402,
+    0.645
+   ],
+   "max": [
+    0.848,
+    0.418,
+    0.716
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Turnbutton_3R_Pivot": {
+   "min": [
+    0.84,
+    0.404,
+    0.698
+   ],
+   "max": [
+    0.852,
+    0.416,
+    0.71
+   ],
+   "caras": 26,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_1_contenedor": {
+   "min": [
+    0.435,
+    -0.455,
+    0.725
+   ],
+   "max": [
+    0.835,
+    -0.165,
+    0.985
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_1_Handle": {
+   "min": [
+    0.835,
+    -0.37,
+    0.935
+   ],
+   "max": [
+    0.837,
+    -0.25,
+    0.947
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_1_Placard": {
+   "min": [
+    0.835,
+    -0.345,
+    0.795
+   ],
+   "max": [
+    0.837,
+    -0.275,
+    0.845
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_2_horno": {
+   "min": [
+    0.435,
+    -0.145,
+    0.725
+   ],
+   "max": [
+    0.835,
+    0.145,
+    0.985
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_2_Handle": {
+   "min": [
+    0.835,
+    -0.1,
+    0.935
+   ],
+   "max": [
+    0.837,
+    0.1,
+    0.95
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_2_Knob": {
+   "min": [
+    0.835,
+    -0.03,
+    0.805
+   ],
+   "max": [
+    0.853,
+    0.03,
+    0.865
+   ],
+   "caras": 34,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_2_Dial": {
+   "min": [
+    0.853,
+    -0.022,
+    0.813
+   ],
+   "max": [
+    0.855,
+    0.022,
+    0.857
+   ],
+   "caras": 34,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_3_contenedor": {
+   "min": [
+    0.435,
+    0.165,
+    0.725
+   ],
+   "max": [
+    0.835,
+    0.455,
+    0.985
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_3_Handle": {
+   "min": [
+    0.835,
+    0.25,
+    0.935
+   ],
+   "max": [
+    0.837,
+    0.37,
+    0.947
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Unit_3_Placard": {
+   "min": [
+    0.835,
+    0.275,
+    0.795
+   ],
+   "max": [
+    0.837,
+    0.345,
+    0.845
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Overhead_Cabinet": {
+   "min": [
+    0.015,
+    -0.24,
+    1.55
+   ],
+   "max": [
+    0.4,
+    0.485,
+    1.95
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Door_L": {
+   "min": [
+    0.4,
+    -0.234,
+    1.558
+   ],
+   "max": [
+    0.412,
+    0.1205,
+    1.942
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Latch_L": {
+   "min": [
+    0.412,
+    0.0525,
+    1.71
+   ],
+   "max": [
+    0.416,
+    0.0925,
+    1.79
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Latch_L_Paddle": {
+   "min": [
+    0.416,
+    0.0605,
+    1.722
+   ],
+   "max": [
+    0.418,
+    0.0845,
+    1.778
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Door_R": {
+   "min": [
+    0.4,
+    0.1245,
+    1.558
+   ],
+   "max": [
+    0.412,
+    0.479,
+    1.942
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Latch_R": {
+   "min": [
+    0.412,
+    0.1525,
+    1.71
+   ],
+   "max": [
+    0.416,
+    0.1925,
+    1.79
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  },
+  "GAL_Cabinet_Latch_R_Paddle": {
+   "min": [
+    0.416,
+    0.1605,
+    1.722
+   ],
+   "max": [
+    0.418,
+    0.1845,
+    1.778
+   ],
+   "caras": 54,
+   "aristas_no_variedad": 0
+  }
+ },
+ "avisos": [],
+ "huecos_de_carro": 3,
+ "ancho_m": 0.97
+}

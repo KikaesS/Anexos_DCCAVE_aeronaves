@@ -1,0 +1,86 @@
+{
+  "load_multiplier": 2,
+  "force_coeffs_area_m2": 286.6,
+  "equivalent_full_aircraft": true,
+  "zero_by_symmetry": [
+    "Fy",
+    "Mx",
+    "Mz"
+  ],
+  "last_y_plus": {
+    "iteration": 300.0,
+    "patch": "aircraft",
+    "min": 64.963642998,
+    "max": 20910.949773,
+    "mean": 3338.2159111
+  },
+  "last_loads_by_contribution": {
+    "pressure": {
+      "D_N": 723620.7937408219,
+      "L_N": 3679550.992941741,
+      "My_Nm": -9110467.0804
+    },
+    "viscous": {
+      "D_N": 54100.882352579094,
+      "L_N": -2364.107193192281,
+      "My_Nm": 77804.491282
+    }
+  },
+  "net_domain_flux_kg_s": 0.09550250321626663,
+  "net_flux_relative_to_inlet": 1.997456537938054e-09,
+  "net_flux_relative_to_reference_streamtube": 3.482735681096496e-06,
+  "limiter_activations_last_100": 0,
+  "last_iteration": 300.0,
+  "window": 100,
+  "last": {
+    "iteration": 300.0,
+    "Cm": -0.12675570963,
+    "Cd": 0.11252126511,
+    "Cl": 0.53201773688,
+    "L_over_D": 4.728152819468419
+  },
+  "window_mean": {
+    "Cm": -0.1261236361458,
+    "Cd": 0.112277603288,
+    "Cl": 0.5290452913565
+  },
+  "peak_to_peak": {
+    "Cm": 0.0016317990499999935,
+    "Cd": 0.0007114794600000113,
+    "Cl": 0.008075364490000014
+  },
+  "peak_to_peak_limits": {
+    "Cl": 0.005,
+    "Cd": 0.0005,
+    "Cm": 0.002
+  },
+  "solver_end": true,
+  "passes_coefficients_only": false,
+  "last_residuals": {
+    "iteration": 300.0,
+    "Ux_initial": 4.116163739e-07,
+    "Ux_final": 1.038488754e-08,
+    "Uy_initial": 2.331127146e-06,
+    "Uy_final": 2.939537736e-08,
+    "Uz_initial": 9.810427148e-07,
+    "Uz_final": 1.176513719e-08,
+    "h_initial": 2.185238587e-06,
+    "h_final": 2.964505121e-08,
+    "p_initial": 7.472706201e-06,
+    "p_final": 2.224678088e-07,
+    "continuity_local": 4.623810903e-09,
+    "continuity_global": 1.201139049e-10,
+    "continuity_cumulative": 1.52064095e-07,
+    "limiter_active": false,
+    "omega_initial": 2.626025059e-08,
+    "omega_final": 1.66238795e-09,
+    "k_initial": 1.650310139e-07,
+    "k_final": 9.274685393e-09
+  },
+  "CL_required": 0.49659116857266367,
+  "last_integrated": {
+    "L_N": 3677188.0459122383,
+    "D_N": 777721.9109270796,
+    "My_Nm": -9032665.433431406
+  }
+}

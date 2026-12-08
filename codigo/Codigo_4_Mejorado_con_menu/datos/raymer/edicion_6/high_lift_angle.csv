@@ -1,0 +1,3 @@
+﻿id;source_id;aircraft_class;configuration;delta_alpha_zero_lift_airfoil_deg;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_high_lift_angle_1;raymer_6_2018;high_lift_device;landing;-15.0;deg;"Approximate; wing change scales with Sflapped/Sref*cos(hinge sweep)";415;445;Equation 12.22 and text;formula_y_valores_aproximados;True
+raymer6_high_lift_angle_2;raymer_6_2018;high_lift_device;takeoff;-10.0;deg;"Approximate; wing change scales with Sflapped/Sref*cos(hinge sweep)";415;445;Equation 12.22 and text;formula_y_valores_aproximados;True

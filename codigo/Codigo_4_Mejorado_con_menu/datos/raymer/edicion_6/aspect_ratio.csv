@@ -1,0 +1,13 @@
+﻿id;source_id;aircraft_class;a;C;independent_variable;valor_min;valor_max;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked;valor
+raymer6_ar_1;raymer_6_2018;sailplane;0.19;1.3;best_ld;;;1;AR includes wing+canard area if lifting canard;78;108;Table 4.1;tabla_publicada;True;
+raymer6_ar_2;raymer_6_2018;homebuilt;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;6.0
+raymer6_ar_3;raymer_6_2018;general_aviation_single;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;7.6
+raymer6_ar_4;raymer_6_2018;general_aviation_twin;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;7.8
+raymer6_ar_5;raymer_6_2018;agricultural;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;7.5
+raymer6_ar_6;raymer_6_2018;twin_turboprop;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;9.2
+raymer6_ar_7;raymer_6_2018;flying_boat;;;;;;1;"Typical equivalent aspect ratio; not fitted by this project";78;108;Table 4.1;tabla_publicada;True;8.0
+raymer6_ar_8;raymer_6_2018;jet_trainer;4.737;-0.979;mach_max;;;1;"Published power correlation; equivalent AR including canard";78;108;Table 4.1;tabla_publicada;True;
+raymer6_ar_9;raymer_6_2018;jet_fighter_dogfighter;5.416;-0.622;mach_max;;;1;"Published power correlation; equivalent AR including canard";78;108;Table 4.1;tabla_publicada;True;
+raymer6_ar_10;raymer_6_2018;jet_fighter_other;4.11;-0.622;mach_max;;;1;"Published power correlation; equivalent AR including canard";78;108;Table 4.1;tabla_publicada;True;
+raymer6_ar_11;raymer_6_2018;military_cargo_bomber;5.57;-1.075;mach_max;;;1;"Published power correlation; equivalent AR including canard";78;108;Table 4.1;tabla_publicada;True;
+raymer6_ar_12;raymer_6_2018;jet_transport;;;;7.5;10.0;1;"Published range, C=0 in table; no regression on the two limits";78;108;Table 4.1;tabla_publicada;True;

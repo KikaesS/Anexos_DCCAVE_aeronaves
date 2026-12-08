@@ -1,0 +1,4 @@
+2.1 TODR 3314.7 | errores: 3
+   - ERROR: the 5834 nmi route needs 158262.8 kg of takeoff fuel (trip plus reserves) under the faa_flag_supplemental scheme, 2857.5 kg more than the takeoff-mass limit admi
+   - ERROR: weathercock stability Cn_beta of the fuselage and fin is -0.001 per rad at the approach speed, below the 0.00 per rad minimum: the aircraft is directionally unst
+   - ERROR: departure TODR 3314.7 m exceeds TODA 3073.0 m (actual 3314.693 m, limit 3073.000 m)

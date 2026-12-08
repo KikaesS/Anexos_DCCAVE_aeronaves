@@ -1,0 +1,12 @@
+{
+  "academicos": {
+    "estructura_1d": {
+      "longitud_m": 20.0,
+      "ei_n_m2": 1000000000.0,
+      "carga_n_m": 1000.0,
+      "carga_punta_n": 10000.0,
+      "elementos": 12,
+      "masa_lineal_kg_m": 20.0
+    }
+  }
+}

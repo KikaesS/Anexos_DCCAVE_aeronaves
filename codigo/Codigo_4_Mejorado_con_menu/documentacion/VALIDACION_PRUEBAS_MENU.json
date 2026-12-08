@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-10-20T09:40:11.761294+00:00",
+  "ejecutadas": 327,
+  "fallos": 0,
+  "errores": 0,
+  "omitidas": 0,
+  "archivos_python_sintaxis": 132,
+  "auditoria_historica_cumple": true,
+  "cumple": true,
+  "ejecucion_menu": "20261020_161918_b03ee0f674",
+  "nota": "Batería completa ejecutada en la carpeta final. Ver el registro adjunto; no certifica la aeronave."
+}

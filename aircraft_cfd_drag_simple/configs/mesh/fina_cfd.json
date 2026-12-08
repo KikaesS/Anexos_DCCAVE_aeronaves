@@ -1,0 +1,53 @@
+{
+  "domain_bounds_m": [
+    [
+      -400,
+      0,
+      -500
+    ],
+    [
+      1200,
+      500,
+      500
+    ]
+  ],
+  "base_cell_m": 20,
+  "wake_bounds_m": [
+    [
+      -10,
+      0,
+      -5
+    ],
+    [
+      160,
+      40,
+      25
+    ]
+  ],
+  "location_in_mesh": [
+    -50,
+    5,
+    5
+  ],
+  "layers": 5,
+  "layer_fields": true,
+  "relative_layers": true,
+  "final_layer_fraction": 0.4,
+  "min_layer_fraction": 0.1,
+  "layer_expansion": 1.2,
+  "layer_feature_angle": 130,
+  "max_boundary_skew": 4,
+  "resolve_feature_angle": 30,
+  "smooth_patch": 3,
+  "snap_tolerance": 2,
+  "snap_solve_iterations": 100,
+  "feature_snap_iterations": 10,
+  "body_levels": [
+    7,
+    8
+  ],
+  "feature_level": 9,
+  "wake_level": 5,
+  "max_cells": 2400000,
+  "layer_n_grow": 0
+}

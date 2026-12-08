@@ -1,0 +1,22 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "altitude_m": 11278,
+  "alpha_halfwidth_deg": 1,
+  "alpha_points": 3,
+  "scan_mode": "pilot",
+  "pilot_limit": 1,
+  "profile_names": "sc20610",
+  "unknown_policy": "provisional",
+  "workers": 1,
+  "timeout_seconds": 600,
+  "timeout_mset_s": 10,
+  "timeout_mses_s": 15,
+  "max_iterations": 100,
+  "weights": {
+    "efficiency": 50,
+    "cd_min": 25,
+    "cl_max_sampled": 25
+  }
+}

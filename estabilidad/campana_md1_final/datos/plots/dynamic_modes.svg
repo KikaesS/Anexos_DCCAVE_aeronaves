@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010.0 640.0" width="1010.0" height="640.0">
+  <rect width="1010.0" height="640.0" fill="#1e1e1e" fill-opacity="1.000"/>
+  <title>Dynamic Stability - trimmed cruise (alpha = 2.5 deg)</title>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="13.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" font-weight="bold"><tspan x="505.00" y="18.00">Dynamic Stability - trimmed cruise (alpha = 2.5 deg)</tspan></text>
+  <rect x="70.00" y="60.00" width="300.00" height="420.00" rx="0.00" fill="#66cc66" fill-opacity="0.149" stroke="none"/>
+  <rect x="370.00" y="60.00" width="300.00" height="420.00" rx="0.00" fill="#ff4d4d" fill-opacity="0.149" stroke="none"/>
+  <line x1="116.13" y1="60.00" x2="116.13" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="216.13" y1="60.00" x2="216.13" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="335.43" y1="60.00" x2="335.43" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="370.00" y1="60.00" x2="370.00" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="404.57" y1="60.00" x2="404.57" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="523.87" y1="60.00" x2="523.87" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="623.87" y1="60.00" x2="623.87" y2="480.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="447.71" x2="670.00" y2="447.71" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="377.71" x2="670.00" y2="377.71" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="294.20" x2="670.00" y2="294.20" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="270.00" x2="670.00" y2="270.00" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="245.80" x2="670.00" y2="245.80" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="162.29" x2="670.00" y2="162.29" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <line x1="70.00" y1="92.29" x2="670.00" y2="92.29" stroke="#555555" stroke-width="0.70" stroke-opacity="0.412" stroke-dasharray="2.0,3.0"/>
+  <rect x="70.00" y="60.00" width="600.00" height="420.00" rx="0.00" fill="none" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <line x1="116.13" y1="480.00" x2="116.13" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="116.13" y="493.80">-1</tspan></text>
+  <line x1="216.13" y1="480.00" x2="216.13" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="216.13" y="493.80">-0.1</tspan></text>
+  <line x1="335.43" y1="480.00" x2="335.43" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="335.43" y="493.80">-0.01</tspan></text>
+  <line x1="370.00" y1="480.00" x2="370.00" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="370.00" y="493.80">0</tspan></text>
+  <line x1="404.57" y1="480.00" x2="404.57" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="404.57" y="493.80">0.01</tspan></text>
+  <line x1="523.87" y1="480.00" x2="523.87" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="523.87" y="493.80">0.1</tspan></text>
+  <line x1="623.87" y1="480.00" x2="623.87" y2="484.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="623.87" y="493.80">1</tspan></text>
+  <line x1="66.00" y1="447.71" x2="70.00" y2="447.71" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="447.71">-1</tspan></text>
+  <line x1="66.00" y1="377.71" x2="70.00" y2="377.71" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="377.71">-0.1</tspan></text>
+  <line x1="66.00" y1="294.20" x2="70.00" y2="294.20" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="294.20">-0.01</tspan></text>
+  <line x1="66.00" y1="270.00" x2="70.00" y2="270.00" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="270.00">0</tspan></text>
+  <line x1="66.00" y1="245.80" x2="70.00" y2="245.80" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="245.80">0.01</tspan></text>
+  <line x1="66.00" y1="162.29" x2="70.00" y2="162.29" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="162.29">0.1</tspan></text>
+  <line x1="66.00" y1="92.29" x2="70.00" y2="92.29" stroke="#555555" stroke-width="1.00" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="63.00" y="92.29">1</tspan></text>
+  <polyline points="370.00,480.00 370.00,60.00" fill="none" stroke="#000000" stroke-width="1.00" stroke-opacity="1.000"/>
+  <polyline points="70.00,270.00 670.00,270.00" fill="none" stroke="#808080" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="368.34" cy="184.82" r="5.50" fill="#1f77b4" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="368.34" cy="355.18" r="5.50" fill="#1f77b4" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="173.15" cy="77.87" r="5.50" fill="#d62728" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="173.15" cy="462.13" r="5.50" fill="#d62728" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="155.41" cy="270.00" r="5.50" fill="#ff7f0e" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="237.46" cy="100.25" r="5.50" fill="#2ca02c" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="237.46" cy="439.75" r="5.50" fill="#2ca02c" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <circle cx="259.71" cy="270.00" r="5.50" fill="#9467bd" fill-opacity="1.000" stroke="#000000" stroke-width="0.70" stroke-opacity="1.000"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#1f77b4" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="376.34" y="171.42">Phugoid</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#d62728" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="181.15" y="64.60">Short period</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#ff7f0e" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="163.41" y="256.60">Roll subsidence</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#2ca02c" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="245.46" y="86.85">Dutch roll</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.0pt" fill="#9467bd" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="267.71" y="256.60">Spiral</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="8.5pt" fill="#cccccc" fill-opacity="1.000" text-anchor="end" dominant-baseline="central"><tspan x="670.00" y="47.20">Symmetric-log axes, linear within ±0.029 1/s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central"><tspan x="370.00" y="510.00">Real part (1/s) — damping</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="10.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.0 30.00 270.00)"><tspan x="30.00" y="270.00">Imaginary part (1/s) — frequency</tspan></text>
+  <circle cx="77.00" cy="524.50" r="5.00" fill="#1f77b4" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="94.00" y="524.50">Phugoid</tspan></text>
+  <circle cx="77.00" cy="539.50" r="5.00" fill="#d62728" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="94.00" y="539.50">Short period</tspan></text>
+  <circle cx="77.00" cy="554.50" r="5.00" fill="#ff7f0e" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="94.00" y="554.50">Roll subsidence</tspan></text>
+  <circle cx="77.00" cy="569.50" r="5.00" fill="#2ca02c" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="94.00" y="569.50">Dutch roll</tspan></text>
+  <circle cx="77.00" cy="584.50" r="5.00" fill="#9467bd" fill-opacity="1.000" stroke="none"/>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="9.0pt" fill="#cccccc" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="94.00" y="584.50">Spiral</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="360.00" y="536.80">Mode</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="510.00" y="536.80">Period</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="595.00" y="536.80">Damping ratio ζ</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central" font-weight="bold"><tspan x="735.00" y="536.80">Status</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="360.00" y="553.80">Phugoid</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="510.00" y="553.80">131.8 s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="595.00" y="553.80">0.010</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="735.00" y="553.80">Stable</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="360.00" y="570.80">Short period</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="510.00" y="570.80">3.9 s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="595.00" y="570.80">0.165</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="735.00" y="570.80">Stable</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="360.00" y="587.80">Roll subsidence</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="510.00" y="587.80">15.5 s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="595.00" y="587.80">n/a</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="735.00" y="587.80">Stable</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="360.00" y="604.80">Dutch roll</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="510.00" y="604.80">8.1 s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="595.00" y="604.80">0.079</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="735.00" y="604.80">Stable</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="360.00" y="621.80">Spiral</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="510.00" y="621.80">171.4 s</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="595.00" y="621.80">n/a</tspan></text>
+  <text font-family="'Noto Sans', 'Noto Sans Math', sans-serif" font-size="11.0pt" fill="#ffffff" fill-opacity="1.000" text-anchor="start" dominant-baseline="central"><tspan x="735.00" y="621.80">Stable</tspan></text>
+</svg>

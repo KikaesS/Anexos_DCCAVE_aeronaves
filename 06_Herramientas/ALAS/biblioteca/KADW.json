@@ -1,0 +1,25 @@
+{
+  "airports": [
+    {
+      "altitude_m": 85.04,
+      "declared_lda_m": 2973.6,
+      "declared_toda_m": 3327.8,
+      "icao": "KADW",
+      "isa_delta_c": 15.0,
+      "latitude_deg": 38.810833,
+      "longitude_deg": -76.867333,
+      "name": "Joint Base Andrews",
+      "provenance": {
+        "kind": "json_import",
+        "note": "TODA de 10 918 ft en la 01L/19R con zonas de umbral desplazado, autorizadas para el Presidential Airlift Group; LDA de la 01R/19L (9756 ft). ISA + 15 °C de RP-03.",
+        "source": "SkyVector (FAA Chart Supplement efectivo el 2026-10-01 0901Z): https://skyvector.com/airport/ADW/Joint-Base-Andrews-Airport"
+      },
+      "runway_lengths_m": [
+        3444.5,
+        2973.6
+      ]
+    }
+  ],
+  "format": "alas-airports",
+  "version": 1
+}

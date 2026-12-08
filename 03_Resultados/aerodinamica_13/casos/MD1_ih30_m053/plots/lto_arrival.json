@@ -1,0 +1,116 @@
+{
+  "schema": "alas.plot-data/1",
+  "plot_id": "lto_arrival",
+  "title": "Landing & Take-Off - Arrival",
+  "generator": "ALAS 1.3.2",
+  "panels": [
+    {
+      "x_label": "Speed type",
+      "y_label": "Speed [kt]",
+      "y_unit": "kt",
+      "y_si": {
+        "unit": "m/s",
+        "factor": 0.5144444444444445
+      },
+      "x_scale": "Linear",
+      "y_scale": "Linear",
+      "x_range": [
+        0.0,
+        2.0
+      ],
+      "y_range": [
+        146.181976455351,
+        163.77535162900622
+      ],
+      "series": [
+        {
+          "name": "take-off speeds",
+          "kind": "Points",
+          "x": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "y": [
+            146.181976455351,
+            153.49107527811856,
+            163.77535162900622
+          ],
+          "labels": [
+            "V1",
+            "VR",
+            "V2"
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "x_label": "Distance type",
+      "y_label": "Distance [m]",
+      "y_unit": "m",
+      "y_si": {
+        "unit": "m",
+        "factor": 1.0
+      },
+      "x_scale": "Linear",
+      "y_scale": "Linear",
+      "x_range": [
+        0.0,
+        3.0
+      ],
+      "y_range": [
+        1951.1069300988433,
+        3360.0
+      ],
+      "series": [
+        {
+          "name": "required distance",
+          "kind": "Points",
+          "x": [
+            0.0,
+            1.0,
+            2.0,
+            3.0
+          ],
+          "y": [
+            2060.846793597948,
+            2060.846793597948,
+            2060.846793597948,
+            1951.1069300988433
+          ],
+          "labels": [
+            "TODR",
+            "BFL",
+            "ASD",
+            "LFL"
+          ],
+          "exact": true
+        },
+        {
+          "name": "available distance",
+          "kind": "Points",
+          "x": [
+            0.0,
+            1.0,
+            2.0,
+            3.0
+          ],
+          "y": [
+            3360.0,
+            3360.0,
+            3360.0,
+            3360.0
+          ],
+          "labels": [
+            "TODR",
+            "BFL",
+            "ASD",
+            "LFL"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

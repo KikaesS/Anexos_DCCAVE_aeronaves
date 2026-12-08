@@ -1,0 +1,91 @@
+{
+  "fecha_consulta": "2026-10-16",
+  "alcance": "Datos publicados para contraste de escala y validación fuera de muestra de regresiones convencionales. No validan misión, interior VVIP ni reabastecimiento en vuelo.",
+  "fuentes": {
+    "boeing_7478_acap": {
+      "editor": "Boeing",
+      "documento": "D6-58326-3, revisión E, enero 2026",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "paginas": "PDF 14 / impresa 2-3: masas y fuel; PDF 16 / impresa 2-5: dimensiones; PDF 11 / impresa 1-3: Mach",
+      "nota": "OEW estimado para configuración estándar; varía entre aeronaves. Fuel incluye tanque de cola."
+    },
+    "boeing_genx": {
+      "editor": "Boeing",
+      "documento": "Boeing Hangs GEnx-2B Engines on the 747-8 Freighter, 2009-09-02",
+      "url": "https://boeing.mediaroom.com/2009-09-02-Boeing-Hangs-GEnx-2B-Engines-on-the-747-8-Freighter",
+      "nota": "Rating nominal de diseño; no es empuje neto instalado ni deck."
+    },
+    "usaf_c17": {
+      "editor": "United States Air Force",
+      "documento": "C-17 Globemaster III Fact Sheet",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1529726/c-17-globemaster-iii/",
+      "seccion": "Features y General Characteristics",
+      "nota": "Documenta alcance con reabastecimiento en vuelo y fotografías de receptor C-17. No publica OEW, superficie alar ni capacidad de fuel en esta ficha."
+    },
+    "boeing_c17": {
+      "editor": "Boeing",
+      "documento": "BC-17/C-17A airport compatibility brochure",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/BC17_17a_Brochure.pdf",
+      "uso": "Documento primario adicional para integración y compatibilidad aeroportuaria; no se han transcrito cifras no inspeccionadas."
+    }
+  },
+  "aeronaves": [
+    {
+      "id": "747-8I",
+      "familia_excluir": "B747",
+      "configuracion": "Transporte comercial de pasajeros convencional, opción MTOW 987000 lb; no VVIP",
+      "mtow_kg": 447695,
+      "oew_kg": 220128,
+      "longitud_m": 76.25,
+      "envergadura_m": 68.4,
+      "diametro_fuselaje_m": 6.5,
+      "superficie_m2": null,
+      "numero_motores": 4,
+      "empuje_nominal_motor_lbf": 66500,
+      "fuel_util_kg": 191603,
+      "fuel_util_m3": 238.609,
+      "mach_crucero": 0.855,
+      "receptor_reabastecimiento_documentado": false,
+      "fuente_masas_dimensiones_fuel": "boeing_7478_acap",
+      "fuente_empuje": "boeing_genx",
+      "advertencia": "Familia 747 presente en analogos.csv: excluir TODAS sus variantes antes de evaluar predicción OEW/longitud."
+    },
+    {
+      "id": "C-17",
+      "familia_excluir": "C17",
+      "configuracion": "Transporte militar, receptor en vuelo; arquitectura y misión distintas al VVIP",
+      "mtow_kg": 265352,
+      "oew_kg": null,
+      "longitud_m": 53.0,
+      "envergadura_m": 51.75,
+      "altura_m": 16.79,
+      "superficie_m2": null,
+      "numero_motores": 4,
+      "empuje_nominal_motor_lbf": 40440,
+      "fuel_util_kg": null,
+      "fuel_util_m3": null,
+      "mach_crucero": 0.74,
+      "receptor_reabastecimiento_documentado": true,
+      "fuente_masas_dimensiones_fuel": "usaf_c17",
+      "fuente_empuje": "usaf_c17",
+      "advertencia": "Datos ausentes permanecen null. La regresión de transportes comerciales no es validable en OEW C-17 con esta ficha; longitud es sólo contraste fuera del dominio de arquitectura."
+    },
+    {
+      "id": "E-4B",
+      "familia_excluir": "B747",
+      "mtow_kg": 360000.0,
+      "oew_kg": null,
+      "longitud_m": 70.5,
+      "envergadura_m": 59.7,
+      "fuel_util_kg": null,
+      "empuje_motor_n": 233531.63480117623,
+      "numero_motores": 4,
+      "endurance_sin_refuel_h": 12,
+      "receptor_reabastecimiento": true,
+      "fuente_masas_dimensiones_fuel": "USAF E-4B Fact Sheet, ficha al junio2024, valores métricos publicados redondeados; no se convierten libras a otra precisión",
+      "fuente_reabastecimiento": "USAF E-4B Fact Sheet y AFTC ensayo KC46/E4B 2021",
+      "url": "https://www.af.mil/News/Article-Display/Article/104503/e-4b/",
+      "advertencia": "747-200 militarizado: receptor real de referencia. No hay OEW/fuel/deck publicados en esta ficha. No valida el VVIP; masas redondeadas de la ficha."
+    }
+  ]
+}

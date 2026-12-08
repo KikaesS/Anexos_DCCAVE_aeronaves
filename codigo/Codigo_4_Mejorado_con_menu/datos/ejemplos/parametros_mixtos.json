@@ -1,0 +1,41 @@
+{
+  "activo": true,
+  "edicion": "edicion_6",
+  "clase": "jet_transport",
+  "permitir_mezcla_ediciones": false,
+  "estrategia_aerodinamica": "actual",
+  "entradas": {
+    "mach_max": 0.9,
+    "kvs": 1.0
+  },
+  "parametros": {
+    "aerodinamica.ar": {
+      "modo": "manual",
+      "valor": 8.44505415162455
+    },
+    "aerodinamica.cd0": {
+      "modo": "manual",
+      "valor": 0.0144
+    },
+    "aerodinamica.e": {
+      "modo": "manual",
+      "valor": 0.742
+    },
+    "seleccion.ws_objetivo_n_m2": {
+      "modo": "manual",
+      "valor": 6717.555249999999
+    },
+    "propulsion.tsfc_crucero_h_inv": {
+      "modo": "manual",
+      "valor": 0.57
+    },
+    "masas.fraccion_vacio": {
+      "modo": "historico",
+      "correlacion": "fraccion_vacio_refinada",
+      "edicion": "edicion_6"
+    },
+    "masas.vacio_sin_crew_kg": {
+      "modo": "modelo_actual"
+    }
+  }
+}

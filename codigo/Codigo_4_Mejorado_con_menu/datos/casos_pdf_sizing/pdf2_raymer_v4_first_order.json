@@ -1,0 +1,340 @@
+{
+  "nombre": "PDF2 Raymer V4: transporte150 pasajeros",
+  "nota": "Caso académico del apunte Raymer V4 adaptado a edición7. Se calcula el cierre sin forzar los resultados redondeados del PDF. No es un caso VVIP ni una aeronave certificada.",
+  "masas": {
+    "ocupantes_totales": 156,
+    "tripulantes": 6,
+    "masa_por_tripulante_kg": 95.0,
+    "crew_incluido_oew_referencia_kg": 0.0,
+    "payload_kg": 15000.0,
+    "interior_vvip_adicional_kg": 0.0,
+    "sistemas_adicionales_kg": 0.0,
+    "redundancia_adicional_kg": 0.0,
+    "factor_tecnologia_oew": 1.0,
+    "metodo_oew": "raymer_historico",
+    "factor_sistemas": 1.0,
+    "n_ultimo": 3.75,
+    "factor_tren": 1.0,
+    "archivo_payload": "",
+    "archivo_inventario_vvip": "",
+    "margen_integracion_fraccion_oew_final": 0.0
+  },
+  "mision": {
+    "alcance_nmi": 3000.0,
+    "mach_crucero": 0.78,
+    "alternativo_nmi": 0.0,
+    "espera_min": 45.0,
+    "contingencia_fraccion_trip": 0.0,
+    "taxi_previo_kg": 0.0,
+    "paso_integracion_s": 120,
+    "metodo": "breguet",
+    "archivo_segmentos": "datos/casos_pdf_sizing/segmentos_compatibilidad.csv",
+    "reserva_final_kg": 0.0,
+    "fraccion_empuje_idle": 0.04,
+    "modelo_idle": "fraccion_empuje_disponible",
+    "alcance_total_destino_nmi": 3000.0
+  },
+  "aerodinamica": {
+    "ar": 9.5,
+    "e": 0.7697589510636401,
+    "cd0": 0.016,
+    "cd0_to": 0.038,
+    "cd0_landing": 0.065,
+    "cd0_approach": 0.045,
+    "clmax_clean": 1.4,
+    "clmax_to": 2.2,
+    "clmax_landing": 2.8,
+    "clmax_approach": 2.8,
+    "metodo": "prescrito"
+  },
+  "propulsion": {
+    "numero_motores": 2,
+    "eta_instalacion_sl": 1.0,
+    "factor_max_continuo": 0.9,
+    "factor_tsfc": 1.0,
+    "nota_mapa": "Mapa sintético legado no utilizado para el TSFC del sizing: se prescribe .5h^-1 por el apunte. No es un motor comercial.",
+    "modo_empuje": "dimensionado",
+    "rating_ascenso": "max_continuo",
+    "limite_tiempo_takeoff_s": 300.0,
+    "limite_tiempo_takeoff_oei_s": 600.0,
+    "archivo_mapa_motor": "datos/mapa_motor.csv",
+    "fuente_tsfc": "selectores"
+  },
+  "aeropuerto": {
+    "altitud_m": 0,
+    "delta_isa_k": 0,
+    "pista_to_m": 2336.0,
+    "pista_landing_m": 1600.0,
+    "altura_pantalla_m": 10.668,
+    "mu_rodaje": 0.02,
+    "cl_rodaje": 0.7,
+    "factor_vlof_vs": 1.12,
+    "factor_v2_vs": 1.2,
+    "tiempo_rotacion_s": 3,
+    "mu_frenada": 0.3,
+    "cl_frenada": 0.25,
+    "factor_vtd_vs": 1.15,
+    "factor_vga_vs": 1.23,
+    "distancia_aerea_landing_m": 300,
+    "factor_pista_landing": 1.67,
+    "beta_landing_diseno": 0.85,
+    "vs_limpio_max_m_s": 130,
+    "vs_to_max_m_s": 90,
+    "vs_landing_max_m_s": 56.463414634146346,
+    "metodo_despegue": "campo_compensado",
+    "reaccion_fallo_s": 2.0,
+    "cd0_motor_parado": 0.003,
+    "vapp_max_kt": 135.0
+  },
+  "ascenso": {
+    "altitud_aeo_m": 1500,
+    "mach_aeo": 0.35,
+    "gradiente_aeo": 0.04,
+    "techo_m": 12500,
+    "roc_techo_m_s": 0.5,
+    "beta_techo": 0.7,
+    "beta_aeo": 0.97,
+    "beta_final_to": 0.97,
+    "factor_vfinal_vs_clean": 1.6
+  },
+  "geometria": {
+    "taper": 0.24,
+    "flecha_cuarto_cuerda_deg": 25.0,
+    "espesor_relativo": 0.12,
+    "envergadura_max_m": 80.0,
+    "vh": 1.0,
+    "vv": 0.09,
+    "brazo_horizontal_m": 20.07,
+    "brazo_vertical_m": 20.07,
+    "nariz_m": 4.0,
+    "cono_cola_m": 5.0,
+    "diametro_m": 3.95,
+    "fraccion_longitud_fuselaje_brazo_h": 0.5,
+    "fraccion_longitud_fuselaje_brazo_v": 0.5,
+    "archivo_zonas_cabina": "datos/casos_pdf_sizing/zonas_cabina_pdf2.csv"
+  },
+  "combustible": {
+    "densidad_kg_m3": 800,
+    "inicio_tanque_semiala": 0.12,
+    "fin_tanque_semiala": 0.9,
+    "factor_area_seccion": 0.55,
+    "utilizacion_volumen": 0.72,
+    "tanque_central_util_m3": 5.0
+  },
+  "estabilidad": {
+    "x_lemac_fraccion_lf": 0.42,
+    "x_vacio_fraccion_lf": 0.46,
+    "x_vvip_fraccion_lf": 0.45,
+    "x_sistemas_fraccion_lf": 0.35,
+    "x_redundancia_fraccion_lf": 0.48,
+    "x_crew_fraccion_lf": 0.12,
+    "x_payload_fraccion_lf": 0.45,
+    "x_payload_delantero_fraccion_lf": 0.4,
+    "x_payload_trasero_fraccion_lf": 0.5,
+    "x_fuel_fraccion_mac": 0.45,
+    "eta_h": 0.9,
+    "a_h_por_rad": 4.0,
+    "a_wf_por_rad": 5.5,
+    "downwash_derivada": 0.35,
+    "xac_wf_mac": 0.25,
+    "correccion_fuselaje_mac": -0.05,
+    "margen_estatico_min": 0.05,
+    "y_motor_fraccion_semienvergadura": 0.55,
+    "cy_delta_r_por_rad": 0.8,
+    "delta_r_max_deg": 30
+  },
+  "seleccion": {
+    "ws_min_n_m2": 2745.8619999999996,
+    "ws_max_n_m2": 6864.655,
+    "paso_ws_n_m2": 49.033249999999995,
+    "ws_objetivo_n_m2": 5883.99,
+    "tw_min": 0.3,
+    "tw_max": 0.65,
+    "margen_tw": 0.0,
+    "margen_ws": 0.0
+  },
+  "solver": {
+    "semilla_mtow_kg": 70000.0,
+    "relajacion": 0.6,
+    "tolerancia_relativa": 1e-09,
+    "max_iteraciones": 400,
+    "estrategia": "objetivo_y_vecinos",
+    "numero_vecinos": 2,
+    "max_iteraciones_por_candidato": 100
+  },
+  "sensibilidad": {
+    "alcances_nmi": [
+      3000.0
+    ],
+    "interiores_kg": [
+      0.0
+    ],
+    "factores_tsfc": [
+      1.0
+    ]
+  },
+  "version_modelo": "5.0",
+  "control": {
+    "activo": false,
+    "redimensionar_colas": false,
+    "vh_max": 1.5,
+    "vv_max": 0.16,
+    "factor_aumento_cola": 1.04,
+    "incidencia_h_min_deg": -12.0,
+    "incidencia_h_max_deg": 4.0,
+    "eficacia_elevador": 0.45,
+    "elevador_max_deg": 25.0,
+    "cl_h_min": -1.1,
+    "cl_h_max": 1.1,
+    "cl0_ala": 0.2,
+    "downwash_cero_deg": 0.0,
+    "cm0_limpio": -0.06,
+    "cm0_to": -0.2,
+    "cm0_landing": -0.4,
+    "x_tanque_ala_mac": 0.4,
+    "x_tanque_central_mac": 0.55,
+    "consumo_tanques": "central_primero",
+    "altitud_trim_crucero_m": 11000
+  },
+  "reabastecimiento": {
+    "factor_masa_max_vuelo": 1.0,
+    "capacidad_limitante": true,
+    "nota": "Receptor conceptual: disponibilidad y compatibilidad del cisterna son entradas, no una capacidad certificada.",
+    "masa_sistema_kg": 0.0,
+    "delta_cd0_receptor": 0.0
+  },
+  "maniobras": {
+    "incluir_giro": false,
+    "inclinacion_deg": 30.0,
+    "altitud_m": 6000.0,
+    "mach": 0.6,
+    "beta": 0.9
+  },
+  "estimaciones": {
+    "archivo": "datos/casos_pdf_sizing/opciones_pdf2_first_order.json"
+  },
+  "analisis": {
+    "modo": "dimensionar",
+    "etapa": "first_order"
+  },
+  "calidad_datos": {
+    "pesos": "correlacion_global_Raymer7",
+    "polar": "prescrita_del_apunte",
+    "control": "no_evaluado_en_sizing",
+    "geometria": "estimacion_conceptual",
+    "mapa_motor": "no_usado_para_TSFC_sizing"
+  },
+  "oei_ruta": {
+    "activo": false,
+    "exigir_mantener_crucero": false,
+    "paso_s": 30.0,
+    "duracion_max_s": 3600.0,
+    "beta": 0.9,
+    "simular_descenso": true,
+    "altitud_fallo_m": 11000.0
+  },
+  "analisis_adicionales": {
+    "factores_tsfc": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "factores_cd0": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "fracciones_payload": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "rango_payload_range_nmi": [
+      100.0,
+      12000.0
+    ],
+    "iteraciones_payload_range": 14,
+    "pasos_integracion_s": [
+      120.0,
+      60.0,
+      30.0
+    ]
+  },
+  "fuente_caso": {
+    "pdf": "Dimensionamiento_preliminar_aeronave_Raymer_V4 (1).pdf",
+    "pagina_pdf_requisitos": 5,
+    "pagina_pdf_punto": 11,
+    "edicion_raymer": 7,
+    "crew_y_payload_kg": 15570.0,
+    "hipotesis_adicionales": "CLmaxTO2.2 y pistas2336/1600 se suministran como entradas de compatibilidad del otro PDF; el método raymer_v4 selecciona por aproximación y no acredita estas pistas. Tanque central5m3, t/c.12 y derivados de control son hipótesis; su capacidad conceptual no aparece en V4. No se utiliza CSV de payload ni inventario."
+  },
+  "primer_orden": {
+    "metodo_vacio": "basico",
+    "modelo_ascenso": "historico",
+    "altitud_crucero_m": 11000.0,
+    "factor_ld_crucero": 0.866,
+    "fraccion_start": 0.97,
+    "fraccion_ascenso": 0.985,
+    "fraccion_descenso": 1.0,
+    "fraccion_aterrizaje": 0.995,
+    "tsfc_crucero_h_inv": 0.5,
+    "tsfc_espera_h_inv": 0.4,
+    "reservas": "explicitas",
+    "multiplicador_combustible": 1.06,
+    "semilla_m0_kg": 70000.0,
+    "relajacion": 0.6,
+    "tolerancia_relativa": 1e-10,
+    "iteraciones_max": 500
+  },
+  "initial_sizing": {
+    "altitud_crucero_m": 11000.0,
+    "metodo_crucero": "masa_media_breguet",
+    "fraccion_start": 0.97,
+    "fraccion_ascenso": 0.98115,
+    "fraccion_descenso": 1.0,
+    "fraccion_aterrizaje": 0.995,
+    "tsfc_crucero_h_inv": 0.5,
+    "tsfc_espera_h_inv": 0.4,
+    "multiplicador_combustible": 1.06,
+    "semilla_m0_kg": 79800.0,
+    "relajacion": 0.6,
+    "tolerancia_relativa": 1e-09,
+    "iteraciones_max": 500,
+    "geometria_preliminar": {
+      "fraccion_alerones_s": 0.05,
+      "fraccion_elevador_sh": 0.25,
+      "fraccion_timon_sv": 0.32,
+      "cabina": {
+        "clases": [
+          {
+            "nombre": "preferente",
+            "pasajeros": 12,
+            "asientos_por_fila": 4,
+            "pitch_m": 0.97,
+            "ancho_asiento_m": 0.46
+          },
+          {
+            "nombre": "turista",
+            "pasajeros": 138,
+            "asientos_por_fila": 6,
+            "pitch_m": 0.81,
+            "ancho_asiento_m": 0.46
+          }
+        ],
+        "ancho_pasillos_total_m": 0.51,
+        "holguras_total_m": 0.3,
+        "espesor_estructura_total_m": 0.2,
+        "longitud_servicios_m": 6.85,
+        "nota": "Las filas con pitch sin redondear dan28.39m de cabina; la tabla del apunte redondea por zonas y adopta28.45m, conservados en zonas_cabina_pdf2.csv. El espesor.20m es el incremento diametral total del ejemplo."
+      }
+    },
+    "punto_diseno": {
+      "metodo": "raymer_v4",
+      "criterio": "manual",
+      "aplicar": true,
+      "vapp_max_kt": 135.0,
+      "factor_vapp_vs": 1.23,
+      "mach_max": 0.82
+    }
+  }
+}

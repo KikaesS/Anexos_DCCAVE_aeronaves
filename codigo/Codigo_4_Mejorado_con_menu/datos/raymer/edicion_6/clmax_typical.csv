@@ -1,0 +1,5 @@
+﻿id;source_id;aircraft_class;valor_min;valor_max;unit;book_page;notes;pdf_page;source_label;source_type;visual_checked;valor
+raymer6_clmax_typical_1;raymer_6_2018;plain_wing_no_flaps;1.2;1.5;1;126;"Typical clean values from text; not calibrated to a particular transport";156;Text pp126-127;texto_rango_publicado;True;
+raymer6_clmax_typical_2;raymer_6_2018;normal_aircraft_inboard_flaps;1.6;2.0;1;127;Approximate text range, p127;157;Text pp126-127;texto_rango_publicado;True;
+raymer6_clmax_typical_3;raymer_6_2018;commercial_transport_flaps_slats;;;1;127;"Text says MIGHT SEE ABOUT2.4; not guaranteed/upper bound";157;Text pp126-127;texto_rango_publicado;True;2.4
+raymer6_clmax_typical_4;raymer_6_2018;stol_large_flaps_slots;;;1;127;"Text says around3.0; configuration-dependent";157;Text pp126-127;texto_rango_publicado;True;3.0

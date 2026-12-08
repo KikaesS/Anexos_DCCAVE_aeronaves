@@ -1,0 +1,2 @@
+nombre;tipo;grupo;valor;altitud_m;mach;procedencia
+Compatibilidad etapa preliminar;fraccion;mision;1.0;0;;No simula el perfil. FIRST_ORDER e INITIAL usan las fracciones y distancias explícitas del JSON.

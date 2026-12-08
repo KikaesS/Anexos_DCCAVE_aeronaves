@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\<usuario>\AppData\Local\Temp\claude\d096a20115a2970c\2816157f-d6d6-4c76-9743-7f379f9c7c4e\scratchpad\cal_sfc\corre.py", line 18, in <module>
+    print(c, "falta %.0f kg, viaje %.0f kg" % (db["shortfall_kg"], db["native_trip_fuel_kg"]),
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: must be real number, not NoneType

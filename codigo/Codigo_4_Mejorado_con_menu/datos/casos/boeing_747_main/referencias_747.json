@@ -1,0 +1,155 @@
+{
+  "aeronave": "Boeing 747-8 Intercontinental",
+  "no_validacion_completa": true,
+  "datos_publicados": {
+    "mtow_kg": 447695.0,
+    "oew_kg": 220128.0,
+    "mlw_kg": 312071.0,
+    "mzfw_kg": 295288.0,
+    "capacidad_combustible_kg": 191603.0,
+    "volumen_combustible_m3": 238.609,
+    "envergadura_m": 68.4,
+    "longitud_m": 76.25,
+    "diametro_m": 6.5,
+    "empuje_motor_sin_instalar_n": 299800.0
+  },
+  "fuentes": [
+    {
+      "id": "B747_ACAP_2026",
+      "editor": "Boeing",
+      "titulo": "747-8 Airplane Characteristics for Airport Planning, D6-58326-3, Rev E, January 2026",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "archivo": "Boeing_747_8_ACAP_Rev_E_2026.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 11,
+          "impresa": "1-3",
+          "uso": "Crucero Intercontinental M0.855 y motores GEnx-2B67"
+        },
+        {
+          "pdf": 12,
+          "impresa": "2-1",
+          "uso": "Definiciones OEW, MTOW al soltar frenos, MLW y MZFW"
+        },
+        {
+          "pdf": 14,
+          "impresa": "2-3",
+          "uso": "Masas y fuel; OEW estándar estimado"
+        },
+        {
+          "pdf": 16,
+          "impresa": "2-5",
+          "uso": "Longitud76.25m, envergadura68.40m, diámetro6.50m; no superficie alar"
+        },
+        {
+          "pdf": 33,
+          "impresa": "3-1",
+          "uso": "Interpretación payload/range, ZFW y masa al soltar frenos"
+        },
+        {
+          "pdf": 35,
+          "impresa": "3-3",
+          "uso": "Payload/range Intercontinental y condiciones de misión"
+        }
+      ],
+      "sha256": "78dce6ab1501a8bb3408f98f1199b5325b5b0f10fb8eeccc12248921ba378c8a",
+      "tamano_bytes": 15929983
+    },
+    {
+      "id": "EASA_GENX_2026",
+      "editor": "EASA",
+      "titulo": "TCDS IM.E.102 GEnx Series Engines, Issue12, 25February2026",
+      "url": "https://www.easa.europa.eu/en/downloads/7641/en",
+      "archivo": "EASA_GEnx_IM_E102_Issue12_2026.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 8,
+          "impresa": "8",
+          "uso": "Dimensiones2B:4.699m×3.2004m×3.2334m; masa seca5613.2kg incluye equipos especificados"
+        },
+        {
+          "pdf": 9,
+          "impresa": "9",
+          "uso": "TO299.8kN; continuo260.2kN para2B67/B/P"
+        },
+        {
+          "pdf": 17,
+          "impresa": "17",
+          "uso": "Condiciones rating de banco; duración TO5min,10min OEI"
+        },
+        {
+          "pdf": 18,
+          "impresa": "18",
+          "uso": "Respuesta instalada específica de747-8; otro avión requiere reevaluación"
+        }
+      ],
+      "sha256": "15b0fc64faea5545abb3853d7cc883c15aa067d6016d540e78a82973e83ae05a",
+      "tamano_bytes": 533076
+    },
+    {
+      "id": "GE_GENX_DATASHEET",
+      "editor": "GE Aerospace",
+      "titulo": "GEnx high bypass turbofan engines, public datasheet",
+      "url": "https://www.geaerospace.com/sites/default/files/2022-01/GEnx-Datasheet.pdf",
+      "archivo": "GE_GEnx_Datasheet.pdf",
+      "estado": "descargado y PDF inspeccionado",
+      "paginas": [
+        {
+          "pdf": 1,
+          "impresa": "sin numerar",
+          "uso": "Mejoras relativas SFC sin TSFC absoluto"
+        },
+        {
+          "pdf": 2,
+          "impresa": "sin numerar",
+          "uso": "Rating marketing66500lbf; BPR8.0/7.4; fan104.7in; longitud base169.7in"
+        }
+      ],
+      "sha256": "4ed08c4b836e9b3fa3dc3f4e26929d16821eb4698b716d6c67f2b33e6b509422",
+      "tamano_bytes": 620813
+    }
+  ],
+  "lectura_grafica": {
+    "alcance_transporte_nmi": 7000.0,
+    "zfw_lb_aprox": 606000.0,
+    "payload_kg_redondeado": 54749.0,
+    "incertidumbre_zfw_lb_orientativa": 2000.0,
+    "incertidumbre_alcance_nmi_orientativa": 75.0
+  },
+  "auxiliares_no_validados": {
+    "superficie_alar_m2": 554.0,
+    "crew_kg": 1200.0,
+    "eta_instalacion": 0.97,
+    "e": 0.85,
+    "taper": 0.28,
+    "espesor_relativo": 0.12,
+    "flecha_cuarto_deg": 37.5,
+    "superficie_horizontal_m2": 140.0,
+    "superficie_vertical_m2": 80.0,
+    "tsfc_crucero_h_inv": 0.5,
+    "mach_max": 0.9,
+    "limite_pista_to_m": 3150.0,
+    "limite_pista_landing_m": 2030.0
+  },
+  "mision": {
+    "transporte_objetivo_nmi": 7000.0,
+    "crucero_nmi": 6552.471477003524,
+    "transiciones_nmi": 447.52852299647566,
+    "mach_modelo": 0.85,
+    "mach_curva_boeing": 0.855,
+    "reserva_alternativo_nmi": 250.0,
+    "espera_min": 30.0,
+    "contingencia_fraccion": 0.03,
+    "reserva_final_kg": 1000.0
+  },
+  "limites": [
+    "El mapa motor no es un deck GEnx y no valida TSFC, lapse ni throttle.",
+    "Las reservas y trayectorias prescritas no son idénticas a las condiciones completas del gráfico Boeing.",
+    "SH/SV, CG/trim y geometría de tanques son hipótesis heredadas; no reajustadas al resultado.",
+    "Se heredan zonas_cabina.csv y reparto_vacio.csv del programa: no representan una cabina comercial 747.",
+    "La búsqueda puede dimensionar otro avión. Los límites publicados se contrastan externamente al finalizar.",
+    "Pistas3150/2030 son límites de contraste elegidos de intervalos visuales, no longitudes de aeropuertos ni requisitos oficiales."
+  ]
+}

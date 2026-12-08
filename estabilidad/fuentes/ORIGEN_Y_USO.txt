@@ -1,0 +1,91 @@
+ACTUALIZACION 24/11/2026
+El avion vigente es MD1_ih30. Su procedencia actualizada se documenta en
+../campana_md1_final/fuentes/ORIGEN_Y_USO.txt. La bibliografia siguiente describe
+el motor general y sus ejemplos; las cifras de las campanas anteriores no son
+datos de la MD-1 final.
+
+FUENTES, PROCEDENCIA Y USO
+Estabilidad de vuelo — DCCAVE, noviembre de 2026
+
+A. Fuentes originales consultadas en línea y copias guardadas
+[1] Heffley, R. K.; Jewell, W. T. (1972). Aircraft Handling Qualities Data.
+    NASA CR-2144. NASA_CR_2144_Heffley_Jewell.pdf.
+    https://ntrs.nasa.gov/citations/19730003312
+    Sec. IX, tablas IX-2, IX-3, IX-4, IX-7, IX-8 y IX-13. Referencia primaria
+    del 747 clásico. IX-3 proporciona los datos de condición y CG de referencia;
+    no se mezclan sus inercias en ejes de cuerpo con las de estabilidad de [2].
+
+[2] Caughey, D. A. (2011). Introduction to Aircraft Stability and Control.
+    Cornell University, MAE 5070. Cornell_Caughey_2011.pdf.
+    https://courses.cit.cornell.edu/mae5070/Caughey_2011_04.pdf
+    Caps. 2, 4–6: pendiente finita (2.24), downwash (2.34–2.35),
+    signos, dimensionalización, ejes de estabilidad, autovalores y respuesta.
+    Para FC2: (5.48)–(5.54), (5.89)–(5.95). Las tablas 5.3 y 5.4 están además
+    en Cornell_B747_Datos.pdf (dos páginas):
+    https://courses.cit.cornell.edu/mae5070/B747_Data.pdf
+    Se sigue su revisión de la derivada de Z respecto a w punto y se usa su
+    conjunto coherente de derivados adimensionales e inercias. Las raíces de
+    referencia publicadas se contrastan directamente en verificar.py.
+
+[3] Scholz, D. (2021). Empennage sizing with the tail volume complemented with
+    a method for dorsal fin layout. INCAS Bulletin 13(3), pp. 149–164.
+    Scholz_2021_Empennage_sizing.pdf.
+    DOI 10.13111/2066-8201.2021.13.3.13
+    https://reposit.haw-hamburg.de/handle/20.500.12738/11442?locale=en
+    Volúmenes, brazo cola y figura 9 (diagrama de tijera); comparación de orden
+    de magnitud. No se implementa el dimensionado de aleta dorsal del artículo.
+
+[4] FAA / U.S. Government Publishing Office. 14 CFR Part 25, edición 2025.
+    CFR_14_part_25_edicion_2025.pdf (copia oficial de la edición anual).
+    https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-part25.pdf
+    Texto vigente consultado para delimitar el alcance:
+    https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-B
+    §§ 25.21, 25.27, 25.147, 25.149, 25.161, 25.173, 25.175, 25.177 y
+    25.181. No se convierten en una lista de comprobaciones de certificación.
+
+B. Archivos aportados al proyecto (se copiaron de sources/, no se editaron)
+[5] DCCAVE. Tema 3 Superficies de Control del Ala.pdf. Págs. 11–18 y 30–36:
+    potencia de alabeo, eficacia de mandos y volúmenes de cola.
+[6] DCCAVE. Tema 4. HTP.pdf. Págs. 31–54: trimado, punto neutro, mando libre,
+    márgenes y diagrama de tijera.
+[7] DCCAVE. Tema 5 VTP.pdf. Págs. 5–6 y 21–36: contribuciones de la deriva,
+    estabilidad lateral-direccional, control con fallo de motor y criterios.
+    Estos tres documentos estaban también en el directorio fuentes_pdf del
+    programa anterior; las copias entregadas proceden de sources/ del proyecto.
+
+C. Referencia local de la memoria suministrada (no se modificó)
+[8] Memoria_Aeronave_DCCAVE/capitulos/9_Predimensionamiento_Superficies.typ,
+    «Predimensionamiento de la deriva vertical» y «Predimensionamiento de los
+    estabilizadores horizontales». Comparación del modelo, definiciones de
+    los brazos, punto neutro con contribución de sustentación de la cola,
+    tijera y criterio OEI. El capítulo 13 aporta contexto de configuración.
+    La memoria nueva reproduce el estilo técnico y usa Typst editable.
+    Los dos casos entregados no son un cálculo de la MD-1 ni del Boeing 747-8I.
+    Las cifras del diseño antiguo anotadas en la nueva memoria se atribuyen a
+    ese capítulo, no a datos de fabricante obtenidos en este trabajo.
+
+D. Del programa Codigo_4_Mejorado_con_menu
+[9] fuentes_pdf/Scholz_PreliminarySizing.pdf. Copia entregada con el mismo
+    nombre. Se consultó el contexto de predimensionado inicial y condición OEI;
+    el método de colas se fundamenta principalmente en [2], [3], [6] y [7].
+    No se reprodujeron tablas de referencia del fabricante ni archivos de
+    validación del programa antiguo en los JSON del nuevo programa.
+
+    ecuaciones/estabilidad.py: preestimación de CG por estaciones y punto
+    neutro aproximado; la propia salida indica que no realiza trimado ni
+    incluye resbalamiento o arrastre del motor detenido en OEI.
+    ecuaciones/control.py: sí hay solución analítica ala–cola, comprobación de
+    CL_ala y CL_cola, recorrido de elevador, hipótesis de incidencia y CG por
+    componentes y tanques. Se aprovechó el planteamiento y se reconstruyó un
+    motor independiente con límites por caso y equilibrio lateral completo.
+    ecuaciones/academicos_mejorado.py: scissors() y tratamiento opcional de
+    bisagra; modos_lineales() obtiene los autovalores de una matriz aportada
+    y no construye la matriz ni identifica modos. En el nuevo programa se
+    forman ambas matrices a partir de derivados e inercias y se contrastan
+    las raíces con [2]. No se copiaron rutinas del programa anterior.
+    motor_calculo/integrado5.py usa la reserva de margen/trim para ajustar el
+    volumen horizontal; sus informes distinguen que falta la dinámica del
+    avión. No se halló un solucionador integrado longitudinal y lateral en
+    el código revisado.
+
+Fecha de consulta y compilación de la bibliografía: 15 de noviembre de 2026.

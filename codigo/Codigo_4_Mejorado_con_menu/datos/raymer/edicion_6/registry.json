@@ -1,0 +1,496 @@
+{
+  "source_id": "raymer_6_2018",
+  "edicion": 6,
+  "anio": 2018,
+  "titulo": "Aircraft Design: A Conceptual Approach",
+  "autor": "Daniel P. Raymer",
+  "editorial": "American Institute of Aeronautics and Astronautics",
+  "isbn": "9781624104909",
+  "archivo_fuente": "C:\\Users\\<usuario>\\Downloads\\Aircraft Design. A Conceptual Approach (1).pdf",
+  "sha256_fuente": "5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877",
+  "paginas_pdf": 1097,
+  "offset_impresa_a_pdf": 30,
+  "frontmatter_pdf_pages": [
+    1,
+    3,
+    4,
+    18,
+    19
+  ],
+  "correlaciones": [
+    {
+      "id": "raymer6_empty_basic",
+      "formula_id": "raymer_empty_basic",
+      "archivo_csv": "empty_fraction.csv",
+      "book_page": 31,
+      "pdf_page": 61,
+      "source_label": "Table 3.1",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "We/W0=A*W0**C*Kvs",
+      "inputs": {
+        "mtow_kg": "kg"
+      },
+      "output": "empty_fraction",
+      "applicability": "Initial prelayout sizing; book encourages calibration to similar recent aircraft, not new coefficients invented here"
+    },
+    {
+      "id": "raymer6_empty_refined",
+      "formula_id": "raymer_empty_refined",
+      "archivo_csv": "empty_fraction_refined.csv",
+      "book_page": 148,
+      "pdf_page": 178,
+      "source_label": "Table 6.1",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "We/W0=[a+b*W0**C1*AR**C2*(T/W0)**C3*(W0/S)**C4*Mmax**C5]*Kvs",
+      "inputs": {
+        "mtow_kg": "convert to lb",
+        "ar": "1",
+        "tw": "1",
+        "ws_n_m2": "convert to lb/ft2",
+        "mach_max": "1"
+      },
+      "output": "empty_fraction"
+    },
+    {
+      "id": "raymer6_ar",
+      "formula_id": "raymer_ar_mach",
+      "archivo_csv": "aspect_ratio.csv",
+      "book_page": 78,
+      "pdf_page": 108,
+      "source_label": "Table 4.1",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "AR=a*Mmax**C for listed jet categories; transport is a range, sailplane uses best L/D"
+    },
+    {
+      "id": "raymer6_tw_typical",
+      "formula_id": "class_range",
+      "archivo_csv": "thrust_loading_typical.csv",
+      "book_page": 117,
+      "pdf_page": 147,
+      "source_label": "Table 5.1",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_tw_mach",
+      "formula_id": "raymer_tw_mach",
+      "archivo_csv": "thrust_loading_mach.csv",
+      "book_page": 119,
+      "pdf_page": 149,
+      "source_label": "Table 5.3",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "T/W0=a*Mmax**C",
+      "output": "tw"
+    },
+    {
+      "id": "raymer6_ws_typical",
+      "formula_id": "class_constant",
+      "archivo_csv": "wing_loading_typical.csv",
+      "book_page": 124,
+      "pdf_page": 154,
+      "source_label": "Table 5.5",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_fuselage_length",
+      "formula_id": "raymer_fuselage_power",
+      "archivo_csv": "fuselage_length.csv",
+      "book_page": 157,
+      "pdf_page": 187,
+      "source_label": "Table 6.3",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "L=a*W0**C"
+    },
+    {
+      "id": "raymer6_tail_volume",
+      "formula_id": "class_table",
+      "archivo_csv": "tail_volume.csv",
+      "book_page": 160,
+      "pdf_page": 190,
+      "source_label": "Table 6.4",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "SH=cHT*MAC*S/lH; SV=cVT*b*S/lV (Eqs6.28/6.29 pp159)"
+    },
+    {
+      "id": "raymer6_ld_wetted",
+      "formula_id": "raymer_ld_wetted",
+      "archivo_csv": "ld_wetted.csv",
+      "book_page": 40,
+      "pdf_page": 70,
+      "source_label": "Equation 3.12",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "formula": "(L/D)max=KLD*sqrt(AR/(Swet/Sref))",
+      "output": "ld_max"
+    },
+    {
+      "id": "raymer6_cfe",
+      "formula_id": "raymer_cd0_equivalent",
+      "archivo_csv": "equivalent_skin_friction.csv",
+      "book_page": 417,
+      "pdf_page": 447,
+      "source_label": "Table 12.3",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "CD0=Cfe*(Swet/Sref)",
+      "output": "cd0"
+    },
+    {
+      "id": "raymer6_mission_fractions",
+      "formula_id": "class_table",
+      "archivo_csv": "mission_fractions.csv",
+      "book_page": 34,
+      "pdf_page": 64,
+      "source_label": "Table 3.2",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_tsfc",
+      "formula_id": "class_table",
+      "archivo_csv": "tsfc_typical.csv",
+      "book_page": 36,
+      "pdf_page": 66,
+      "source_label": "Table 3.3",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_oswald",
+      "formula_id": "raymer_oswald",
+      "archivo_csv": "oswald.csv",
+      "book_page": 444,
+      "pdf_page": 474,
+      "source_label": "Equations 12.48/12.49",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "formula": "e=coefficient*(1-ar_coefficient*AR**ar_exponent)*cos(LE)**cos_exponent+offset"
+    },
+    {
+      "id": "raymer6_roughness",
+      "formula_id": "class_table",
+      "archivo_csv": "skin_roughness.csv",
+      "book_page": 421,
+      "pdf_page": 451,
+      "source_label": "Table 12.5",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_clmax_clean",
+      "formula_id": "raymer_clmax_clean",
+      "archivo_csv": "clmax_clean.csv",
+      "book_page": 126,
+      "pdf_page": 156,
+      "source_label": "Equation 5.7",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "formula": "CLmax=0.9*clmax_airfoil*cos(sweep_quarter_chord)",
+      "inputs": {
+        "clmax_airfoil": "1",
+        "sweep_deg": "quarter chord degrees"
+      },
+      "output": "clmax_clean"
+    },
+    {
+      "id": "raymer6_clmax_typical",
+      "formula_id": "class_range",
+      "archivo_csv": "clmax_typical.csv",
+      "book_page": 127,
+      "pdf_page": 157,
+      "source_label": "Text pp126-127",
+      "source_type": "texto_rango_publicado",
+      "visual_checked": true,
+      "applicability": "First estimate before layout. Numerical class selection is not a regression."
+    },
+    {
+      "id": "raymer6_high_lift_increment",
+      "formula_id": "raymer_high_lift_increment",
+      "archivo_csv": "high_lift_increments.csv",
+      "book_page": 415,
+      "pdf_page": 445,
+      "source_label": "Table 12.2 and Equation 12.21",
+      "source_type": "tabla_y_formula_publicadas",
+      "visual_checked": true,
+      "formula": "delta_clmax_airfoil=increment_coefficient*(cprime/c)**chord_extension_exponent; delta_CLmax=.9*delta_clmax_airfoil*(Sflapped/Sref)*cos(sweep_hinge)",
+      "wing_factor": 0.9,
+      "takeoff_factor_min": 0.6,
+      "takeoff_factor_max": 0.8,
+      "sweep_reference": "hinge_line",
+      "area_definition": "Wing planform bearing device, NOT device area; Fig12.21 p416",
+      "applicability": "Reasonable first-order method; calibrate against airplane with similar flap geometry. Sum leading/trailing increments with their own areas/hinge sweep."
+    },
+    {
+      "id": "raymer6_high_lift_angle",
+      "formula_id": "raymer_high_lift_alpha",
+      "archivo_csv": "high_lift_angle.csv",
+      "book_page": 415,
+      "pdf_page": 445,
+      "source_label": "Equation 12.22 and text",
+      "source_type": "formula_y_valores_aproximados",
+      "visual_checked": true,
+      "formula": "delta_alpha0_wing=delta_alpha0_airfoil*(Sflapped/Sref)*cos(sweep_hinge)"
+    },
+    {
+      "id": "raymer6_tail_geometry",
+      "formula_id": "class_range",
+      "archivo_csv": "tail_geometry.csv",
+      "book_page": 111,
+      "pdf_page": 141,
+      "source_label": "Table 4.3",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_swet_graph",
+      "formula_id": "graph_class_ordinate",
+      "archivo_csv": "wetted_ratio_graph.csv",
+      "book_page": 40,
+      "pdf_page": 70,
+      "source_label": "Figure 3.6",
+      "source_type": "grafico_digitizado_aproximado",
+      "visual_checked": true,
+      "y_axis": "Swet/Sref",
+      "metodo_fit": "none; markers are a class/aircraft comparison, not an x-y regression",
+      "uncertainty": "About0.1 in ordinate from scan; no exact published aircraft wetted areas supplied"
+    },
+    {
+      "id": "raymer6_cf_laminar",
+      "formula_id": "raymer_cf_laminar",
+      "archivo_csv": "skin_friction_laminar.csv",
+      "book_page": 420,
+      "pdf_page": 450,
+      "source_label": "Equation 12.26",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "formula": "Cf=1.328/sqrt(Re)"
+    },
+    {
+      "id": "raymer6_roughness_cutoff",
+      "formula_id": "raymer_re_cutoff",
+      "archivo_csv": "roughness_cutoff.csv",
+      "book_page": 421,
+      "pdf_page": 451,
+      "source_label": "Equations 12.28 (p421) and12.29 (p422)",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "formula": "Re_cutoff=coefficient*(l/k)**1.053*Mach**mach_exponent",
+      "additional_book_pages": [
+        422
+      ],
+      "additional_pdf_pages": [
+        452
+      ]
+    },
+    {
+      "id": "raymer6_form_factor",
+      "formula_id": "raymer_component_form_factor",
+      "archivo_csv": "form_factors.csv",
+      "book_page": 422,
+      "pdf_page": 452,
+      "source_label": "Equations 12.30/12.31 (p422),12.32/12.33 (p423)",
+      "source_type": "formula_publicada",
+      "visual_checked": true,
+      "additional_book_pages": [
+        423
+      ],
+      "additional_pdf_pages": [
+        453
+      ],
+      "applicability": "Subsonic component buildup: sum Cf*FF*Q*Swet/Sref plus separate miscellaneous/leakage terms. Alternative to equivalent Cfe method. FF pressure increment=FF-1; hinges add10% of increment, square fuselage adds30–40% of increment per p423, not whole factor."
+    },
+    {
+      "id": "raymer6_weights_approximate",
+      "formula_id": "raymer_weights_approximate",
+      "archivo_csv": "component_weights_approximate.csv",
+      "book_page": 568,
+      "pdf_page": 598,
+      "source_label": "Table 15.2",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_weights_transport",
+      "formula_id": "documentary_transport_components",
+      "archivo_csv": "component_weights_transport.csv",
+      "sha256_csv_original": "341b467657ff2364c45c6a4d260719c50b028109e2e2e8839c600e433a7fd858",
+      "book_page": 574,
+      "pdf_page": 604,
+      "source_label": "Equations15.25-15.45 pp574-575",
+      "source_type": "formulas_publicadas",
+      "visual_checked": true,
+      "additional_book_pages": [
+        575,
+        577,
+        578,
+        579
+      ],
+      "additional_pdf_pages": [
+        605,
+        607,
+        608,
+        609
+      ],
+      "applicability": "Documentary exact coefficient catalogue. Not automatically executable without all explicit British-unit inputs; no eval. Classical statistical equations require similar normal aircraft and calibration per p579. Not an independent validation of existing anchored747 model."
+    },
+    {
+      "id": "raymer6_weights_inputs",
+      "formula_id": "documentation",
+      "archivo_csv": "component_weight_inputs.csv",
+      "book_page": 577,
+      "pdf_page": 607,
+      "source_label": "Definitions pp577-579",
+      "source_type": "definiciones_publicadas",
+      "visual_checked": true,
+      "additional_book_pages": [
+        578,
+        579
+      ],
+      "additional_pdf_pages": [
+        608,
+        609
+      ]
+    },
+    {
+      "id": "raymer6_weights_factors",
+      "formula_id": "class_table",
+      "archivo_csv": "component_weight_factors.csv",
+      "book_page": 577,
+      "pdf_page": 607,
+      "source_label": "Definitions p577",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_wing_geometry_guides",
+      "formula_id": "class_table",
+      "archivo_csv": "wing_geometry_guidelines.csv",
+      "book_page": 82,
+      "pdf_page": 112,
+      "source_label": "Text pp71,82,85,86,111",
+      "source_type": "texto_valores_aproximados",
+      "visual_checked": true,
+      "additional_book_pages": [
+        71,
+        85,
+        86,
+        111
+      ],
+      "additional_pdf_pages": [
+        101,
+        115,
+        116,
+        141
+      ]
+    },
+    {
+      "id": "raymer6_dihedral",
+      "formula_id": "class_range",
+      "archivo_csv": "dihedral.csv",
+      "book_page": 89,
+      "pdf_page": 119,
+      "source_label": "Table 4.2",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_seats_misc",
+      "formula_id": "class_table",
+      "archivo_csv": "seats_miscellaneous.csv",
+      "book_page": 571,
+      "pdf_page": 601,
+      "source_label": "Table15.3 (selected civil rows)",
+      "source_type": "tabla_publicada",
+      "visual_checked": true
+    },
+    {
+      "id": "raymer6_lavatories",
+      "formula_id": "raymer_lavatory_power",
+      "archivo_csv": "lavatory_weights.csv",
+      "book_page": 571,
+      "pdf_page": 601,
+      "source_label": "Table15.3 (lavatories)",
+      "source_type": "tabla_publicada",
+      "visual_checked": true,
+      "formula": "W_lavatories=A*Npass**1.33"
+    },
+    {
+      "id": "raymer6_clmax_sweep_graph",
+      "formula_id": "graph_points",
+      "archivo_csv": "clmax_sweep_graph.csv",
+      "book_page": 127,
+      "pdf_page": 157,
+      "source_label": "Figure5.3",
+      "source_type": "grafico_digitizado_aproximado",
+      "visual_checked": true,
+      "x_axis": "quarter chord sweep deg",
+      "y_axis": "CLmax",
+      "rango_valido": {
+        "x": [
+          0,
+          60
+        ],
+        "ar": [
+          4,
+          8
+        ]
+      },
+      "metodo_fit": "lineal optional approximation; no fit executed in catalogue",
+      "source_provenance": "Old Boeing chart reproduced by Raymer; book warns flap design dependent, method12.21 preferred after layout"
+    },
+    {
+      "id": "raymer6_thickness_mach_graph",
+      "formula_id": "graph_points",
+      "archivo_csv": "thickness_mach_graph.csv",
+      "book_page": 71,
+      "pdf_page": 101,
+      "source_label": "Figure4.14",
+      "source_type": "grafico_digitizado_aproximado",
+      "visual_checked": true,
+      "x_axis": "mach_max",
+      "y_axis": "t/c",
+      "metodo_fit": "lineal optional separately for subsonic branch; not published regression",
+      "applicability": "Only coarse initial trend. Modern supercritical allowance1.1 per text is optional explicit assumption, not built into points."
+    },
+    {
+      "id": "raymer6_taper_sweep_graph",
+      "formula_id": "graph_points",
+      "archivo_csv": "taper_sweep_graph.csv",
+      "book_page": 84,
+      "pdf_page": 114,
+      "source_label": "Figure4.24 (solid trend curve)",
+      "source_type": "grafico_digitizado_aproximado",
+      "visual_checked": true,
+      "x_axis": "quarter chord sweep deg",
+      "y_axis": "taper",
+      "metodo_fit": "none by default",
+      "rango_valido": {
+        "x": [
+          0,
+          60
+        ]
+      },
+      "applicability": "Untwisted wing theoretical/historical loading guide. Washout changes required taper; no project regression supplied."
+    }
+  ],
+  "advertencias": [
+    "Sólo esta edición 6 (2018). No mezclar coeficientes con otras ediciones.",
+    "Datos para conceptual/prelayout; no validación del VVIP ni certificación.",
+    "We del capítulo 3 excluye crew, que el balance del libro añade separado. No confundir con OEW comercial incluido crew.",
+    "Rangos típicos no son puntos de una regresión. Su selección debe ser explícita.",
+    "W en tablas FPS está en lb y W/S en lb/ft2; convertir entradas, no usar kg/N/m2 con esos coeficientes.",
+    "Coeficientes métricos redondeados por el libro no son conversiones exactas de los FPS.",
+    "Datos de gráficos, cuando existan, son lecturas aproximadas del PDF con incertidumbre indicada.",
+    "The supplied scan omits Eq12.27 turbulent Cf. Only laminar Eq12.26 and printed graph/tabulated alternatives are transcribed.",
+    "Table12.5 smooth molded composite prints k=.7e-5ft and .052e-5m; inconsistent conversion is preserved and must be resolved before using that surface.",
+    "Transport weights15.25-15.45 are documentary until all inputs and units have an explicit executable implementation. No equation string evaluation.",
+    "Table15.2 approximate buildup, statistical component equations, basic empty fraction and refined empty fraction are alternative weight methods, not additive terms."
+  ]
+}

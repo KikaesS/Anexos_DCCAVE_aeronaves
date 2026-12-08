@@ -1,0 +1,51 @@
+{
+ "alas_exe": "<RAIZ_PROYECTO>/06_Herramientas/ALAS/alas_v1.5.0_v2.exe",
+ "mses_dir": "<RAIZ_PROYECTO>/06_Herramientas/mses",
+ "osmap_path": "<RAIZ_PROYECTO>/06_Herramientas/mses/osmapDP.dat",
+ "catalog_path": "<RAIZ_PROYECTO>/09_Aerodinamica/optimizacion_perfiles_mk2/data/selig.txt",
+ "aircraft_file": "<RAIZ_PROYECTO>/03_Resultados/21112026_ALAS_v1.5_v2/Raymer/Raymer_MD1_ajustado.json",
+ "mach": 0.85,
+ "altitude_m": 10668,
+ "section": "all",
+ "comparison_mode": "target",
+ "cl_targets": {
+  "root": 0.6,
+  "kink": 0.79,
+  "tip": 0.75
+ },
+ "weights": {
+  "cd_at_target": 40,
+  "wave_cd_at_target": 20,
+  "cm_abs_at_target": 20,
+  "cl_max_sampled": 20
+ },
+ "criteria_order": [
+  "cd_at_target",
+  "wave_cd_at_target",
+  "cm_abs_at_target",
+  "cl_max_sampled"
+ ],
+ "scan_mode": "pilot",
+ "pilot_limit": 16,
+ "profile_names": "sc20410, sc20412, sc20414, sc20610, sc20612, sc20614, sc20710, sc20712, sc20714, sc21010, rae2822, cast102, dfvlrr4, lg10sc, whitcomb, rcsc2",
+ "alpha_halfwidth_deg": 5,
+ "alpha_points": 11,
+ "timeout_seconds": 1800,
+ "workers": 4,
+ "unknown_policy": "provisional",
+ "normalization": "minmax",
+ "section_constraints": {
+  "root": {
+   "min_thickness": 0.098,
+   "max_thickness": 0.142
+  },
+  "kink": {
+   "min_thickness": 0.098,
+   "max_thickness": 0.142
+  },
+  "tip": {
+   "min_thickness": 0.08,
+   "max_thickness": 0.123
+  }
+ }
+}

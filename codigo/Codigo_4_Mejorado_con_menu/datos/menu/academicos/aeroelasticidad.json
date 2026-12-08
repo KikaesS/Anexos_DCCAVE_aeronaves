@@ -1,0 +1,17 @@
+{
+  "academicos": {
+    "aeroelasticidad": {
+      "q": 1000.0,
+      "s": 40.0,
+      "b": 20.0,
+      "kt_nm_rad": 10000000.0,
+      "cl_p": -0.5,
+      "cl_da": 0.2,
+      "cl_theta": -1.5,
+      "ratio_xp_yp": 0.1,
+      "ratio_xa_ya": 0.2,
+      "ratio_xt_yt": 0.1,
+      "delta_deg": 10.0
+    }
+  }
+}

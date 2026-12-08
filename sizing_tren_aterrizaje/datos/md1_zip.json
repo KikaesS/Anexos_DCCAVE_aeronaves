@@ -1,0 +1,6960 @@
+{
+  "nombre": "MD-1 · implantación de cabina y equipos del ZIP",
+  "procedencia": "Masas, ala e hipersustentación de la memoria DCCAVE. Cabina y equipos del ZIP, tanques y estructura estimados con ALAS sobre la MD-1. Huella y contorno del CAD de referencia. Despegue en Andrews a 85,04 m e ISA +15 °C. Mando y alojamientos pendientes.",
+  "masas_kg": {
+    "rampa": 338500,
+    "despegue": 337300,
+    "aterrizaje": 236100
+  },
+  "centrado": {
+    "rampa": [
+      33.444380849388835,
+      34.02291810217982
+    ],
+    "despegue": [
+      33.440336000329616,
+      34.04224955127711
+    ],
+    "aterrizaje": [
+      33.27222315939581,
+      34.59221285731838
+    ],
+    "y_extremos_m": [
+      -0.12,
+      0.12
+    ]
+  },
+  "casos_adicionales": [
+    {
+      "id": "Llegada Haneda nominal (ALAS)",
+      "fase": "aterrizaje",
+      "masa_kg": 221200.0,
+      "x_cg_m": 34.48407637153767,
+      "y_cg_m": 0.0
+    }
+  ],
+  "geometria": {
+    "grupos": [
+      {
+        "id": "Morro",
+        "clase": "morro",
+        "x_m": 7.74,
+        "y_m": 0,
+        "ejes_x_m": [
+          0
+        ],
+        "ruedas_y_m": [
+          -0.455,
+          0.455
+        ],
+        "rigidez_rel": 0.7,
+        "frenada": false,
+        "longitud_pata_m": 3.1
+      },
+      {
+        "id": "Ala",
+        "clase": "principal",
+        "x_m": 35.86,
+        "y_m": 5.5,
+        "ejes_x_m": [
+          -0.72,
+          0.72
+        ],
+        "ruedas_y_m": [
+          -0.595,
+          0.595
+        ],
+        "rigidez_rel": 1,
+        "frenada": true,
+        "longitud_pata_m": 3.5
+      },
+      {
+        "id": "Fuselaje",
+        "clase": "principal",
+        "x_m": 38.93,
+        "y_m": 1.92,
+        "ejes_x_m": [
+          -0.72,
+          0.72
+        ],
+        "ruedas_y_m": [
+          -0.595,
+          0.595
+        ],
+        "rigidez_rel": 1,
+        "frenada": true,
+        "longitud_pata_m": 3.25
+      }
+    ],
+    "longitud_fuselaje_m": 74.1708,
+    "envergadura_m": 65.0,
+    "altura_cg_m": 5.00816064644976,
+    "inclinacion_pata_deg": 7,
+    "fraccion_compresion_estatica": 0.75,
+    "compresion_extra_neumatico_m": 0.03,
+    "aceleracion_giro_g": 0.5,
+    "fraccion_morro_min": 0.05,
+    "fraccion_morro_max": 0.2,
+    "fraccion_morro_objetivo": [
+      0.08,
+      0.15
+    ],
+    "tipback_min_deg": 15,
+    "overturn_max_deg": 63,
+    "holguras_min_m": {
+      "cola": 0.15,
+      "ala": 0.1524,
+      "motor": 0.25
+    },
+    "puntos": [
+      {
+        "id": "Cola x=51.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          51.0,
+          0.1555,
+          2.5836
+        ]
+      },
+      {
+        "id": "Cola x=51.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          51.0,
+          -0.0,
+          2.5799
+        ]
+      },
+      {
+        "id": "Cola x=51.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          51.0,
+          -0.1555,
+          2.5836
+        ]
+      },
+      {
+        "id": "Cola x=52.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          52.5,
+          0.152,
+          2.7238
+        ]
+      },
+      {
+        "id": "Cola x=52.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          52.5,
+          -0.0,
+          2.7202
+        ]
+      },
+      {
+        "id": "Cola x=52.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          52.5,
+          -0.152,
+          2.7238
+        ]
+      },
+      {
+        "id": "Cola x=54.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          54.0,
+          0.1471,
+          2.9434
+        ]
+      },
+      {
+        "id": "Cola x=54.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          54.0,
+          -0.0,
+          2.9399
+        ]
+      },
+      {
+        "id": "Cola x=54.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          54.0,
+          -0.1471,
+          2.9434
+        ]
+      },
+      {
+        "id": "Cola x=55.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          55.5,
+          0.4257,
+          3.1865
+        ]
+      },
+      {
+        "id": "Cola x=55.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          55.5,
+          -0.0,
+          3.1596
+        ]
+      },
+      {
+        "id": "Cola x=55.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          55.5,
+          -0.4257,
+          3.1865
+        ]
+      },
+      {
+        "id": "Cola x=57.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          57.0,
+          0.1358,
+          3.4464
+        ]
+      },
+      {
+        "id": "Cola x=57.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          57.0,
+          -0.0,
+          3.4431
+        ]
+      },
+      {
+        "id": "Cola x=57.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          57.0,
+          -0.1358,
+          3.4464
+        ]
+      },
+      {
+        "id": "Cola x=58.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          58.5,
+          0.3867,
+          3.7703
+        ]
+      },
+      {
+        "id": "Cola x=58.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          58.5,
+          -0.0,
+          3.7489
+        ]
+      },
+      {
+        "id": "Cola x=58.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          58.5,
+          -0.3867,
+          3.7703
+        ]
+      },
+      {
+        "id": "Cola x=60.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          60.0,
+          0.3663,
+          4.0729
+        ]
+      },
+      {
+        "id": "Cola x=60.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          60.0,
+          -0.0,
+          4.0524
+        ]
+      },
+      {
+        "id": "Cola x=60.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          60.0,
+          -0.3663,
+          4.0729
+        ]
+      },
+      {
+        "id": "Cola x=61.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          61.5,
+          0.3436,
+          4.3853
+        ]
+      },
+      {
+        "id": "Cola x=61.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          61.5,
+          -0.0,
+          4.3648
+        ]
+      },
+      {
+        "id": "Cola x=61.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          61.5,
+          -0.3436,
+          4.3853
+        ]
+      },
+      {
+        "id": "Cola x=63.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          63.0,
+          0.3164,
+          4.7148
+        ]
+      },
+      {
+        "id": "Cola x=63.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          63.0,
+          -0.0,
+          4.6947
+        ]
+      },
+      {
+        "id": "Cola x=63.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          63.0,
+          -0.3164,
+          4.7148
+        ]
+      },
+      {
+        "id": "Cola x=64.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          64.5,
+          0.098,
+          5.0119
+        ]
+      },
+      {
+        "id": "Cola x=64.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          64.5,
+          -0.0,
+          5.0095
+        ]
+      },
+      {
+        "id": "Cola x=64.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          64.5,
+          -0.098,
+          5.0119
+        ]
+      },
+      {
+        "id": "Cola x=66.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          66.0,
+          0.0905,
+          5.324
+        ]
+      },
+      {
+        "id": "Cola x=66.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          66.0,
+          -0.0,
+          5.3218
+        ]
+      },
+      {
+        "id": "Cola x=66.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          66.0,
+          -0.0905,
+          5.324
+        ]
+      },
+      {
+        "id": "Cola x=67.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          67.5,
+          0.083,
+          5.6361
+        ]
+      },
+      {
+        "id": "Cola x=67.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          67.5,
+          -0.0,
+          5.6341
+        ]
+      },
+      {
+        "id": "Cola x=67.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          67.5,
+          -0.083,
+          5.6361
+        ]
+      },
+      {
+        "id": "Cola x=69.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          69.0,
+          0.0794,
+          5.9873
+        ]
+      },
+      {
+        "id": "Cola x=69.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          69.0,
+          -0.0,
+          5.9854
+        ]
+      },
+      {
+        "id": "Cola x=69.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          69.0,
+          -0.0794,
+          5.9873
+        ]
+      },
+      {
+        "id": "Cola x=70.50 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          70.5,
+          0.072,
+          6.2993
+        ]
+      },
+      {
+        "id": "Cola x=70.50 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          70.5,
+          -0.0,
+          6.2976
+        ]
+      },
+      {
+        "id": "Cola x=70.50 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          70.5,
+          -0.072,
+          6.2993
+        ]
+      },
+      {
+        "id": "Cola x=72.00 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          72.0,
+          0.0647,
+          6.6114
+        ]
+      },
+      {
+        "id": "Cola x=72.00 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          72.0,
+          -0.0,
+          6.6098
+        ]
+      },
+      {
+        "id": "Cola x=72.00 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          72.0,
+          -0.0647,
+          6.6114
+        ]
+      },
+      {
+        "id": "Cola x=73.30 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.3,
+          0.0553,
+          6.9221
+        ]
+      },
+      {
+        "id": "Cola x=73.30 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.3,
+          -0.0,
+          6.9208
+        ]
+      },
+      {
+        "id": "Cola x=73.30 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.3,
+          -0.0553,
+          6.9221
+        ]
+      },
+      {
+        "id": "Cola x=73.90 m, sección -5°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.9,
+          0.035,
+          7.3708
+        ]
+      },
+      {
+        "id": "Cola x=73.90 m, sección +0°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.9,
+          -0.0,
+          7.37
+        ]
+      },
+      {
+        "id": "Cola x=73.90 m, sección +5°",
+        "tipo": "cola",
+        "xyz_m": [
+          73.9,
+          -0.035,
+          7.3708
+        ]
+      },
+      {
+        "id": "Extremo de fuselaje",
+        "tipo": "cola",
+        "xyz_m": [
+          74.17075588066518,
+          0,
+          8.232448782253384
+        ]
+      },
+      {
+        "id": "Ala I, borde de ataque a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          50.28434309336647,
+          -31.169590643274848,
+          6.679514170923726
+        ]
+      },
+      {
+        "id": "Ala I, borde de salida a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.47276322341664,
+          -31.169590643274848,
+          6.639381246112924
+        ]
+      },
+      {
+        "id": "Ala I, intradós aproximado a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          51.05029013888403,
+          -31.169590643274848,
+          6.558909036713137
+        ]
+      },
+      {
+        "id": "Ala D, borde de ataque a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          50.28434309336647,
+          31.169590643274848,
+          6.679514170923726
+        ]
+      },
+      {
+        "id": "Ala D, borde de salida a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.47276322341664,
+          31.169590643274848,
+          6.639381246112924
+        ]
+      },
+      {
+        "id": "Ala D, intradós aproximado a y=31.17 m",
+        "tipo": "ala",
+        "xyz_m": [
+          51.05029013888403,
+          31.169590643274848,
+          6.558909036713137
+        ]
+      },
+      {
+        "id": "Ala I, borde de ataque a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          51.50368201425288,
+          -31.834795321637426,
+          6.736175307078461
+        ]
+      },
+      {
+        "id": "Ala I, borde de salida a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.02494704814737,
+          -31.834795321637426,
+          6.723272401439865
+        ]
+      },
+      {
+        "id": "Ala I, intradós aproximado a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.036124776115955,
+          -31.834795321637426,
+          6.657222970602723
+        ]
+      },
+      {
+        "id": "Ala D, borde de ataque a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          51.50368201425288,
+          31.834795321637426,
+          6.736175307078461
+        ]
+      },
+      {
+        "id": "Ala D, borde de salida a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.02494704814737,
+          31.834795321637426,
+          6.723272401439865
+        ]
+      },
+      {
+        "id": "Ala D, intradós aproximado a y=31.83 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.036124776115955,
+          31.834795321637426,
+          6.657222970602723
+        ]
+      },
+      {
+        "id": "Ala I, borde de ataque a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.451869224241634,
+          -32.30994152046783,
+          6.784417443103085
+        ]
+      },
+      {
+        "id": "Ala I, borde de salida a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.43777611856605,
+          -32.30994152046783,
+          6.77542475933072
+        ]
+      },
+      {
+        "id": "Ala I, intradós aproximado a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.79693663725518,
+          -32.30994152046783,
+          6.729376109655521
+        ]
+      },
+      {
+        "id": "Ala D, borde de ataque a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.451869224241634,
+          32.30994152046783,
+          6.784417443103085
+        ]
+      },
+      {
+        "id": "Ala D, borde de salida a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.43777611856605,
+          32.30994152046783,
+          6.77542475933072
+        ]
+      },
+      {
+        "id": "Ala D, intradós aproximado a y=32.31 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.79693663725518,
+          32.30994152046783,
+          6.729376109655521
+        ]
+      },
+      {
+        "id": "Ala I, borde de ataque a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.792818164239534,
+          -32.5,
+          6.798791968265777
+        ]
+      },
+      {
+        "id": "Ala I, borde de salida a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.58637704169334,
+          -32.5,
+          6.801208031734222
+        ]
+      },
+      {
+        "id": "Ala I, intradós aproximado a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.07056377134837,
+          -32.5,
+          6.78044190473867
+        ]
+      },
+      {
+        "id": "Ala D, borde de ataque a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          52.792818164239534,
+          32.5,
+          6.798791968265777
+        ]
+      },
+      {
+        "id": "Ala D, borde de salida a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.58637704169334,
+          32.5,
+          6.801208031734222
+        ]
+      },
+      {
+        "id": "Ala D, intradós aproximado a y=32.50 m",
+        "tipo": "ala",
+        "xyz_m": [
+          53.07056377134837,
+          32.5,
+          6.78044190473867
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 0, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          -11.553308182747788,
+          1.2949629709342219
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 0, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          -11.431120461669579,
+          1.289628139820105
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 0, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          -11.30893274059137,
+          1.2949629709342219
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 1, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          -11.567343948210697,
+          1.1345334375838825
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 1, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          -11.431120461669579,
+          1.1285857917152122
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 1, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          -11.294896975128461,
+          1.1345334375838825
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 2, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          -11.572909301487272,
+          1.0709211585492726
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 2, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          -11.431120461669579,
+          1.0647305241089282
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 2, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          -11.289331621851886,
+          1.0709211585492726
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 3, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          -11.576767014536397,
+          1.026827296628736
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 3, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          -11.431120461669579,
+          1.0204682307991964
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 3, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          -11.28547390880276,
+          1.026827296628736
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 4, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          -11.578787065776922,
+          1.0037380052952787
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 4, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          -11.431120461669579,
+          0.9972907421238542
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 4, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          -11.283453857562236,
+          1.0037380052952787
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 5, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          -11.580581725932145,
+          0.9832249458553961
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 5, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          -11.431120461669579,
+          0.9766993261293941
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 5, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          -11.281659197407013,
+          0.9832249458553961
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 6, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 6, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 6, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 7, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 7, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 7, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 8, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 8, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 8, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 9, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 9, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 9, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 10, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 10, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 10, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 11, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          -11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 11, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          -11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 11, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          -11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 12, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          -11.581125013429574,
+          0.977015141344344
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 12, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          -11.431120461669579,
+          0.970465801173934
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 12, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          -11.281115909909584,
+          0.977015141344344
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 13, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          -11.579611506073054,
+          0.9943146095899891
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 13, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          -11.431120461669579,
+          0.9878313505778638
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 13, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          -11.282629417266104,
+          0.9943146095899891
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 14, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          -11.578097998716533,
+          1.0116140778356342
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 14, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          -11.431120461669579,
+          1.0051968999817935
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 14, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          -11.284142924622625,
+          1.0116140778356342
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 15, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          -11.577396375002573,
+          1.019633673583055
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 15, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          -11.431120461669579,
+          1.0132471292821326
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 15, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          -11.284844548336585,
+          1.019633673583055
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 16, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          -11.577386093717523,
+          1.0197511892089048
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 16, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          -11.431120461669579,
+          1.013365093798582
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 16, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          -11.284854829621635,
+          1.0197511892089048
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 17, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          -11.577404310231055,
+          1.0195429735064754
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 17, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          -11.431120461669579,
+          1.0131560827459953
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 17, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          -11.284836613108103,
+          1.0195429735064754
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 18, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          -11.577353335818296,
+          1.020125613710408
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 18, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          -11.431120461669579,
+          1.0137409485408533
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 18, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          -11.284887587520862,
+          1.020125613710408
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 19, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          -11.57579919100543,
+          1.037889570207521
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 19, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          -11.431120461669579,
+          1.0315727604659124
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 19, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          -11.286441732333728,
+          1.037889570207521
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 20, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          -11.574246487785745,
+          1.0556370492192044
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 20, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          -11.431120461669579,
+          1.0493880319642244
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 20, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          -11.287994435553413,
+          1.0556370492192044
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 21, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          -11.572695273590698,
+          1.0733675086013734
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 21, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          -11.431120461669579,
+          1.0671862188208021
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 21, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          -11.28954564974846,
+          1.0733675086013734
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 22, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          -11.571145597907046,
+          1.0910803827178217
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 22, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          -11.431120461669579,
+          1.084966753238801
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 22, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          -11.291095325432112,
+          1.0910803827178217
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 23, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          -11.569597512386544,
+          1.1087750811863115
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 23, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          -11.431120461669579,
+          1.102729042580819
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 23, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          -11.292643410952614,
+          1.1087750811863115
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 24, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          -11.568051070962545,
+          1.1264509875457789
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 24, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          -11.431120461669579,
+          1.120472468031011
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 24, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          -11.294189852376613,
+          1.1264509875457789
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 25, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          -11.566506329974004,
+          1.1441074578390176
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 25, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          -11.431120461669579,
+          1.1381963831723587
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 25, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          -11.295734593365154,
+          1.1441074578390176
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 26, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 26, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 26, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 27, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          -11.447323068642946,
+          2.5063783684666814
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 27, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          -11.431120461669579,
+          2.5056709473686483
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 27, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          -11.414917854696212,
+          2.5063783684666814
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 28, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          -11.458711773302719,
+          2.3762048785447814
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 28, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          -11.431120461669579,
+          2.375000215862796
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 28, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          -11.403529150036439,
+          2.3762048785447814
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 29, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          -11.468045288460607,
+          2.2695223121215164
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 29, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          -11.431120461669579,
+          2.267910139367087
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 29, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          -11.394195634878551,
+          2.2695223121215164
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 30, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          -11.474457609749804,
+          2.196229144403873
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 30, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          -11.431120461669579,
+          2.1943370036557246
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 30, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          -11.387783313589354,
+          2.196229144403873
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 31, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          -11.493176262864091,
+          1.9822739602703296
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 31, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          -11.431120461669579,
+          1.9795645454772341
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 31, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          -11.369064660475066,
+          1.9822739602703296
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 32, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          -11.511894915978377,
+          1.7683187761367898
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 32, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          -11.431120461669579,
+          1.764792087298747
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 32, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          -11.35034600736078,
+          1.7683187761367898
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 33, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          -11.530613569092663,
+          1.5543635920032497
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 33, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          -11.431120461669579,
+          1.55001962912026
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 33, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          -11.331627354246494,
+          1.5543635920032497
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 34, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          -11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 34, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          -11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 34, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          -11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 35, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          -11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 35, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          -11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 35, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          -11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 36, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          -11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 36, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          -11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 36, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          -11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 37, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          -11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 37, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          -11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 37, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          -11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 38, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          -11.546540775493058,
+          1.3723147898098615
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 38, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          -11.431120461669579,
+          1.367275430077532
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 38, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          -11.3157001478461,
+          1.3723147898098615
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 39, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          -11.542235705881726,
+          1.4215219606344172
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 39, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          -11.431120461669579,
+          1.4166705643006052
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 39, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          -11.320005217457432,
+          1.4215219606344172
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 40, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          -11.537930636270394,
+          1.4707291314589725
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 40, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          -11.431120461669579,
+          1.4660656985236782
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 40, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          -11.324310287068764,
+          1.4707291314589725
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 41, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          -11.533625566659062,
+          1.5199363022835284
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 41, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          -11.431120461669579,
+          1.5154608327467516
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 41, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          -11.328615356680096,
+          1.5199363022835284
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 42, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          -11.52932049704773,
+          1.5691434731080838
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 42, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          -11.431120461669579,
+          1.5648559669698245
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 42, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          -11.332920426291428,
+          1.5691434731080838
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 43, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          -11.525015428608578,
+          1.6183506305345625
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 43, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          -11.431120461669579,
+          1.6142510877436422
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 43, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          -11.33722549473058,
+          1.6183506305345625
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 44, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          -11.52071036084136,
+          1.6675577802807973
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 44, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          -11.431120461669579,
+          1.6636462008078787
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 44, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          -11.341530562497798,
+          1.6675577802807973
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 45, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          -11.51640529307414,
+          1.7167649300270336
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 45, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          -11.431120461669579,
+          1.7130413138721168
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 45, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          -11.345835630265018,
+          1.7167649300270336
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 46, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          -11.512100225306922,
+          1.765972079773268
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 46, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          -11.431120461669579,
+          1.7624364269363535
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 46, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          -11.350140698032236,
+          1.765972079773268
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 47, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          -11.507795157539704,
+          1.8151792295195026
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 47, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          -11.431120461669579,
+          1.8118315400005898
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 47, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          -11.354445765799454,
+          1.8151792295195026
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 48, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          -11.502317161303377,
+          1.877793013015059
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 48, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          -11.431120461669579,
+          1.8746844979770734
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 48, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          -11.35992376203578,
+          1.877793013015059
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 49, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          -11.495990644649009,
+          1.950105429268783
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 49, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          -11.431120461669579,
+          1.9472731359132534
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 49, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          -11.36625027869015,
+          1.950105429268783
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 50, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          -11.473421780104289,
+          2.20806873142886
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 50, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          -11.431120461669579,
+          2.2062218159797276
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 50, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          -11.388819143234869,
+          2.20806873142886
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 51, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          -11.466238346023534,
+          2.2901757586853217
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 51, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          -11.431120461669579,
+          2.288642478741476
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 51, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          -11.396002577315624,
+          2.2901757586853217
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 52, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          -11.459054911942793,
+          2.372282785941625
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 52, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          -11.431120461669579,
+          2.3710631415030656
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 52, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          -11.403186011396365,
+          2.372282785941625
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 53, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          -11.451871477862081,
+          2.454389813197608
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 53, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          -11.431120461669579,
+          2.4534838042643337
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 53, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          -11.410369445477077,
+          2.454389813197608
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 54, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          -11.444688043781442,
+          2.536496840452752
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 54, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          -11.431120461669579,
+          2.5359044670247592
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 54, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          -11.417552879557716,
+          2.536496840452752
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 55, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 55, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior I, sección 55, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          -11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 0, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          11.30893274059137,
+          1.2949629709342219
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 0, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          11.431120461669579,
+          1.289628139820105
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 0, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.148429248777198,
+          11.553308182747788,
+          1.2949629709342219
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 1, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          11.294896975128461,
+          1.1345334375838825
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 1, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          11.431120461669579,
+          1.1285857917152122
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 1, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.361966339568326,
+          11.567343948210697,
+          1.1345334375838825
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 2, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          11.289331621851886,
+          1.0709211585492726
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 2, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          11.431120461669579,
+          1.0647305241089282
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 2, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.575503430359458,
+          11.572909301487272,
+          1.0709211585492726
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 3, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          11.28547390880276,
+          1.026827296628736
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 3, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          11.431120461669579,
+          1.0204682307991964
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 3, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.789040521150586,
+          11.576767014536397,
+          1.026827296628736
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 4, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          11.283453857562236,
+          1.0037380052952787
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 4, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          11.431120461669579,
+          0.9972907421238542
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 4, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.002577611941714,
+          11.578787065776922,
+          1.0037380052952787
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 5, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          11.281659197407013,
+          0.9832249458553961
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 5, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          11.431120461669579,
+          0.9766993261293941
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 5, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.216114702732845,
+          11.580581725932145,
+          0.9832249458553961
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 6, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 6, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 6, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.429651793523973,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 7, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 7, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 7, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.6431888843151,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 8, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 8, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 8, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.856725975106233,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 9, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 9, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 9, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.07026306589736,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 10, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 10, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 10, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.28380015668849,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 11, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          11.28020375523482,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 11, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          11.431120461669579,
+          0.9599999999999997
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 11, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.49733724747962,
+          11.582037168104337,
+          0.9665891657035883
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 12, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          11.281115909909584,
+          0.977015141344344
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 12, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          11.431120461669579,
+          0.970465801173934
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 12, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.71087433827075,
+          11.581125013429574,
+          0.977015141344344
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 13, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          11.282629417266104,
+          0.9943146095899891
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 13, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          11.431120461669579,
+          0.9878313505778638
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 13, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.924411429061877,
+          11.579611506073054,
+          0.9943146095899891
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 14, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          11.284142924622625,
+          1.0116140778356342
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 14, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          11.431120461669579,
+          1.0051968999817935
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 14, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.137948519853005,
+          11.578097998716533,
+          1.0116140778356342
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 15, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          11.284844548336585,
+          1.019633673583055
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 15, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          11.431120461669579,
+          1.0132471292821326
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 15, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.351485610644136,
+          11.577396375002573,
+          1.019633673583055
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 16, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          11.284854829621635,
+          1.0197511892089048
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 16, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          11.431120461669579,
+          1.013365093798582
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 16, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.565022701435264,
+          11.577386093717523,
+          1.0197511892089048
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 17, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          11.284836613108103,
+          1.0195429735064754
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 17, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          11.431120461669579,
+          1.0131560827459953
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 17, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.778559792226396,
+          11.577404310231055,
+          1.0195429735064754
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 18, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          11.284887587520862,
+          1.020125613710408
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 18, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          11.431120461669579,
+          1.0137409485408533
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 18, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.992096883017524,
+          11.577353335818296,
+          1.020125613710408
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 19, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          11.286441732333728,
+          1.037889570207521
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 19, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          11.431120461669579,
+          1.0315727604659124
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 19, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.205633973808652,
+          11.57579919100543,
+          1.037889570207521
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 20, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          11.287994435553413,
+          1.0556370492192044
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 20, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          11.431120461669579,
+          1.0493880319642244
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 20, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.41917106459978,
+          11.574246487785745,
+          1.0556370492192044
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 21, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          11.28954564974846,
+          1.0733675086013734
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 21, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          11.431120461669579,
+          1.0671862188208021
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 21, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.63270815539091,
+          11.572695273590698,
+          1.0733675086013734
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 22, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          11.291095325432112,
+          1.0910803827178217
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 22, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          11.431120461669579,
+          1.084966753238801
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 22, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.84624524618204,
+          11.571145597907046,
+          1.0910803827178217
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 23, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          11.292643410952614,
+          1.1087750811863115
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 23, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          11.431120461669579,
+          1.102729042580819
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 23, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.05978233697317,
+          11.569597512386544,
+          1.1087750811863115
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 24, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          11.294189852376613,
+          1.1264509875457789
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 24, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          11.431120461669579,
+          1.120472468031011
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 24, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.2733194277643,
+          11.568051070962545,
+          1.1264509875457789
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 25, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          11.295734593365154,
+          1.1441074578390176
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 25, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          11.431120461669579,
+          1.1381963831723587
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 25, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.48685651855543,
+          11.566506329974004,
+          1.1441074578390176
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 26, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 26, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 26, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          27.791158009354024,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 27, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          11.414917854696212,
+          2.5063783684666814
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 27, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          11.431120461669579,
+          2.5056709473686483
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 27, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.026522057029073,
+          11.447323068642946,
+          2.5063783684666814
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 28, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          11.403529150036439,
+          2.3762048785447814
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 28, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          11.431120461669579,
+          2.375000215862796
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 28, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.261886104704125,
+          11.458711773302719,
+          2.3762048785447814
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 29, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          11.394195634878551,
+          2.2695223121215164
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 29, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          11.431120461669579,
+          2.267910139367087
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 29, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.497250152379173,
+          11.468045288460607,
+          2.2695223121215164
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 30, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          11.387783313589354,
+          2.196229144403873
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 30, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          11.431120461669579,
+          2.1943370036557246
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 30, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.732614200054222,
+          11.474457609749804,
+          2.196229144403873
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 31, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          11.369064660475066,
+          1.9822739602703296
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 31, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          11.431120461669579,
+          1.9795645454772341
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 31, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          28.967978247729274,
+          11.493176262864091,
+          1.9822739602703296
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 32, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          11.35034600736078,
+          1.7683187761367898
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 32, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          11.431120461669579,
+          1.764792087298747
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 32, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.203342295404322,
+          11.511894915978377,
+          1.7683187761367898
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 33, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          11.331627354246494,
+          1.5543635920032497
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 33, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          11.431120461669579,
+          1.55001962912026
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 33, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.43870634307937,
+          11.530613569092663,
+          1.5543635920032497
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 34, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 34, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 34, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.674070390754423,
+          11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 35, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 35, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 35, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          29.90943443842947,
+          11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 36, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 36, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 36, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.14479848610452,
+          11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 37, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          11.312908701132208,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 37, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          11.431120461669579,
+          1.3352471709417695
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 37, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.38016253377957,
+          11.54933222220695,
+          1.3404084078697063
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 38, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          11.3157001478461,
+          1.3723147898098615
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 38, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          11.431120461669579,
+          1.367275430077532
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 38, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.61552658145462,
+          11.546540775493058,
+          1.3723147898098615
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 39, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          11.320005217457432,
+          1.4215219606344172
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 39, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          11.431120461669579,
+          1.4166705643006052
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 39, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          30.85089062912967,
+          11.542235705881726,
+          1.4215219606344172
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 40, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          11.324310287068764,
+          1.4707291314589725
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 40, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          11.431120461669579,
+          1.4660656985236782
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 40, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.086254676804717,
+          11.537930636270394,
+          1.4707291314589725
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 41, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          11.328615356680096,
+          1.5199363022835284
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 41, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          11.431120461669579,
+          1.5154608327467516
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 41, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.32161872447977,
+          11.533625566659062,
+          1.5199363022835284
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 42, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          11.332920426291428,
+          1.5691434731080838
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 42, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          11.431120461669579,
+          1.5648559669698245
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 42, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.556982772154818,
+          11.52932049704773,
+          1.5691434731080838
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 43, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          11.33722549473058,
+          1.6183506305345625
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 43, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          11.431120461669579,
+          1.6142510877436422
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 43, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          31.792346819829866,
+          11.525015428608578,
+          1.6183506305345625
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 44, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          11.341530562497798,
+          1.6675577802807973
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 44, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          11.431120461669579,
+          1.6636462008078787
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 44, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.027710867504915,
+          11.52071036084136,
+          1.6675577802807973
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 45, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          11.345835630265018,
+          1.7167649300270336
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 45, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          11.431120461669579,
+          1.7130413138721168
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 45, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.26307491517997,
+          11.51640529307414,
+          1.7167649300270336
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 46, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          11.350140698032236,
+          1.765972079773268
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 46, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          11.431120461669579,
+          1.7624364269363535
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 46, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.49843896285502,
+          11.512100225306922,
+          1.765972079773268
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 47, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          11.354445765799454,
+          1.8151792295195026
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 47, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          11.431120461669579,
+          1.8118315400005898
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 47, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.73380301053007,
+          11.507795157539704,
+          1.8151792295195026
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 48, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          11.35992376203578,
+          1.877793013015059
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 48, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          11.431120461669579,
+          1.8746844979770734
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 48, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          32.969167058205116,
+          11.502317161303377,
+          1.877793013015059
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 49, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          11.36625027869015,
+          1.950105429268783
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 49, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          11.431120461669579,
+          1.9472731359132534
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 49, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.204531105880164,
+          11.495990644649009,
+          1.950105429268783
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 50, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          11.388819143234869,
+          2.20806873142886
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 50, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          11.431120461669579,
+          2.2062218159797276
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 50, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.43989515355521,
+          11.473421780104289,
+          2.20806873142886
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 51, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          11.396002577315624,
+          2.2901757586853217
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 51, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          11.431120461669579,
+          2.288642478741476
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 51, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.67525920123026,
+          11.466238346023534,
+          2.2901757586853217
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 52, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          11.403186011396365,
+          2.372282785941625
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 52, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          11.431120461669579,
+          2.3710631415030656
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 52, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          33.91062324890531,
+          11.459054911942793,
+          2.372282785941625
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 53, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          11.410369445477077,
+          2.454389813197608
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 53, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          11.431120461669579,
+          2.4534838042643337
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 53, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.145987296580365,
+          11.451871477862081,
+          2.454389813197608
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 54, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          11.417552879557716,
+          2.536496840452752
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 54, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          11.431120461669579,
+          2.5359044670247592
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 54, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.381351344255414,
+          11.444688043781442,
+          2.536496840452752
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 55, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 55, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola interior D, sección 55, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          34.61671539193046,
+          11.431120461669579,
+          2.691575013613358
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 0, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          -20.22540637123508,
+          2.234962715268162
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 0, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          -20.103218616767307,
+          2.2296278826962252
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 0, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          -19.981030862299534,
+          2.234962715268162
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 1, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          -20.239442115884245,
+          2.0745334198200363
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 1, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          -20.103218616767307,
+          2.068585773402294
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 1, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          -19.96699511765037,
+          2.0745334198200363
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 2, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          -20.245007463857664,
+          2.010921201400752
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 2, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          -20.103218616767307,
+          2.0047305666428756
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 2, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          -19.96142976967695,
+          2.010921201400752
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 3, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          -20.24886518230651,
+          1.9668272777611395
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 3, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          -20.103218616767307,
+          1.9604682113783116
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 3, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          -19.957572051228105,
+          1.9668272777611395
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 4, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          -20.250885231865983,
+          1.9437380056421873
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 4, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          -20.103218616767307,
+          1.937290741990871
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 4, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          -19.955552001668632,
+          1.9437380056421873
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 5, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          -20.2526798908421,
+          1.9232249596795759
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 5, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          -20.103218616767307,
+          1.916699339525163
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 5, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          -19.953757342692516,
+          1.9232249596795759
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 6, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 6, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 6, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 7, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 7, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 7, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 8, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 8, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 8, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 9, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 9, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 9, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 10, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 10, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 10, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 11, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          -20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 11, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          -20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 11, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          -19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 12, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          -20.253223179507046,
+          1.9170151418237276
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 12, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          -20.103218616767307,
+          1.9104658011739315
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 12, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          -19.95321405402757,
+          1.9170151418237276
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 13, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          -20.251709672150525,
+          1.9343146100693693
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 13, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          -20.103218616767307,
+          1.927831350577858
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 13, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          -19.95472756138409,
+          1.9343146100693693
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 14, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          -20.250196164794005,
+          1.9516140783150104
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 14, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          -20.103218616767307,
+          1.9451968999817837
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 14, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          -19.95624106874061,
+          1.9516140783150104
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 15, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          -20.249494542892336,
+          1.9596336533478425
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 15, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          -20.103218616767307,
+          1.9532471084884078
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 15, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          -19.95694269064228,
+          1.9596336533478425
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 16, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          -20.24948426164292,
+          1.9597511685664373
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 16, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          -20.103218616767307,
+          1.9533650725960465
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 16, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          -19.956952971891695,
+          1.9597511685664373
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 17, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          -20.249502478189576,
+          1.9595429524853383
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 17, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          -20.103218616767307,
+          1.9531560611633438
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 17, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          -19.95693475534504,
+          1.9595429524853383
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 18, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          -20.249451506037843,
+          1.9601255668456645
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 18, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          -20.103218616767307,
+          1.953740901015877
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 18, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          -19.95698572749677,
+          1.9601255668456645
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 19, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          -20.24789735599412,
+          1.9778895831317318
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 19, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          -20.103218616767307,
+          1.9715727729582744
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 19, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          -19.958539877540495,
+          1.9778895831317318
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 20, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          -20.246344652553418,
+          1.9956370646696566
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 20, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          -20.103218616767307,
+          1.9893880469924776
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 20, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          -19.960092580981197,
+          1.9956370646696566
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 21, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          -20.244793438138572,
+          2.0133675265641298
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 21, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          -20.103218616767307,
+          2.0071862363709565
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 21, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          -19.961643795396043,
+          2.0133675265641298
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 22, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          -20.243243762236386,
+          2.031080403178442
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 22, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          -20.103218616767307,
+          2.0249667732963603
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 22, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          -19.96319347129823,
+          2.031080403178442
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 23, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          -20.241695676498658,
+          2.048775104129823
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 23, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          -20.103218616767307,
+          2.0427290651307537
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 23, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          -19.964741557035957,
+          2.048775104129823
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 24, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          -20.240149234858794,
+          2.066451012956656
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 24, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          -20.103218616767307,
+          2.0604724930577367
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 24, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          -19.96628799867582,
+          2.066451012956656
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 25, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          -20.238604493655796,
+          2.0841074857011517
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 25, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          -20.103218616767307,
+          2.0781964106597046
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 25, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          -19.96783273987882,
+          2.0841074857011517
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 26, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 26, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 26, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 27, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          -20.119421241027364,
+          3.4463782968573438
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 27, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          -20.103218616767307,
+          3.4456708750045575
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 27, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          -20.08701599250725,
+          3.4463782968573438
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 28, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          -20.130809947165293,
+          3.31620479004005
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 28, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          -20.103218616767307,
+          3.3150001265387736
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 28, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          -20.075627286369322,
+          3.31620479004005
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 29, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          -20.14014345601329,
+          3.2095222957391174
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 29, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          -20.103218616767307,
+          3.2079101224408926
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 29, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          -20.066293777521324,
+          3.2095222957391174
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 30, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          -20.14655578261639,
+          3.1362290672833577
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 30, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          -20.103218616767307,
+          3.1343369257594045
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 30, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          -20.059881450918226,
+          3.1362290672833577
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 31, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          -20.1652744340334,
+          2.922273902549761
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 31, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          -20.103218616767307,
+          2.919564487054965
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 31, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          -20.041162799501215,
+          2.922273902549761
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 32, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          -20.18399308545041,
+          2.70831873781617
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 32, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          -20.103218616767307,
+          2.704792048350532
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 32, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          -20.022444148084205,
+          2.70831873781617
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 33, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          -20.20271173686742,
+          2.4943635730825795
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 33, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          -20.103218616767307,
+          2.4900196096460987
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 33, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          -20.003725496667194,
+          2.4943635730825795
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 34, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          -20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 34, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          -20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 34, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          -19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 35, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          -20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 35, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          -20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 35, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          -19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 36, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          -20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 36, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          -20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 36, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          -19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 37, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          -20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 37, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          -20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 37, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          -19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 38, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          -20.21863893503589,
+          2.3123148649804923
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 38, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          -20.103218616767307,
+          2.3072755050540854
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 38, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          -19.987798298498724,
+          2.3123148649804923
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 39, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          -20.214333865265182,
+          2.361522037626769
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 39, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          -20.103218616767307,
+          2.3566706411058385
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 39, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          -19.992103368269433,
+          2.361522037626769
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 40, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          -20.21002879549447,
+          2.410729210273045
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 40, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          -20.103218616767307,
+          2.4060657771575906
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 40, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          -19.996408438040145,
+          2.410729210273045
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 41, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          -20.205723725723757,
+          2.459936382919319
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 41, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          -20.103218616767307,
+          2.4554609132093406
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 41, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          -20.000713507810858,
+          2.459936382919319
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 42, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          -20.201418655953045,
+          2.5091435555655925
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 42, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          -20.103218616767307,
+          2.5048560492610905
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 42, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          -20.00501857758157,
+          2.5091435555655925
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 43, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          -20.197113587354494,
+          2.5583507148139883
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 43, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          -20.103218616767307,
+          2.5542511718637853
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 43, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          -20.00932364618012,
+          2.5583507148139883
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 44, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          -20.192808519427874,
+          2.607557866382212
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 44, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          -20.103218616767307,
+          2.60364628675697
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 44, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          -20.01362871410674,
+          2.607557866382212
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 45, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          -20.188503451501266,
+          2.656765017950295
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 45, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          -20.103218616767307,
+          2.6530414016500137
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 45, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          -20.01793378203335,
+          2.656765017950295
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 46, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          -20.18419838357467,
+          2.7059721695182146
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 46, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          -20.103218616767307,
+          2.702436516542894
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 46, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          -20.022238849959944,
+          2.7059721695182146
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 47, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          -20.17989331564809,
+          2.755179321085945
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 47, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          -20.103218616767307,
+          2.7518316314355835
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 47, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          -20.026543917886524,
+          2.755179321085945
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 48, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          -20.174415311462926,
+          2.8177931954371243
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 48, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          -20.103218616767307,
+          2.814684680614744
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 48, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          -20.03202192207169,
+          2.8177931954371243
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 49, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          -20.168088788360517,
+          2.890105685392281
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 49, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          -20.103218616767307,
+          2.887273392533884
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 49, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          -20.038348445174098,
+          2.890105685392281
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 50, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          -20.14551993357571,
+          3.148068875996084
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 50, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          -20.103218616767307,
+          3.1462219606179573
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 50, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          -20.060917299958906,
+          3.148068875996084
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 51, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          -20.138336502317078,
+          3.2301758709955384
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 51, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          -20.103218616767307,
+          3.2286425909994825
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 51, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          -20.068100731217537,
+          3.2301758709955384
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 52, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          -20.131153071058453,
+          3.312282865994909
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 52, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          -20.103218616767307,
+          3.311063221380923
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 52, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          -20.075284162476162,
+          3.312282865994909
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 53, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          -20.123969639799842,
+          3.394389860994108
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 53, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          -20.103218616767307,
+          3.3934838517621913
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 53, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          -20.082467593734773,
+          3.394389860994108
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 54, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          -20.11678620854127,
+          3.4764968559928633
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 54, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          -20.103218616767307,
+          3.4759044821430143
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 54, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          -20.089651024993344,
+          3.4764968559928633
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 55, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 55, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior I, sección 55, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          -20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 0, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          19.981030862299534,
+          2.234962715268162
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 0, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          20.103218616767307,
+          2.2296278826962252
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 0, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          35.844133047722245,
+          20.22540637123508,
+          2.234962715268162
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 1, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          19.96699511765037,
+          2.0745334198200363
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 1, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          20.103218616767307,
+          2.068585773402294
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 1, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.05767013851337,
+          20.239442115884245,
+          2.0745334198200363
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 2, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          19.96142976967695,
+          2.010921201400752
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 2, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          20.103218616767307,
+          2.0047305666428756
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 2, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.2712072293045,
+          20.245007463857664,
+          2.010921201400752
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 3, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          19.957572051228105,
+          1.9668272777611395
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 3, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          20.103218616767307,
+          1.9604682113783116
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 3, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.484744320095636,
+          20.24886518230651,
+          1.9668272777611395
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 4, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          19.955552001668632,
+          1.9437380056421873
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 4, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          20.103218616767307,
+          1.937290741990871
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 4, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.698281410886764,
+          20.250885231865983,
+          1.9437380056421873
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 5, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          19.953757342692516,
+          1.9232249596795759
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 5, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          20.103218616767307,
+          1.916699339525163
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 5, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.91181850167789,
+          20.2526798908421,
+          1.9232249596795759
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 6, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 6, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 6, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.12535559246902,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 7, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 7, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 7, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.33889268326015,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 8, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 8, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 8, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.552429774051284,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 9, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 9, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 9, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.76596686484241,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 10, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 10, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 10, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.97950395563354,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 11, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          19.952301899352808,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 11, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          20.103218616767307,
+          1.9000000000000001
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 11, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.19304104642467,
+          20.254135334181807,
+          1.9065891661829748
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 12, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          19.95321405402757,
+          1.9170151418237276
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 12, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          20.103218616767307,
+          1.9104658011739315
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 12, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.406578137215796,
+          20.253223179507046,
+          1.9170151418237276
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 13, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          19.95472756138409,
+          1.9343146100693693
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 13, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          20.103218616767307,
+          1.927831350577858
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 13, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.62011522800693,
+          20.251709672150525,
+          1.9343146100693693
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 14, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          19.95624106874061,
+          1.9516140783150104
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 14, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          20.103218616767307,
+          1.9451968999817837
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 14, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.83365231879806,
+          20.250196164794005,
+          1.9516140783150104
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 15, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          19.95694269064228,
+          1.9596336533478425
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 15, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          20.103218616767307,
+          1.9532471084884078
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 15, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.04718940958919,
+          20.249494542892336,
+          1.9596336533478425
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 16, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          19.956952971891695,
+          1.9597511685664373
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 16, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          20.103218616767307,
+          1.9533650725960465
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 16, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.260726500380315,
+          20.24948426164292,
+          1.9597511685664373
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 17, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          19.95693475534504,
+          1.9595429524853383
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 17, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          20.103218616767307,
+          1.9531560611633438
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 17, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.47426359117144,
+          20.249502478189576,
+          1.9595429524853383
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 18, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          19.95698572749677,
+          1.9601255668456645
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 18, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          20.103218616767307,
+          1.953740901015877
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 18, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.68780068196258,
+          20.249451506037843,
+          1.9601255668456645
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 19, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          19.958539877540495,
+          1.9778895831317318
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 19, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          20.103218616767307,
+          1.9715727729582744
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 19, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.901337772753706,
+          20.24789735599412,
+          1.9778895831317318
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 20, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          19.960092580981197,
+          1.9956370646696566
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 20, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          20.103218616767307,
+          1.9893880469924776
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 20, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.114874863544834,
+          20.246344652553418,
+          1.9956370646696566
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 21, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          19.961643795396043,
+          2.0133675265641298
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 21, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          20.103218616767307,
+          2.0071862363709565
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 21, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.32841195433596,
+          20.244793438138572,
+          2.0133675265641298
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 22, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          19.96319347129823,
+          2.031080403178442
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 22, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          20.103218616767307,
+          2.0249667732963603
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 22, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.54194904512709,
+          20.243243762236386,
+          2.031080403178442
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 23, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          19.964741557035957,
+          2.048775104129823
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 23, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          20.103218616767307,
+          2.0427290651307537
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 23, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.755486135918225,
+          20.241695676498658,
+          2.048775104129823
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 24, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          19.96628799867582,
+          2.066451012956656
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 24, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          20.103218616767307,
+          2.0604724930577367
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 24, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.96902322670935,
+          20.240149234858794,
+          2.066451012956656
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 25, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          19.96783273987882,
+          2.0841074857011517
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 25, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          20.103218616767307,
+          2.0781964106597046
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 25, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.18256031750048,
+          20.238604493655796,
+          2.0841074857011517
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 26, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 26, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 26, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.486862060993836,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 27, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          20.08701599250725,
+          3.4463782968573438
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 27, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          20.103218616767307,
+          3.4456708750045575
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 27, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.7222261173825,
+          20.119421241027364,
+          3.4463782968573438
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 28, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          20.075627286369322,
+          3.31620479004005
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 28, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          20.103218616767307,
+          3.3150001265387736
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 28, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          36.95759017377116,
+          20.130809947165293,
+          3.31620479004005
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 29, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          20.066293777521324,
+          3.2095222957391174
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 29, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          20.103218616767307,
+          3.2079101224408926
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 29, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.19295423015982,
+          20.14014345601329,
+          3.2095222957391174
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 30, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          20.059881450918226,
+          3.1362290672833577
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 30, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          20.103218616767307,
+          3.1343369257594045
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 30, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.42831828654848,
+          20.14655578261639,
+          3.1362290672833577
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 31, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          20.041162799501215,
+          2.922273902549761
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 31, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          20.103218616767307,
+          2.919564487054965
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 31, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.66368234293715,
+          20.1652744340334,
+          2.922273902549761
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 32, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          20.022444148084205,
+          2.70831873781617
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 32, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          20.103218616767307,
+          2.704792048350532
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 32, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          37.89904639932581,
+          20.18399308545041,
+          2.70831873781617
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 33, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          20.003725496667194,
+          2.4943635730825795
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 33, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          20.103218616767307,
+          2.4900196096460987
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 33, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.13441045571447,
+          20.20271173686742,
+          2.4943635730825795
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 34, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 34, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 34, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.369774512103135,
+          20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 35, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 35, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 35, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.605138568491796,
+          20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 36, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 36, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 36, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          38.84050262488046,
+          20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 37, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          19.985006845250183,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 37, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          20.103218616767307,
+          2.2752471709416655
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 37, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.07586668126912,
+          20.221430388284432,
+          2.280408408348989
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 38, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          19.987798298498724,
+          2.3123148649804923
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 38, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          20.103218616767307,
+          2.3072755050540854
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 38, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.31123073765778,
+          20.21863893503589,
+          2.3123148649804923
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 39, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          19.992103368269433,
+          2.361522037626769
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 39, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          20.103218616767307,
+          2.3566706411058385
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 39, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.54659479404644,
+          20.214333865265182,
+          2.361522037626769
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 40, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          19.996408438040145,
+          2.410729210273045
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 40, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          20.103218616767307,
+          2.4060657771575906
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 40, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          39.7819588504351,
+          20.21002879549447,
+          2.410729210273045
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 41, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          20.000713507810858,
+          2.459936382919319
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 41, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          20.103218616767307,
+          2.4554609132093406
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 41, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.017322906823765,
+          20.205723725723757,
+          2.459936382919319
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 42, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          20.00501857758157,
+          2.5091435555655925
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 42, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          20.103218616767307,
+          2.5048560492610905
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 42, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.25268696321243,
+          20.201418655953045,
+          2.5091435555655925
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 43, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          20.00932364618012,
+          2.5583507148139883
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 43, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          20.103218616767307,
+          2.5542511718637853
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 43, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.488051019601095,
+          20.197113587354494,
+          2.5583507148139883
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 44, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          20.01362871410674,
+          2.607557866382212
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 44, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          20.103218616767307,
+          2.60364628675697
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 44, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.723415075989756,
+          20.192808519427874,
+          2.607557866382212
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 45, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          20.01793378203335,
+          2.656765017950295
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 45, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          20.103218616767307,
+          2.6530414016500137
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 45, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          40.95877913237842,
+          20.188503451501266,
+          2.656765017950295
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 46, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          20.022238849959944,
+          2.7059721695182146
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 46, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          20.103218616767307,
+          2.702436516542894
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 46, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.19414318876708,
+          20.18419838357467,
+          2.7059721695182146
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 47, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          20.026543917886524,
+          2.755179321085945
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 47, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          20.103218616767307,
+          2.7518316314355835
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 47, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.42950724515574,
+          20.17989331564809,
+          2.755179321085945
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 48, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          20.03202192207169,
+          2.8177931954371243
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 48, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          20.103218616767307,
+          2.814684680614744
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 48, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.6648713015444,
+          20.174415311462926,
+          2.8177931954371243
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 49, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          20.038348445174098,
+          2.890105685392281
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 49, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          20.103218616767307,
+          2.887273392533884
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 49, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          41.90023535793306,
+          20.168088788360517,
+          2.890105685392281
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 50, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          20.060917299958906,
+          3.148068875996084
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 50, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          20.103218616767307,
+          3.1462219606179573
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 50, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.13559941432173,
+          20.14551993357571,
+          3.148068875996084
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 51, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          20.068100731217537,
+          3.2301758709955384
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 51, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          20.103218616767307,
+          3.2286425909994825
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 51, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.37096347071039,
+          20.138336502317078,
+          3.2301758709955384
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 52, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          20.075284162476162,
+          3.312282865994909
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 52, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          20.103218616767307,
+          3.311063221380923
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 52, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.606327527099054,
+          20.131153071058453,
+          3.312282865994909
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 53, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          20.082467593734773,
+          3.394389860994108
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 53, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          20.103218616767307,
+          3.3934838517621913
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 53, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          42.841691583487716,
+          20.123969639799842,
+          3.394389860994108
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 54, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          20.089651024993344,
+          3.4764968559928633
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 54, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          20.103218616767307,
+          3.4759044821430143
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 54, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.07705563987638,
+          20.11678620854127,
+          3.4764968559928633
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 55, sector -5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 55, sector +0°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      },
+      {
+        "id": "Góndola exterior D, sección 55, sector +5°",
+        "tipo": "motor",
+        "xyz_m": [
+          43.31241969626504,
+          20.103218616767307,
+          3.63157513959178
+        ]
+      }
+    ]
+  },
+  "aerodinamica": {
+    "densidad_kg_m3": 1.225,
+    "superficie_m2": 500.2999999260312,
+    "clmax_landing": 2.66,
+    "clmax_to": 2.23,
+    "pendiente_cl_deg": 0.112,
+    "alpha_cero_deg": -11.5,
+    "gamma_contacto_deg": -0.8,
+    "cabeceo_rotacion_deg": 9.5,
+    "momento_rotacion_disponible_nm": null,
+    "lift_fraccion_rotacion": 0.85,
+    "factor_v_toma": 1.15,
+    "factor_v_rto": 1.04,
+    "factor_v_despegue": 1.12,
+    "v_toma_tas_m_s": 61.29104914765125,
+    "v_rto_tas_m_s": 80.97311633332606,
+    "v_despegue_tas_m_s": 85.02177214999237,
+    "viento_cola_m_s": 0,
+    "densidad_despegue_kg_m3": 1.1548001345190468,
+    "cabeceo_toma_override_deg": 10.2
+  },
+  "ruedas": {
+    "factor_crecimiento": 1.15,
+    "factor_superficie": 1,
+    "morro": {
+      "candidatos": [
+        "APR07630",
+        "502Q29-1",
+        "502Q49-1"
+      ],
+      "llanta_min_in": 22,
+      "presion_operativa_psi": null
+    },
+    "principal": {
+      "candidatos": [
+        "502Q29-1",
+        "502Q49-1",
+        "APR07700",
+        "522Q69-1"
+      ],
+      "llanta_min_in": 22,
+      "presion_operativa_psi": null
+    },
+    "crecimiento_objetivo": 1.25
+  },
+  "frenos": {
+    "credito_aterrizaje": 0.1,
+    "credito_aterrizaje_pesado": 0,
+    "credito_rto": 0,
+    "toma_pesada_m_s": 67.54087697174465,
+    "fraccion_aterrizaje_pesado": 0.85,
+    "frenos_inoperativos": 1,
+    "factor_desigualdad": 1.08,
+    "factor_rotacion_ruedas": 0.02,
+    "cp_j_kg_k": 1350,
+    "delta_t_k": 1400,
+    "utilizacion_termica": 0.82,
+    "densidad_material_kg_m3": 1800,
+    "margen_radial_llanta_m": 0.022,
+    "fraccion_radio_interior": 0.48,
+    "largo_stack_m": 0.34,
+    "fraccion_volumen_stack": 0.82,
+    "energia_freno_catalogo_mj": null
+  },
+  "amortiguadores": {
+    "eficiencia_oleo": 0.8,
+    "eficiencia_rueda": 0.47,
+    "factor_reaccion_limite": 2.5,
+    "factor_reaccion_reserva": 3,
+    "lift_limite": 0.8,
+    "lift_reserva": 0.66,
+    "carrera_min_m": 0.25,
+    "margen_carrera_m": 0.03,
+    "relacion_carrera_morro": 1.12,
+    "deflexion_respaldo_m": {
+      "principal": 0.085,
+      "morro": 0.078
+    },
+    "presion_tema7_psi": 1800,
+    "presion_pico_psi": 4500,
+    "factor_asimetria_local": 1.18,
+    "exponente_gas": 1.25,
+    "relacion_gas_comp_est": 2.55
+  },
+  "estructura": {
+    "factor_ultimo": 1.5,
+    "modulo_young_pa": 205000000000,
+    "admisible_ultimo_pa": 1100000000,
+    "fraccion_brazo_libre": 0.24,
+    "factor_longitud_pandeo": 2,
+    "excentricidad_m": 0.022,
+    "fraccion_arrastre_toma": 0.25,
+    "lateral_rel_principal": 0.8,
+    "lateral_rel_morro": 0.8,
+    "paso_pared_m": 0.0015,
+    "incrementos_pared": 38
+  },
+  "retraccion": {
+    "pasos": 90,
+    "extra_fuselaje_m": 0.05,
+    "grupos": {},
+    "obstaculos": []
+  },
+  "pavimento": {
+    "descripcion": "Introducir ACR válido de la geometría calculada para la masa y subrasante del pavimento, PCR y límite de presión publicados.",
+    "acr_aplicable": null,
+    "pcr": null,
+    "presion_limite_mpa": null
+  },
+  "fuente_zip": {
+    "archivo": "C:\\Users\\<usuario>\\Downloads\\Mandar_Creador_ALAS.zip",
+    "elevacion_m": 0,
+    "icao_despegue": "KADW",
+    "altitud_m": 85.04,
+    "isa_delta_c": 15.0
+  }
+}

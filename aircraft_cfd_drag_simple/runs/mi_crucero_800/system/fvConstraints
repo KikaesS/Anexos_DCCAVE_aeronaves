@@ -1,0 +1,21 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvConstraints;
+}
+
+limitPressure
+{
+    type limitPressure;
+    min 2384.227292;
+    max 59605.6823;
+}
+limitTemperature
+{
+    type limitTemperature;
+    selectionMode all;
+    min 130;
+    max 400;
+}

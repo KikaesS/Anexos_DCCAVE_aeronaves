@@ -1,0 +1,7 @@
+/target/
+/.runtime/
+/resultados/
+/config.json
+/OptimizadorPerfiles.exe
+/OptimizadorPerfilesMK2.exe
+*.log

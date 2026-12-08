@@ -1,0 +1,72 @@
+{
+  "version": "Codigo_4_Mejorado_con_menu_1.0",
+  "fecha_utc": "2026-10-20T09:40:11.761294+00:00",
+  "destino": "C:\\Users\\<usuario>\\Desktop\\Memoria_AAFR_redactar\\codigo\\Codigo_4_Mejorado_con_menu",
+  "originales_verificados_sin_modificacion": 443,
+  "nucleo_cientifico_copiado_sin_cambios": true,
+  "documentos_base_sustituidos_solo_en_copia": [
+    "INICIO.html",
+    "README.md"
+  ],
+  "comprobaciones_extremo_a_extremo": 21,
+  "comprobaciones_extremo_a_extremo_cumplen": true,
+  "masa_initial_kg": 369232.3930607538,
+  "masa_first_order_kg": 220330.34379882074,
+  "masa_historico6_kg": 223310.96441477956,
+  "aar_dos_contactos_recibido_neto_kg": 1900.0,
+  "integrado_conserva_no_factibilidad": true,
+  "excel_formulas_por_caso": [
+    239,
+    239
+  ],
+  "nota": "Verificación del menú y de implementación; no mejora ni certifica la precisión física del modelo base. Las comparaciones entre aeronaves siguen condicionadas por misión, definiciones de masa y datos disponibles.",
+  "inspeccion_visual": [
+    "Carga de JSON",
+    "Guardar y calcular desde botones",
+    "Duplicar, editar y reordenar tramos conservando valores",
+    "Campo efectivo de alcance",
+    "Gráficas visibles",
+    "Resultados y comparaciones"
+  ],
+  "instalacion_comprobada": true,
+  "pruebas_python": {
+    "ejecutadas": 327,
+    "fallos": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "archivos_python_sintaxis": 132,
+    "auditoria_historica_cumple": true,
+    "cumple": true
+  },
+  "pruebas_python_ejecucion": "20261020_161918_b03ee0f674",
+  "pruebas_interfaz_javascript": 25,
+  "reproduccion_instalada_kg": 369232.3930607538,
+  "reproduccion_instalada_ejecucion": "20261020_161953_1ef10ce3d4",
+  "zip_instalado_bytes": 524166,
+  "comparacion_excel_instalada": 239,
+  "resultado_integrado_grande_decodificado": true,
+  "comparacion_instalada_url": "/archivos/20261020_112523_55e224e34f/comparaciones/20261020_161918_ea203250/comparacion_menu.html",
+  "verificacion_instalada_utc": "2026-10-20T14:20:00.298302+00:00",
+  "cierre_utc": "2026-10-20T14:24:11.518353+00:00",
+  "enlaces_excel_portables_revisados": 19,
+  "enlaces_excel_comprobados_dentro_zip": 10,
+  "informes_comparacion_actualizados": [
+    "ejecuciones_menu/20261020_112523_55e224e34f/comparaciones/20261020_112634_854360b5",
+    "ejecuciones_menu/20261020_112523_55e224e34f/comparaciones/20261020_114151_9f97ff49",
+    "ejecuciones_menu/20261020_112523_55e224e34f/comparaciones/20261020_161257_476f57f4",
+    "ejecuciones_menu/20261020_112523_55e224e34f/comparaciones/20261020_161517_4d7bbb7a",
+    "ejecuciones_menu/20261020_112523_55e224e34f/comparaciones/20261020_161918_ea203250",
+    "ejecuciones_menu/20261020_112523_ecf05f8ec1/comparaciones/20261020_153950_f5e66230",
+    "ejecuciones_menu/20261020_113106_1bdc463bd2/comparaciones/20261020_115109_ff26b471",
+    "ejecuciones_menu/20261020_114851_c2fb92d4be/comparaciones/20261020_115023_f3752dc0",
+    "ejecuciones_menu/20261020_115325_de4ce9e87b/comparaciones/20261020_115509_0d9a0ff9",
+    "ejecuciones_menu/20261020_121004_52abafef94/comparaciones/20261020_153843_530a143a",
+    "ejecuciones_menu/20261020_121004_52abafef94/comparaciones/20261020_153855_16a2ab8f",
+    "ejecuciones_menu/20261020_151524_22148a738c/comparaciones/20261020_153908_e62a77b3",
+    "ejecuciones_menu/20261020_151524_22148a738c/comparaciones/20261020_153916_ac1d1b2d",
+    "ejecuciones_menu/20261020_151524_22148a738c/comparaciones/20261020_153924_aa0f4524"
+  ],
+  "originales_sin_modificacion_comprobados_al_cierre": 443,
+  "archivos_nucleo_iguales_a_base": 44,
+  "vista_menu": "documentacion/MENU_VISTA.png"
+}

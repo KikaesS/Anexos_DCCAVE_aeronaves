@@ -1,0 +1,43 @@
+{
+  "consulta_utc": "2026-10-17T15:26:40.702446+00:00",
+  "fuentes": [
+    {
+      "seccion": "14 CFR25.109",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-109.pdf",
+      "archivo": "CFR_25_109_edicion_2025.pdf",
+      "sha256": "452b0982871bc58df43de5e75e6be515478159f6aa870f77119b570e05a74b9a",
+      "edicion": "1enero2025",
+      "uso": "Mayor stop AEO/OEI, reacción y margen2s; sin reversa seca"
+    },
+    {
+      "seccion": "14 CFR25.111",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-111.pdf",
+      "archivo": "CFR_25_111_edicion_2025.pdf",
+      "sha256": "b0c1c4812bd3df2d93802ff11d0b4b6074ab0725be1e2c5af89950ba41bffb12",
+      "edicion": "1enero2025",
+      "uso": "VEF y secuencia de despegue; fases conceptuales sinVMCG/VMU"
+    },
+    {
+      "seccion": "14 CFR25.113",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-113.pdf",
+      "archivo": "CFR_25_113_edicion_2025.pdf",
+      "sha256": "9df347b24414a2f1751c973897749e5555ba907b06ccd828d9fd21004f32c058",
+      "edicion": "1enero2025",
+      "uso": "Mayor trayectoria OEI y1.15AEO seco"
+    },
+    {
+      "seccion": "14 CFR25.121",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol1/pdf/CFR-2025-title14-vol1-sec25-121.pdf",
+      "archivo": "CFR_25_121_edicion_2025.pdf",
+      "sha256": "55afb097932f45d8ca3214b6333788e38dd7f607b744050869b15886b683cccd",
+      "edicion": "1enero2025",
+      "uso": "Gradientes OEI primero/segundo/final/aproximación por número de motores"
+    }
+  ],
+  "limites": [
+    "Modelo conceptual, sin declaración de certificación",
+    "Sin deckGEnx ni TSFCabsoluto real; mapa legado y factorMCT explícitos",
+    "Drag windmill/yaw y tren requieren datos propios; no se ajustan paraacertar747",
+    "Sin VMCG/VMU/VR validados, respuesta motor, frenos térmicos, viento o pendiente"
+  ]
+}

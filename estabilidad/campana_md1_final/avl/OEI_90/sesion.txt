@@ -1,0 +1,12 @@
+OPER
+A C 1.224794681388
+D2 PM 0
+X
+ST
+estabilidad.st
+FT
+fuerzas.ft
+SB
+cuerpo.sb
+
+QUIT

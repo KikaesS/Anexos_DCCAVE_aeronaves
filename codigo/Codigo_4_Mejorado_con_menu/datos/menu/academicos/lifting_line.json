@@ -1,0 +1,15 @@
+{
+  "academicos": {
+    "lifting_line": {
+      "s": 50.0,
+      "b": 20.0,
+      "taper": 0.5,
+      "alpha_deg": 5.0,
+      "alpha0_deg": 0.0,
+      "torsion_punta_deg": 0.0,
+      "mach": 0.3,
+      "n": 22,
+      "eliptica": false
+    }
+  }
+}

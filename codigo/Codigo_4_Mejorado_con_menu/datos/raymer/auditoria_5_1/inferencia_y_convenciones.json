@@ -1,0 +1,123 @@
+{
+  "metodo_nuevo": "raymer_first_order",
+  "tipo": "inferencia algebraica; no regresión ni coeficientes recalibrados",
+  "ecuaciones_publicadas_edicion6": [
+    {
+      "id": "ld_max",
+      "ecuacion": "L/Dmax=KLD*sqrt(AR/(Swet/S))",
+      "pagina_libro": 40,
+      "pagina_pdf": 70,
+      "etiqueta": "Eq3.12",
+      "coeficiente_civil_jets": 15.5
+    },
+    {
+      "id": "cd0",
+      "ecuacion": "CD0=Cfe*Swet/S",
+      "pagina_libro": 416,
+      "pagina_pdf": 446,
+      "etiqueta": "Eq12.23; Table12.3 p417",
+      "cfe_civil_transport": 0.0026
+    },
+    {
+      "id": "k",
+      "ecuacion": "k=1/(pi*AR*e)",
+      "pagina_libro": 444,
+      "pagina_pdf": 474,
+      "etiqueta": "Eq12.47"
+    }
+  ],
+  "inferencia_implementada": {
+    "ecuacion_maximo": "L/Dmax=1/(2*sqrt(CD0*k))",
+    "k": "1/(4*CD0*(L/Dmax)^2)",
+    "e": "1/(pi*AR*k)",
+    "e_si_se_usan_ambas_leyes": "4*Cfe*KLD^2/pi",
+    "e_con_0026_y_155": 0.7953290816188193,
+    "alcance": "Una polar parabólica compatible con las dos estimaciones globales; no demuestra precisión física ni dependencia de Mach."
+  },
+  "ausencias_edicion7": {
+    "aerodinamica": "No hay capítulo12 completo ni tablaCfe/Swet/KLD primaria completa en los PDF aportados. Se requieren manuales explícitos; no copiar6."
+  },
+  "convencion_pesos": {
+    "We": "excluye crew del balance explícito; no equiparar automáticamente con OEW comercial",
+    "TW": "instalado, SL estático, máximo throttle según6 p117; no aplicar eta otra vez",
+    "WS_refinada": "lb/ft^2; convertir desde N/m2 dividiendo47.88025898033584",
+    "W_refinada": "lb; convertir kg multiplicando2.2046226218487757",
+    "mach_refinada": "Mmax, no Mcruise",
+    "Kvs": "1 fijo;1.04 sólo flecha variable"
+  },
+  "aplicabilidad_pesos": {
+    "basica3_1": "primer orden/prelayout; sólo masa, correlación histórica amplia",
+    "refinada6_1": "initial sizing/prelayout; utilizaAR,TW,WS,Mmax; no apta para trade studies tras layout según6 p149 y captura7 p155",
+    "error_modelo": "No se ha identificado error de exponentes/unidades de las filas jet_transport transcritas6/7. La discrepancia conunavión no autoriza alterar coeficientes.",
+    "validacion": "Comparaciones con pocosaviones yauxiliaressupuestos son contrastes condicionales; no calibración ni validación estadística."
+  },
+  "paginas_verificadas_visualmente": [
+    {
+      "archivo": "capturas7_pdf_1.png",
+      "sha256": "82d9a75e6e9003f8edc0213a31e874e22c5365770a2c828d77878a5afe2886ce"
+    },
+    {
+      "archivo": "capturas7_pdf_3.png",
+      "sha256": "dbb668e9d402f3d56f927449eae1044fb8a46c6925ee637cb8df98f76aaa369f"
+    },
+    {
+      "archivo": "edicion6_pdf_178.png",
+      "sha256": "ed2e60a1ee8df65af88f187b0636468f6a9c252496603627df8bdafb5d3ed7fa"
+    },
+    {
+      "archivo": "edicion6_pdf_179.png",
+      "sha256": "b621f88dd1d59381537dd0914e8d3b13a40ab25f72f54026c1afd655808a3259"
+    },
+    {
+      "archivo": "edicion6_pdf_446.png",
+      "sha256": "d6a5282f1eb591a2904e7586c1980ea587cd87bfec26419b6f104c4a2f3ee9bf"
+    },
+    {
+      "archivo": "edicion6_pdf_474.png",
+      "sha256": "5171f9ac05804bcb8ce755f4f2d24699a4a89339de195835b2affebfba4e1706"
+    },
+    {
+      "archivo": "edicion6_pdf_61.png",
+      "sha256": "cd7efae688e32e93a30f774fdfa0e8ccffe8ab6bf110fe2d5dd205ee1111f838"
+    },
+    {
+      "archivo": "edicion6_pdf_70.png",
+      "sha256": "2a36d5ca821e2f71930497a615f9c40582970f95bebe4a23e5b46ab2cb209e43"
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "Raymer6_2018_usuario",
+      "titulo": "Aircraft Design: A Conceptual Approach. Sixth edition (2018)",
+      "origen": "archivo aportado por el usuario",
+      "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Aircraft Design. A Conceptual Approach (1).pdf",
+      "copia_local": null,
+      "bytes": 163849193,
+      "sha256": "5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877",
+      "uso": "Libro completo aportado por el usuario. Tablas/formulas verificadas de esta edición; originales de páginas seleccionadas y transcripciones en datos/raymer. Se conserva la ruta y hash sin duplicar163MB.",
+      "verificado_utc": "2026-10-17T01:39:24.715153+00:00"
+    },
+    {
+      "id": "Raymer7_apunte_V4",
+      "titulo": "Dimensionamiento preliminar: apunte V4 adaptado a Raymer7",
+      "origen": "archivo aportado por el usuario",
+      "archivo_original": "C:\\Users\\<usuario>\\Downloads\\Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf",
+      "copia_local": "Raymer7_Apunte_V4_usuario.pdf",
+      "bytes": 1593101,
+      "sha256": "a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b",
+      "uso": "Apunte secundario. No interpretar sus hipótesis de ejercicio como regresiones históricas; V4 no es edición4 del libro.",
+      "verificado_utc": "2026-10-17T01:39:24.736731+00:00"
+    },
+    {
+      "id": "Raymer7_capturas",
+      "titulo": "Cambios Raymerv7: capturas de tablas aportadas",
+      "origen": "archivo aportado por el usuario",
+      "archivo_original": "C:\\Users\\<usuario>\\Downloads\\20260923_Cambios_Raymer_v7(1) (2).pdf",
+      "copia_local": "Raymer7_Capturas_usuario.pdf",
+      "bytes": 11725612,
+      "sha256": "57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031",
+      "uso": "Capturas parciales atribuidas a edición7; hojas2/3 duplicadas. No equivale a tener el libro7 completo.",
+      "verificado_utc": "2026-10-17T01:39:24.791070+00:00"
+    }
+  ]
+}

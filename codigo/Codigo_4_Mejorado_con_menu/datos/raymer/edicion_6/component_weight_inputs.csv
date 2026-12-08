@@ -1,0 +1,56 @@
+﻿id;source_id;aircraft_class;symbol;unit;description;definition_book_page;definition_pdf_page;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_weights_inputs_1;raymer_6_2018;cargo_transport;AR;1;Wing aspect ratio;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_2;raymer_6_2018;cargo_transport;Ah;1;Horizontal tail aspect ratio;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_3;raymer_6_2018;cargo_transport;Av;1;Vertical tail aspect ratio;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_4;raymer_6_2018;cargo_transport;Bh;ft;Horizontal tail span;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_5;raymer_6_2018;cargo_transport;Bw;ft;Wing span;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_6;raymer_6_2018;cargo_transport;D;ft;Fuselage structural depth;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_7;raymer_6_2018;cargo_transport;Fw;ft;Fuselage width at horizontal tail intersection;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_8;raymer_6_2018;cargo_transport;Ht_Hv;1;0 for conventional tail,1 for T-tail;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_9;raymer_6_2018;cargo_transport;Iyaw;lb ft2;Yawing moment of inertia;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_10;raymer_6_2018;cargo_transport;Ky;ft;"Pitching radius of gyration; approximate .3*Lt";577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_11;raymer_6_2018;cargo_transport;Kz;ft;"Yawing radius of gyration; approximate Lt";577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_12;raymer_6_2018;cargo_transport;L;ft;Fuselage structural length excluding radome/cowling/tailcap;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_13;raymer_6_2018;cargo_transport;La;ft;Electrical routing distance generator to cockpit;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_14;raymer_6_2018;cargo_transport;Lec;ft;Engine front to cockpit routing total for multiengine;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_15;raymer_6_2018;cargo_transport;Lf;ft;Total fuselage length;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_16;raymer_6_2018;cargo_transport;Lm;INCH;Extended main gear length;577;607;577;607;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_17;raymer_6_2018;cargo_transport;Ln;INCH;Extended nose gear length;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_18;raymer_6_2018;cargo_transport;Lt;ft;Wing quarter-MAC to tail quarter-MAC;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_19;raymer_6_2018;cargo_transport;Nc;count;Crew;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_20;raymer_6_2018;cargo_transport;Nen;count;Number engines;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_21;raymer_6_2018;cargo_transport;Nf;count;"Separate control functions inclrudder/aileron/flap/elevator/spoiler; typically4-7";578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_22;raymer_6_2018;cargo_transport;Ngen;count;Generators typically Nen;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_23;raymer_6_2018;cargo_transport;NLt;ft;Nacelle length;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_24;raymer_6_2018;cargo_transport;Nl;1;Ultimate landing load = landing gear load factor*1.5;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_25;raymer_6_2018;cargo_transport;Nm;count;"Mechanically actuated functions<=Nf; typically0-3";578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_26;raymer_6_2018;cargo_transport;Nmss;count;Main gear shock struts;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_27;raymer_6_2018;cargo_transport;Nmw;count;Main gear wheels;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_28;raymer_6_2018;cargo_transport;Nnw;count;Nose gear wheels;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_29;raymer_6_2018;cargo_transport;Np;count;People inclcrew/passengers;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_30;raymer_6_2018;cargo_transport;Nt;count;Fuel tanks;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_31;raymer_6_2018;cargo_transport;Nw;ft;Nacelle width;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_32;raymer_6_2018;cargo_transport;Nz;1;Ultimate flight load factor=1.5*limit load factor;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_33;raymer_6_2018;cargo_transport;Rkva;kVA;Electric system rating typically40-60transports;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_34;raymer_6_2018;cargo_transport;Scs;ft2;Total control surface area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_35;raymer_6_2018;cargo_transport;Scsw;ft2;Wing control surface area including flaps;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_36;raymer_6_2018;cargo_transport;Se;ft2;Elevator area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_37;raymer_6_2018;cargo_transport;Sf;ft2;Fuselage wetted area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_38;raymer_6_2018;cargo_transport;Sht;ft2;Horizontal tail area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_39;raymer_6_2018;cargo_transport;Sn;ft2;Nacelle wetted area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_40;raymer_6_2018;cargo_transport;Svt;ft2;Vertical tail area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_41;raymer_6_2018;cargo_transport;Sw;ft2;Trapezoidal wing area;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_42;raymer_6_2018;cargo_transport;Vstall;KNOT;Stall speed;578;608;578;608;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_43;raymer_6_2018;cargo_transport;tc_root;1;Root thickness/chord for equations15.25/15.27, as indicated in formula;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_44;raymer_6_2018;cargo_transport;Vi;US gal;Integral fuel volume;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_45;raymer_6_2018;cargo_transport;Vp;US gal;Self-sealing protected fuel volume;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_46;raymer_6_2018;cargo_transport;Vpr;ft3;Pressurized section volume;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_47;raymer_6_2018;cargo_transport;Vt;US gal;Total fuel volume;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_48;raymer_6_2018;cargo_transport;Wc;lb;Maximum cargo weight;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_49;raymer_6_2018;cargo_transport;Wdg;lb;Flight design gross weight;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_50;raymer_6_2018;cargo_transport;Wec;lb;"Engine and contents weight per nacelle; approximate2.331*Wengine^.901*Kp*Ktr";579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_51;raymer_6_2018;cargo_transport;Wen;lb;Engine weight each;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_52;raymer_6_2018;cargo_transport;Wl;lb;Landing design gross weight;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_53;raymer_6_2018;cargo_transport;Wuav;lb;UNINSTALLED AVIONICS weight, typically800-1400lb;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_54;raymer_6_2018;cargo_transport;sweep_quarter;deg;"Sweep at25%MAC; convert to radians for trigonometry";579;609;579;609;Definitions pp577-579;definiciones_publicadas;True
+raymer6_weights_inputs_55;raymer_6_2018;cargo_transport;taper;1;Wing or tail taper ratio;579;609;579;609;Definitions pp577-579;definiciones_publicadas;True

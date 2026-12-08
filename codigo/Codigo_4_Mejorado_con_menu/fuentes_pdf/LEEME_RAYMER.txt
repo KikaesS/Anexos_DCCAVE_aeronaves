@@ -1,0 +1,18 @@
+﻿Fuentes Raymer aportadas por el usuario
+
+Aircraft Design: A Conceptual Approach. Sixth edition (2018)
+C:\Users\<usuario>\Downloads\Aircraft Design. A Conceptual Approach (1).pdf
+SHA256: 5f8159652ae8c3f189aabf9f0dace274b8224e744156bf33f49511b38d3e7877
+Libro completo aportado por el usuario. Tablas/formulas verificadas de esta edición; originales de páginas seleccionadas y transcripciones en datos/raymer. Se conserva la ruta y hash sin duplicar163MB.
+
+Dimensionamiento preliminar: apunte V4 adaptado a Raymer7
+C:\Users\<usuario>\Downloads\Dimensionamiento_preliminar_aeronave_Raymer_V4.pdf
+SHA256: a817e5cf56b048c3c6635142d6a6e4fe76f09bf3d8a341564a64ead4b4a7195b
+Apunte secundario. No interpretar sus hipótesis de ejercicio como regresiones históricas; V4 no es edición4 del libro.
+
+Cambios Raymerv7: capturas de tablas aportadas
+C:\Users\<usuario>\Downloads\20260923_Cambios_Raymer_v7(1) (2).pdf
+SHA256: 57c87d1bface818c5a05760649eb53cc148180f6b0fe34d62e45559535011031
+Capturas parciales atribuidas a edición7; hojas2/3 duplicadas. No equivale a tener el libro7 completo.
+
+No se descargaron copias alternativas ni se mezclaron ediciones. CSV y registros: datos/raymer/.

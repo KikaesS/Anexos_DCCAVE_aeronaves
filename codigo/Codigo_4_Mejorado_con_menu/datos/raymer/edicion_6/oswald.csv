@@ -1,0 +1,3 @@
+﻿id;source_id;aircraft_class;coefficient;ar_coefficient;ar_exponent;offset;cos_exponent;sweep_reference;sweep_domain;unit;notes;book_page;pdf_page;source_label;source_type;visual_checked
+raymer6_oswald_1;raymer_6_2018;normal_straight_wing;1.78;0.045;0.68;-0.64;0.0;leading_edge;zero sweep;1;"Eq12.48; normal AR, not high-AR sailplanes";444;474;Equations 12.48/12.49;formula_publicada;True
+raymer6_oswald_2;raymer_6_2018;normal_swept_wing;4.61;0.045;0.68;-3.1;0.15;leading_edge;LE>30deg;1;"Eq12.49; interpolate between straight and swept results for0..30deg per text. No invented numerical normal-AR bounds, no clipping to hide out-of-domain predictions";444;474;Equations 12.48/12.49;formula_publicada;True

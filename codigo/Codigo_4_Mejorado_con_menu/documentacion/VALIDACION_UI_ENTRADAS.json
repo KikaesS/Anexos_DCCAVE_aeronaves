@@ -1,0 +1,17 @@
+{
+  "cumple": true,
+  "checks": [
+    "tarjeta no muta casos heredados",
+    "defaults conservadores al editar",
+    "cuatro criterios visibles",
+    "aplicación explícita",
+    "WS/TW originales conservados",
+    "guía accesible desde solver",
+    "valores manuales enlazados al selector efectivo",
+    "origen histórico visible",
+    "tabla A/B/C/manual/caso",
+    "incumplimientos y pendientes conservados",
+    "salida escapada",
+    "detalle disponible desde resumen"
+  ]
+}

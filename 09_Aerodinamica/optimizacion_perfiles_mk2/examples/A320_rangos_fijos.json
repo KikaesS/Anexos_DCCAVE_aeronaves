@@ -1,0 +1,29 @@
+{
+  "preset": "A320-200",
+  "section": "all",
+  "mach": 0.78,
+  "scan_mode": "pilot",
+  "pilot_limit": 3,
+  "profile_names": "sc20610, sc20410, naca2410",
+  "normalization": "fixed",
+  "fixed_bounds": {
+    "ld_max": [
+      0,
+      150
+    ],
+    "cd_min": [
+      0.002,
+      0.05
+    ],
+    "cl_max_sampled": [
+      0.2,
+      2
+    ]
+  },
+  "weights": {
+    "efficiency": 50,
+    "cd_min": 25,
+    "cl_max_sampled": 25
+  },
+  "_note": "Extremos ilustrativos de puntuacion; deben revisarse para el estudio. No son limites fisicos ni de certificacion."
+}
