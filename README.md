@@ -2,7 +2,7 @@
 
 Código, entradas y resultados de referencia de la memoria *Diseño conceptual de un avión presidencial superviviente: Made in Heaven* (DCCAVE, entrega del 9 de diciembre de 2026). Cada anexo de la memoria remite a una carpeta de este repositorio.
 
-El repositorio conserva la estructura de carpetas del proyecto, porque el código construye sus rutas desde la raíz. Se monta con `02_Codigo/repositorio/montar_repositorio.py`, que filtra la carpeta de trabajo y sustituye las rutas absolutas por el marcador `<RAIZ_PROYECTO>`.
+El repositorio conserva la estructura de carpetas del proyecto, porque el código construye sus rutas desde la raíz y busca los programas externos en `06_Herramientas/`. En los archivos de configuración y en los registros, las rutas absolutas del equipo de cálculo se han sustituido por el marcador `<RAIZ_PROYECTO>`, que corresponde a la raíz del repositorio.
 
 ## Contenido
 
@@ -15,10 +15,12 @@ El repositorio conserva la estructura de carpetas del proyecto, porque el códig
 | Simulaciones de ALAS: casos, configuraciones y bases de datos de diseño | `03_Resultados/ALAS_747_8i/`, `03_Resultados/21112026_ALAS_v1.5_v2/`, `03_Resultados/aerodinamica_13/`, `06_Herramientas/ALAS/` (ruta y aeropuerto) | Simulaciones de ALAS |
 | Simulación de OpenFOAM del 747-8I | `aircraft_cfd_drag_simple/` | Simulación de OpenFOAM |
 | Comprobaciones de las misiones MD-1 y MD-2, centrado, estabilidad, tren y motor | `verificacion_md1/`, `estabilidad/`, `sizing_tren_aterrizaje/`, `02_Codigo/centrado/`, `02_Codigo/verificacion_md2/`, `02_Codigo/motor/`, `02_Codigo/tren/` | Comprobaciones de las misiones |
-| Modelo CAD del interior y renders | `02_Codigo/cad/`, `02_Codigo/cabina/`, `07_CAD/` | Modelo CAD y renders |
+| Modelo CAD del interior y vistas | `02_Codigo/cad/`, `02_Codigo/cabina/`, `07_CAD/` | Modelo CAD y vistas |
 | Modelo económico | `02_Codigo/economia/`, `10_Economia/` | Modelo económico |
 | Figuras, planificación y catálogo de motores | `02_Codigo/figuras/`, `02_Codigo/planificacion/`, `02_Codigo/motores/` | - |
 | Pruebas automáticas | `02_Codigo/tests/` y `tests/` de cada programa | - |
+
+Las pruebas que necesitan un programa externo o salidas completas de ALAS que no se incluyen se omiten o fallan al no encontrarlos.
 
 ## Requisitos
 
